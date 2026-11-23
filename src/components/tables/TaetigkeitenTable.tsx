@@ -16,7 +16,7 @@ import {
     Typography,
 } from '@mui/material';
 import React, { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from "react-router";
 import { IOperation } from "../../common/models/IOperation";
 import KindBadge from "../operations/KindBadge";
 
@@ -115,7 +115,7 @@ const TaetigkeitenTable: React.FC<TaetigkeitenTableProps> = ({ taetigkeiten }) =
             >
                 <Table sx={{ minWidth: 650 }} aria-label="Liste der Tätigkeiten">
                     <TableHead>
-                        <TableRow sx={{ backgroundColor: '#b32b2b' }}>
+                        <TableRow sx={{ backgroundColor: 'primary.main' }}>
                             {([
                                 { key: 'type' as SortKey, label: 'Art' },
                                 { key: 'title' as SortKey, label: 'Titel' },

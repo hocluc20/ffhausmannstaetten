@@ -1,6 +1,6 @@
 import React, {Suspense, lazy} from 'react';
 import './App.css';
-import {BrowserRouter, Route, Routes} from "react-router-dom";
+import {BrowserRouter, Route, Routes} from "react-router";
 import {Box, CircularProgress, ThemeProvider} from "@mui/material";
 import CssBaseline from "@mui/material/CssBaseline";
 import theme from "./theme";
@@ -20,6 +20,10 @@ const FahrzeugDetail = lazy(() => import("./views/fahrzeuge/FahrzeugDetail"));
 const Kontakt = lazy(() => import("./views/kontakt/Kontakt"));
 const Taetigkeiten = lazy(() => import("./views/taetigkeiten/Taetigkeiten"));
 const TaetigkeitDetailedView = lazy(() => import("./views/taetigkeit/TaetigkeitDetailedView"));
+const Planspiel = lazy(() => import("./views/planspiel/Planspiel"));
+const Geschichte = lazy(() => import("./views/geschichte/Geschichte"));
+const Feuerwehrhaus = lazy(() => import("./views/feuerwehrhaus/Feuerwehrhaus"));
+const Events = lazy(() => import("./views/events/Events"));
 const NotFound = lazy(() => import("./views/notfound/NotFound"));
 
 const RouteFallback = () => (
@@ -47,6 +51,10 @@ function App() {
                                     <Route path="kontakt" element={<Kontakt/>}/>
                                     <Route path="einsaetzeUndTaetigkeiten" element={<Taetigkeiten/>}/>
                                     <Route path="taetigkeit/:id" element={<TaetigkeitDetailedView/>}/>
+                                    <Route path="planspiel" element={<Planspiel/>}/>
+                                    <Route path="geschichte" element={<Geschichte/>}/>
+                                    <Route path="feuerwehrhaus" element={<Feuerwehrhaus/>}/>
+                                    <Route path="events" element={<Events/>}/>
                                     <Route path="*" element={<NotFound/>}/>
                                 </Route>
                             </Routes>

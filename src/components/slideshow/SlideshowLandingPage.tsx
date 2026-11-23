@@ -1,21 +1,49 @@
-import React from 'react';
-import Slider from "react-slick";
+import React, { useEffect, useRef, useState } from 'react';
+import SliderModule from "react-slick";
+
+// react-slick ist ein CommonJS-Paket: je nach Bundler kommt der Standard-
+// Export direkt oder als { default } an.
+const Slider = ((SliderModule as unknown as { default?: typeof SliderModule }).default ?? SliderModule) as typeof SliderModule;
 import { Box, Button, Typography } from "@mui/material";
 import { motion, useReducedMotion } from "motion/react";
-import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
-import { Link as RouterLink } from "react-router-dom";
+import { Link as RouterLink } from "react-router";
+import { HEADER_HEIGHT, NAV_CORNER } from "../../config/navigation";
 
 const slides = [
     { file: "FFHausMitAutos", alt: "Das Rüsthaus der FF Hausmannstätten mit ausgerückten Fahrzeugen" },
     { file: "FFHausSeitlich", alt: "Seitenansicht des Rüsthauses der FF Hausmannstätten" },
-    { file: "FFHausVorne", alt: "Vorderansicht des Rüsthauses der FF Hausmannstätten" },
 ];
 
-/** Hoehe der Buehne je Breakpoint - auf dem Handy bewusst nicht 100vh. */
-const HERO_HEIGHT = { xs: "78vh", sm: "80vh", md: "92vh", lg: "100vh" };
+/**
+ * Hoehe der Buehne je Breakpoint - auf dem Handy bewusst nicht 100vh.
+ * Ab md endet sie genau am Fensterrand (Fensterhoehe minus Kopfleiste),
+ * damit die Kennzahlenzeile am unteren Rand beim Laden sichtbar ist.
+ */
+const HERO_HEIGHT = {
+    xs: `calc(78vh + ${NAV_CORNER}px)`,
+    sm: `calc(80vh + ${NAV_CORNER}px)`,
+    md: `max(560px, calc(100vh - ${HEADER_HEIGHT.md}px + ${NAV_CORNER}px))`,
+};
 
-const SlideshowLandingPage: React.FC = () => {
+interface SlideshowLandingPageProps {
+    /** Inhalt am unteren Rand der Bühne, z. B. die Kennzahlen. */
+    footer?: React.ReactNode;
+}
+
+const SlideshowLandingPage: React.FC<SlideshowLandingPageProps> = ({ footer }) => {
     const reduced = useReducedMotion();
+    const rootRef = useRef<HTMLDivElement | null>(null);
+    const [visible, setVisible] = useState(true);
+
+    // Der Zoom läuft nur, solange das Bild sichtbar ist - spart Rechenzeit
+    // und Akku, sobald weitergescrollt wurde.
+    useEffect(() => {
+        const node = rootRef.current;
+        if (!node || typeof IntersectionObserver === "undefined") return;
+        const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting), { threshold: 0 });
+        observer.observe(node);
+        return () => observer.disconnect();
+    }, []);
 
     const settings = {
         dots: true,
@@ -28,24 +56,30 @@ const SlideshowLandingPage: React.FC = () => {
         autoplaySpeed: 6000,
         arrows: false,
         pauseOnHover: false,
-        lazyLoad: "ondemand" as const,
+        // Kein lazyLoad: sonst steht bis zum Laden die leere dunkle Fläche.
     };
 
     return (
         <Box
+            ref={rootRef}
             sx={{
                 position: 'relative',
                 height: HERO_HEIGHT,
                 width: '100%',
                 overflow: 'hidden',
-                // Die angeschraegte Unterkante des Headers liegt auf der Buehne auf.
-                marginTop: { xs: 0, md: "-22px" },
+                // Reicht unter die abgerundete Ecke der Kopfleiste: zwischen
+                // Leiste und Bild gibt es keinen Streifen.
+                marginTop: `-${NAV_CORNER}px`,
                 backgroundColor: "#2b2422",
                 "& .slick-slider, & .slick-list, & .slick-track, & .slick-slide > div": {
                     height: "100%",
                 },
+                // Punkte rechts über der Kennzahlenzeile statt mittig darin.
                 "& .slick-dots": {
-                    bottom: { xs: 16, md: 28 },
+                    bottom: { xs: 118, sm: 132, md: 150 },
+                    right: { xs: 8, sm: 16, md: 24 },
+                    left: "auto",
+                    width: "auto",
                     zIndex: 3,
                 },
                 "& .slick-dots li button:before": {
@@ -62,7 +96,7 @@ const SlideshowLandingPage: React.FC = () => {
             <Box sx={{ position: "absolute", inset: 0 }}>
                 <Slider {...settings}>
                     {slides.map((slide, index) => (
-                        <Box key={slide.file} sx={{ height: HERO_HEIGHT }}>
+                        <Box key={slide.file} sx={{ height: "100%" }}>
                             <picture>
                                 <source srcSet={`/images/${slide.file}.webp`} type="image/webp" />
                                 <Box
@@ -74,14 +108,18 @@ const SlideshowLandingPage: React.FC = () => {
                                     decoding="async"
                                     sx={{
                                         width: '100%',
-                                        height: HERO_HEIGHT,
+                                        height: '100%',
                                         objectFit: 'cover',
                                         display: 'block',
-                                        // Langsamer Zoom haelt die Buehne in Bewegung.
-                                        animation: reduced ? "none" : "heroZoom 18s ease-in-out infinite alternate",
+                                        // Startet bei exakt 100 %, zoomt langsam auf 107 % und
+                                        // wieder zurück. Nur hineingezoomt - nie unter 100 % -,
+                                        // damit nie ein leerer Rand entsteht.
+                                        transformOrigin: "50% 55%",
+                                        animation: reduced ? "none" : "heroZoom 26s cubic-bezier(.45,0,.55,1) infinite",
+                                        animationPlayState: visible ? "running" : "paused",
                                         "@keyframes heroZoom": {
-                                            from: { transform: "scale(1)" },
-                                            to: { transform: "scale(1.08)" },
+                                            "0%, 100%": { transform: "scale(1)" },
+                                            "50%": { transform: "scale(1.07)" },
                                         },
                                     }}
                                 />
@@ -116,37 +154,47 @@ const SlideshowLandingPage: React.FC = () => {
                     textAlign: "center",
                     px: 2,
                     "& > *": { maxWidth: "100%" },
-                    pb: { xs: 10, md: 12 },
+                    // Platz für die Kennzahlenzeile am unteren Rand.
+                    pb: { xs: 16, md: 20 },
+                    mt: `${NAV_CORNER / 2}px`,
                     pt: { xs: 4, md: 6 },
                     pointerEvents: "none",
                 }}
             >
                 <Typography
-                    variant="overline"
-                    component={motion.p}
-                    initial={reduced ? { opacity: 1 } : { opacity: 0, y: 14 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6, delay: 0.15 }}
-                    sx={{ color: "secondary.main", mb: 1 }}
-                >
-                    Freiwillige Feuerwehr
-                </Typography>
-
-                <Typography
                     variant="h1"
                     component={motion.h1}
                     initial={reduced ? { opacity: 1 } : { opacity: 0, y: 22 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.75, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.75, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
                     sx={{
                         color: "#ffffff",
-                        fontSize: { xs: "2.3rem", sm: "3.4rem", md: "5rem" },
                         textShadow: "0 4px 24px rgba(0,0,0,.55)",
-                        textWrap: "balance",
                         overflowWrap: "break-word",
+                        display: "flex",
+                        flexDirection: "column",
+                        alignItems: "center",
                     }}
                 >
-                    Hausmannstätten
+                    <Box
+                        component="span"
+                        sx={{
+                            fontSize: { xs: "1.15rem", sm: "1.5rem", md: "1.9rem" },
+                            fontWeight: 600,
+                            letterSpacing: "0.08em",
+                            textTransform: "uppercase",
+                            color: "secondary.main",
+                            mb: { xs: 0.5, md: 1 },
+                        }}
+                    >
+                        Freiwillige Feuerwehr
+                    </Box>
+                    <Box
+                        component="span"
+                        sx={{ fontSize: { xs: "2.6rem", sm: "3.8rem", md: "5.4rem" }, letterSpacing: "-0.005em" }}
+                    >
+                        Hausmannstätten
+                    </Box>
                 </Typography>
 
                 <Typography
@@ -205,30 +253,20 @@ const SlideshowLandingPage: React.FC = () => {
                 </Box>
             </Box>
 
-            {/* Scrollhinweis */}
-            <Box
-                component={motion.div}
-                aria-hidden="true"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 1.1, duration: 0.6 }}
-                sx={{
-                    position: "absolute",
-                    bottom: { xs: 40, md: 56 },
-                    left: "50%",
-                    zIndex: 2,
-                    transform: "translateX(-50%)",
-                    color: "rgba(255,255,255,.85)",
-                    display: { xs: "none", sm: "block" },
-                    animation: reduced ? "none" : "bob 2.2s ease-in-out infinite",
-                    "@keyframes bob": {
-                        "0%,100%": { transform: "translate(-50%, 0)" },
-                        "50%": { transform: "translate(-50%, 10px)" },
-                    },
-                }}
-            >
-                <KeyboardArrowDownIcon sx={{ fontSize: "2.5rem" }} />
-            </Box>
+            {footer && (
+                <Box
+                    sx={{
+                        position: "absolute",
+                        left: 0,
+                        right: 0,
+                        bottom: 0,
+                        zIndex: 2,
+                        pb: { xs: 2.5, md: 4 },
+                    }}
+                >
+                    {footer}
+                </Box>
+            )}
         </Box>
     );
 };

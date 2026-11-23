@@ -1,166 +1,130 @@
 import React from "react";
-import { Box, Container, Grid, Typography, Link, useTheme } from "@mui/material";
-import { Email, Facebook, Instagram, Info, Phone } from "@mui/icons-material";
-import { Link as RouterLink } from "react-router-dom";
+import { Box, Container, Link, Typography } from "@mui/material";
+import { Link as RouterLink } from "react-router";
+import EmailOutlinedIcon from "@mui/icons-material/EmailOutlined";
+import PlaceOutlinedIcon from "@mui/icons-material/PlaceOutlined";
+import { useAPI } from "../../common/context/DataContext";
+import { COMMANDER_LINK, NAV_ITEMS } from "../../config/navigation";
+import { brand, NAV_BACKGROUND } from "../../theme";
+import SocialLinks from "../social/SocialLinks";
 
-/**
- * Externe Profile der Feuerwehr.
- *
- * Solange hier null steht, wird der Eintrag nicht gerendert - besser kein
- * Link als ein Link, der ins Leere fuehrt. Sobald die Adressen feststehen,
- * einfach eintragen.
- */
-const SOCIAL_LINKS: { label: string; href: string | null; icon: React.ReactNode }[] = [
-    { label: "Facebook", href: null, icon: <Facebook sx={{ mr: 1 }} /> },
-    { label: "Instagram", href: null, icon: <Instagram sx={{ mr: 1 }} /> },
-];
+const heading = {
+    fontFamily: '"Barlow Condensed", "Arial Narrow", sans-serif',
+    fontWeight: 700,
+    fontSize: "1.15rem",
+    letterSpacing: "0.08em",
+    textTransform: "uppercase",
+    mb: 2,
+} as const;
 
 const linkSx = {
-    display: "flex",
+    color: "rgba(255,255,255,.86)",
+    textDecoration: "none",
+    display: "inline-flex",
     alignItems: "center",
-    mb: 1,
-    color: "inherit",
-};
+    gap: 1,
+    minHeight: 32,
+    transition: "color .2s ease",
+    "&:hover": { color: "#ffffff", textDecoration: "underline", textUnderlineOffset: "4px" },
+    "&:focus-visible": { outline: `3px solid ${brand.gold}`, outlineOffset: 2 },
+} as const;
 
+/**
+ * Seitenfuß im selben Verlauf wie die Kopfleiste: Kontakt, alle Seiten,
+ * Social Media (nur hinterlegte Profile) und der Erstellerhinweis.
+ */
 const Footer: React.FC = () => {
-    const theme = useTheme();
-    const availableSocials = SOCIAL_LINKS.filter((entry) => entry.href);
+    const { settings } = useAPI();
+    const items = NAV_ITEMS.filter((item) => item.link !== "/mannschaft" || settings.membersVisible);
+    const hasSocial = Boolean(settings.social.facebook || settings.social.instagram);
 
     return (
         <Box
-            component="div"
             sx={{
                 position: "relative",
-                background: "linear-gradient(150deg, #b32b2b 0%, #6d1414 45%, #1a1614 100%)",
-                color: "white",
-                // Hoehe folgt dem Inhalt: feste Werte haben bei laengeren
-                // Texten oder grossen Schriftgraden zu Ueberlauf gefuehrt.
-                pt: { xs: 6, md: 10 },
-                pb: { xs: 5, md: 7 },
+                background: NAV_BACKGROUND,
+                color: "#ffffff",
+                pt: { xs: 6, md: 9 },
+                pb: { xs: 4, md: 5 },
                 mt: { xs: 6, md: 10 },
-                clipPath: {
-                    xs: "none",
-                    md: "polygon(0 42px, 100% 0, 100% 100%, 0 100%)",
-                },
-                // Goldene Oberkante als Abschluss.
-                "&::after": {
-                    content: '""',
-                    position: "absolute",
-                    left: 0,
-                    right: 0,
-                    bottom: 0,
-                    height: "4px",
-                    background: "linear-gradient(90deg, #ffd700, #b32b2b)",
-                },
+                // Spiegelbild der Kopfleiste: abgerundete Ecke oben links.
+                borderTopLeftRadius: { xs: 28, md: 40 },
             }}
         >
             <Container maxWidth="lg">
-                <Grid container spacing={4} justifyContent="space-between">
-                    {/* Kontaktdaten */}
-                    <Grid item xs={12} sm={4}>
-                        <Typography
-                            variant="h6"
-                            component="h2"
-                            gutterBottom
-                            sx={{
-                                borderBottom: `3px solid ${theme.palette.warning.main}`,
-                                display: "inline-block",
-                                pb: 0.5,
-                            }}
-                        >
-                            KONTAKTDATEN
-                        </Typography>
-                        <Typography variant="body1" sx={{ mt: 2 }}>
-                            Freiwillige Feuerwehr Hausmannstätten
-                            <br />
-                            Dorfstraße 15
-                            <br />
-                            8071 Hausmannstätten
-                        </Typography>
-                        <Link
-                            href="mailto:ff.hausmannstaetten@bfvgu.at"
-                            underline="hover"
-                            sx={{ ...linkSx, mt: 2 }}
-                        >
-                            <Email sx={{ mr: 1 }} /> ff.hausmannstaetten@bfvgu.at
-                        </Link>
-                    </Grid>
-
-                    {/* Information */}
-                    <Grid item xs={12} sm={4}>
-                        <Typography
-                            variant="h6"
-                            component="h2"
-                            gutterBottom
-                            sx={{
-                                borderBottom: `3px solid ${theme.palette.warning.main}`,
-                                display: "inline-block",
-                                pb: 0.5,
-                            }}
-                        >
-                            INFORMATION
-                        </Typography>
-                        <Box component="ul" sx={{ listStyle: "none", pl: 0, mt: 2 }}>
-                            <li>
-                                <Link component={RouterLink} to="/impressum" underline="hover" sx={linkSx}>
-                                    <Info sx={{ mr: 1 }} /> Impressum
-                                </Link>
-                            </li>
-                            <li>
-                                <Link component={RouterLink} to="/kontakt" underline="hover" sx={linkSx}>
-                                    <Phone sx={{ mr: 1 }} /> Kontakt
-                                </Link>
-                            </li>
-                        </Box>
-                    </Grid>
-
-                    {/* Links - nur rendern, wenn Adressen hinterlegt sind */}
-                    {availableSocials.length > 0 && (
-                        <Grid item xs={12} sm={4}>
-                            <Typography
-                                variant="h6"
-                                component="h2"
-                                gutterBottom
-                                sx={{
-                                    borderBottom: `3px solid ${theme.palette.warning.main}`,
-                                    display: "inline-block",
-                                    pb: 0.5,
-                                }}
-                            >
-                                LINKS
-                            </Typography>
-                            <Box component="ul" sx={{ listStyle: "none", pl: 0, mt: 2 }}>
-                                {availableSocials.map((entry) => (
-                                    <li key={entry.label}>
-                                        <Link
-                                            href={entry.href as string}
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                            underline="hover"
-                                            sx={linkSx}
-                                        >
-                                            {entry.icon} {entry.label}
-                                        </Link>
-                                    </li>
-                                ))}
+                <Box
+                    sx={{
+                        display: "grid",
+                        gridTemplateColumns: { xs: "1fr", sm: "1fr 1fr", md: "1.3fr 1fr 1fr" },
+                        gap: { xs: 4, md: 6 },
+                    }}
+                >
+                    <Box>
+                        <Typography component="h2" sx={heading}>Freiwillige Feuerwehr Hausmannstätten</Typography>
+                        <Box sx={{ display: "grid", gap: 1 }}>
+                            <Box sx={{ ...linkSx, alignItems: "flex-start", "&:hover": {} }}>
+                                <PlaceOutlinedIcon fontSize="small" sx={{ mt: "3px" }} aria-hidden="true" />
+                                <span>Dorfstraße 15<br />8071 Hausmannstätten</span>
                             </Box>
-                        </Grid>
+                            <Link href="mailto:ff.hausmannstaetten@bfvgu.at" sx={linkSx}>
+                                <EmailOutlinedIcon fontSize="small" aria-hidden="true" />
+                                ff.hausmannstaetten@bfvgu.at
+                            </Link>
+                            <Link component={RouterLink} to={COMMANDER_LINK} sx={{ ...linkSx, color: "#ffffff", fontWeight: 600 }}>
+                                Kontakt zum Kommandanten →
+                            </Link>
+                        </Box>
+                    </Box>
+
+                    <Box component="nav" aria-label="Seiten">
+                        <Typography component="h2" sx={heading}>Seiten</Typography>
+                        <Box
+                            component="ul"
+                            sx={{ listStyle: "none", m: 0, p: 0, display: "grid", gridTemplateColumns: "1fr 1fr", columnGap: 2 }}
+                        >
+                            {items.map((item) => (
+                                <li key={item.link}>
+                                    <Link component={RouterLink} to={item.link} sx={linkSx}>
+                                        {item.text}
+                                    </Link>
+                                </li>
+                            ))}
+                        </Box>
+                    </Box>
+
+                    {hasSocial && (
+                        <Box>
+                            <Typography component="h2" sx={heading}>Folgen</Typography>
+                            <SocialLinks social={settings.social} />
+                        </Box>
                     )}
-                </Grid>
+                </Box>
 
                 <Box
                     sx={{
-                        textAlign: "center",
-                        borderTop: "1px solid rgba(255,255,255,0.25)",
-                        mt: 4,
-                        pt: 2,
-                        color: theme.palette.grey[300],
+                        mt: { xs: 5, md: 7 },
+                        pt: 2.5,
+                        borderTop: "1px solid rgba(255,255,255,.18)",
+                        display: "flex",
+                        flexWrap: "wrap",
+                        justifyContent: "space-between",
+                        gap: 1.5,
+                        color: "rgba(255,255,255,.72)",
+                        fontSize: "0.9rem",
                     }}
                 >
-                    <Typography variant="body2">
-                        &copy; {new Date().getFullYear()} Freiwillige Feuerwehr Hausmannstätten. Alle
-                        Rechte vorbehalten.
-                    </Typography>
+                    <span>&copy; {new Date().getFullYear()} Freiwillige Feuerwehr Hausmannstätten</span>
+                    <span>
+                        Website erstellt von{" "}
+                        <Link
+                            href="https://hochfellner.org"
+                            target="_blank"
+                            rel="noopener"
+                            sx={{ ...linkSx, display: "inline", minHeight: 0, color: "#ffffff", fontWeight: 600 }}
+                        >
+                            Lukas Hochfellner
+                        </Link>
+                    </span>
                 </Box>
             </Container>
         </Box>

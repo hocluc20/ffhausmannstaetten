@@ -147,7 +147,7 @@ const OperationFilter: React.FC<OperationFilterProps> = ({
                     size="small"
                     value={value.search}
                     onChange={(event) => set({ search: event.target.value })}
-                    InputProps={{ startAdornment: <SearchIcon sx={{ mr: 1, color: "text.secondary" }} /> }}
+                    slotProps={{ input: { startAdornment: <SearchIcon sx={{ mr: 1, color: "text.secondary" }} /> } }}
                 />
 
                 <FormControl size="small">

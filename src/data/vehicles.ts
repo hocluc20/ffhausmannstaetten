@@ -108,6 +108,22 @@ export const FALLBACK_VEHICLES: IVehicleDetail[] = [
         sortOrder: 3,
     },
     {
+        // Wird voraussichtlich bald angeschafft. Ohne Fotos zeigt die Seite
+        // einen Platzhalter; sobald Fotos hinterlegt sind (Adminbereich oder
+        // hier in `photos`), erscheinen diese automatisch.
+        id: -6,
+        slug: "mtfa-2",
+        short: "MTFA 2",
+        name: "Mannschaftstransportfahrzeug mit Allradantrieb",
+        callSign: "",
+        description: "Das Fahrzeug wird voraussichtlich in Kürze angeschafft. Fotos und technische Daten folgen.",
+        specs: [],
+        tasks: [],
+        photos: [],
+        categoryId: 0,
+        sortOrder: 4,
+    },
+    {
         id: -5,
         slug: "tsa",
         short: "TSA",
@@ -128,7 +144,7 @@ export const FALLBACK_VEHICLES: IVehicleDetail[] = [
             photo("tsa_open", "Geöffnet mit Tragkraftspritze und Beladung"),
         ],
         categoryId: 0,
-        sortOrder: 4,
+        sortOrder: 5,
     },
 ];
 

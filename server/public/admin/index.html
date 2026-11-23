@@ -6,6 +6,7 @@
   <meta name="robots" content="noindex, nofollow" />
   <title>Redaktion · FF Hausmannstätten</title>
   <link rel="stylesheet" href="admin.css" />
+  <link rel="icon" href="data:," />
 </head>
 <body>
 
@@ -15,15 +16,29 @@
     <div class="login-mark">FF</div>
     <h1>Redaktion</h1>
     <p class="muted">Feuerwehr Hausmannstätten</p>
-    <label for="login-key">Zugangsschlüssel</label>
-    <input id="login-key" type="password" autocomplete="current-password" placeholder="API-Schlüssel" required />
-    <label class="check"><input type="checkbox" id="login-remember" checked /> Angemeldet bleiben</label>
+    <label for="login-user">Benutzername</label>
+    <input id="login-user" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="40" required />
+    <label for="login-password">Passwort</label>
+    <input id="login-password" type="password" autocomplete="current-password" maxlength="256" required />
+    <label class="check"><input type="checkbox" id="login-remember" /> Angemeldet bleiben (14 Tage)</label>
     <button type="submit" class="btn primary block">Anmelden</button>
-    <p class="login-error" id="login-error" hidden></p>
+    <p class="login-error" id="login-error" role="alert" hidden></p>
     <p class="login-hint">
-      Der Schlüssel steht beim Start des Servers in der Konsole und in
-      <code>server/data/api-key.txt</code>.
+      Konten legt die Administration an. Erstes Konto auf dem Server:
+      <code>npm run user:add -- --admin &lt;name&gt;</code>
     </p>
+  </form>
+
+  <!-- Zweite Anmeldestufe: erscheint erst nach korrektem Passwort. -->
+  <form class="login-card" id="second-form" hidden>
+    <div class="login-mark">FF</div>
+    <h1>Zweite Anmeldestufe</h1>
+    <p class="muted">Das Passwort war korrekt. Bitte jetzt das zusätzliche Sicherheitspasswort eingeben.</p>
+    <label for="second-code" id="second-label">Zusätzliches Sicherheitspasswort (2FA)</label>
+    <input id="second-code" type="password" autocomplete="one-time-code" maxlength="256" required />
+    <button type="submit" class="btn primary block">Bestätigen</button>
+    <button type="button" class="btn ghost block" id="second-cancel">Abbrechen</button>
+    <p class="login-error" id="second-error" role="alert" hidden></p>
   </form>
 </div>
 
@@ -31,16 +46,21 @@
 <div id="app" hidden>
   <header class="topbar">
     <div class="brand"><span class="mark">FF</span> Redaktion Hausmannstätten</div>
-    <nav class="tabs" id="tabs">
+    <button class="btn ghost nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="tabs">Menü</button>
+    <nav class="tabs" id="tabs" aria-label="Bereiche">
       <button class="tab is-active" data-view="posts">Einsätze</button>
       <button class="tab" data-view="categories">Kategorien</button>
       <button class="tab" data-view="media">Medien</button>
       <button class="tab" data-view="members">Mannschaft</button>
       <button class="tab" data-view="fleet">Fuhrpark</button>
-      <button class="tab" data-view="settings">Kennzahlen</button>
+      <button class="tab" data-view="history">Geschichte</button>
+      <button class="tab" data-view="house">Feuerwehrhaus</button>
+      <button class="tab" data-view="events">Veranstaltungen</button>
+      <button class="tab" data-view="settings">Einstellungen</button>
+      <button class="tab" data-view="account">Konten</button>
     </nav>
     <div class="topbar-right">
-      <a class="link" id="site-link" href="/wp-json/wp/v2/posts?_embed=1" target="_blank" rel="noreferrer">API ansehen</a>
+      <span class="account-name" id="account-name"></span>
       <button class="btn ghost" id="logout">Abmelden</button>
     </div>
   </header>
@@ -217,6 +237,107 @@
         </div>
         <div id="settings-form"></div>
       </div>
+      <div class="group">
+        <div class="group-head">
+          <h3>Kontakt zum Kommandanten</h3>
+          <p>Erscheint im Menü, auf der Startseite („Interesse an der Feuerwehr?“) und auf der Kontaktseite.</p>
+        </div>
+        <div id="contact-form"></div>
+      </div>
+      <div class="group">
+        <div class="group-head">
+          <h3>Social Media</h3>
+          <p>Links im Footer und im Menü. Leere Felder werden nicht angezeigt.</p>
+        </div>
+        <div id="social-form"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Geschichte --------------------------------------------------------- -->
+  <main class="view" id="view-history">
+    <div class="scroll">
+      <div class="group">
+        <div class="group-head">
+          <h3>Geschichte</h3>
+          <p>
+            Die Chronik auf der Seite „Geschichte“. Ungeprüfte Angaben als
+            Platzhalter markieren - sie werden auf der Website so gekennzeichnet.
+          </p>
+          <label class="field inline">
+            <span>Reihenfolge</span>
+            <select id="history-order">
+              <option value="year">Automatisch nach Jahreszahl</option>
+              <option value="manual">Manuell (↑ ↓)</option>
+            </select>
+          </label>
+        </div>
+        <div id="history-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Feuerwehrhaus ------------------------------------------------------ -->
+  <main class="view" id="view-house">
+    <div class="scroll">
+      <div class="group">
+        <div class="group-head">
+          <h3>Feuerwehrhaus</h3>
+          <p>Bereiche des Rüsthauses mit Text und Bildern. Platzhalterbilder einfach über „Bilder hochladen“ ersetzen.</p>
+        </div>
+        <div id="house-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Veranstaltungen ---------------------------------------------------- -->
+  <main class="view" id="view-events">
+    <div class="scroll">
+      <div class="group">
+        <div class="group-head">
+          <h3>Veranstaltungen</h3>
+          <p>
+            Aktive Veranstaltungen erscheinen im Bewerbungszeitraum als Popup mit
+            Flyer. Jede Besucherin und jeder Besucher sieht das Popup einmal; nach
+            einer Änderung erscheint es erneut.
+          </p>
+        </div>
+        <div id="events-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Konten ------------------------------------------------------------- -->
+  <main class="view" id="view-account">
+    <div class="scroll">
+      <div class="group">
+        <div class="group-head">
+          <h3>Eigenes Passwort</h3>
+          <p>Nach der Änderung werden alle anderen Sitzungen dieses Kontos abgemeldet.</p>
+        </div>
+        <div id="own-password"></div>
+      </div>
+      <div class="group" data-requires="security:manage" hidden>
+        <div class="group-head">
+          <h3>Zusätzliches Sicherheitspasswort (2FA)</h3>
+          <p>
+            Gilt für alle Konten als zweite Anmeldestufe. Nach der Änderung müssen
+            laufende Anmeldungen neu begonnen werden. Das neue Passwort bitte nur
+            persönlich weitergeben.
+          </p>
+        </div>
+        <div id="second-factor-form"></div>
+      </div>
+      <div class="group" data-requires="users:manage" hidden>
+        <div class="group-head">
+          <h3>Konten der Redaktion</h3>
+          <p>
+            Redaktion pflegt Inhalte, Admins zusätzlich Redaktionskonten.
+            Admin- und Master-Konten verwaltet nur der Master-Administrator.
+          </p>
+        </div>
+        <div id="users-list"></div>
+      </div>
     </div>
   </main>
 </div>
@@ -225,5 +346,6 @@
 
 <script src="content.js"></script>
 <script src="admin.js"></script>
+<script src="sections.js"></script>
 </body>
 </html>

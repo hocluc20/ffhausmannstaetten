@@ -12,11 +12,15 @@
  */
 
 const API = "/api/v1";
-const STORAGE_KEY = "ff-admin-key";
 const PARENTS = { types: "einsatze", vehicles: "fahrzeuge", organisations: "einsatzmittel" };
 
 const state = {
-  key: null,
+  /** Angemeldetes Konto; null = abgemeldet. */
+  user: null,
+  /** Rechte der Rolle, steuert sichtbare Bereiche (geprueft wird serverseitig). */
+  permissions: [],
+  /** CSRF-Token der Sitzung, Pflicht bei jeder Aenderung. */
+  csrf: null,
   categories: [],
   media: [],
   posts: [],
@@ -49,20 +53,26 @@ const el = (tag, props = {}, children = []) => {
 
 /* ------------------------------------------------------------------ Server */
 
+/**
+ * Anfrage an die API. Die Sitzung steckt im HttpOnly-Cookie (fuer dieses
+ * Skript unlesbar); bei Aenderungen kommt das CSRF-Token als Header dazu.
+ * Kein Schluessel im localStorage mehr.
+ */
 const request = async (path, { method = "GET", json, body, headers = {} } = {}) => {
   const response = await fetch(API + path, {
     method,
+    credentials: "same-origin",
     headers: {
-      ...(state.key ? { "X-API-Key": state.key } : {}),
+      ...(method !== "GET" && state.csrf ? { "X-CSRF-Token": state.csrf } : {}),
       ...(json ? { "Content-Type": "application/json" } : {}),
       ...headers,
     },
     body: json ? JSON.stringify(json) : body,
   });
 
-  if (response.status === 401) {
-    logout();
-    throw new Error("Der Zugangsschlüssel wurde abgelehnt. Bitte neu anmelden.");
+  if (response.status === 401 && state.user) {
+    showLogin();
+    throw new Error("Die Sitzung ist abgelaufen. Bitte neu anmelden.");
   }
   if (!response.ok) {
     // Das Backend liefert Fehler im WordPress-Format mit lesbarer Meldung.
@@ -113,21 +123,83 @@ const showApp = () => {
   $("app").hidden = false;
 };
 
-const logout = () => {
-  state.key = null;
-  localStorage.removeItem(STORAGE_KEY);
-  sessionStorage.removeItem(STORAGE_KEY);
+const showLogin = () => {
+  state.user = null;
+  state.csrf = null;
+  showStep("password");
   $("app").hidden = true;
   $("login").hidden = false;
-  $("login-key").value = "";
+  $("login-password").value = "";
 };
 
-const signIn = async (key, remember) => {
-  state.key = key;
-  await request("/session");
-  (remember ? localStorage : sessionStorage).setItem(STORAGE_KEY, key);
+const logout = async () => {
+  try {
+    await request("/auth/logout", { method: "POST" });
+  } catch {
+    // Auch ohne Antwort lokal abmelden.
+  }
+  showLogin();
+};
+
+const startSession = async (session) => {
+  state.user = session.user;
+  state.csrf = session.csrf;
+  state.permissions = session.permissions || [];
   showApp();
   await loadEverything();
+};
+
+/** Zwischen Passwort- und Sicherheitspasswort-Maske umschalten. */
+const showStep = (step) => {
+  $("login-form").hidden = step !== "password";
+  $("second-form").hidden = step !== "second";
+  if (step === "second") setTimeout(() => $("second-code").focus(), 0);
+  if (step === "password") $("second-code").value = "";
+};
+
+const postJson = async (path, body) => {
+  const response = await fetch(`${API}${path}`, {
+    method: "POST",
+    credentials: "same-origin",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  });
+  return { response, data: await response.json().catch(() => null) };
+};
+
+/**
+ * Stufe 1: Benutzername + Passwort. Der Server antwortet mit
+ * step: "second-factor" - eine Sitzung gibt es erst nach Stufe 2.
+ */
+const signIn = async (username, password, remember) => {
+  const { response, data } = await postJson("/auth/login", { username, password, remember });
+  if (!response.ok) throw new Error(data?.message || "Anmeldung fehlgeschlagen.");
+  if (data?.step === "second-factor") {
+    $("second-label").textContent = data.label || "Zusätzliches Sicherheitspasswort (2FA)";
+    showStep("second");
+    return;
+  }
+  throw new Error("Unerwartete Antwort des Servers.");
+};
+
+/** Stufe 2: zusätzliches Sicherheitspasswort. */
+const confirmSecondFactor = async (code) => {
+  const { response, data } = await postJson("/auth/second-factor", { code });
+  if (response.ok) {
+    showStep("password");
+    $("login-password").value = "";
+    await startSession(data);
+    return;
+  }
+  if (data?.data?.restart) {
+    // Abgelaufen oder zu viele Fehlversuche: wieder von vorne.
+    showStep("password");
+    $("login-password").value = "";
+    $("login-error").textContent = data.message;
+    $("login-error").hidden = false;
+    return;
+  }
+  throw new Error(data?.message || "Bestätigung fehlgeschlagen.");
 };
 
 /* ------------------------------------------------------------------ Laden */
@@ -156,6 +228,7 @@ const loadEverything = async () => {
   renderSettings();
   renderMembers();
   renderFleet();
+  await window.FFSections.loadAll();
 };
 
 const reloadMembers = async () => {
@@ -1290,9 +1363,9 @@ $("login-form").addEventListener("submit", async (event) => {
   const error = $("login-error");
   error.hidden = true;
   try {
-    await signIn($("login-key").value.trim(), $("login-remember").checked);
+    await signIn($("login-user").value.trim(), $("login-password").value, $("login-remember").checked);
   } catch (caught) {
-    state.key = null;
+    $("login-password").value = "";
     error.textContent = caught.message;
     error.hidden = false;
   }
@@ -1300,10 +1373,38 @@ $("login-form").addEventListener("submit", async (event) => {
 
 $("logout").addEventListener("click", logout);
 
+$("second-form").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const error = $("second-error");
+  error.hidden = true;
+  try {
+    await confirmSecondFactor($("second-code").value);
+  } catch (caught) {
+    $("second-code").value = "";
+    error.textContent = caught.message;
+    error.hidden = false;
+  }
+});
+
+$("second-cancel").addEventListener("click", async () => {
+  await postJson("/auth/second-factor/cancel", {}).catch(() => {});
+  showStep("password");
+});
+
+$("nav-toggle").addEventListener("click", () => {
+  const bar = document.querySelector(".topbar");
+  const open = bar.classList.toggle("nav-open");
+  $("nav-toggle").setAttribute("aria-expanded", String(open));
+});
+
 $("tabs").addEventListener("click", (event) => {
   const tab = event.target.closest(".tab");
   if (!tab) return;
   for (const other of document.querySelectorAll(".tab")) other.classList.toggle("is-active", other === tab);
+  // Auf dem Handy klappt das Menue nach der Auswahl wieder zu.
+  document.querySelector(".topbar").classList.remove("nav-open");
+  $("nav-toggle").setAttribute("aria-expanded", "false");
+  $("nav-toggle").textContent = tab.textContent;
   for (const view of document.querySelectorAll(".view")) {
     view.classList.toggle("is-active", view.id === `view-${tab.dataset.view}`);
   }
@@ -1363,15 +1464,13 @@ document.addEventListener("keydown", (event) => {
 /* --------------------------------------------------------------- Autostart */
 
 (async () => {
-  const stored = localStorage.getItem(STORAGE_KEY) || sessionStorage.getItem(STORAGE_KEY);
-  if (!stored) return;
+  // Frueher lag hier der API-Schluessel im Browser - aufraeumen.
+  localStorage.removeItem("ff-admin-key");
+  sessionStorage.removeItem("ff-admin-key");
   try {
-    state.key = stored;
-    await request("/session");
-    showApp();
-    await loadEverything();
+    const response = await fetch(`${API}/auth/session`, { credentials: "same-origin" });
+    if (response.ok) await startSession(await response.json());
   } catch {
-    // Schluessel ist nicht mehr gueltig: normale Anmeldung zeigen.
-    logout();
+    // Keine Sitzung: Anmeldung bleibt sichtbar.
   }
 })();

@@ -84,7 +84,8 @@ code { font: 12px/1.4 ui-monospace, "Cascadia Mono", Consolas, monospace; backgr
   display: flex; align-items: center; gap: 20px;
   padding: 0 20px;
   height: 58px;
-  background: var(--red);
+  /* Derselbe Verlauf wie die Navigation der Website. */
+  background: linear-gradient(135deg, #b32b2b 0%, #8c2222 38%, #3a2f2d 78%, #2a2523 100%);
   color: #fff;
 }
 
@@ -111,14 +112,15 @@ code { font: 12px/1.4 ui-monospace, "Cascadia Mono", Consolas, monospace; backgr
 .view.is-active { display: grid; }
 #view-posts.is-active { grid-template-columns: minmax(300px, 380px) 1fr; }
 .scroll { overflow: auto; padding: 24px; }
-#view-categories .scroll, #view-media .scroll, #view-settings .scroll { max-width: 1100px; width: 100%; margin: 0 auto; }
+#view-categories .scroll, #view-media .scroll, #view-settings .scroll,
+#view-history .scroll, #view-house .scroll, #view-events .scroll, #view-account .scroll { max-width: 1100px; width: 100%; margin: 0 auto; }
 
 /* ------------------------------------------------------------- Bedienteile */
 
 button, input, select, textarea { font: inherit; color: inherit; }
 
-input[type="text"], input[type="search"], input[type="password"],
-input[type="datetime-local"], select, textarea {
+input[type="text"], input[type="search"], input[type="password"], input[type="number"],
+input[type="datetime-local"], input[type="date"], select, textarea {
   width: 100%;
   padding: 9px 11px;
   border: 1px solid var(--line);
@@ -420,4 +422,134 @@ textarea { resize: vertical; font-family: inherit; line-height: 1.6; }
 @media (max-width: 900px) {
   .cat-row.member { grid-template-columns: 1fr; }
   .portrait-cell { flex-direction: row; align-items: center; }
+}
+
+
+/* =============================================================== Erweiterung
+   Neue Bereiche (Geschichte, Feuerwehrhaus, Veranstaltungen, Konten) und
+   die mobile Bedienung. Mobile first: die Regeln oben gelten fuer den
+   Desktop, hier wird fuer Touch und schmale Bildschirme nachgeschaerft. */
+
+.tabs { overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { white-space: nowrap; }
+.nav-toggle { display: none; }
+/* Knoepfe auf dem dunklen Verlauf: helle Schrift, auch beim Hover. */
+.topbar .btn.ghost { color: #fff; border-color: rgba(255, 255, 255, .45); background: transparent; }
+.topbar .btn.ghost:hover { background: rgba(255, 255, 255, .14); color: #fff; }
+.account-name { font-size: 12.5px; color: rgba(255, 255, 255, .85); white-space: nowrap; }
+
+/* Bereichskopf mit Zusatzfeld (z. B. Reihenfolge der Geschichte). */
+.field.inline { flex-direction: row; align-items: center; gap: 10px; margin-top: 10px; }
+.field.inline select { width: auto; }
+
+/* Neu anlegen: Eingaben nebeneinander, auf dem Handy untereinander. */
+.create-row {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+  padding: 14px 18px; background: #faf7f5; border-bottom: 1px solid var(--line);
+}
+.create-row > input, .create-row > select { flex: 1 1 180px; width: auto; }
+
+.collection-card > summary { flex-wrap: wrap; }
+.collection-card .vehicle-body .field { grid-column: 1 / -1; }
+.badge {
+  font-size: 11px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase;
+  padding: 2px 8px; border-radius: 999px; background: #eee6e1; color: var(--ink-soft);
+}
+.badge.warn { background: #fff3c4; color: #6b4e00; }
+
+.check-inline { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--ink); }
+.check-inline input { width: 20px; height: 20px; accent-color: var(--red); }
+
+/* Bilder */
+.img-preview {
+  width: 160px; aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden;
+  background: #efe9e5; display: grid; place-items: center; flex-shrink: 0;
+}
+.img-preview img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.img-preview .muted { font-size: 12px; }
+.image-input { display: flex; gap: 14px; align-items: flex-start; flex-wrap: wrap; }
+.image-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.image-list { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+.image-row { display: flex; gap: 12px; align-items: flex-start; padding: 8px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.image-row .img-preview { width: 120px; }
+.image-row-body { flex: 1; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+
+.form-stack { display: grid; gap: 14px; padding: 16px 18px; max-width: 560px; }
+
+/* Konten */
+.user-row {
+  display: grid; grid-template-columns: 1.6fr 1fr auto auto; gap: 12px; align-items: center;
+  padding: 12px 18px; border-bottom: 1px solid #f1ebe7;
+}
+.user-name { min-width: 0; overflow-wrap: anywhere; }
+
+/* ------------------------------------------------------- Tablet + Handy */
+
+@media (max-width: 1280px) {
+  .topbar { flex-wrap: wrap; height: auto; min-height: 58px; padding: 8px 14px; gap: 10px; }
+  .brand { flex: 1; }
+  .nav-toggle { display: inline-flex; min-height: 44px; align-items: center; }
+  .topbar-right { margin-left: 0; }
+  .account-name { display: none; }
+  /* Bereiche als aufklappbare Liste statt einer zu langen Zeile. */
+  .tabs { display: none; order: 5; width: 100%; flex-direction: column; gap: 2px; padding: 6px 0 10px; }
+  .topbar.nav-open .tabs { display: flex; }
+  .tab { text-align: left; padding: 12px 14px; min-height: 44px; }
+  .view, .view.is-active { height: auto; min-height: calc(100vh - 58px); }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .brand { font-size: 14px; }
+  .scroll { padding: 12px; }
+  .group-head { padding: 14px; }
+  /* Touch-Ziele mindestens 44 px. */
+  .btn { min-height: 44px; padding: 10px 14px; }
+  .btn.tiny { min-height: 38px; padding: 8px 12px; font-size: 13px; }
+  input[type="text"], input[type="search"], input[type="password"], input[type="number"],
+  input[type="datetime-local"], input[type="date"], select, textarea { font-size: 16px; min-height: 44px; }
+  .vehicle > summary { padding: 14px; }
+  .vehicle-body { padding: 14px; }
+  .vehicle-actions { flex-wrap: wrap; justify-content: stretch; }
+  .vehicle-actions .btn { flex: 1 1 140px; }
+  .create-row { padding: 12px 14px; }
+  .create-row > * { flex: 1 1 100%; }
+  .image-input .img-preview { width: 100%; }
+  .image-row { flex-direction: column; }
+  .image-row .img-preview { width: 100%; }
+  .user-row { grid-template-columns: 1fr; padding: 14px; gap: 10px; }
+  .pane-head { flex-wrap: wrap; }
+  .pane-head .btn { flex: 1 1 auto; }
+  .toasts { left: 12px; right: 12px; }
+  .toast { max-width: none; }
+}
+
+
+/* ------------------------------------------- Geschichte: Ziehen & Ablegen */
+
+.drag-handle {
+  flex-shrink: 0;
+  width: 44px; height: 44px; margin: -10px 4px -10px -10px;
+  display: inline-grid; place-items: center;
+  border: 0; border-radius: 8px; background: transparent;
+  color: var(--muted); cursor: grab;
+  /* Finger zieht die Zeile, nicht die Seite. */
+  touch-action: none;
+}
+.drag-handle svg { width: 12px; height: 20px; fill: currentColor; }
+.drag-handle:hover { background: #efe9e5; color: var(--ink); }
+.drag-handle:focus-visible { outline: 2px solid var(--red); outline-offset: 1px; }
+.collection-card > summary { align-items: center; }
+
+.is-sorting { user-select: none; }
+.is-sorting .collection-card { transition: transform .2s cubic-bezier(.16, 1, .3, 1); }
+.is-sorting .collection-card.is-dragging {
+  position: relative; z-index: 5; transition: none;
+  background: #fff; box-shadow: 0 12px 30px rgba(26, 22, 20, .2); border-radius: 10px;
+}
+.is-sorting .collection-card.is-dragging .drag-handle { cursor: grabbing; color: var(--red); }
+
+@media (prefers-reduced-motion: reduce) {
+  .is-sorting .collection-card { transition: none; }
 }

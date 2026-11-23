@@ -23,7 +23,6 @@ import {IMember} from "../models/IMember";
 import {IVehicleDetail} from "../models/IVehicleDetail";
 import {
     filterOrganizationsFromCategories,
-    filterPhotosFromContent,
     filterTextFromContent,
     filterTypeFromCategories,
     filterVehiclesFromCategories,
@@ -65,13 +64,14 @@ const toOperation = (post: IPost, categories: ICategory[]): IOperation => {
     // bekommt jeder Einsatz dieselbe Art, dieselben Fahrzeuge und dieselben
     // Organisationen zugewiesen.
     organisations: filterOrganizationsFromCategories(categories, post.categories),
-    photos: filterPhotosFromContent(post.content),
+    photos: post.images,
     type,
     // Ohne zugeordnete Art gilt der Beitrag als Tätigkeit - so kann ein
     // unvollständig erfasster Eintrag die Einsatzzahl nicht verfälschen.
     kind: type?.kind ?? "taetigkeit",
     vehicles: filterVehiclesFromCategories(categories, post.categories),
     headline_image_rendered: post.featured_media_url,
+    headline_image_responsive: post.featured_image,
     };
 };
 

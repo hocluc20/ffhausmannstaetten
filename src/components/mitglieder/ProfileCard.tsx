@@ -77,7 +77,9 @@ const ProfileCard: React.FC<ProfileCardProps> = ({
                 />
             </Box>
 
-            <CardContent sx={{ p: { xs: 1.5, md: 2 }, flexGrow: 1 }}>
+            {/* Lange Funktionsbezeichnungen ("Katastrophenschutzbeauftragter")
+                passen in schmale Karten nur mit Silbentrennung. */}
+            <CardContent sx={{ p: { xs: 1.5, md: 2 }, flexGrow: 1, hyphens: 'auto', overflowWrap: 'break-word', minWidth: 0 }}>
                 <Typography
                     variant="h6"
                     component="h3"

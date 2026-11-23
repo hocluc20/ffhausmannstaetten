@@ -1,6 +1,7 @@
 import {IVehicle} from "./IVehicle";
 import {IType} from "./IType";
 import {OperationKind} from "./ICategory";
+import {IResponsiveImage} from "./IImage";
 
 export interface IOperation {
     id: number,
@@ -18,7 +19,9 @@ export interface IOperation {
     date: Date,
     organisations: string[],
     vehicles: IVehicle[],
-    photos: string[],
+    photos: IResponsiveImage[],
     headline_image: number,
     headline_image_rendered?: string,
+    /** Beitragsbild mit Varianten (srcset), falls vorhanden. */
+    headline_image_responsive?: IResponsiveImage,
 }

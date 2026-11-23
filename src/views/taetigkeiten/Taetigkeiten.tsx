@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Box, Button, Container, Grid } from "@mui/material";
+import { Box, Button, Container, Grid, Typography } from "@mui/material";
 import ImageWithTextBox from "../../components/image/ImageWithTextBox";
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import ExpandLessIcon from '@mui/icons-material/ExpandLess';
@@ -7,7 +7,6 @@ import TaetigkeitenTable from "../../components/tables/TaetigkeitenTable";
 import { useAPI } from "../../common/context/DataContext";
 import { CardSkeletons, EmptyState, LoadError } from "../../components/feedback/DataState";
 import ParallaxSection from "../../components/header/ParallaxSection";
-import SectionHeading from "../../components/layout/SectionHeading";
 import { Stagger, StaggerItem } from "../../components/motion/Reveal";
 import Presence from "../../components/motion/Presence";
 import { motion, useReducedMotion } from "motion/react";
@@ -81,13 +80,14 @@ const Taetigkeiten: React.FC = () => {
                         <Stagger key={`${filter.kind}-${filter.typeId}-${featured.length}`}>
                             <Grid container spacing={{ xs: 3, md: 4 }}>
                                 {featured.map((item) => (
-                                    <Grid item xs={12} lg={6} key={item.id}>
+                                    <Grid size={{ xs: 12, lg: 6 }} key={item.id}>
                                         <StaggerItem>
                                             <ImageWithTextBox
                                                 text={item.type?.name_short ?? ""}
                                                 kind={item.kind}
                                                 title={item.title}
                                                 imageUrl={item.headline_image_rendered}
+                                                image={item.headline_image_responsive}
                                                 boxInfo={item.headline || item.content}
                                                 date={dateFormatter.format(item.date)}
                                                 id={String(item.id)}
@@ -140,7 +140,6 @@ const Taetigkeiten: React.FC = () => {
         <>
             <ParallaxSection
                 image="sam_3937.jpg"
-                eyebrow="Was wir tun"
                 headerText="Einsätze & Tätigkeiten"
                 headerSize="h1"
                 heightInRem={26}
@@ -148,11 +147,20 @@ const Taetigkeiten: React.FC = () => {
             />
 
             <Container maxWidth="lg" sx={{ py: { xs: 5, md: 9 } }}>
-                <SectionHeading
-                    eyebrow="Chronik"
-                    title="Einsätze und Tätigkeiten"
-                    subtitle="Einsätze sind rot gekennzeichnet, Tätigkeiten wie Übungen und Veranstaltungen gelb. Über die Filter lässt sich beides getrennt betrachten."
-                />
+                {/* Der Seitentitel steht im Bildkopf; hier nur die Lesehilfe. */}
+                <Typography
+                    sx={{
+                        maxWidth: "62ch",
+                        mx: "auto",
+                        mb: { xs: 3.5, md: 5 },
+                        textAlign: "center",
+                        color: "text.secondary",
+                        fontSize: { xs: "1rem", md: "1.08rem" },
+                    }}
+                >
+                    Einsätze sind rot gekennzeichnet, Tätigkeiten wie Übungen und Veranstaltungen
+                    gelb. Über die Filter lässt sich beides getrennt betrachten.
+                </Typography>
                 {renderContent()}
             </Container>
         </>

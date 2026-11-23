@@ -157,6 +157,17 @@ const FLEET = [
     photos: ["mtf_closed", "mtf_open"],
   },
   {
+    // Wird voraussichtlich bald angeschafft; Fotos folgen. Ohne Fotos zeigt
+    // die Website einen Platzhalter.
+    slug: "mtfa-2", short: "MTFA 2", category: "",
+    name: "Mannschaftstransportfahrzeug mit Allradantrieb",
+    description:
+      "Das Fahrzeug wird voraussichtlich in Kürze angeschafft. Fotos und technische Daten folgen.",
+    specs: [],
+    tasks: [],
+    photos: [],
+  },
+  {
     slug: "tsa", short: "TSA", category: "tsa",
     name: "Tragkraftspritzenanhänger",
     description:

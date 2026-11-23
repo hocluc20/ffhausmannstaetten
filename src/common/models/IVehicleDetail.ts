@@ -1,3 +1,5 @@
+import { IResponsiveImage } from "./IImage";
+
 export interface IVehicleSpec {
     label: string;
     value: string;
@@ -6,6 +8,8 @@ export interface IVehicleSpec {
 export interface IVehiclePhoto {
     url: string;
     caption: string;
+    /** Varianten (AVIF/WebP/PNG in mehreren Breiten), wenn das Foto über den Upload kam. */
+    image?: IResponsiveImage;
     /** Nur bei den mitgelieferten Standardbildern gesetzt (PNG neben WebP). */
     fallbackUrl?: string;
 }

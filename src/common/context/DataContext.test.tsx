@@ -46,13 +46,13 @@ const wpPost = (id: number, title: string, categoryIds: number[]) => ({
 });
 
 afterEach(() => {
-    jest.restoreAllMocks();
+    vi.restoreAllMocks();
 });
 
 describe("APIProvider", () => {
     it("zeigt einen Fehler an, statt still eine leere Seite zu rendern", async () => {
         // Genau der Produktionsfall: der Host antwortet mit 404.
-        jest.spyOn(global, "fetch").mockResolvedValue({
+        vi.spyOn(global, "fetch").mockResolvedValue({
             ok: false,
             status: 404,
             json: () => Promise.resolve({}),
@@ -64,7 +64,7 @@ describe("APIProvider", () => {
     });
 
     it("bricht nicht ab, wenn eine Kategorie fehlt", async () => {
-        jest.spyOn(global, "fetch").mockImplementation((input) => {
+        vi.spyOn(global, "fetch").mockImplementation((input) => {
             const url = String(input);
             if (url.includes("/categories")) return jsonResponse([]);
             return jsonResponse([]);
@@ -77,7 +77,7 @@ describe("APIProvider", () => {
     });
 
     it("ordnet jedem Einsatz seine eigene Einsatzart zu", async () => {
-        jest.spyOn(global, "fetch").mockImplementation((input) => {
+        vi.spyOn(global, "fetch").mockImplementation((input) => {
             const url = String(input);
             if (url.includes("/categories")) return jsonResponse(categories);
             if (url.includes("/posts")) {
@@ -97,7 +97,7 @@ describe("APIProvider", () => {
     });
 
     it("leitet Einsatz und Taetigkeit aus der Kategorie ab", async () => {
-        jest.spyOn(global, "fetch").mockImplementation((input) => {
+        vi.spyOn(global, "fetch").mockImplementation((input) => {
             const url = String(input);
             if (url.includes("/categories")) return jsonResponse(categories);
             if (url.includes("/posts")) {

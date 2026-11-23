@@ -3,15 +3,13 @@ import { Box, Typography } from "@mui/material";
 import { motion, useReducedMotion } from "motion/react";
 
 interface SectionHeadingProps {
-    eyebrow?: string;
     title: string;
     subtitle?: string;
     align?: "left" | "center";
 }
 
-/** Wiederkehrender Abschnittskopf: Kleinzeile, Titel, goldener Strich. */
+/** Wiederkehrender Abschnittskopf: Titel, goldener Strich, optional Einleitung. */
 const SectionHeading: React.FC<SectionHeadingProps> = ({
-    eyebrow,
     title,
     subtitle,
     align = "center",
@@ -32,20 +30,6 @@ const SectionHeading: React.FC<SectionHeadingProps> = ({
                 "& > *": { maxWidth: "100%" },
             }}
         >
-            {eyebrow && (
-                <Typography
-                    variant="overline"
-                    component={motion.p}
-                    initial={rise}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.5 }}
-                    transition={{ duration: 0.5 }}
-                    sx={{ color: "primary.main" }}
-                >
-                    {eyebrow}
-                </Typography>
-            )}
-
             <Typography
                 variant="h2"
                 component={motion.h2}

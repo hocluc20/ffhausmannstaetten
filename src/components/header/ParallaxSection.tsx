@@ -1,6 +1,7 @@
 import React, { useRef } from "react";
 import { Box, Typography } from "@mui/material";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
+import { NAV_CORNER } from "../../config/navigation";
 
 interface ParallaxSectionProps {
     /** Bildquelle: entweder Dateiname in /images oder eine vollstaendige URL. */
@@ -9,8 +10,8 @@ interface ParallaxSectionProps {
     absoluteUrl?: boolean;
     headerText?: string;
     headerSize?: "h1" | "h2" | "h3" | "h4";
-    /** Kleine Zeile ueber der Ueberschrift. */
-    eyebrow?: string;
+    /** Seitentitel? Dann semantisch h1, unabhängig von der Schriftgröße. */
+    pageTitle?: boolean;
     polygon?: string;
     heightInRem?: number;
     children?: React.ReactNode;
@@ -30,7 +31,7 @@ const ParallaxSection: React.FC<ParallaxSectionProps> = ({
     absoluteUrl = false,
     headerText,
     headerSize = "h2",
-    eyebrow,
+    pageTitle = false,
     polygon,
     heightInRem = 20,
     children,
@@ -74,6 +75,10 @@ const ParallaxSection: React.FC<ParallaxSectionProps> = ({
                 alignItems: "center",
                 px: 2,
                 py: { xs: 5, md: 6 },
+                // Steht immer direkt unter der Kopfleiste: unter deren
+                // abgerundete Ecke reichen, damit dort Bild statt Grund steht.
+                mt: `-${NAV_CORNER}px`,
+                pt: { xs: `calc(40px + ${NAV_CORNER}px)`, md: `calc(48px + ${NAV_CORNER}px)` },
                 "& > *": { maxWidth: "100%" },
                 backgroundColor: "#2b2422",
                 // Der Zuschnitt gilt nur dort, wo genug Flaeche da ist.
@@ -107,35 +112,16 @@ const ParallaxSection: React.FC<ParallaxSectionProps> = ({
                     inset: 0,
                     zIndex: -1,
                     background:
-                        "linear-gradient(180deg, rgba(26,22,20,.62) 0%, rgba(26,22,20,.38) 45%, rgba(117,22,22,.62) 100%)",
+                        "linear-gradient(180deg, rgba(26,22,20,.62) 0%, rgba(26,22,20,.38) 45%, rgba(115,28,28,.62) 100%)",
                 }}
             />
-
-            {eyebrow && (
-                <Typography
-                    variant="overline"
-                    component={motion.p}
-                    initial={reduced ? { opacity: 1 } : { opacity: 0, y: 12 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.4 }}
-                    transition={{ duration: 0.5 }}
-                    sx={{
-                        color: "secondary.main",
-                        mb: 1.25,
-                        textAlign: "center",
-                        // Gold auf einem Foto braucht einen Schatten, sonst
-                        // verschwindet die Zeile auf hellen Bildstellen.
-                        textShadow: "0 2px 10px rgba(0,0,0,.85)",
-                    }}
-                >
-                    {eyebrow}
-                </Typography>
-            )}
 
             {headerText && (
                 <Typography
                     variant={headerSize}
-                    component={motion.h2}
+                    // Als Seitentitel (h1) auch semantisch eine h1 - vorher
+                    // war es immer eine h2, Unterseiten hatten keine h1.
+                    component={headerSize === "h1" || pageTitle ? motion.h1 : motion.h2}
                     initial={reduced ? { opacity: 1 } : { opacity: 0, y: 18 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, amount: 0.4 }}
@@ -150,7 +136,10 @@ const ParallaxSection: React.FC<ParallaxSectionProps> = ({
                             md: headerSize === "h1" ? "4rem" : "3.2rem",
                         },
                         textShadow: "0 2px 18px rgba(0,0,0,.6)",
-                        maxWidth: { xs: "100%", sm: "18ch" },
+                        maxWidth: { xs: "100%", sm: "22ch" },
+                        // Lange Komposita sauber trennen statt mitten im
+                        // Wort umzubrechen ("Brandmeldeanlagenal-arm").
+                        hyphens: "auto",
                         overflowWrap: "break-word",
                     }}
                 >

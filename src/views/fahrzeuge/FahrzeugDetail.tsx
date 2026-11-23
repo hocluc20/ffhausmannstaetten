@@ -6,28 +6,29 @@ import {
     CardContent,
     Chip,
     Container,
-    Dialog,
-    DialogContent,
     Grid,
-    IconButton,
     List,
     ListItem,
     ListItemIcon,
     ListItemText,
     Typography,
 } from "@mui/material";
-import { Link as RouterLink, useParams } from "react-router-dom";
+import { Link as RouterLink, useParams } from "react-router";
 import ArrowBackIcon from "@mui/icons-material/ArrowBack";
-import CloseIcon from "@mui/icons-material/Close";
 import ZoomInIcon from "@mui/icons-material/ZoomIn";
 import CheckCircleIcon from "@mui/icons-material/CheckCircle";
 import NavigateNextIcon from "@mui/icons-material/NavigateNext";
 import { findVehicle, resolveFleet } from "../../data/vehicles";
 import { useAPI } from "../../common/context/DataContext";
 import VehicleImage from "../../components/fahrzeuge/VehicleImage";
+import VehiclePlaceholder from "../../components/fahrzeuge/VehiclePlaceholder";
+import Lightbox from "../../components/media/Lightbox";
+import { IResponsiveImage } from "../../common/models/IImage";
 import NotFound from "../notfound/NotFound";
 import SectionHeading from "../../components/layout/SectionHeading";
 import Reveal, { Stagger, StaggerItem } from "../../components/motion/Reveal";
+import { brand } from "../../theme";
+import { NAV_CORNER } from "../../config/navigation";
 
 const FahrzeugDetail: React.FC = () => {
     const { slug } = useParams<{ slug: string }>();
@@ -42,7 +43,17 @@ const FahrzeugDetail: React.FC = () => {
 
     const index = vehicles.findIndex((v) => v.slug === vehicle.slug);
     const next = vehicles[(index + 1) % vehicles.length];
-    const openPhoto = lightbox !== null ? vehicle.photos[lightbox] : undefined;
+    // Fotos für die Bildansicht: WebP bevorzugt, PNG/Original als Rückfallebene.
+    const viewerImages: IResponsiveImage[] = vehicle.photos.map((photo) => {
+        const alt = `${vehicle.short} - ${photo.caption || vehicle.name}`;
+        if (photo.image) return { ...photo.image, alt, caption: photo.caption };
+        return {
+            src: photo.fallbackUrl ?? photo.url,
+            alt,
+            caption: photo.caption,
+            sources: photo.fallbackUrl ? [{ type: "image/webp", srcSet: photo.url }] : undefined,
+        };
+    });
 
     return (
         <>
@@ -50,9 +61,10 @@ const FahrzeugDetail: React.FC = () => {
                 der Wechsel dorthin nicht wie ein Bruch wirkt. */}
             <Box
                 sx={{
-                    background: "linear-gradient(150deg, #2b2422 0%, #4d1414 60%, #751616 100%)",
+                    background: `linear-gradient(150deg, ${brand.ink} 0%, ${brand.redDarker} 100%)`,
                     color: "#ffffff",
-                    pt: { xs: 4, md: 7 },
+                    mt: `-${NAV_CORNER}px`,
+                    pt: { xs: `calc(32px + ${NAV_CORNER}px)`, md: `calc(56px + ${NAV_CORNER}px)` },
                     pb: { xs: 14, md: 20 },
                     clipPath: { xs: "none", md: "polygon(0 0, 100% 0, 100% 88%, 0 100%)" },
                 }}
@@ -72,9 +84,6 @@ const FahrzeugDetail: React.FC = () => {
                         Alle Fahrzeuge
                     </Button>
 
-                    <Typography variant="overline" sx={{ color: "secondary.main", display: "block" }}>
-                        Fuhrpark
-                    </Typography>
                     <Typography
                         variant="h1"
                         sx={{
@@ -131,23 +140,32 @@ const FahrzeugDetail: React.FC = () => {
                                 minHeight: { xs: 200, md: 280 },
                             }}
                         >
-                            <VehicleImage
-                                photo={vehicle.photos[0]}
-                                alt={`${vehicle.short} - ${vehicle.photos[0]?.caption ?? vehicle.name}`}
-                                loading="eager"
-                                sx={{
-                                    width: "100%",
-                                    maxHeight: { xs: "40vh", md: "52vh" },
-                                    objectFit: "contain",
-                                }}
-                            />
+                            {vehicle.photos[0] ? (
+                                <VehicleImage
+                                    photo={vehicle.photos[0]}
+                                    alt={`${vehicle.short} - ${vehicle.photos[0].caption || vehicle.name}`}
+                                    loading="eager"
+                                    sx={{
+                                        width: "100%",
+                                        maxHeight: { xs: "40vh", md: "52vh" },
+                                        objectFit: "contain",
+                                    }}
+                                />
+                            ) : (
+                                // Noch keine Fotos: derselbe Platzhalter wie in der Übersicht.
+                                <VehiclePlaceholder
+                                    label={vehicle.short}
+                                    tone="onLight"
+                                    sx={{ maxWidth: 620, mx: "auto" }}
+                                />
+                            )}
                         </Box>
                     </Card>
                 {/* </Reveal> */}
 
                 <Grid container spacing={{ xs: 3, md: 4 }}>
                     {/* Beschreibung und Aufgaben */}
-                    <Grid item xs={12} md={7}>
+                    <Grid size={{ xs: 12, md: 7 }}>
                         <Reveal>
                             <Typography variant="h4" component="h2" gutterBottom color="primary.dark">
                                 Über dieses Fahrzeug
@@ -156,6 +174,8 @@ const FahrzeugDetail: React.FC = () => {
                                 {vehicle.description}
                             </Typography>
 
+                            {vehicle.tasks.length > 0 && (
+                            <>
                             <Typography variant="h6" component="h3" gutterBottom>
                                 Aufgaben im Einsatz
                             </Typography>
@@ -169,11 +189,13 @@ const FahrzeugDetail: React.FC = () => {
                                     </ListItem>
                                 ))}
                             </List>
+                            </>
+                            )}
                         </Reveal>
                     </Grid>
 
                     {/* Technische Daten */}
-                    <Grid item xs={12} md={5}>
+                    <Grid size={{ xs: 12, md: 5 }}>
                         <Reveal delay={0.1}>
                             <Card
                                 sx={{
@@ -229,17 +251,17 @@ const FahrzeugDetail: React.FC = () => {
                     </Grid>
                 </Grid>
 
-                {/* Fotogalerie */}
+                {/* Fotogalerie - erst, wenn es Fotos gibt. */}
+                {vehicle.photos.length > 0 && (
                 <Box sx={{ mt: { xs: 5, md: 8 } }}>
                     <SectionHeading
-                        eyebrow="Bildergalerie"
                         title={`${vehicle.short} in Bildern`}
                         align="left"
                     />
                     <Stagger>
                         <Grid container spacing={{ xs: 2, md: 3 }}>
                             {vehicle.photos.map((photo, photoIndex) => (
-                                <Grid item xs={12} sm={6} key={photo.url}>
+                                <Grid size={{ xs: 12, sm: 6 }} key={photo.url}>
                                     <StaggerItem style={{ height: "100%" }}>
                                         <Card
                                             component="button"
@@ -306,6 +328,7 @@ const FahrzeugDetail: React.FC = () => {
                         </Grid>
                     </Stagger>
                 </Box>
+                )}
 
                 {/* Weiter zum nächsten Fahrzeug */}
                 <Box
@@ -332,37 +355,13 @@ const FahrzeugDetail: React.FC = () => {
                 </Box>
             </Container>
 
-            <Dialog open={openPhoto !== undefined} onClose={() => setLightbox(null)} maxWidth="lg" fullWidth>
-                <DialogContent sx={{ position: "relative", p: { xs: 1, md: 2 }, backgroundColor: "#eceff1" }}>
-                    <IconButton
-                        onClick={() => setLightbox(null)}
-                        aria-label="Schließen"
-                        sx={{
-                            position: "absolute",
-                            right: 12,
-                            top: 12,
-                            zIndex: 1,
-                            backgroundColor: "rgba(255,255,255,.9)",
-                            "&:hover": { backgroundColor: "#ffffff" },
-                        }}
-                    >
-                        <CloseIcon />
-                    </IconButton>
-                    {openPhoto && (
-                        <>
-                            <VehicleImage
-                                photo={openPhoto}
-                                alt={`${vehicle.short} - ${openPhoto.caption}`}
-                                loading="eager"
-                                sx={{ width: "100%", height: "auto" }}
-                            />
-                            <Typography variant="body2" align="center" sx={{ py: 1.5 }}>
-                                {openPhoto.caption}
-                            </Typography>
-                        </>
-                    )}
-                </DialogContent>
-            </Dialog>
+            <Lightbox
+                images={viewerImages}
+                index={lightbox}
+                onClose={() => setLightbox(null)}
+                onIndexChange={setLightbox}
+                label={`Fotos: ${vehicle.short}`}
+            />
         </>
     );
 };

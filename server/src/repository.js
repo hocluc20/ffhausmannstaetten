@@ -110,7 +110,29 @@ const deleteCategory = (id) => db.prepare("DELETE FROM categories WHERE id = ?")
 
 /* -------------------------------------------------------------------- Medien */
 
-const getMedia = (id) => db.prepare("SELECT * FROM media WHERE id = ?").get(id);
+/** Varianten liegen als JSON in der Zeile; hier als Liste aufbereitet. */
+const hydrateMedia = (row) => {
+  if (!row) return undefined;
+  let variants = [];
+  try {
+    variants = JSON.parse(row.variants || "[]");
+  } catch {
+    variants = [];
+  }
+  return { ...row, variants: Array.isArray(variants) ? variants : [] };
+};
+
+const getMedia = (id) => hydrateMedia(db.prepare("SELECT * FROM media WHERE id = ?").get(id));
+
+/** Medium zu einer Bildadresse aus Beitragstext oder Fuhrpark (/uploads/...). */
+const findMediaByUrl = (url) => {
+  const pathPart = String(url || "").replace(/^https?:\/\/[^/]+/i, "");
+  const keyed = /^\/uploads\/([a-f0-9]{24})\//.exec(pathPart);
+  if (keyed) {
+    return hydrateMedia(db.prepare("SELECT * FROM media WHERE storage_key = ?").get(keyed[1]));
+  }
+  return hydrateMedia(db.prepare("SELECT * FROM media WHERE source_url = ? ORDER BY id DESC LIMIT 1").get(pathPart));
+};
 
 /** Ordnernamen bleiben schlicht: getrimmt, ohne Schraegstriche. */
 const cleanFolder = (value) =>
@@ -123,7 +145,7 @@ const listMedia = ({ perPage = 100, page = 1, folder } = {}) => {
   const rows = db.prepare(
     `SELECT * FROM media ${where} ORDER BY id DESC LIMIT @limit OFFSET @offset`
   ).all({ ...params, limit: perPage, offset: (page - 1) * perPage });
-  return { rows, total };
+  return { rows: rows.map(hydrateMedia), total };
 };
 
 /** Alle belegten Ordner mit Anzahl, alphabetisch. */
@@ -135,11 +157,36 @@ const listMediaFolders = () =>
     ORDER BY (folder = '') DESC, folder COLLATE NOCASE
   `).all();
 
-const createMedia = ({ filename, mimeType = "image/jpeg", sourceUrl, altText = "", folder = "" }) => {
-  const info = db.prepare(
-    "INSERT INTO media (filename, mime_type, source_url, alt_text, folder) VALUES (?, ?, ?, ?, ?)"
-  ).run(filename, mimeType, sourceUrl, altText, cleanFolder(folder));
+const createMedia = ({
+  filename,
+  mimeType = "image/jpeg",
+  sourceUrl,
+  altText = "",
+  folder = "",
+  storageKey = "",
+  variants = [],
+  width = 0,
+  height = 0,
+  profile = "",
+  originalBytes = 0,
+}) => {
+  const info = db.prepare(`
+    INSERT INTO media (filename, mime_type, source_url, alt_text, folder,
+                       storage_key, variants, width, height, profile, original_bytes)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `).run(filename, mimeType, sourceUrl, altText, cleanFolder(folder),
+    storageKey, JSON.stringify(variants), width, height, profile, originalBytes);
   return getMedia(info.lastInsertRowid);
+};
+
+/** Ersetzt die Dateien eines Mediums (nachtraegliche Optimierung). */
+const replaceMediaFiles = (id, { mimeType, sourceUrl, storageKey, variants, width, height, profile, originalBytes }) => {
+  db.prepare(`
+    UPDATE media SET mime_type = ?, source_url = ?, storage_key = ?, variants = ?,
+                     width = ?, height = ?, profile = ?, original_bytes = ?
+    WHERE id = ?
+  `).run(mimeType, sourceUrl, storageKey, JSON.stringify(variants), width, height, profile, originalBytes, id);
+  return getMedia(id);
 };
 
 const updateMedia = (id, patch = {}) => {
@@ -462,6 +509,8 @@ const countOperations = (year) => db.prepare(`
 `).get({ year: String(year) }).n;
 
 module.exports = {
+  findMediaByUrl,
+  replaceMediaFiles,
   slugify,
   listSettings, setSettings, countOperations, SETTING_DEFAULTS,
   listMembers, getMember, createMember, updateMember, deleteMember,

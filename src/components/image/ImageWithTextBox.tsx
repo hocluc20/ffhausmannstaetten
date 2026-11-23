@@ -1,13 +1,16 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from "react-router";
 import { Box, Typography, Card, Button, Chip } from '@mui/material';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import ImageWithText from "./ImageWithText";
+import { IResponsiveImage } from "../../common/models/IImage";
 import KindBadge from "../operations/KindBadge";
 import { OperationKind } from "../../common/models/ICategory";
+import { brand } from "../../theme";
 
 interface ImageWithTextProps {
     imageUrl?: string;
+    image?: IResponsiveImage;
     id: string;
     title: string;
     text: string;
@@ -28,6 +31,7 @@ const truncateText = (text: string, maxLength: number) =>
  */
 const ImageWithTextBox: React.FC<ImageWithTextProps> = ({
     imageUrl,
+    image,
     title,
     text,
     id,
@@ -40,12 +44,24 @@ const ImageWithTextBox: React.FC<ImageWithTextProps> = ({
             sx={{
                 display: 'grid',
                 gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr' },
-                gap: 2,
+                // Gestapelt bilden Bild und Text eine Einheit: ohne Abstand
+                // und mit nur außen abgerundeten Ecken. Vorher wirkten sie
+                // wie zwei getrennte Einträge.
+                gap: { xs: 0, sm: 2 },
                 alignItems: 'stretch',
+                '& > :first-of-type': {
+                    borderBottomLeftRadius: { xs: 0, sm: 20 },
+                    borderBottomRightRadius: { xs: 0, sm: 20 },
+                },
+                '& > :last-child': {
+                    borderTopLeftRadius: { xs: 0, sm: 20 },
+                    borderTopRightRadius: { xs: 0, sm: 20 },
+                },
             }}
         >
             <ImageWithText
                 imageUrl={imageUrl}
+                image={image}
                 title={""}
                 text={""}
                 id={id}
@@ -63,7 +79,7 @@ const ImageWithTextBox: React.FC<ImageWithTextProps> = ({
                     background:
                         kind === "taetigkeit"
                             ? 'linear-gradient(145deg, #3a322c 0%, #241f1b 100%)'
-                            : 'linear-gradient(145deg, #b32b2b 0%, #8d1f1f 100%)',
+                            : `linear-gradient(145deg, ${brand.red} 0%, ${brand.redDark} 100%)`,
                     color: "#ffffff",
                     boxShadow: '0 10px 30px rgba(26,22,20,.18)',
                     position: 'relative',

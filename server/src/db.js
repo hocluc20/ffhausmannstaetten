@@ -13,10 +13,16 @@ const DATA_DIR = process.env.FF_DATA_DIR || path.join(__dirname, "..", "data");
 const DB_FILE = process.env.FF_DB_FILE || path.join(DATA_DIR, "ffhausmannstaetten.sqlite");
 const UPLOAD_DIR = process.env.FF_UPLOAD_DIR || path.join(DATA_DIR, "uploads");
 
-fs.mkdirSync(DATA_DIR, { recursive: true });
+// Datenverzeichnis nur fuer den Serverprozess lesbar; Uploads sind ohnehin oeffentlich.
+fs.mkdirSync(DATA_DIR, { recursive: true, mode: 0o700 });
 fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 
 const db = new Database(DB_FILE);
+try {
+  fs.chmodSync(DB_FILE, 0o600);
+} catch {
+  // Auf Dateisystemen ohne Unix-Rechte (z. B. Windows) ohne Wirkung.
+}
 
 // WAL: Leser blockieren den Schreiber nicht und umgekehrt.
 db.pragma("journal_mode = WAL");
@@ -140,6 +146,22 @@ addColumn("categories", "kind", "TEXT NOT NULL DEFAULT 'einsatz'");
  */
 addColumn("media", "folder", "TEXT NOT NULL DEFAULT ''");
 
+/**
+ * Bildvarianten aus der Upload-Verarbeitung (siehe images.js).
+ *
+ * storage_key ist der zufaellige Ordnername unter uploads/, variants eine
+ * JSON-Liste aller erzeugten Dateien (Format, Breite, Hoehe, URL). Alte
+ * Eintraege ohne Varianten bleiben gueltig und zeigen auf source_url.
+ */
+addColumn("media", "storage_key", "TEXT NOT NULL DEFAULT ''");
+addColumn("media", "variants", "TEXT NOT NULL DEFAULT '[]'");
+addColumn("media", "width", "INTEGER NOT NULL DEFAULT 0");
+addColumn("media", "height", "INTEGER NOT NULL DEFAULT 0");
+addColumn("media", "profile", "TEXT NOT NULL DEFAULT ''");
+addColumn("media", "original_bytes", "INTEGER NOT NULL DEFAULT 0");
+
 db.exec("CREATE INDEX IF NOT EXISTS idx_media_folder ON media(folder, id DESC);");
+db.exec("CREATE INDEX IF NOT EXISTS idx_media_storage ON media(storage_key) WHERE storage_key <> '';");
+db.exec("CREATE INDEX IF NOT EXISTS idx_media_source ON media(source_url);");
 
 module.exports = { db, DATA_DIR, DB_FILE, UPLOAD_DIR };

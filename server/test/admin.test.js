@@ -19,21 +19,30 @@ const TMP = fs.mkdtempSync(path.join(os.tmpdir(), "ff-admin-test-"));
 process.env.FF_DATA_DIR = TMP;
 process.env.FF_DB_FILE = path.join(TMP, "test.sqlite");
 process.env.FF_UPLOAD_DIR = path.join(TMP, "uploads");
-process.env.FF_API_KEY = "admin-test-key-0123456789";
 
 const repo = require("../src/repository");
 const app = require("../src/server");
+const auth = require("../src/auth");
+const { PASSWORD, SECOND, ensureSecondFactor, cookieFetch } = require("./helpers");
 
 const ADMIN = path.join(__dirname, "..", "public", "admin");
-const KEY = process.env.FF_API_KEY;
 
 let server;
 let baseUrl;
 let dom;
 let win;
 
-const api = (pathname, options) => fetch(`${baseUrl}/api/v1${pathname}`, options);
+// Ueber die Sitzung der Oberflaeche - Entwuerfe sieht nur die angemeldete Redaktion.
+const api = (pathname, options) => win.fetch(`/api/v1${pathname}`, options);
 const $ = (id) => win.document.getElementById(id);
+/** Wartet, bis eine Bedingung erfuellt ist (z. B. nach der Passwortpruefung). */
+const waitFor = async (condition, timeout = 5000) => {
+  const start = Date.now();
+  while (!condition()) {
+    if (Date.now() - start > timeout) throw new Error("Zeitueberschreitung beim Warten");
+    await new Promise((resolve) => setTimeout(resolve, 20));
+  }
+};
 /** Der Oberflaeche Zeit fuer ihre await-Ketten geben. */
 const settle = async (rounds = 6) => {
   for (let i = 0; i < rounds; i += 1) await new Promise((resolve) => setTimeout(resolve, 15));
@@ -50,6 +59,9 @@ test.before(async () => {
   repo.createMedia({ filename: "bild.jpg", sourceUrl: "/uploads/bild.jpg" });
   repo.createPost({ title: "Vorhandener Einsatz", date: "2026-01-05T10:00:00", categories: [einsatze.id] });
 
+  await ensureSecondFactor();
+  await auth.createUser({ username: "redaktion", password: PASSWORD, role: "editor" });
+
   server = app.listen(0);
   await new Promise((resolve) => server.once("listening", resolve));
   baseUrl = `http://127.0.0.1:${server.address().port}`;
@@ -62,11 +74,12 @@ test.before(async () => {
   win = dom.window;
 
   // jsdom bringt kein fetch mit: das echte von Node durchreichen.
-  win.fetch = (input, init) => fetch(new URL(input, baseUrl).href, init);
+  // Mit Cookie-Speicher, damit die Sitzung wie im Browser erhalten bleibt.
+  win.fetch = cookieFetch(baseUrl);
   win.confirm = () => true;
   win.alert = () => {};
 
-  for (const file of ["content.js", "admin.js"]) {
+  for (const file of ["content.js", "admin.js", "sections.js"]) {
     win.eval(fs.readFileSync(path.join(ADMIN, file), "utf8"));
   }
   await settle();
@@ -85,19 +98,35 @@ test("Die Seite laedt ohne Fehler und zeigt zuerst die Anmeldung", () => {
   assert.ok(win.FFContent, "content.js muss geladen sein");
 });
 
-test("Ein falscher Schlüssel wird abgewiesen und angezeigt", async () => {
-  $("login-key").value = "falsch";
+test("Ein falsches Passwort wird abgewiesen und angezeigt", async () => {
+  $("login-user").value = "redaktion";
+  $("login-password").value = "falsch-falsch-falsch";
   $("login-form").dispatchEvent(new win.Event("submit"));
-  await settle();
+  await waitFor(() => !$("login-error").hidden);
 
   assert.equal($("login-error").hidden, false);
-  assert.match($("login-error").textContent, /abgelehnt|Ungueltig/i);
+  assert.match($("login-error").textContent, /falsch/i);
   assert.equal($("app").hidden, true, "ohne gueltigen Schluessel keine Oberflaeche");
 });
 
-test("Mit dem richtigen Schlüssel erscheinen Einsätze, Kategorien und Kennzahlen", async () => {
-  $("login-key").value = KEY;
+test("Mit dem richtigen Passwort erscheinen Einsätze, Kategorien und Kennzahlen", async () => {
+  $("login-user").value = "redaktion";
+  $("login-password").value = PASSWORD;
   $("login-form").dispatchEvent(new win.Event("submit"));
+
+  // Zweite Stufe erscheint, die Oberflaeche noch nicht.
+  await waitFor(() => !$("second-form").hidden);
+  assert.equal($("app").hidden, true, "nach Stufe 1 noch kein Zugriff");
+  assert.equal($("second-label").textContent, "Zusätzliches Sicherheitspasswort (2FA)");
+
+  $("second-code").value = "falsches-sicherheitspasswort";
+  $("second-form").dispatchEvent(new win.Event("submit"));
+  await waitFor(() => !$("second-error").hidden);
+  assert.equal($("app").hidden, true, "falsche zweite Stufe: kein Zugriff");
+
+  $("second-code").value = SECOND;
+  $("second-form").dispatchEvent(new win.Event("submit"));
+  await waitFor(() => !$("app").hidden);
   await settle(10);
 
   assert.equal($("app").hidden, false);

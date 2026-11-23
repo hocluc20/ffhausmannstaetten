@@ -1,4 +1,7 @@
 import React, { useEffect, useState } from "react";
+import { useLocation } from "react-router";
+import { useAPI } from "../../common/context/DataContext";
+import { telHref } from "../../common/models/ISettings";
 import {
     Box,
     Button,
@@ -14,7 +17,7 @@ import PhoneIcon from "@mui/icons-material/Phone";
 import PlaceIcon from "@mui/icons-material/Place";
 import WarningAmberIcon from "@mui/icons-material/WarningAmber";
 import OpenInNewIcon from "@mui/icons-material/OpenInNew";
-import { Link as RouterLink } from "react-router-dom";
+import { Link as RouterLink } from "react-router";
 import ParallaxSection from "../../components/header/ParallaxSection";
 import SectionHeading from "../../components/layout/SectionHeading";
 import { Stagger, StaggerItem } from "../../components/motion/Reveal";
@@ -30,13 +33,8 @@ const MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${encodeURICo
  * Stand prüfen - Impressum und Mannschaftsseite nennen unterschiedliche
  * Kommandanten.
  */
-const CONTACTS = [
-    {
-        role: "Feuerwehrkommandant",
-        name: "HBI Thomas Molidor",
-        phone: "+43 664 75058043",
-        tel: "+4366475058043",
-    },
+/** Weitere Ansprechpersonen; der Kommandant kommt aus dem Adminbereich. */
+const OTHER_CONTACTS = [
     {
         role: "EDV-Beauftragter",
         name: "LM d.V. Lukas Hochfellner",
@@ -46,24 +44,45 @@ const CONTACTS = [
 ];
 
 const Kontakt: React.FC = () => {
-    const [mapAllowed, setMapAllowed] = useState(false);
+    const { settings } = useAPI();
+    const { commander } = settings;
+    const contacts = [
+        ...(commander.name
+            ? [{
+                  id: "kommandant",
+                  role: commander.role || "Feuerwehrkommandant",
+                  name: commander.name,
+                  phone: commander.phone,
+                  tel: commander.phone ? telHref(commander.phone).slice(4) : "",
+              }]
+            : []),
+        ...OTHER_CONTACTS.map((person) => ({ ...person, id: undefined as string | undefined })),
+    ];
 
+    // Anker #kommandant (aus Menü und Startseite) nach dem Laden ansteuern.
+    const { hash } = useLocation();
+    useEffect(() => {
+        if (hash !== "#kommandant") return;
+        const id = window.setTimeout(() => {
+            document.getElementById("kommandant")?.scrollIntoView({ behavior: "smooth", block: "center" });
+        }, 450);
+        return () => window.clearTimeout(id);
+    }, [hash]);
     // Die Karte lädt Ressourcen von Google. Sie erscheint erst, wenn dem
     // Hinweis zugestimmt wurde - sonst würde ungefragt eine Verbindung zu
     // einem Dritten aufgebaut.
-    useEffect(() => {
+    const [mapAllowed] = useState(() => {
         try {
-            setMapAllowed(localStorage.getItem("ffh:storage-consent") === "accepted");
+            return localStorage.getItem("ffh:storage-consent") === "accepted";
         } catch {
-            setMapAllowed(false);
+            return false;
         }
-    }, []);
+    });
 
     return (
         <>
             <ParallaxSection
                 image="FFHausVorne.jpg"
-                eyebrow="Wir sind für Sie da"
                 headerText="Kontakt"
                 headerSize="h1"
                 heightInRem={26}
@@ -103,14 +122,13 @@ const Kontakt: React.FC = () => {
                 </Card>
 
                 <SectionHeading
-                    eyebrow="Erreichbarkeit"
                     title="So erreichen Sie uns"
                     subtitle="Für Fragen jeglicher Art stehen wir Ihnen gerne zur Verfügung."
                 />
 
                 <Stagger>
                     <Grid container spacing={{ xs: 2.5, md: 3 }}>
-                        <Grid item xs={12} md={6}>
+                        <Grid size={{ xs: 12, md: 6 }}>
                             <StaggerItem style={{ height: "100%" }}>
                                 <Card sx={{ height: "100%", border: "1px solid", borderColor: "divider" }}>
                                     <CardContent sx={{ p: { xs: 2.5, md: 3 } }}>
@@ -154,7 +172,7 @@ const Kontakt: React.FC = () => {
                             </StaggerItem>
                         </Grid>
 
-                        <Grid item xs={12} md={6}>
+                        <Grid size={{ xs: 12, md: 6 }}>
                             <StaggerItem style={{ height: "100%" }}>
                                 <Card sx={{ height: "100%", border: "1px solid", borderColor: "divider" }}>
                                     <CardContent sx={{ p: { xs: 2.5, md: 3 } }}>
@@ -166,10 +184,18 @@ const Kontakt: React.FC = () => {
                                         </Typography>
 
                                         <Box sx={{ display: "grid", gap: 2, mt: 2 }}>
-                                            {CONTACTS.map((person) => (
+                                            {contacts.map((person) => (
                                                 <Box
-                                                    key={person.tel}
+                                                    key={person.name}
+                                                    id={person.id}
                                                     sx={{
+                                                        scrollMarginTop: 140,
+                                                        ...(person.id === "kommandant" && {
+                                                            p: 2,
+                                                            mx: -2,
+                                                            borderRadius: 3,
+                                                            backgroundColor: "rgba(179,43,43,.06)",
+                                                        }),
                                                         display: "flex",
                                                         justifyContent: "space-between",
                                                         alignItems: "center",
@@ -185,18 +211,20 @@ const Kontakt: React.FC = () => {
                                                         <Typography variant="body2" color="text.secondary">
                                                             {person.role}
                                                         </Typography>
-                                                        <Typography variant="body1" fontWeight={600}>
+                                                        <Typography variant="body1" sx={{ fontWeight: 600 }}>
                                                             {person.name}
                                                         </Typography>
                                                     </Box>
-                                                    <Button
-                                                        size="small"
-                                                        variant="outlined"
-                                                        startIcon={<PhoneIcon />}
-                                                        href={`tel:${person.tel}`}
-                                                    >
-                                                        {person.phone}
-                                                    </Button>
+                                                    {person.phone && (
+                                                        <Button
+                                                            size="small"
+                                                            variant={person.id === "kommandant" ? "contained" : "outlined"}
+                                                            startIcon={<PhoneIcon />}
+                                                            href={`tel:${person.tel}`}
+                                                        >
+                                                            {person.phone}
+                                                        </Button>
+                                                    )}
                                                 </Box>
                                             ))}
                                         </Box>
@@ -208,7 +236,7 @@ const Kontakt: React.FC = () => {
                 </Stagger>
 
                 <Box sx={{ mt: { xs: 5, md: 8 } }}>
-                    <SectionHeading eyebrow="Anfahrt" title="Wo Sie uns finden" />
+                    <SectionHeading title="Wo Sie uns finden" />
 
                     {mapAllowed ? (
                         <Map />

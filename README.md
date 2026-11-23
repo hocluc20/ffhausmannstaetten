@@ -1,68 +1,129 @@
-# Getting Started with Create React App
+# Website der Freiwilligen Feuerwehr Hausmannstätten
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+React-Website (Vite) mit eigenem Backend (Node.js, Express, SQLite) und
+Redaktionsoberfläche. Voraussetzung: Node.js 24.7 oder neuer (für das
+eingebaute Argon2id).
 
-## Backend
-
-Das eigene Backend liegt in [`server/`](server/README.md): Node.js + Express +
-SQLite, im WordPress-REST-Format. Es ersetzt die WordPress-Installation auf
-bplaced, ohne dass am Frontend-Code etwas geaendert werden muss - umgestellt
-wird nur `REACT_APP_API_BASE`.
+## Schnellstart (lokal)
 
 ```bash
-cd server && npm install
-npm run seed        # Beispieldaten
-npm run import:wp   # oder: bestehende WordPress-Inhalte uebernehmen
-npm start           # http://localhost:4000
+# Backend
+cd server
+npm install
+npm run seed                                 # nur bei leerer Datenbank: Beispieldaten
+npm run 2fa:set                              # zusätzliches Sicherheitspasswort (2FA)
+npm run user:add -- --master <benutzername>  # erstes Konto, Passwort wird abgefragt
+npm start                                    # http://localhost:4000, Redaktion unter /admin
+
+# Website (zweites Terminal, im Hauptverzeichnis)
+npm install
+REACT_APP_API_BASE=http://localhost:4000/wp-json/wp/v2 npm start   # http://localhost:3000
 ```
 
-`.env.local` im Hauptverzeichnis zeigt bereits auf dieses Backend.
+Die Adresse der API kann statt auf der Kommandozeile auch in `.env.local`
+stehen (`REACT_APP_API_BASE=...`).
 
-Einsaetze, Kategorien, Bilder und Kennzahlen werden unter
-<http://localhost:4000/admin> gepflegt. Der Zugangsschluessel steht beim Start
-in der Konsole und in `server/data/api-key.txt`.
+## Befehle
 
-Details, Endpunkte und Betrieb: [server/README.md](server/README.md).
+| Befehl | Zweck |
+|---|---|
+| `npm start` / `npm run dev` | Entwicklungsserver (Port 3000) |
+| `npm run build` | Typprüfung und Produktions-Build nach `build/` |
+| `npm run preview` | Produktions-Build lokal ansehen |
+| `npm test` | Tests (Vitest) |
+| `npm run typecheck` / `npm run lint` | TypeScript bzw. ESLint |
+| `npm run audit` | Bekannte Sicherheitslücken der Abhängigkeiten |
+| `npm run images:trim` | Freigestellte Fahrzeugbilder auf das Fahrzeug zuschneiden |
 
-## Available Scripts
+Backend (`server/`): `npm start`, `npm test`, `npm run backup`, `npm run 2fa:set`,
+`npm run images:migrate`, `npm run user:add|list|passwd|disable`.
+Details: [server/README.md](server/README.md), Sicherheit:
+[server/SECURITY.md](server/SECURITY.md).
 
-In the project directory, you can run:
+## Redaktion (`/admin`)
 
-### `npm start`
+Mit Anmeldung pflegbar:
+- Einsätze und Tätigkeiten mit Fotos, Kategorien, Mediathek
+- Mannschaft, Fuhrpark
+- Geschichte (Chronik), Feuerwehrhaus (Bereiche mit Bildern)
+- Veranstaltungen (Flyer-Popup)
+- Kennzahlen, Kontakt zum Kommandanten, Social-Media-Links
+- Konten
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+Die Oberfläche ist für Smartphone und Tablet ausgelegt.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+Hochgeladene Bilder werden auf dem Server geprüft, neu kodiert, von
+Metadaten befreit und als AVIF, WebP und JPEG/PNG in mehreren Breiten
+abgelegt. Die Website lädt per `srcset` jeweils die passende Größe.
 
-### `npm test`
+Anmeldung in zwei Stufen: Benutzername + Passwort, danach das zusätzliche
+Sicherheitspasswort (2FA). Erst dann besteht eine Sitzung.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Rollen: Redaktion (Inhalte), Admin (zusätzlich Redaktionskonten),
+Master-Administrator (alle Konten und Rechte). Das Master-Konto wird nur auf
+dem Server per `npm run user:add -- --master <name>` angelegt.
 
-### `npm run build`
+## Projektstruktur (Frontend)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+src/
+  App.tsx            Routen (je Seite lazy geladen)
+  theme.ts           Farben (#b32b2b und Abstufungen), Typografie, Navbar-Verlauf
+  config/            navigation.ts (Menüpunkte, Leistenhöhe), planspiel.ts (Ziel-URL)
+  common/            API-Anbindung, DataContext, Modelle
+  hooks/             useResource, useRichMotion, useScrollLock
+  data/              Rückfalldaten (Fuhrpark, Mannschaft), falls das Backend nichts liefert
+  components/
+    header/          Kopfleiste und ausklappbares Menü (eine gemeinsame Fläche)
+    fahrzeuge/       Scrollbühne (Desktop), statische Liste (Touch), Szenengeometrie
+    media/           ResponsiveImage, Lightbox, Bildplatzhalter
+    popups/          Veranstaltungs-Popup, Cookie-Hinweis
+    home/, footer/, social/, motion/, ...
+  views/             Eine Datei pro Seite (inkl. geschichte/, feuerwehrhaus/, planspiel/)
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Animationen laufen ausschließlich über `motion`. Aufwendige Scrollanimationen
+(Fahrzeugbühne, Chronik, Parallax) gibt es nur am Desktop mit Maus.
+Smartphones und Tablets bekommen statische Darstellungen. Bei „Bewegung
+reduzieren“ wird nur überblendet.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+**Fuhrpark:** Alle Fahrzeuge stehen auf einer gemeinsamen Bodenlinie im
+Vorplatz-Foto (`components/fahrzeuge/scene.ts`). Ein Fahrzeug ohne Fotos (z. B.
+MTFA 2) zeigt automatisch einen Platzhalter. Fotos im Adminbereich ergänzen
+genügt, Code muss dafür nicht geändert werden.
 
-### `npm run eject`
+**Planspiel:** Ziel-URL nur in `src/config/planspiel.ts`. Für die endgültige
+Adresse dort `url` tauschen und `status` auf `"live"` setzen.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Technik und Paketstand (November 2026)
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Bereich | Paket | Version |
+|---|---|---|
+| UI | react, react-dom | 19.3 |
+| | @mui/material, @mui/icons-material | 9.5 |
+| | @emotion/react, @emotion/styled | 11.14 |
+| Routing | react-router | 8.5 (ersetzt react-router-dom) |
+| Animation | motion | 14.14 |
+| Karussell | react-slick, slick-carousel | 0.31, 2.0 |
+| Markenlogos | simple-icons (CC0) | 16.38 |
+| Build | vite, @vitejs/plugin-react | 8.3, 6.3 (ersetzt Create React App) |
+| Sprache | typescript | 6.0 (7.0 noch nicht von typescript-eslint unterstützt) |
+| Tests | vitest, @testing-library/react, jsdom | 5.1, 16.3, 31 |
+| Lint | eslint, typescript-eslint | 10.15, 8.73 |
+| Backend | express, better-sqlite3, sharp | 5.3, 13.2, 0.35 |
+| Sicherheit | helmet, express-rate-limit, sanitize-html | 8.3, 8.7, 2.18 |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Entfernt: `react-scripts` (Create React App, nicht mehr gepflegt, Quelle von
+69 bekannten Lücken), `react-router-dom`, `react-countup`, `@mui/system`,
+`@mui/styled-engine`, Jest samt `@types/jest`. Das Backend hat `cors` behalten und um `sharp`, `helmet`,
+`express-rate-limit` und `sanitize-html` erweitert.
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+Angepasste Breaking Changes:
+- MUI 9: `Grid` mit `size` statt `item`/`xs`, `slotProps` statt `InputProps`,
+  Typografie- und Layout-Props ins `sx`, Theme-`variants`.
+- React Router 8: Import aus `react-router`.
+- Vite: `import.meta.env`, `index.html` im Hauptverzeichnis; Präfix
+  `REACT_APP_` bleibt gültig.
+- Express 5.
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+`npm audit`: Frontend und Backend 0 bekannte Lücken.

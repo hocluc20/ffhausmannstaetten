@@ -19,13 +19,15 @@ const TMP = fs.mkdtempSync(path.join(os.tmpdir(), "ff-api-test-"));
 process.env.FF_DATA_DIR = TMP;
 process.env.FF_DB_FILE = path.join(TMP, "test.sqlite");
 process.env.FF_UPLOAD_DIR = path.join(TMP, "uploads");
-process.env.FF_API_KEY = "test-key-1234567890";
 
 const repo = require("../src/repository");
 const app = require("../src/server");
+const { loginAs, testImage } = require("./helpers");
 
 let baseUrl;
 let server;
+/** Angemeldete Redaktion (Cookie + CSRF-Token). */
+let AUTH = {};
 const ids = {};
 
 const api = (pathname, options) => fetch(`${baseUrl}/wp-json/wp/v2${pathname}`, options);
@@ -56,6 +58,7 @@ test.before(async () => {
   server = app.listen(0);
   await new Promise((resolve) => server.once("listening", resolve));
   baseUrl = `http://127.0.0.1:${server.address().port}`;
+  AUTH = await loginAs(baseUrl, "redaktion");
 });
 
 test.after(() => {
@@ -132,7 +135,7 @@ test("Unbekannte IDs ergeben 404 im WordPress-Fehlerformat", async () => {
   assert.equal(body.data.status, 404);
 });
 
-test("Schreiben ohne gueltigen Key wird abgewiesen", async () => {
+test("Schreiben ohne gueltige Sitzung wird abgewiesen", async () => {
   const ohneKey = await api("/posts", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -140,16 +143,16 @@ test("Schreiben ohne gueltigen Key wird abgewiesen", async () => {
   });
   assert.equal(ohneKey.status, 401);
 
-  const falscherKey = await api("/posts", {
+  const falscheSitzung = await api("/posts", {
     method: "POST",
-    headers: { "Content-Type": "application/json", "X-API-Key": "falsch" },
+    headers: { "Content-Type": "application/json", Cookie: "ffh_session=gefaelscht", "X-CSRF-Token": "x" },
     body: JSON.stringify({ title: "Unerlaubt" }),
   });
-  assert.equal(falscherKey.status, 401);
+  assert.equal(falscheSitzung.status, 401);
 });
 
-test("Mit Key laesst sich ein Einsatz anlegen, aendern und loeschen", async () => {
-  const headers = { "Content-Type": "application/json", "X-API-Key": process.env.FF_API_KEY };
+test("Angemeldet laesst sich ein Einsatz anlegen, aendern und loeschen", async () => {
+  const headers = { "Content-Type": "application/json", ...AUTH };
 
   const created = await (await api("/posts", {
     method: "POST",
@@ -179,37 +182,44 @@ test("Mit Key laesst sich ein Einsatz anlegen, aendern und loeschen", async () =
   assert.equal((await api(`/posts/${created.id}`)).status, 404);
 });
 
-test("Bild-Upload landet als abrufbare Datei mit Medien-Datensatz", async () => {
-  // Kleinstes gueltiges PNG, damit kein Testbild im Repo liegen muss.
-  const png = Buffer.from(
-    "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
-    "base64"
-  );
+test("Bild-Upload wird geprueft, neu kodiert und in Varianten abgelegt", async () => {
+  const jpeg = await testImage("jpeg", { width: 2000, height: 1200 });
   const created = await (await api("/media", {
     method: "POST",
-    headers: { "Content-Type": "image/png", "X-Filename": "Einsatz Bild.png", "X-API-Key": process.env.FF_API_KEY },
-    body: png,
+    headers: { "Content-Type": "image/jpeg", "X-Filename": "Einsatz Bild.jpg", ...AUTH },
+    body: jpeg,
   })).json();
 
-  assert.equal(created.mime_type, "image/png");
-  assert.match(created.source_url, /\/uploads\/\d+-einsatz-bild\.png$/);
+  assert.equal(created.mime_type, "image/jpeg");
+  // Zufaelliger Ordnername vom Server, nie der Dateiname des Browsers.
+  assert.match(created.source_url, /\/uploads\/[a-f0-9]{24}\/2000\.jpg$/);
+  assert.equal(created.title.rendered, "einsatz-bild.jpg");
+  assert.equal(created.media_details.width, 2000);
+  assert.equal(created.media_details.sizes.thumbnail.width, 480);
+
+  const image = created.ff_image;
+  assert.deepEqual(image.sources.map((s) => s.type), ["image/avif", "image/webp"]);
+  assert.match(image.srcset, /480\.jpg 480w, .*960\.jpg 960w, .*1600\.jpg 1600w, .*2000\.jpg 2000w$/);
 
   const download = await fetch(created.source_url);
   assert.equal(download.status, 200);
-  assert.equal(Buffer.from(await download.arrayBuffer()).length, png.length);
+  assert.equal(download.headers.get("x-content-type-options"), "nosniff");
 });
 
-test("GET /session bestaetigt einen gueltigen Schluessel und weist falsche ab", async () => {
-  const ohne = await api("/session");
+test("GET /auth/session meldet die Sitzung, ohne Anmeldung 401", async () => {
+  const ohne = await api("/auth/session");
   assert.equal(ohne.status, 401);
 
-  const mit = await api("/session", { headers: { "X-API-Key": process.env.FF_API_KEY } });
+  const mit = await api("/auth/session", { headers: AUTH });
   assert.equal(mit.status, 200);
-  assert.deepEqual(await mit.json(), { ok: true, writeEnabled: true });
+  const body = await mit.json();
+  assert.equal(body.user.username, "redaktion");
+  assert.equal(body.user.role, "editor");
+  assert.equal(typeof body.csrf, "string");
 });
 
 test("status=any liefert Entwuerfe mit, der Standard nicht", async () => {
-  const headers = { "Content-Type": "application/json", "X-API-Key": process.env.FF_API_KEY };
+  const headers = { "Content-Type": "application/json", ...AUTH };
   const entwurf = await (await api("/posts", {
     method: "POST",
     headers,
@@ -219,17 +229,21 @@ test("status=any liefert Entwuerfe mit, der Standard nicht", async () => {
   const oeffentlich = await (await api(`/posts?categories=${ids.einsatze}&per_page=100`)).json();
   assert.ok(!oeffentlich.some((p) => p.id === entwurf.id), "Entwurf darf nicht oeffentlich sein");
 
-  const alle = await (await api(`/posts?categories=${ids.einsatze}&per_page=100&status=any`)).json();
+  const fremd = await (await api(`/posts?categories=${ids.einsatze}&per_page=100&status=any`)).json();
+  assert.ok(!fremd.some((p) => p.id === entwurf.id), "ohne Anmeldung kein Entwurf, auch nicht mit status=any");
+  assert.equal((await api(`/posts/${entwurf.id}`)).status, 404, "Entwurf auch einzeln nicht oeffentlich");
+
+  const alle = await (await api(`/posts?categories=${ids.einsatze}&per_page=100&status=any`, { headers: AUTH })).json();
   assert.ok(alle.some((p) => p.id === entwurf.id), "Redaktion muss den Entwurf sehen");
 
-  const nurEntwuerfe = await (await api("/posts?per_page=100&status=draft")).json();
+  const nurEntwuerfe = await (await api("/posts?per_page=100&status=draft", { headers: AUTH })).json();
   assert.equal(nurEntwuerfe.length, 1);
 
   await api(`/posts/${entwurf.id}`, { method: "DELETE", headers });
 });
 
 test("Eine Kategorie mit Unterkategorien wird nicht geloescht", async () => {
-  const headers = { "X-API-Key": process.env.FF_API_KEY };
+  const headers = AUTH;
 
   const abgelehnt = await api(`/categories/${ids.fahrzeuge}`, { method: "DELETE", headers });
   assert.equal(abgelehnt.status, 409, "sonst waeren TLFA und MTF verwaist");
@@ -242,21 +256,19 @@ test("Eine Kategorie mit Unterkategorien wird nicht geloescht", async () => {
 });
 
 test("Dateinamen mit Umlaut kommen prozentkodiert an und werden entpackt", async () => {
-  const png = Buffer.from(
-    "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
-    "base64"
-  );
+  const png = await testImage("png", { width: 300, height: 200 });
   const created = await (await api("/media", {
     method: "POST",
     headers: {
       "Content-Type": "image/png",
       "X-Filename": encodeURIComponent("Übung Fernitz.png"),
-      "X-API-Key": process.env.FF_API_KEY,
+      ...AUTH,
     },
     body: png,
   })).json();
 
-  assert.match(created.source_url, /\/uploads\/\d+-uebung-fernitz\.png$/);
+  assert.equal(created.title.rendered, "uebung-fernitz.jpg");
+  assert.match(created.source_url, /\/uploads\/[a-f0-9]{24}\/300\.jpg$/);
   assert.equal((await fetch(created.source_url)).status, 200);
 });
 
@@ -323,7 +335,7 @@ test("Kennzahlen lassen sich pflegen, die Einsatzzahl aber nicht", async () => {
   const write = (body) =>
     fetch(`${baseUrl}/api/v1/settings`, {
       method: "PATCH",
-      headers: { "Content-Type": "application/json", "X-API-Key": process.env.FF_API_KEY },
+      headers: { "Content-Type": "application/json", ...AUTH },
       body: JSON.stringify(body),
     });
 
@@ -387,7 +399,7 @@ test("Die Einsatzzahl zaehlt nur Arten vom kind 'einsatz'", async () => {
 const v1 = (pathname, options) => fetch(`${baseUrl}/api/v1${pathname}`, options);
 const withKey = (json, method = "POST") => ({
   method,
-  headers: { "Content-Type": "application/json", "X-API-Key": process.env.FF_API_KEY },
+  headers: { "Content-Type": "application/json", ...AUTH },
   body: JSON.stringify(json),
 });
 
@@ -415,7 +427,7 @@ test("Mannschaft: anlegen, lesen, aendern, loeschen", async () => {
   assert.equal(patched.function, "Kassier");
   assert.equal(patched.name, "LM Testperson", "unveraenderte Felder bleiben stehen");
 
-  const removed = await v1(`/members/${member.id}`, { method: "DELETE", headers: { "X-API-Key": process.env.FF_API_KEY } });
+  const removed = await v1(`/members/${member.id}`, { method: "DELETE", headers: AUTH });
   assert.equal(removed.status, 200);
   const after = await (await v1("/members")).json();
   assert.ok(!after.some((m) => m.id === member.id));
@@ -436,10 +448,10 @@ test("Mannschaft: inaktive Mitglieder nur auf Anfrage", async () => {
   const publicList = await (await v1("/members")).json();
   assert.ok(!publicList.some((m) => m.id === created.id), "oeffentlich ausgeblendet");
 
-  const adminList = await (await v1("/members?include_inactive=1")).json();
+  const adminList = await (await v1("/members?include_inactive=1", { headers: AUTH })).json();
   assert.ok(adminList.some((m) => m.id === created.id), "fuer die Redaktion sichtbar");
 
-  await v1(`/members/${created.id}`, { method: "DELETE", headers: { "X-API-Key": process.env.FF_API_KEY } });
+  await v1(`/members/${created.id}`, { method: "DELETE", headers: AUTH });
 });
 
 test("Fuhrpark liefert die Felder, die die Detailseite braucht", async () => {
@@ -490,7 +502,7 @@ test("Fuhrpark: aendern und loeschen", async () => {
 
   const removed = await v1(`/vehicles/${ids.vehicle}`, {
     method: "DELETE",
-    headers: { "X-API-Key": process.env.FF_API_KEY },
+    headers: AUTH,
   });
   assert.equal(removed.status, 200);
   assert.equal((await v1(`/vehicles/${ids.vehicle}`)).status, 404);
@@ -519,24 +531,24 @@ test("Bilder landen im angegebenen Ordner und lassen sich verschieben", async ()
       "Content-Type": "image/png",
       "X-Filename": encodeURIComponent("ordner-test.png"),
       "X-Folder": encodeURIComponent("Mannschaft"),
-      "X-API-Key": process.env.FF_API_KEY,
+      ...AUTH,
     },
-    body: Buffer.from("89504e470d0a1a0a", "hex"),
+    body: await testImage("png", { width: 200, height: 100 }),
   });
   assert.equal(upload.status, 201);
   const media = await upload.json();
   assert.equal(media.folder, "Mannschaft");
 
   // Nach Ordner filtern.
-  const inFolder = await (await fetch(`${baseUrl}/api/v1/media?folder=Mannschaft&per_page=100`)).json();
+  const inFolder = await (await fetch(`${baseUrl}/api/v1/media?folder=Mannschaft&per_page=100`, { headers: AUTH })).json();
   assert.ok(inFolder.some((m) => m.id === media.id));
-  const elsewhere = await (await fetch(`${baseUrl}/api/v1/media?folder=Fahrzeuge&per_page=100`)).json();
+  const elsewhere = await (await fetch(`${baseUrl}/api/v1/media?folder=Fahrzeuge&per_page=100`, { headers: AUTH })).json();
   assert.ok(!elsewhere.some((m) => m.id === media.id));
 
   // Verschieben.
   const moved = await (await fetch(`${baseUrl}/api/v1/media/${media.id}`, {
     method: "PATCH",
-    headers: { "Content-Type": "application/json", "X-API-Key": process.env.FF_API_KEY },
+    headers: { "Content-Type": "application/json", ...AUTH },
     body: JSON.stringify({ folder: "Fahrzeuge" }),
   })).json();
   assert.equal(moved.folder, "Fahrzeuge");
@@ -545,7 +557,7 @@ test("Bilder landen im angegebenen Ordner und lassen sich verschieben", async ()
 });
 
 test("Ordnerliste zaehlt die Bilder je Ordner", async () => {
-  const folders = await (await fetch(`${baseUrl}/api/v1/media-folders`)).json();
+  const folders = await (await fetch(`${baseUrl}/api/v1/media-folders`, { headers: AUTH })).json();
   const fahrzeuge = folders.find((f) => f.name === "Fahrzeuge");
   assert.ok(fahrzeuge && fahrzeuge.count >= 1);
   // Unsortierte stehen als leerer Name vorne.
@@ -562,7 +574,7 @@ test("Ordnernamen werden entschaerft", () => {
 test("Ordner umbenennen verschiebt alle Bilder", async () => {
   const response = await fetch(`${baseUrl}/api/v1/media-folders`, {
     method: "PATCH",
-    headers: { "Content-Type": "application/json", "X-API-Key": process.env.FF_API_KEY },
+    headers: { "Content-Type": "application/json", ...AUTH },
     body: JSON.stringify({ from: "Fahrzeuge", to: "Fuhrpark" }),
   });
   assert.equal(response.status, 200);
@@ -574,13 +586,13 @@ test("Ordner umbenennen verschiebt alle Bilder", async () => {
   // zuruecksetzen
   await fetch(`${baseUrl}/api/v1/media-folders`, {
     method: "PATCH",
-    headers: { "Content-Type": "application/json", "X-API-Key": process.env.FF_API_KEY },
+    headers: { "Content-Type": "application/json", ...AUTH },
     body: JSON.stringify({ from: "Fuhrpark", to: "Fahrzeuge" }),
   });
 
   await fetch(`${baseUrl}/api/v1/media/${ids.folderMedia}`, {
     method: "DELETE",
-    headers: { "X-API-Key": process.env.FF_API_KEY },
+    headers: AUTH,
   });
 });
 
@@ -590,14 +602,14 @@ test("Sichtbarkeit der Mannschaftsseite ist eine Einstellung", async () => {
 
   const off = await (await fetch(`${baseUrl}/api/v1/settings`, {
     method: "PATCH",
-    headers: { "Content-Type": "application/json", "X-API-Key": process.env.FF_API_KEY },
+    headers: { "Content-Type": "application/json", ...AUTH },
     body: JSON.stringify({ "pages.membersVisible": "0" }),
   })).json();
   assert.equal(off["pages.membersVisible"], "0");
 
   await fetch(`${baseUrl}/api/v1/settings`, {
     method: "PATCH",
-    headers: { "Content-Type": "application/json", "X-API-Key": process.env.FF_API_KEY },
+    headers: { "Content-Type": "application/json", ...AUTH },
     body: JSON.stringify({ "pages.membersVisible": "1" }),
   });
 });
@@ -610,7 +622,7 @@ test("Portrait wird ueber portrait_media verknuepft und als URL geliefert", asyn
   });
   const member = await (await fetch(`${baseUrl}/api/v1/members`, {
     method: "POST",
-    headers: { "Content-Type": "application/json", "X-API-Key": process.env.FF_API_KEY },
+    headers: { "Content-Type": "application/json", ...AUTH },
     body: JSON.stringify({ name: "Mit Foto", portrait_media: media.id }),
   })).json();
 
@@ -620,14 +632,14 @@ test("Portrait wird ueber portrait_media verknuepft und als URL geliefert", asyn
   // Foto wieder entfernen: portrait_media 0 ergibt eine leere URL.
   const cleared = await (await fetch(`${baseUrl}/api/v1/members/${member.id}`, {
     method: "PATCH",
-    headers: { "Content-Type": "application/json", "X-API-Key": process.env.FF_API_KEY },
+    headers: { "Content-Type": "application/json", ...AUTH },
     body: JSON.stringify({ portrait_media: 0 }),
   })).json();
   assert.equal(cleared.portrait_url, "");
 
   await fetch(`${baseUrl}/api/v1/members/${member.id}`, {
     method: "DELETE",
-    headers: { "X-API-Key": process.env.FF_API_KEY },
+    headers: AUTH,
   });
   repo.deleteMedia(media.id);
 });

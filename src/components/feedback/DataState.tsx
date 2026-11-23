@@ -3,9 +3,9 @@ import {Alert, AlertTitle, Box, Button, Card, Grid, Skeleton, Typography} from "
 
 /** Platzhalterkarten, solange die Einsätze geladen werden. */
 export const CardSkeletons: React.FC<{ count?: number }> = ({count = 3}) => (
-    <Grid container spacing={5} justifyContent="center" sx={{width: "100%"}}>
+    <Grid container spacing={5} sx={{ justifyContent: "center",width: "100%"}}>
         {Array.from({length: count}).map((_, index) => (
-            <Grid item xs={12} sm={6} md={4} key={index}>
+            <Grid size={{ xs: 12, sm: 6, md: 4 }} key={index}>
                 <Card sx={{p: 0, overflow: "hidden"}}>
                     <Skeleton variant="rectangular" height={250} animation="wave"/>
                     <Box sx={{p: 2}}>

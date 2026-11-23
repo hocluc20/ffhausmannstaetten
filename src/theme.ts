@@ -3,11 +3,26 @@ import { createTheme } from "@mui/material/styles";
 const DISPLAY = '"Barlow Condensed", "Arial Narrow", Arial, sans-serif';
 const BODY = '"Barlow", "Helvetica Neue", Arial, sans-serif';
 
-/** Rot der Feuerwehr, Gold als Akzent, warme Neutraltoene dazwischen. */
+/**
+ * Farben der Feuerwehr.
+ *
+ * #b32b2b ist die verbindliche Markenfarbe. Alle anderen Rottöne sind
+ * daraus abgeleitet: gleicher Farbton (0°) und gleiche Sättigung (61 %),
+ * nur die Helligkeit ändert sich. Keine weiteren Rottöne verwenden - für
+ * neue Elemente immer eine dieser Stufen nehmen (im sx-Prop auch über
+ * "primary.main" usw. oder als CSS-Variable --ff-red ...).
+ */
 export const brand = {
+    /** Markenfarbe, Helligkeit 43,5 %. */
     red: "#b32b2b",
-    redDark: "#751616",
-    redLight: "#e57373",
+    /** Helligkeit 47 % - Hover, helles Ende von Verläufen. */
+    redLight: "#c12f2f",
+    /** Helligkeit 34 % - dunkles Ende von Verläufen. */
+    redDark: "#8c2222",
+    /** Helligkeit 28 % - Überschriften in Rot, Ränder auf Rot. */
+    redDarker: "#731c1c",
+    /** Helligkeit 70 % - zarte Akzente auf dunklem Grund. */
+    redPale: "#e18484",
     gold: "#ffd700",
     goldDeep: "#a97c0a",
     ink: "#1a1614",
@@ -17,6 +32,15 @@ export const brand = {
     surface: "#ffffff",
     ground: "#f7f4f2",
 };
+
+/**
+ * Hintergrund von Kopfleiste und ausklappbarem Menü.
+ *
+ * Diagonal von links oben (Markenrot) nach rechts unten (Anthrazit). Leiste
+ * und Menü sind eine einzige Fläche mit diesem Verlauf (siehe Header.tsx),
+ * daher gibt es beim Aufklappen keinen Farbwechsel.
+ */
+export const NAV_BACKGROUND = `linear-gradient(135deg, ${brand.red} 0%, ${brand.redDark} 32%, #4a2a28 62%, #2b2624 82%, #231f1e 100%)`;
 
 /**
  * Hintergrund der Seite.
@@ -41,8 +65,8 @@ const theme = createTheme({
     palette: {
         primary: {
             main: brand.red,
-            dark: brand.redDark,
-            light: brand.redLight,
+            dark: brand.redDarker,
+            light: brand.redPale,
             contrastText: "#ffffff",
         },
         secondary: { main: brand.gold, contrastText: brand.ink },
@@ -97,6 +121,18 @@ const theme = createTheme({
                         transitionDuration: "0.001ms !important",
                     },
                 },
+                // Dieselben Farben als CSS-Variablen, für Stylesheets
+                // außerhalb von MUI.
+                ":root": {
+                    "--ff-red": brand.red,
+                    "--ff-red-light": brand.redLight,
+                    "--ff-red-dark": brand.redDark,
+                    "--ff-red-darker": brand.redDarker,
+                    "--ff-red-pale": brand.redPale,
+                    "--ff-gold": brand.gold,
+                    "--ff-ink": brand.ink,
+                    "--ff-nav-background": NAV_BACKGROUND,
+                },
                 body: { ...pageBackground, overflowX: "hidden" },
                 "::selection": { background: brand.gold, color: brand.ink },
             },
@@ -124,10 +160,16 @@ const theme = createTheme({
                         transition: "none",
                         "&:hover": { transform: "none" },
                     },
-                },
-                containedPrimary: {
-                    boxShadow: "0 6px 18px rgba(179,43,43,.28)",
-                    "&:hover": { boxShadow: "0 10px 24px rgba(179,43,43,.36)" },
+                    // Roter Hauptknopf mit leichtem Schatten in der Markenfarbe.
+                    variants: [
+                        {
+                            props: { variant: "contained", color: "primary" },
+                            style: {
+                                boxShadow: "0 6px 18px rgba(179,43,43,.28)",
+                                "&:hover": { boxShadow: "0 10px 24px rgba(179,43,43,.36)" },
+                            },
+                        },
+                    ],
                 },
             },
         },

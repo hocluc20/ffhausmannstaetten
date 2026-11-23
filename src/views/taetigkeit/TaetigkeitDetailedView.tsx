@@ -2,20 +2,17 @@ import {
     Box,
     Card,
     CardContent,
-    CardMedia,
     Chip,
     Divider,
     Grid,
     Typography,
-    Dialog,
-    DialogContent,
-    DialogTitle,
-    IconButton,
 } from '@mui/material';
 import React, { useState } from 'react';
-import { useParams } from "react-router-dom";
-import CloseIcon from '@mui/icons-material/Close';
-import SearchIcon from '@mui/icons-material/Search';
+import { useParams } from "react-router";
+import ZoomInIcon from '@mui/icons-material/ZoomIn';
+import Lightbox from "../../components/media/Lightbox";
+import ResponsiveImage from "../../components/media/ResponsiveImage";
+import { IResponsiveImage } from "../../common/models/IImage";
 import { useAPI } from "../../common/context/DataContext";
 import HeaderWithBackgroundUrl from "../../components/header/HeaderWithBackgroundFromUrl";
 import { CardSkeletons, LoadError } from "../../components/feedback/DataState";
@@ -35,15 +32,8 @@ const TaetigkeitDetailedView = () => {
     const { operations, isLoading, error, reload } = useAPI();
     const { id } = useParams<{ id: string }>();
 
-    const [open, setOpen] = useState(false);
-    const [selectedImage, setSelectedImage] = useState<string>("");
-
-    const handleClickOpen = (image: string) => {
-        setSelectedImage(image);
-        setOpen(true);
-    };
-
-    const handleClose = () => setOpen(false);
+    // Index des geöffneten Fotos in der Bildansicht; null = geschlossen.
+    const [viewerIndex, setViewerIndex] = useState<number | null>(null);
 
     // Vorher wurde bei fehlendem Eintrag ein leeres Fragment gerendert -
     // Laden, Fehler und "gibt es nicht" sahen alle gleich aus.
@@ -72,6 +62,12 @@ const TaetigkeitDetailedView = () => {
         return <NotFound />;
     }
 
+    // Ohne eigenen Alternativtext bekommt jedes Foto einen beschreibenden.
+    const photos: IResponsiveImage[] = taetigkeit.photos.map((photo, index) => ({
+        ...photo,
+        alt: photo.alt || `Foto ${index + 1} der Tätigkeit ${taetigkeit.title}`,
+    }));
+
     return (
         <>
             <HeaderWithBackgroundUrl
@@ -79,7 +75,7 @@ const TaetigkeitDetailedView = () => {
                 headerSize={"h2"}
                 imageName={taetigkeit.headline_image_rendered}
                 heightInRem={20}
-                polygon={"polygon(18% 0%, 121% 26%, 134% 1%, 73% 97%, -17% 65%, -13% 27%)"}
+                polygon="polygon(0 0, 100% 0, 100% 90%, 0 100%)"
             />
 
             <Container maxWidth="md" sx={{ py: { xs: 4, md: 7 } }}>
@@ -112,7 +108,7 @@ const TaetigkeitDetailedView = () => {
                     </Box>
 
                     <Grid container spacing={2} sx={{ mt: 1 }}>
-                        <Grid item xs={12}>
+                        <Grid size={{ xs: 12 }}>
                             <Typography variant="body1">
                                 {/* getUTCDate() lieferte nur den Tag im Monat, z. B. "8". */}
                                 <strong>Datum:</strong> {dateFormatter.format(taetigkeit.date)}
@@ -121,13 +117,13 @@ const TaetigkeitDetailedView = () => {
                     </Grid>
 
                     {taetigkeit.organisations.length > 0 && (
-                        <Box mt={2}>
+                        <Box sx={{ mt: 2 }}>
                             <Typography variant="body1" gutterBottom>
                                 <strong>Eingesetzte Einsatzorganisationen:</strong>
                             </Typography>
                             <Grid container spacing={1}>
                                 {taetigkeit.organisations.map((feuerwehr) => (
-                                    <Grid item key={feuerwehr}>
+                                    <Grid key={feuerwehr}>
                                         <Chip label={feuerwehr} color="primary" />
                                     </Grid>
                                 ))}
@@ -136,13 +132,13 @@ const TaetigkeitDetailedView = () => {
                     )}
 
                     {taetigkeit.vehicles.length > 0 && (
-                        <Box mt={2}>
+                        <Box sx={{ mt: 2 }}>
                             <Typography variant="body1" gutterBottom>
                                 <strong>Eingesetzte Fahrzeuge der FF Hausmannstätten:</strong>
                             </Typography>
                             <Grid container spacing={1}>
                                 {taetigkeit.vehicles.map((auto) => (
-                                    <Grid item key={auto.id}>
+                                    <Grid key={auto.id}>
                                         <Chip label={auto.name_short} color="secondary" />
                                     </Grid>
                                 ))}
@@ -151,7 +147,7 @@ const TaetigkeitDetailedView = () => {
                     )}
 
                     {taetigkeit.content && (
-                        <Box mt={3}>
+                        <Box sx={{ mt: 3 }}>
                             <Typography
                                 variant="body1"
                                 sx={{ fontSize: "1.1rem", whiteSpace: "pre-line" }}
@@ -161,7 +157,7 @@ const TaetigkeitDetailedView = () => {
                         </Box>
                     )}
 
-                    {taetigkeit.photos.length > 0 && (
+                    {photos.length > 0 && (
                         <>
                             <Divider sx={{ my: 3 }} />
                             <Box>
@@ -169,61 +165,70 @@ const TaetigkeitDetailedView = () => {
                                     <strong>Fotos der Tätigkeit:</strong>
                                 </Typography>
                                 <Grid container spacing={2}>
-                                    {taetigkeit.photos.map((photo, index) => (
-                                        <Grid item xs={12} sm={6} md={4} key={photo}>
+                                    {photos.map((photo, index) => (
+                                        <Grid size={{ xs: 6, sm: 6, md: 4 }} key={`${photo.src}-${index}`}>
                                             <Box
                                                 component="button"
                                                 type="button"
-                                                onClick={() => handleClickOpen(photo)}
-                                                aria-label={`Foto ${index + 1} vergrößern`}
+                                                onClick={() => setViewerIndex(index)}
+                                                aria-label={`Foto ${index + 1} von ${photos.length} vergrößern`}
                                                 sx={{
                                                     position: 'relative',
                                                     display: 'block',
                                                     width: '100%',
+                                                    aspectRatio: '4 / 3',
                                                     p: 0,
                                                     border: 0,
-                                                    background: 'none',
-                                                    cursor: 'pointer',
+                                                    overflow: 'hidden',
+                                                    background: '#eceff1',
+                                                    cursor: 'zoom-in',
                                                     borderRadius: 2,
-                                                    // Overlay reagiert auf Hover UND Tastaturfokus.
+                                                    boxShadow: 2,
+                                                    '& img': {
+                                                        transition: 'transform .5s cubic-bezier(.16,1,.3,1)',
+                                                    },
+                                                    '&:hover img, &:focus-visible img': { transform: 'scale(1.04)' },
                                                     '&:hover .zoom, &:focus-visible .zoom': { opacity: 1 },
                                                     '&:focus-visible': {
                                                         outline: '3px solid #ffd700',
                                                         outlineOffset: '2px',
                                                     },
+                                                    '@media (prefers-reduced-motion: reduce)': {
+                                                        '& img': { transition: 'none' },
+                                                        '&:hover img, &:focus-visible img': { transform: 'none' },
+                                                    },
                                                 }}
                                             >
-                                                <CardMedia
-                                                    component="img"
+                                                <ResponsiveImage
                                                     image={photo}
-                                                    alt={`Foto ${index + 1} der Tätigkeit ${taetigkeit.title}`}
-                                                    loading="lazy"
+                                                    // Vorschau: halbe bzw. drittel Breite des Inhalts.
+                                                    sizes="(min-width: 900px) 260px, (min-width: 600px) 40vw, 50vw"
                                                     sx={{
-                                                        height: 200,
+                                                        width: '100%',
+                                                        height: '100%',
                                                         objectFit: 'cover',
-                                                        borderRadius: 2,
-                                                        boxShadow: 2,
-                                                        backgroundColor: '#eceff1',
                                                     }}
                                                 />
                                                 <Box
                                                     className="zoom"
+                                                    aria-hidden="true"
                                                     sx={{
                                                         position: 'absolute',
-                                                        inset: 0,
+                                                        right: 10,
+                                                        bottom: 10,
+                                                        width: 40,
+                                                        height: 40,
+                                                        borderRadius: '50%',
                                                         display: 'flex',
                                                         alignItems: 'center',
                                                         justifyContent: 'center',
-                                                        backgroundColor: 'rgba(255,255,255,0.45)',
-                                                        borderRadius: 2,
-                                                        opacity: 0,
-                                                        transition: 'opacity 0.3s ease',
-                                                        '@media (prefers-reduced-motion: reduce)': {
-                                                            transition: 'none',
-                                                        },
+                                                        color: '#ffffff',
+                                                        backgroundColor: 'rgba(26,22,20,.6)',
+                                                        opacity: { xs: 1, md: 0 },
+                                                        transition: 'opacity .2s ease',
                                                     }}
                                                 >
-                                                    <SearchIcon sx={{ width: "5rem", height: "5rem", color: '#b32b2b' }} />
+                                                    <ZoomInIcon />
                                                 </Box>
                                             </Box>
                                         </Grid>
@@ -237,26 +242,13 @@ const TaetigkeitDetailedView = () => {
               </Reveal>
             </Container>
 
-            <Dialog open={open} onClose={handleClose} maxWidth="md" fullWidth>
-                <DialogTitle sx={{ pr: 6 }}>
-                    Foto
-                    <IconButton
-                        onClick={handleClose}
-                        aria-label="Schließen"
-                        sx={{ position: 'absolute', right: "1rem", top: 8, zIndex: 1 }}
-                    >
-                        <CloseIcon />
-                    </IconButton>
-                </DialogTitle>
-                <DialogContent>
-                    <Box
-                        component="img"
-                        src={selectedImage}
-                        alt={`Foto der Tätigkeit ${taetigkeit.title}`}
-                        sx={{ width: '100%', height: 'auto', borderRadius: 2, display: 'block' }}
-                    />
-                </DialogContent>
-            </Dialog>
+            <Lightbox
+                images={photos}
+                index={viewerIndex}
+                onClose={() => setViewerIndex(null)}
+                onIndexChange={setViewerIndex}
+                label={`Fotos: ${taetigkeit.title}`}
+            />
         </>
     );
 };

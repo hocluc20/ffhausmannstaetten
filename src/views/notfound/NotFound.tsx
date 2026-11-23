@@ -1,10 +1,10 @@
 import React from "react";
 import {Box, Button, Container, Typography} from "@mui/material";
-import {Link} from "react-router-dom";
+import {Link} from "react-router";
 
 const NotFound: React.FC = () => (
     <Container maxWidth="sm" sx={{py: 12, textAlign: "center"}}>
-        <Typography variant="h2" component="h1" color="primary.dark" fontWeight={700}>
+        <Typography variant="h2" component="h1" color="primary.dark" sx={{ fontWeight: 700 }}>
             404
         </Typography>
         <Typography variant="h5" component="p" sx={{mt: 1, mb: 2}}>

@@ -1,6 +1,7 @@
 import Footer from "../footer/Footer";
-import { Outlet, useLocation } from "react-router-dom";
+import { Outlet, useLocation } from "react-router";
 import Header from "../header/Header";
+import EventPopup from "../popups/EventPopup";
 import { Box } from "@mui/material";
 import { motion, useReducedMotion } from "motion/react";
 import Presence from "../motion/Presence";
@@ -22,6 +23,8 @@ const Layout = () => {
     return (
         <Box sx={{ display: "flex", flexDirection: "column", minHeight: "100vh" }}>
             <ScrollToTop />
+            {/* Einmal pro Besuch, bleibt bei Seitenwechseln bestehen. */}
+            <EventPopup />
 
             {/* Tastaturnutzer koennen die Navigation ueberspringen. */}
             <Box

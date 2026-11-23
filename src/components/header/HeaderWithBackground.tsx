@@ -10,15 +10,13 @@ const HeaderWithBackground: React.FC<{
     headerText: string;
     headerSize: string;
     imageName: string;
-    eyebrow?: string;
     polygon?: string;
     heightInRem?: number;
-}> = ({ headerText, headerSize, imageName, eyebrow, polygon, heightInRem }) => (
+}> = ({ headerText, headerSize, imageName, polygon, heightInRem }) => (
     <ParallaxSection
         image={imageName}
         headerText={headerText}
         headerSize={(headerSize as "h1" | "h2" | "h3" | "h4") ?? "h2"}
-        eyebrow={eyebrow}
         polygon={polygon}
         heightInRem={heightInRem ?? 15}
     />

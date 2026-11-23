@@ -1,6 +1,6 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import { Box, Button, Link, Paper, Slide, Typography } from '@mui/material';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from "react-router";
 
 const STORAGE_KEY = 'ffh:storage-consent';
 
@@ -13,15 +13,16 @@ const STORAGE_KEY = 'ffh:storage-consent';
  * ausschliesslich localStorage fuer Anzeigeeinstellungen.
  */
 const CookiePopup: React.FC = () => {
-    const [open, setOpen] = useState(false);
-
-    useEffect(() => {
+    // Direkt beim ersten Rendern entscheiden statt in einem Effekt -
+    // spart einen zweiten Renderdurchlauf.
+    const [open, setOpen] = useState(() => {
         try {
-            if (!localStorage.getItem(STORAGE_KEY)) setOpen(true);
+            return !localStorage.getItem(STORAGE_KEY);
         } catch {
             // Privater Modus o. Ae.: dann eben kein Hinweis.
+            return false;
         }
-    }, []);
+    });
 
     const decide = (value: 'accepted' | 'declined') => () => {
         try {

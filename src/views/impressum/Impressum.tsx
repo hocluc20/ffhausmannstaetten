@@ -1,6 +1,6 @@
 import React from 'react';
 import { Box, Card, CardContent, Container, Divider, Link, Typography } from '@mui/material';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from "react-router";
 import ParallaxSection from "../../components/header/ParallaxSection";
 import Reveal from "../../components/motion/Reveal";
 
@@ -29,7 +29,6 @@ const Impressum: React.FC = () => {
         <>
             <ParallaxSection
                 image="FFHausSeitlich.jpg"
-                eyebrow="Rechtliches"
                 headerText="Impressum"
                 headerSize="h1"
                 heightInRem={22}
@@ -41,7 +40,7 @@ const Impressum: React.FC = () => {
                     <Card sx={{ border: "1px solid", borderColor: "divider" }}>
                         <CardContent sx={{ p: { xs: 2.5, md: 4 } }}>
                             <Section title="Nach § 25 Mediengesetz">
-                                <Typography variant="body1" paragraph>
+                                <Typography variant="body1" sx={{ mb: 2 }}>
                                     <strong>Medieninhaber und Herausgeber:</strong>
                                     <br />
                                     Freiwillige Feuerwehr Hausmannstätten
@@ -50,12 +49,12 @@ const Impressum: React.FC = () => {
                                     <br />
                                     8071 Hausmannstätten, Österreich
                                 </Typography>
-                                <Typography variant="body1" paragraph>
+                                <Typography variant="body1" sx={{ mb: 2 }}>
                                     <strong>Vertreten durch:</strong>
                                     <br />
                                     HBI Thomas Molidor, Feuerwehrkommandant
                                 </Typography>
-                                <Typography variant="body1" paragraph>
+                                <Typography variant="body1" sx={{ mb: 2 }}>
                                     <strong>Blattlinie:</strong> Information der Bevölkerung über die
                                     Tätigkeit, die Einsätze und das Vereinsleben der Freiwilligen
                                     Feuerwehr Hausmannstätten.
@@ -72,7 +71,7 @@ const Impressum: React.FC = () => {
                             <Divider sx={{ my: 3 }} />
 
                             <Section title="Urheberrecht">
-                                <Typography variant="body1" paragraph>
+                                <Typography variant="body1" sx={{ mb: 2 }}>
                                     Alle Beiträge und Bildwerke auf dieser Website wurden selbst
                                     erstellt. Die Rechte daran liegen bei der Freiwilligen Feuerwehr
                                     Hausmannstätten. Eine Weiterverwendung ist nur mit vorheriger
@@ -83,13 +82,13 @@ const Impressum: React.FC = () => {
                             <Divider sx={{ my: 3 }} />
 
                             <Section title="Datenschutzerklärung">
-                                <Typography variant="body1" paragraph>
+                                <Typography variant="body1" sx={{ mb: 2 }}>
                                     <strong>Verantwortlicher</strong> im Sinne der DSGVO ist die
                                     Freiwillige Feuerwehr Hausmannstätten, Dorfstraße 15, 8071
                                     Hausmannstätten.
                                 </Typography>
 
-                                <Typography variant="body1" paragraph>
+                                <Typography variant="body1" sx={{ mb: 2 }}>
                                     <strong>Lokale Speicherung im Browser:</strong> Diese Website
                                     setzt keine Cookies. Im lokalen Speicher (localStorage) Ihres
                                     Browsers werden ausschließlich Anzeigeeinstellungen abgelegt -
@@ -99,7 +98,7 @@ const Impressum: React.FC = () => {
                                     werden.
                                 </Typography>
 
-                                <Typography variant="body1" paragraph>
+                                <Typography variant="body1" sx={{ mb: 2 }}>
                                     <strong>Eingebettete Karte:</strong> Auf der Kontaktseite kann
                                     eine Karte von Google Maps eingebettet werden. Sie wird erst
                                     geladen, nachdem Sie dem Hinweis zugestimmt haben. Dabei wird
@@ -107,14 +106,14 @@ const Impressum: React.FC = () => {
                                     stattdessen nur die Adresse als Text angezeigt.
                                 </Typography>
 
-                                <Typography variant="body1" paragraph>
+                                <Typography variant="body1" sx={{ mb: 2 }}>
                                     <strong>Keine Weitergabe:</strong> Es werden keine
                                     personenbezogenen Daten erhoben, gespeichert oder an Dritte
                                     weitergegeben. Es findet keine Analyse des Nutzungsverhaltens
                                     statt.
                                 </Typography>
 
-                                <Typography variant="body1" paragraph>
+                                <Typography variant="body1" sx={{ mb: 2 }}>
                                     <strong>Ihre Rechte:</strong> Sie haben das Recht auf Auskunft,
                                     Berichtigung, Löschung, Einschränkung der Verarbeitung,
                                     Datenübertragbarkeit und Widerspruch. Wenden Sie sich dafür an

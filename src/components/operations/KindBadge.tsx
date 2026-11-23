@@ -3,6 +3,7 @@ import { Chip, ChipProps } from "@mui/material";
 import LocalFireDepartmentIcon from "@mui/icons-material/LocalFireDepartment";
 import HandymanIcon from "@mui/icons-material/Handyman";
 import { OperationKind } from "../../common/models/ICategory";
+import { brand } from "../../theme";
 
 /**
  * Kennzeichnung Einsatz vs. Tätigkeit.
@@ -23,7 +24,7 @@ export const KIND_LABEL_PLURAL: Record<OperationKind, string> = {
 };
 
 const STYLES: Record<OperationKind, { bg: string; fg: string; border: string }> = {
-    einsatz: { bg: "#b32b2b", fg: "#ffffff", border: "#8d1f1f" },
+    einsatz: { bg: brand.red, fg: "#ffffff", border: brand.redDarker },
     taetigkeit: { bg: "#f4e3a8", fg: "#4a3b0c", border: "#d8b641" },
 };
 

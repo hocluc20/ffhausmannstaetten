@@ -7,6 +7,8 @@
  * Frontend-Aufruf angefasst werden muss.
  */
 
+const { responsiveImage, closestVariant } = require("./images");
+
 /** Macht relative Upload-Pfade zu absoluten URLs, damit <img src> im Browser passt. */
 const absoluteUrl = (req, url) => {
   if (!url) return "";
@@ -51,11 +53,31 @@ const categoryToWp = (row, req) => ({
   meta: { kind: row.kind ?? "einsatz" },
 });
 
+/** Groessenstufen wie in WordPress, jeweils die naechstliegende Variante. */
+const WP_SIZES = { thumbnail: 480, medium: 960, medium_large: 1200, large: 1600, full: 100_000 };
+
+const wpSizes = (row, req) => {
+  const url = absoluteUrl(req, row.source_url);
+  const fallbackFormat = row.mime_type === "image/png" ? "png" : "jpeg";
+  if (!row.variants?.length) {
+    // Altbestand ohne Varianten: alle Groessen zeigen auf dieselbe Datei.
+    const size = { source_url: url, mime_type: row.mime_type, width: row.width || 0, height: row.height || 0 };
+    return { full: size, large: size, medium_large: size, medium: size };
+  }
+  return Object.fromEntries(
+    Object.entries(WP_SIZES).map(([name, target]) => {
+      const v = closestVariant(row.variants, target, fallbackFormat);
+      return [name, { source_url: absoluteUrl(req, v.url), mime_type: row.mime_type, width: v.width, height: v.height }];
+    })
+  );
+};
+
+/** Bild mit allen Varianten fuer srcset; null bei Altbestand ohne Varianten. */
+const mediaImage = (row, req, alt) =>
+  row ? responsiveImage(row.variants, (url) => absoluteUrl(req, url), { alt: alt ?? row.alt_text ?? "" }) : null;
+
 const mediaToWp = (row, req) => {
   const url = absoluteUrl(req, row.source_url);
-  // Es wird nicht skaliert: alle Groessen zeigen auf dieselbe Datei. Das
-  // Frontend probiert large -> medium_large -> source_url und ist damit bedient.
-  const size = { source_url: url, mime_type: row.mime_type, width: 0, height: 0 };
   return {
     id: row.id,
     date: row.created_at,
@@ -69,11 +91,33 @@ const mediaToWp = (row, req) => {
     mime_type: row.mime_type,
     source_url: url,
     guid: { rendered: url },
-    media_details: { file: row.filename, sizes: { full: size, large: size, medium_large: size, medium: size } },
+    media_details: { file: row.filename, width: row.width || 0, height: row.height || 0, sizes: wpSizes(row, req) },
+    // Eigene Erweiterung: alle Varianten fuer <picture>/srcset.
+    ff_image: mediaImage(row, req),
   };
 };
 
-const postToWp = (row, req, { media, categories } = {}) => {
+/**
+ * Fotos aus dem Beitragstext mit ihren Varianten. `findMedia` loest eine
+ * Bildadresse zum Mediendatensatz auf; fremde Bilder (z. B. aus WordPress)
+ * kommen ohne Varianten mit.
+ */
+const contentImages = (content, req, findMedia) => {
+  const images = [];
+  const pattern = /<img\b[^>]*>/gi;
+  let match;
+  while ((match = pattern.exec(String(content))) !== null) {
+    const tag = match[0];
+    const src = /\bsrc=["']([^"']+)["']/i.exec(tag)?.[1];
+    if (!src) continue;
+    const alt = /\balt=["']([^"']*)["']/i.exec(tag)?.[1] ?? "";
+    const media = findMedia ? findMedia(src) : undefined;
+    images.push(mediaImage(media, req, alt || media?.alt_text) ?? { src: absoluteUrl(req, src), alt });
+  }
+  return images;
+};
+
+const postToWp = (row, req, { media, categories, findMedia } = {}) => {
   const link = `${absoluteUrl(req, "/")}${row.slug}`;
   const post = {
     id: row.id,
@@ -93,6 +137,7 @@ const postToWp = (row, req, { media, categories } = {}) => {
     featured_media: row.featured_media ?? 0,
     categories: categories ?? [],
     tags: [],
+    ff_images: contentImages(row.content, req, findMedia),
   };
 
   if (media) {
@@ -107,6 +152,13 @@ const postToWp = (row, req, { media, categories } = {}) => {
  * Website braucht. Relative Uploadpfade werden wie ueberall erst beim
  * Ausliefern absolut.
  */
+/** Portrait in Kartengroesse statt in voller Aufloesung. */
+const portraitUrl = (media, req) => {
+  if (!media) return "";
+  const variant = closestVariant(media.variants, 640, "jpeg");
+  return absoluteUrl(req, variant ? variant.url : media.source_url);
+};
+
 const memberToJson = (row, req, media) => ({
   id: row.id,
   name: row.name,
@@ -116,10 +168,10 @@ const memberToJson = (row, req, media) => ({
   sort_order: row.sort_order ?? 0,
   active: row.active !== 0,
   portrait_media: row.portrait_media ?? 0,
-  portrait_url: media ? absoluteUrl(req, media.source_url) : "",
+  portrait_url: portraitUrl(media, req),
 });
 
-const vehicleToJson = (vehicle, req) => ({
+const vehicleToJson = (vehicle, req, findMedia) => ({
   id: vehicle.id,
   slug: vehicle.slug,
   short: vehicle.short,
@@ -131,13 +183,18 @@ const vehicleToJson = (vehicle, req) => ({
     value: String(spec?.value ?? ""),
   })),
   tasks: (vehicle.tasks ?? []).map((task) => String(task)),
-  photos: (vehicle.photos ?? []).map((photo) => ({
-    url: absoluteUrl(req, photo?.url ?? ""),
-    caption: String(photo?.caption ?? ""),
-  })),
+  photos: (vehicle.photos ?? []).map((photo) => {
+    const media = findMedia ? findMedia(photo?.url) : undefined;
+    return {
+      url: absoluteUrl(req, photo?.url ?? ""),
+      caption: String(photo?.caption ?? ""),
+      // Varianten fuer srcset, sofern das Foto ueber die Upload-Verarbeitung kam.
+      image: mediaImage(media, req, photo?.caption) ?? undefined,
+    };
+  }),
   category_id: vehicle.category_id ?? 0,
   sort_order: vehicle.sort_order ?? 0,
   active: vehicle.active !== false,
 });
 
-module.exports = { absoluteUrl, categoryToWp, mediaToWp, postToWp, memberToJson, vehicleToJson };
+module.exports = { mediaImage, absoluteUrl, categoryToWp, mediaToWp, postToWp, memberToJson, vehicleToJson };

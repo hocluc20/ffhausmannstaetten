@@ -18,10 +18,9 @@ const HeaderWithBackgroundUrl: React.FC<{
     headerText: string;
     headerSize: string;
     imageName?: string;
-    eyebrow?: string;
     polygon?: string;
     heightInRem?: number;
-}> = ({ headerText, headerSize, imageName, eyebrow, polygon, heightInRem }) => {
+}> = ({ headerText, headerSize, imageName, polygon, heightInRem }) => {
     // Ohne Guard stand hier bei fehlendem Bild url("undefined") bzw. url("false").
     const hasUrl = Boolean(imageName && imageName.trim());
 
@@ -31,7 +30,8 @@ const HeaderWithBackgroundUrl: React.FC<{
             absoluteUrl={hasUrl}
             headerText={headerText}
             headerSize={(headerSize as "h1" | "h2" | "h3" | "h4") ?? "h2"}
-            eyebrow={eyebrow}
+            // Der Beitragstitel im Bildkopf ist der Seitentitel.
+            pageTitle
             polygon={polygon}
             heightInRem={heightInRem ?? 15}
         />

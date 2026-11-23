@@ -1,6 +1,6 @@
 # better-sqlite3 wird nativ gebaut, deshalb slim statt alpine: dort fehlt die
 # passende libc und der Build schlaegt fehl.
-FROM node:20-slim
+FROM node:24-slim
 
 WORKDIR /app
 

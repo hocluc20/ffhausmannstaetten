@@ -1,11 +1,15 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from "react-router";
 import { Box, Typography, Card, Chip } from '@mui/material';
 import KindBadge from '../operations/KindBadge';
 import { OperationKind } from '../../common/models/ICategory';
+import { IResponsiveImage } from '../../common/models/IImage';
+import ResponsiveImage from '../media/ResponsiveImage';
 
 interface ImageWithTextProps {
     imageUrl?: string;
+    /** Bild mit Varianten; hat Vorrang vor imageUrl. */
+    image?: IResponsiveImage;
     title: string;
     text: string;
     link?: string;
@@ -22,6 +26,7 @@ const FALLBACK_IMAGE = '/images/feuerwehrMannPlatzhalterKompremiertAuf300px.png'
 
 const ImageWithText: React.FC<ImageWithTextProps> = ({
     imageUrl,
+    image,
     title,
     text,
     id,
@@ -57,12 +62,15 @@ const ImageWithText: React.FC<ImageWithTextProps> = ({
                 },
             }}
         >
-            <Box
+            {/* Mit Varianten lädt die Karte nur so viel Bild, wie sie braucht. */}
+            <ResponsiveImage
                 className="zoom"
-                component="img"
-                src={imageUrl || FALLBACK_IMAGE}
-                alt={title || text || 'Beitragsbild'}
-                loading="lazy"
+                image={
+                    image
+                        ? { ...image, alt: title || text || image.alt || 'Beitragsbild' }
+                        : { src: imageUrl || FALLBACK_IMAGE, alt: title || text || 'Beitragsbild' }
+                }
+                sizes="(min-width: 1200px) 380px, (min-width: 900px) 30vw, (min-width: 600px) 45vw, 100vw"
                 sx={{
                     position: 'absolute',
                     inset: 0,

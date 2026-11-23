@@ -10,17 +10,29 @@
     "dev": "node --watch src/server.js",
     "seed": "node src/seed.js",
     "import:wp": "node src/import-wp.js",
-    "test": "node --test test/"
+    "test": "node --test \"test/*.test.js\"",
+    "user:add": "node src/cli/users.js add",
+    "user:list": "node src/cli/users.js list",
+    "user:passwd": "node src/cli/users.js passwd",
+    "user:disable": "node src/cli/users.js disable",
+    "images:migrate": "node src/cli/optimize-existing.js",
+    "backup": "node src/cli/backup.js",
+    "audit": "npm audit --omit=dev",
+    "2fa:set": "node src/cli/second-factor.js"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=24.7"
   },
   "dependencies": {
-    "better-sqlite3": "^11.5.0",
-    "cors": "^2.8.5",
-    "express": "^4.21.1"
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "sanitize-html": "^2.18.2",
+    "sharp": "^0.35.5"
   },
   "devDependencies": {
-    "jsdom": "^24.1.3"
+    "jsdom": "^31.0.1"
   }
 }
