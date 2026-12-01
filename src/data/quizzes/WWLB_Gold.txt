@@ -1,0 +1,978 @@
+# Wasserwehrleistungsbewerb Gold (WWLB Gold)
+# Fragen aus dem Feuerwehrwesen: je 50 aus Organisation, Taktik und Technik.
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+## Abschnitt: Feuerwehrorganisation
+
+ID: wwlb-org-01
+Typ: Freitext
+Frage: Welche Gebietskörperschaft ist nach der österreichischen Bundesverfassung zur gesetzlichen Regelung der (allgemeinen) Feuerpolizei zuständig?
+Antwort: Das Land
+Quelle: S. 15, Nr. 1
+
+ID: wwlb-org-02
+Typ: Freitext
+Frage: Durch welche wesentlichen Rechtsvorschriften wird die Schifffahrt auf der Donau und den österreichischen Seen und Flüssen geregelt?
+Antwort:
+  Schifffahrtsgesetz, sowie durch die Konvention über die Regelung der Schifffahrt auf der Donau; die
+  Wasserstraßenverkehrsordnung, die Seen- und Flussverkehrsordnung.
+Quelle: S. 15, Nr. 2
+
+ID: wwlb-org-03
+Typ: Freitext
+Frage: Wann darf man in eine Schleuse einfahren?
+Antwort: Wenn die Anmeldung beim Schleusenmeister über das Ufertelefon erfolgt ist und der Schleusenmeister die Einfahrtsgenehmigung erteilt hat.
+Quelle: S. 15, Nr. 3
+
+ID: wwlb-org-04
+Typ: Freitext
+Frage: Welche Urkunden müssen im Motorboot mitgeführt werden?
+Antwort: Schiffsführerpatent, Zulassungsurkunde.
+Quelle: S. 15, Nr. 4
+
+ID: wwlb-org-05
+Typ: Freitext
+Frage: Was ist bei der Ausfahrt (abstoßen) mit dem Motorboot zu beachten?
+Antwort: Dass die Ausrüstung komplett ist, genügend Betriebsmittel, Signal- und Rettungsmittel an Bord sind.
+Quelle: S. 15, Nr. 5
+
+ID: wwlb-org-06
+Typ: Freitext
+Frage: Wer ist zur Beschaffung und geeigneten Unterbringung der Löschgeräte verpflichtet?
+Antwort: Die Gemeinde, der Betrieb.
+Quelle: S. 15, Nr. 6
+
+ID: wwlb-org-07
+Typ: Freitext
+Frage: Wie fördert der STMK Landesfeuerwehrverband den Wasserdienst?
+Antwort:
+  Durch Abhaltung von Schiffsführer- und Taucherlagern, durch die Durchführung von
+  Wasserwehrleistungsbewerben, durch die Förderung des Ankaufs von Wasserfahrzeugen und Tauchausrüstung.
+Quelle: S. 15, Nr. 7
+
+ID: wwlb-org-08
+Typ: Freitext
+Frage: Wo ist die Organisation der steirischen Feuerwehren geregelt?
+Antwort: Im Steiermärkischen Feuerwehrgesetz und in der Dienstordnung.
+Quelle: S. 15, Nr. 8
+
+ID: wwlb-org-09
+Typ: Freitext
+Frage: Welche Arten von Feuerwehren gibt es im wesentlichen?
+Antwort: Freiwillige Feuerwehren, Betriebsfeuerwehren und Berufsfeuerwehren.
+Quelle: S. 15, Nr. 9
+
+ID: wwlb-org-10
+Typ: Freitext
+Frage: Was ist der Österreichische Bundesfeuerwehrverband (ÖBFV)?
+Antwort: Der Dachverband der Landesfeuerwehrverbände und Berufsfeuerwehren.
+Quelle: S. 15, Nr. 10
+
+ID: wwlb-org-11
+Typ: Freitext
+Frage: Was ist die wichtigste Aufgabe des ÖBFV?
+Antwort: Die Koordinierung aller Probleme der österreichischen Feuerwehren.
+Quelle: S. 15, Nr. 11
+
+ID: wwlb-org-12
+Typ: Freitext
+Frage: Wer hat für das Vorhandensein und die Erhaltung der Löschwasserentnahmestellen zu sorgen?
+Antwort: Die Gemeinde.
+Quelle: S. 15, Nr. 12
+
+ID: wwlb-org-13
+Typ: Freitext
+Frage: Wann wurde der ÖBFV in seiner jetzigen Form gegründet?
+Antwort: 1948.
+Quelle: S. 15, Nr. 13
+
+ID: wwlb-org-14
+Typ: Freitext
+Frage: Wer befasst sich außer der Gemeinde noch mit dem vorbeugenden Brandschutz?
+Antwort: Die Feuerwehr.
+Quelle: S. 16, Nr. 14
+
+ID: wwlb-org-15
+Typ: Freitext
+Frage: Wie kann die Feuerwehr bei der Ermittlung von Brandursachen mitwirken?
+Antwort: Durch unverzügliche Mitteilung aller im Zuge der Brandbekämpfung gemachten Beobachtungen und Feststellungen, die auf die Brandursache hinweisen können, an die Erhebungsorgane der Exekutive.
+Quelle: S. 16, Nr. 15
+
+ID: wwlb-org-16
+Typ: Freitext
+Frage: Welche Behörden sind für die Bewilligung von Bauten in der Regel zuständig?
+Antwort: Die Baubehörden, das sind in erster Linie die Gemeinden.
+Quelle: S. 16, Nr. 16
+
+ID: wwlb-org-17
+Typ: Freitext
+Frage: Wer ist bei Mineralölunfällen unverzüglich zu verständigen?
+Antwort:
+  Die Wasserrechtsbehörde (Bezirkshauptmannschaft oder Magistrat), bei Gefahr in Verzug der Bürgermeister
+  (Gemeindeamt) oder die nächste Dienststelle der Bundespolizei, gegebenenfalls auch die Straßenverwaltung.
+Quelle: S. 16, Nr. 17
+
+ID: wwlb-org-18
+Typ: Freitext
+Frage: Was ist der CTIF?
+Antwort: Eine internationale Vereinigung von Feuerwehrverbänden und Brandschutzorganisationen zur Wahrung ihrer gemeinsamen Belange.
+Quelle: S. 16, Nr. 18
+
+ID: wwlb-org-19
+Typ: Freitext
+Frage: Wer vertritt die Feuerwehr nach außen?
+Antwort: Der Feuerwehrkommandant.
+Quelle: S. 16, Nr. 19
+
+ID: wwlb-org-20
+Typ: Freitext
+Frage: Was sind die Aufgaben des Bereichsfeuerwehrkommandanten?
+Antwort: Durchführung der Anordnungen des Landesfeuerwehrverbandes und Überwachung ihrer Erfüllung. Dienstaufsicht über alle Einrichtungen des Feuerwehrwesens im Bereich eines Bereichsfeuerwehrkommandos.
+Quelle: S. 16, Nr. 20
+
+ID: wwlb-org-21
+Typ: Freitext
+Frage: Nach welcher Rechtsvorschrift sind die Angehörigen von Freiwilligen Feuerwehren und Betriebsfeuerwehren im Einsatz- und Übungsdienst unfallversichert?
+Antwort: Nach dem Allgemeinen Sozialversicherungsgesetz (ASVG) und nach der Kollektiven Unfallversicherung des Landesfeuerwehrverbandes Steiermark.
+Quelle: S. 16, Nr. 21
+
+ID: wwlb-org-22
+Typ: Freitext
+Frage: Was müssen Wasserfahrzeuge zur allgemeinen Kennzeichnung führen?
+Antwort: Nummer an beiden Seiten.
+Quelle: S. 16, Nr. 22
+
+ID: wwlb-org-23
+Typ: Freitext
+Frage: Darf jeder Feuerwehrmann ein Motorboot führen?
+Antwort: Nein, nur ausgebildete Schiffsführer.
+Quelle: S. 16, Nr. 23
+
+ID: wwlb-org-24
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe mit vorgelegter (Dienstgrad-)Tafel – im Quiz nicht abbildbar.
+Frage: Zeigen Sie auf der vorgelegten Dienstgradtafel folgende Dienstgrade:
+Antwort: Feuerwehrmann, Hauptlöschmeister, Hauptbrandinspektor.
+Quelle: S. 16, Nr. 24
+
+ID: wwlb-org-25
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe mit vorgelegter (Dienstgrad-)Tafel – im Quiz nicht abbildbar.
+Frage: Zeigen Sie auf der vorgelegten Dienstgradtafel folgende Dienstgrade:
+Antwort: Oberfeuerwehrmann, Löschmeister, Brandrat.
+Quelle: S. 16, Nr. 25
+
+ID: wwlb-org-26
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe mit vorgelegter (Dienstgrad-)Tafel – im Quiz nicht abbildbar.
+Frage: Zeigen Sie auf der vorgelegten Dienstgradtafel folgende Dienstgrade:
+Antwort: Feuerwehrarzt, Feuerwehrkurat, Landesbranddirektor.
+Quelle: S. 16, Nr. 26
+
+ID: wwlb-org-27
+Typ: Freitext
+Frage: Wer kann einem freiwilligen Feuerwehrmann Auszeichnungen oder Anerkennungen verleihen?
+Antwort: Staat, Land, Gemeinde, andere Staaten, in- und ausländische Feuerwehrverbände, Rotes Kreuz und andere Organisationen.
+Quelle: S. 17, Nr. 27
+
+ID: wwlb-org-28
+Typ: Freitext
+Frage: Was besagt das Tragen eines Verwendungsabzeichens auf der Feuerwehruniform?
+Antwort: Das Tragen des Verwendungsabzeichens besagt, dass der Träger die spezielle Ausbildung, die damit verbunden ist, mit Erfolg absolviert hat.
+Quelle: S. 17, Nr. 28
+
+ID: wwlb-org-29
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe mit vorgelegter (Dienstgrad-)Tafel – im Quiz nicht abbildbar.
+Frage: Zeigen Sie auf der vorgelegten Tafel:
+Antwort: Maschinist, Atemschutz, Schiffsführer.
+Quelle: S. 17, Nr. 29
+
+ID: wwlb-org-30
+Typ: Freitext
+Frage: Wann dürfen die Lenker von Einsatzfahrzeugen Blaulicht und Folgetonhorn verwenden?
+Antwort: Nur bei Gefahr in Verzug, z.B. auf Fahrten zum Ort des dringenden Einsatzes. Blaulicht darf aus Gründen der Verkehrssicherheit auch an der Einsatzstelle verwendet werden.
+Quelle: S. 17, Nr. 30
+
+ID: wwlb-org-31
+Typ: Freitext
+Frage: Dürfen Schiffe andere Schiffe (berg- oder talfahrende) vor dem Bug kreuzen?
+Antwort: Nein.
+Quelle: S. 17, Nr. 31
+
+ID: wwlb-org-32
+Typ: Freitext
+Frage: Wo erfolgt die Ausbildung der Feuerwehrmänner?
+Antwort: In erster Linie bei den Feuerwehren selbst, an der STMK Landes-Feuerwehrschule, sowie bei Lehrgängen und Schulungen in den Bereichen und Abschnitten.
+Quelle: S. 17, Nr. 32
+
+ID: wwlb-org-33
+Typ: Freitext
+Frage: Wann darf der Lenker eines Einsatzfahrzeuges eine "Einbahn" in der Gegenrichtung befahren?
+Antwort: Nur wenn die Einsatzstelle anders nicht, oder nicht in gebotener Zeit erreichbar ist.
+Quelle: S. 17, Nr. 33
+
+ID: wwlb-org-34
+Typ: Freitext
+Frage: Darf der Lenker eines Einsatzfahrzeuges in eine Kreuzung einfahren, wenn ihm ein rotes Licht Halt gebietet?
+Antwort: Ja, wenn er jedoch vorher angehalten und sich überzeugt hat, dass die Kreuzung gefahrlos überquert werden kann.
+Quelle: S. 17, Nr. 34
+
+ID: wwlb-org-35
+Typ: Freitext
+Frage: Wann darf mit einem Einsatzfahrzeug die höchstzulässige Geschwindigkeit überschritten werden?
+Antwort: Bei Gefahr in Verzug, z.B. auf Fahrten zu einem dringenden Einsatz. Dabei dürfen jedoch Personen nicht gefährdet oder Sachen beschädigt werden.
+Quelle: S. 17, Nr. 35
+
+ID: wwlb-org-36
+Typ: Freitext
+Frage: Was ist für Lenker von Einsatzfahrzeugen aus der Straßenverkehrsordnung 1960 besonders wichtig?
+Antwort: Die Lenker von Einsatzfahrzeugen sind bei ihrer Fahrt an Verkehrsverbote oder an Verkehrsbeschränkungen nicht gebunden. Die Lenker dürfen bei Einsatzfahrten Personen nicht gefährden und Sachen nicht beschädigen.
+Quelle: S. 17, Nr. 36
+
+ID: wwlb-org-37
+Typ: Freitext
+Frage: Welche Pflichten hat jeder an einem Verkehrsunfall beteiligte Kraftfahrer?
+Antwort: Anhalten des Fahrzeuges. Absichern der Unfallstelle, wenn möglich Versorgung Verletzter, Verständigung der Rettung, Verständigung der Polizei, Mitwirkung an der Feststellung des Sachverhaltes.
+Quelle: S. 17, Nr. 37
+
+ID: wwlb-org-38
+Typ: Freitext
+Frage: Warum ist es wichtig, Einsatzberichte und Statistik genau zu führen?
+Antwort: Um der Gemeinde und der Öffentlichkeit Rechenschaft über die Tätigkeit der Feuerwehr geben zu können und um für weitere Anschaffungen planen zu können.
+Quelle: S. 17, Nr. 38
+
+ID: wwlb-org-39
+Typ: Freitext
+Frage: Wann darf die Feuerwehruniform getragen werden?
+Antwort: Nur im Feuerwehrdienst.
+Quelle: S. 17, Nr. 39
+
+ID: wwlb-org-40
+Typ: Freitext
+Frage: Wer kann in einer Freiwilligen Feuerwehr aktiven Dienst versehen?
+Antwort: Aktiven Dienst können, Personen vom vollendeten 15. bis zum vollendeten 70. Lebensjahr versehen, sofern sie die notwendige Eignung besitzen, Minderjährige bedürfen zum Beitritt der Zustimmung ihres gesetzlichen Vertreters.
+Quelle: S. 18, Nr. 40
+
+ID: wwlb-org-41
+Typ: Freitext
+Frage: Welche öffentlichen Aufgaben hat die Feuerwehr?
+Antwort: Einsatzleistung bei Bränden, Gefahren und Katastrophen; Beratung der Behörden im vorbeugenden Brandschutz, mitwirken bei der Vollziehung der Feuer- und Gefahrenpolizei.
+Quelle: S. 18, Nr. 41
+
+ID: wwlb-org-42
+Typ: Freitext
+Frage: Wie ist die Feuerwehrzille bei Nacht zu kennzeichnen?
+Antwort: Durch die Führung eines weißen Lichtes.
+Quelle: S. 18, Nr. 42
+
+ID: wwlb-org-43
+Typ: Freitext
+Frage: Welche Arten von Schifffahrtszeichen unterscheidet man?
+Antwort: 18 Zeichen zur Regelung der Schifffahrt (Verbots-, Gebots-, Beschränkungs-, Empfehlungs- und Hinweiszeichen) sowie Fahrwasserzeichen (schwimmende und Uferzeichen).
+Quelle: S. 18, Nr. 43
+
+ID: wwlb-org-44
+Typ: Freitext
+Frage: Welche rechtliche Stellung hat die Freiwillige Feuerwehr in der Steiermark?
+Antwort: Körperschaft des öffentlichen Rechtes.
+Quelle: S. 18, Nr. 44
+
+ID: wwlb-org-45
+Typ: Freitext
+Frage: Woraus besteht das Feuerwehrkommando?
+Antwort: Feuerwehrkommandant, Feuerwehrkommandant-Stv., Zugskommandanten
+Quelle: S. 18, Nr. 45
+
+ID: wwlb-org-46
+Typ: Freitext
+Frage: Wann erlischt die Funktionsperiode eines Feuerwehrkommandanten?
+Antwort: Die gewählte Funktion eines Kommandanten erlischt vorzeitig mit dem ausscheiden aus dem aktiven Feuerwehrdienst, gegebenenfalls durch Abwahl, jedoch mit dem Ende der Funktionsperiode, spätestens jedoch mit der Vollendung des 65. Lebensjahres.
+Quelle: S. 18, Nr. 46
+
+ID: wwlb-org-47
+Typ: Freitext
+Frage: Wo sind besondere Beobachtungen von Schiffahrtshindernissen im Strom und Beschädigungen zu melden?
+Antwort: Bei der Schifffahrtsbehörde (Strommeister).
+Quelle: S. 18, Nr. 47
+
+ID: wwlb-org-48
+Typ: Freitext
+Frage: Wer ist Einsatzleiter bei Bränden?
+Antwort: Der örtlich zuständige Feuerwehrkommandant, in seiner Abwesenheit der ranghöchste anwesende Angehörige der örtlich zuständigen Feuerwehr.
+Quelle: S. 18, Nr. 48
+
+ID: wwlb-org-49
+Typ: Freitext
+Frage: Welche Rechtsstellung hat der steirische Landesfeuerwehrverband?
+Antwort: Körperschaft des öffentlichen Rechtes.
+Quelle: S. 18, Nr. 49
+
+ID: wwlb-org-50
+Typ: Freitext
+Frage: Welche Aufgaben hat der Steiermärkische Landesfeuerwehrverband?
+Antwort:
+  a) Gestaltung der inneren Organisation der Feuerwehren,
+  b) Überwachung der Einhaltung des Feuerwehrgesetzes und der Dienstordnung des Landesfeuerwehrverbandes,
+  c) Ausbildung der Feuerwehrmitglieder,
+  d) Weiterentwicklung der technischen und organisatorischen Maßnahmen,
+  e) Ehrungen,
+  f) Zusammenarbeit mit anderen nationalen und internationalen Feuerwehrorganisationen.
+Quelle: S. 18, Nr. 50
+
+## Abschnitt: Feuerwehrtaktik
+
+ID: wwlb-takt-01
+Typ: Freitext
+Frage: Was versteht man unter Einsatztaktik?
+Antwort: Den planvollen und zweckmäßigen Einsatz von Mannschaft und Gerät an der Einsatzstelle.
+Quelle: S. 19, Nr. 1
+
+ID: wwlb-takt-02
+Typ: Freitext
+Frage: Verhalten bei einer Eisrettung?
+Antwort: Niemals alleine vorgehen, Sicherung mittels Leine, Hilfsmittel verwenden (Pfosten, Leitern, Schlauchboote) nie aufrecht gehen.
+Quelle: S. 19, Nr. 2
+
+ID: wwlb-takt-03
+Typ: Freitext
+Frage: Welche Hauptaufgaben hat die Feuerwehr bei der Brandbekämpfung?
+Antwort: Zuerst gefährdete Menschen und Tiere retten, sodann das Weitergreifen des Brandes verhindern und den Brand löschen.
+Quelle: S. 19, Nr. 3
+
+ID: wwlb-takt-04
+Typ: Freitext
+Frage: Wie heißt die kleinste taktisch, selbstständig einsetzbare Feuerwehreinheit?
+Antwort: Die Gruppe
+Quelle: S. 19, Nr. 4
+
+ID: wwlb-takt-05
+Typ: Freitext
+Frage: Wo befindet sich das rechte und wo das linke Ufer bei einem fließenden Gewässer?
+Antwort: Wenn man in Fließrichtung sieht, ist das rechts gelegene Ufer das Rechte, das links gelegene Ufer das Linke.
+Quelle: S. 19, Nr. 5
+
+ID: wwlb-takt-06
+Typ: Freitext
+Frage: Was versteht man unter Strömung?
+Antwort: Die Bewegung der Wassermassen in Flussläufen und sonstigen natürlichen Gerinnen.
+Quelle: S. 19, Nr. 6
+
+ID: wwlb-takt-07
+Typ: Freitext
+Frage: Was ist eine KHD-Bereitschaft?
+Antwort: Die KHD-Bereitschaft ist die führungs- und versorgungsmäßige Zusammenfassung mehrerer KHD-Züge, im Bereich eines Bereichsfeuerwehrkommandos.
+Quelle: S. 19, Nr. 7
+
+ID: wwlb-takt-08
+Typ: Freitext
+Frage: Wie werden Brände nach Größe und Umfang unterteilt?
+Antwort: Kleinbrände, Mittelbrände und Großbrände.
+Quelle: S. 19, Nr. 8
+
+ID: wwlb-takt-09
+Typ: Freitext
+Frage: Was versteht man unter Kleinbrand?
+Antwort: Brand, zu dessen erfolgreicher Bekämpfung eine geringe Einsatzstärke (Kleinlöschgeräte, maximal 1 C-Strahlrohr) ausreicht.
+Quelle: S. 19, Nr. 9
+
+ID: wwlb-takt-10
+Typ: Freitext
+Frage: Was versteht man unter Mittelbrand?
+Antwort: Brand, zu dessen erfolgreicher Bekämpfung eine Löschgruppe ausreicht (2 bis 3 C-Strahlrohre oder gleichwerte Löschgeräte).
+Quelle: S. 19, Nr. 10
+
+ID: wwlb-takt-11
+Typ: Freitext
+Frage: Was versteht man unter Großbrand?
+Antwort: Brand, zu dessen erfolgreicher Bekämpfung mindestens ein Löschzug erforderlich ist (mehr als 3 C-Strahlrohre oder gleichwertige Löschgeräte).
+Quelle: S. 19, Nr. 11
+
+ID: wwlb-takt-12
+Typ: Freitext
+Frage: Welche Angriffsarten gibt es?
+Antwort: Innenangriff und Außenangriff.
+Quelle: S. 19, Nr. 12
+
+ID: wwlb-takt-13
+Typ: Freitext
+Frage: Was ist ein Innenangriff?
+Antwort: Ein Löschangriff, bei dem die Löscheinheiten in das Gebäude oder in den Raum eindringen und das Löschmittel aus nächster Nähe gezielt einsetzen.
+Quelle: S. 19, Nr. 13
+
+ID: wwlb-takt-14
+Typ: Freitext
+Frage: Was ist ein Außenangriff?
+Antwort: Ein Löschangriff, bei dem sich die Löscheinheiten außerhalb des Gebäudes befinden und von hier aus den Brand bekämpfen und von außen in das Innere des Gebäudes oder Raumes Löschmittel einbringen.
+Quelle: S. 20, Nr. 14
+
+ID: wwlb-takt-15
+Typ: Freitext
+Frage: Was heißt stromaufwärts, was stromabwärts?
+Antwort: Alle von einer bestimmten Stelle am Ufer oder im Gewässer in Richtung gegen den Wasserlauf liegenden Punkte befinden sich stromaufwärts (oberhalb), alle in Richtung des Wasserlaufes liegenden Punkte stromabwärts (unterhalb der betreffenden Stelle).
+Quelle: S. 20, Nr. 15
+
+ID: wwlb-takt-16
+Typ: Freitext
+Frage: Was sind die wichtigsten Aufgaben des Einsatzleiters?
+Antwort:
+  Erkundung der Lage,
+  Beurteilung der Lage,
+  Entschlussfassung und
+  Befehlsgebung (mit Befehlsüberwachung).
+Quelle: S. 20, Nr. 16
+
+ID: wwlb-takt-17
+Typ: Freitext
+Frage: Was ist die erste Aufgabe des Einsatzleiters an der Einsatzstelle?
+Antwort: Erkundung der Lage.
+Quelle: S. 20, Nr. 17
+
+ID: wwlb-takt-18
+Typ: Freitext
+Frage: Was hat der Einsatzleiter an der Brandstelle zu erkunden?
+Antwort:
+  Sind Menschen oder Tiere in Gefahr?
+  Wo brennt es und was brennt?
+  Sind besondere Gefahren vorhanden oder zu erwarten?
+  Besteht Ausbreitungsgefahr?
+  Wo ist der beste Angriffsweg?
+  Welche Wasserentnahmestellen stehen zur Verfügung?
+Quelle: S. 20, Nr. 18
+
+ID: wwlb-takt-19
+Typ: Freitext
+Frage: Wodurch wird die Gesamtlage an der Einsatzstelle bestimmt?
+Antwort:
+  Schadenslage,
+  Eigene Lage und
+  Allgemeine Lage
+Quelle: S. 20, Nr. 19
+
+ID: wwlb-takt-20
+Typ: Freitext
+Frage: Aus welchem Material sollen Sandsäcke sein?
+Antwort: Aus Jute, da diese in nassem Zustand den besten Abdichtungseffekt hat, oder Plastiksäcke, jedoch nur wenn sie perforiert sind.
+Quelle: S. 20, Nr. 20
+
+ID: wwlb-takt-21
+Typ: Freitext
+Frage: Worauf ist besonders nach Benützung von Wasserfahrzeugen zu achten?
+Antwort: Es ist zu achten, dass diese entsprechend sicher verheftet sind.
+Quelle: S. 20, Nr. 21
+
+ID: wwlb-takt-22
+Typ: Freitext
+Frage: Wie müssen Wasserfahrzeuge im Strom verankert oder vertäut werden?
+Antwort: Möglichst nahe am Ufer, die Fahrrinne ist stets freizuhalten.
+Quelle: S. 20, Nr. 22
+
+ID: wwlb-takt-23
+Typ: Freitext
+Frage: Was sind Rauhbäume?
+Antwort: Rauhbäume sind nicht entästete Bäume, welche zum Uferschutz mit der Krone stromabwärts in das Flussbett eingebracht werden.
+Quelle: S. 21, Nr. 23
+
+ID: wwlb-takt-24
+Typ: Freitext
+Frage: Was ist eine Einsatzleitstelle?
+Antwort: An einer Einsatzstelle eingerichtete und besonders gekennzeichnete Stelle, an der sich Personen befinden, die für die Leitung des Einsatzes verantwortlich sind.
+Quelle: S. 21, Nr. 24
+
+ID: wwlb-takt-25
+Typ: Freitext
+Frage: Wie stark ist eine Zillenbesatzung und wer führt das Kommando?
+Antwort: Die Zillenbesatzung besteht normalerweise aus einem Steuer- und Kranzlmann. Das Kommando führt der Steuermann.
+Quelle: S. 21, Nr. 25
+
+ID: wwlb-takt-26
+Typ: Freitext
+Frage: Was ist die erste Maßnahme bei Schäden durch die Strömung an Ufern und Dämmen?
+Antwort: Einhängen von Rauhbäumen.
+Quelle: S. 21, Nr. 26
+
+ID: wwlb-takt-27
+Typ: Freitext
+Frage: Was ist ein Kommando?
+Antwort: Anordnung eines bestimmten zu befolgenden Verhaltens, mit feststehendem Wortlaut, dem sofort in der vorgeschriebenen Form nachzukommen ist.
+Quelle: S. 21, Nr. 27
+
+ID: wwlb-takt-28
+Typ: Freitext
+Frage: Was muss eine Meldung enthalten?
+Antwort:
+  Von wem? (Absender der Meldung)
+  Von wo? (Ort des Absenders)
+  Wann? (Zeit der Absendung)
+  An wen? (Empfänger der Meldung)
+  Wohin? (Ort des Empfängers)
+  Was? (Inhalt der Meldung)
+Quelle: S. 21, Nr. 28
+
+ID: wwlb-takt-29
+Typ: Freitext
+Frage: Welche Möglichkeiten der Befehls- und Nachrichtenübermittlung werden unterschieden?
+Antwort: Schriftlich oder mündlich durch Melder, Sprechfunk, fernmündlich, fernschriftlich.
+Quelle: S. 21, Nr. 29
+
+ID: wwlb-takt-30
+Typ: Freitext
+Frage: Wie kann ausgeflossenes Öl beseitigt werden?
+Antwort:
+  Abschöpfen, absaugen, auffangen und
+  Auffangen mit Bindemittel.
+Quelle: S. 21, Nr. 30
+
+ID: wwlb-takt-31
+Typ: Freitext
+Frage: Wodurch kann die Ausbreitung von Mineralölen auf Gewässern verhindert werden?
+Antwort: Durch die Errichtung von Ölsperren.
+Quelle: S. 21, Nr. 31
+
+ID: wwlb-takt-32
+Typ: Freitext
+Frage: Mit welchen Gefahren ist beim Innenangriff zu rechnen?
+Antwort: Stichflammen, Verpuffungen, Explosionen, Sauerstoffmangel, Atemgifte, Verätzungen, Einsturzgefahr.
+Quelle: S. 21, Nr. 32
+
+ID: wwlb-takt-33
+Typ: Freitext
+Frage: Welche Löschmittel können bei Gummibränden verwendet werden?
+Antwort:
+  Sand, harter Vollstrahl,
+  Sonderlöschmittel.
+Quelle: S. 22, Nr. 33
+
+ID: wwlb-takt-34
+Typ: Freitext
+Frage: Mit wem hat der Einsatzleiter bei einem Einsatz auf Wasserstraßen Kontakt aufzunehmen?
+Antwort: Mit der Schifffahrtsbehörde (Strommeister).
+Quelle: S. 22, Nr. 34
+
+ID: wwlb-takt-35
+Typ: Freitext
+Frage: Wann darf mit den Aufräumungsarbeiten begonnen werden?
+Antwort:
+  Nach Herstellung des Einvernehmens mit der Exekutive;
+  Nach Sicherung der Brandstätte gegen Einsturzgefahr;
+  Nach Bereitstellung einer Löschleitung mit absperrbarem Strahlrohr (wenn erforderlich).
+Quelle: S. 22, Nr. 35
+
+ID: wwlb-takt-36
+Typ: Freitext
+Frage: Was ist eine Brandwache?
+Antwort: Einsatzkräfte der Feuerwehr, die an einer Brandstelle verbleiben, um wieder aufflammende Brandnester löschen zu können. Sie kann auch gestellt werden, wenn Stoffe unter Kontrolle abbrennen sollen.
+Quelle: S. 22, Nr. 36
+
+ID: wwlb-takt-37
+Typ: Freitext
+Frage: Wer bestimmt das Aufstellen einer Brandwache?
+Antwort: Der Einsatzleiter.
+Quelle: S. 22, Nr. 37
+
+ID: wwlb-takt-38
+Typ: Freitext
+Frage: Welche Feuerwehr hat die Brandwache zu stellen?
+Antwort: Die örtlich zuständige Feuerwehr.
+Quelle: S. 22, Nr. 38
+
+ID: wwlb-takt-39
+Typ: Freitext
+Frage: Welche Gefahren treten bei ungeschützten Stahlkonstruktionen im Brandfall auf?
+Antwort: Verminderung der Tragfähigkeit, Einsturzgefahr.
+Quelle: S. 22, Nr. 39
+
+ID: wwlb-takt-40
+Typ: Freitext
+Frage: Wie soll man sich gegen Stichflammen schützen?
+Antwort: Durch Deckung hinter Türen, Mauervorsprüngen, Hitzeschutz und dgl.
+Quelle: S. 22, Nr. 40
+
+ID: wwlb-takt-41
+Typ: Freitext
+Frage: Wann müssen Geräte des schweren Atemschutzes (umluftunabhängiger Atemschutz) verwendet werden?
+Antwort: Wenn das Vorhandensein nicht atembarer Luft vermutet wird.
+Quelle: S. 22, Nr. 41
+
+ID: wwlb-takt-42
+Typ: Freitext
+Frage: Wie muss mit Geräten des schweren Atemschutzes (umluftunabhängiger Atemschutz) vorgegangen werden?
+Antwort:
+  Mit schweren Atemschutzgeräten ist truppweise vorzugehen. Der Trupp hat aus mindestens 3 Mann zu bestehen.
+  Ein Rettungstrupp muss zumindest auf Anfahrt sein
+Quelle: S. 22, Nr. 42
+
+ID: wwlb-takt-43
+Typ: Freitext
+Frage: Wie geht der Atemschutztrupp bei schlechten Sichtverhältnissen vor?
+Antwort: Gesichert durch eine unter Druck gesetzte Löschleitung oder gesichert durch Leinen.
+Quelle: S. 22, Nr. 43
+
+ID: wwlb-takt-44
+Typ: Freitext
+Frage: Welche Mittel können zum flüchtigen Uferschutz eingesetzt werden?
+Antwort: Sandsäcke, Rauhbäume, Senkfaschinen, Blocksteinverschüttung.
+Quelle: S. 22, Nr. 44
+
+ID: wwlb-takt-45
+Typ: Freitext
+Frage: Was ist bei umfangreichen Atemschutzeinsätzen erforderlich?
+Antwort: Eine Atemschutzüberwachung, bei umfangreichen Einsätzen ist die Errichtung eines Atemschutzsammelplatzes notwendig.
+Quelle: S. 23, Nr. 45
+
+ID: wwlb-takt-46
+Typ: Freitext
+Frage: In welcher Reihenfolge ist bei Einsätzen auf Verkehrsflächen vorzugehen?
+Antwort:
+  Absichern der Unfallstelle,
+  Menschenrettung;
+  Bekämpfung der weiteren Gefahren.
+Quelle: S. 23, Nr. 46
+
+ID: wwlb-takt-47
+Typ: Freitext
+Frage: Wie wird das Ladegut beim Transport gefährlicher Güter gekennzeichnet?
+Antwort: Durch die orangefarbene Warntafel und durch Gefahrzettel in der Form eines auf die Spitze gestellten Quadrates.
+Quelle: S. 23, Nr. 47
+
+ID: wwlb-takt-48
+Typ: Freitext
+Frage: Wie heißt das Fahren über den Strom?
+Antwort: Übersetzen.
+Quelle: S. 23, Nr. 48
+
+ID: wwlb-takt-49
+Typ: Freitext
+Frage: Wie heißt das Fahren gegen den Strom?
+Antwort: Gegenwärts (bergwärts) fahren.
+Quelle: S. 23, Nr. 49
+
+ID: wwlb-takt-50
+Typ: Freitext
+Frage: Wie heißt das Fahren mit dem Strom?
+Antwort: Nauwärts (talwärts) fahren.
+Quelle: S. 23, Nr. 50
+
+## Abschnitt: Feuerwehrtechnik
+
+ID: wwlb-tech-01
+Typ: Freitext
+Frage: Was ist eine Verbrennung?
+Antwort: Eine selbstständig ablaufende exotherme Reaktion, Vereinigung eines Stoffes mit Sauerstoff, meistens unter Entwicklung von Lichterscheinungen und Rauch.
+Quelle: S. 23, Nr. 1
+
+ID: wwlb-tech-02
+Typ: Freitext
+Frage: Welche Arten von brennbaren Stoffen nach dem Aggregatzustand (Erscheinungsform) unterscheiden wir?
+Antwort: Feste, flüssige und gasförmige Stoffe.
+Quelle: S. 23, Nr. 2
+
+ID: wwlb-tech-03
+Typ: Freitext
+Frage: Welche Voraussetzungen müssen für eine Verbrennung vorhanden sein?
+Antwort: Brennbarer Stoff, Sauerstoff, notwendige Energie (Wärme). Diese drei Voraussetzungen müssen im richtigen Mengenverhältnis zueinander stehen.
+Quelle: S. 23, Nr. 3
+
+ID: wwlb-tech-04
+Typ: Freitext
+Frage: Was sind Buhnen und woraus bestehen diese?
+Antwort: Buhnen sind Querbauten im Strom, die zum Verlanden (als Uferschutz) dienen. Unterscheide: Wurzel, Rumpf und Kopf.
+Quelle: S. 23, Nr. 4
+
+ID: wwlb-tech-05
+Typ: Freitext
+Frage: Was ist der Stromstrich?
+Antwort: Die Linie der größten Wassergeschwindigkeit eines fließenden Gewässers, meist deckt sich diese Linie auch mit der größten Wassertiefe.
+Quelle: S. 23, Nr. 5
+
+ID: wwlb-tech-06
+Typ: Freitext
+Frage: Was ist die Zündtemperatur?
+Antwort: Niedrigste, unter festgelegten Bedingungen ermittelte Temperatur, bei der sich ein brennbarer Stoff in Luft entzündet.
+Quelle: S. 23, Nr. 6
+
+ID: wwlb-tech-07
+Typ: Freitext
+Frage: Worauf beruht die Löschwirkung beim Hochdrucknebelstrahl?
+Antwort:
+  Das fein versprühte Wasser des Hochdrucknebelstrahles wird sehr rasch in Wasserdampf umgewandelt, dadurch werden große Wärmemengen entzogen (Kühleffekt) und außerdem wird die für die Verbrennung erforderliche Luft
+  (Sauerstoff) verdrängt (Stickeffekt).
+Quelle: S. 24, Nr. 7
+
+ID: wwlb-tech-08
+Typ: Freitext
+Frage: Was heißt "Löschen"?
+Antwort: Beseitigen einer der Voraussetzungen für eine Verbrennung.
+Quelle: S. 24, Nr. 8
+
+ID: wwlb-tech-09
+Typ: Freitext
+Frage: Welche Hauptlöscheffekte gibt es?
+Antwort: Kühlen, Ersticken, Verdünnen.
+Quelle: S. 24, Nr. 9
+
+ID: wwlb-tech-10
+Typ: Freitext
+Frage: Wie werden die Hauptlöscheffekte wirksam?
+Antwort:
+  Kühlen - durch Entzug der Wärme,
+  Ersticken - durch Entzug der Luft (des Sauerstoffes),
+  Verdünnen - durch Entzug des brennbaren Stoffes.
+Quelle: S. 24, Nr. 10
+
+ID: wwlb-tech-11
+Typ: Freitext
+Frage: Wo wird der Kühleffekt angewendet?
+Antwort: Hauptsächlich bei Glutbränden.
+Quelle: S. 24, Nr. 11
+
+ID: wwlb-tech-12
+Typ: Freitext
+Frage: Wo wird der Stickeffekt angewendet?
+Antwort: Hauptsächlich bei brennbaren Flüssigkeiten.
+Quelle: S. 24, Nr. 12
+
+ID: wwlb-tech-13
+Typ: Freitext
+Frage: Wie entsteht Löschschaum?
+Antwort: Dem Löschwasser wird Schaummittel zugemischt und das Gemisch im Schaumrohr durch Zusatz von Luft verschäumt.
+Quelle: S. 24, Nr. 13
+
+ID: wwlb-tech-14
+Typ: Freitext
+Frage: Welche Geräte sind zur Erzeugung von Schwer- und Mittelschaum bei externer Zumischung erforderlich?
+Antwort: Schaumstrahlrohr und Zumischer mit Saugschlauch.
+Quelle: S. 24, Nr. 14
+
+ID: wwlb-tech-15
+Typ: Freitext
+Frage: Welche Arten von Schaumstrahlrohren gibt es?
+Antwort: Schwerschaumstrahlrohr, Mittelschaumstrahlrohr.
+Quelle: S. 24, Nr. 15
+
+ID: wwlb-tech-16
+Typ: Freitext
+Frage: Wo wird der Zumischer eingebaut?
+Antwort: Zweckmäßigerweise eine Schlauchlänge vor dem Schaumstrahlrohr.
+Quelle: S. 24, Nr. 16
+
+ID: wwlb-tech-17
+Typ: Freitext
+Frage: Wie ist Löschschaum auf eine brennende Fläche aufzubringen?
+Antwort: Er soll möglichst auffließen.
+Quelle: S. 24, Nr. 17
+
+ID: wwlb-tech-18
+Typ: Freitext
+Frage: Welche Löschpulverarten verwendet man in Trockenlöschern?
+Antwort: Flammbrandpulver, Glutbrandpulver und Metallbrandpulver.
+Quelle: S. 24, Nr. 18
+
+ID: wwlb-tech-19
+Typ: Freitext
+Frage: Soll man brennendes, unter Druck ausströmendes Gas löschen?
+Antwort: Ein brennendes Gas ist immer ein kontrollierbares Gas.
+Quelle: S. 24, Nr. 19
+
+ID: wwlb-tech-20
+Typ: Freitext
+Frage: In welchen Zeitabständen müssen Handfeuerlöscher überprüft werden?
+Antwort: Alle zwei Jahre.
+Quelle: S. 25, Nr. 20
+
+ID: wwlb-tech-21
+Typ: Freitext
+Frage: Wie heißen die Brandklassen (ÖNORM EN2)?
+Antwort:
+  Brandklasse A - Brände fester Stoffe
+  Brandklasse B - Brände von flüssigen oder flüssig werdenden Stoffen
+  Brandklasse C - Brände von Gasen
+  Brandklasse D - Brände von Metallen.
+  Brandklasse F - Fettbrände
+Quelle: S. 25, Nr. 21
+
+ID: wwlb-tech-22
+Typ: Freitext
+Frage: Aus welchen Bestandteilen setzt sich atmosphärische Luft zusammen?
+Antwort:
+  21 % Sauerstoff,
+  78 % Stickstoff,
+  1 % Edelgase und Kohlendioxid.
+Quelle: S. 25, Nr. 22
+
+ID: wwlb-tech-23
+Typ: Freitext
+Frage: Welche Rolle spielt der Sauerstoff (O²) beim Verbrennungsvorgang?
+Antwort: Sauerstoff ist eine der 3 wesentlichen Voraussetzungen für eine Verbrennung.
+Quelle: S. 25, Nr. 23
+
+ID: wwlb-tech-24
+Typ: Freitext
+Frage: Was ist Kohlenmonoxid?
+Antwort: Ein farb-, geruch- und geschmackloses Gas, das bei unvollständiger Verbrennung entsteht und ein gefährliches Atemgift ist.
+Quelle: S. 25, Nr. 24
+
+ID: wwlb-tech-25
+Typ: Freitext
+Frage: Was versteht man unter "schwerem" Atemschutz"?
+Antwort: Atemschutzgeräte, die den Träger von der ihn umgebenden Luft unabhängig machen (umluftunabhängige Geräte).
+Quelle: S. 25, Nr. 25
+
+ID: wwlb-tech-26
+Typ: Freitext
+Frage: Welche "schweren" Atemschutzgeräte (umluftunabhängige Atemschutzgeräte) werden im Feuerwehrdienst verwendet?
+Antwort: Pressluftatmer, Sauerstoffschutzgeräte (Kreislaufgeräte), Frischluftgeräte.
+Quelle: S. 25, Nr. 26
+
+ID: wwlb-tech-27
+Typ: Freitext
+Frage: Warum dürfen Atemluftflaschen nicht völlig entleert werden?
+Antwort: Weil dadurch Feuchtigkeit aus der Luft in die Atemluftflaschen gelangen kann.
+Quelle: S. 25, Nr. 27
+
+ID: wwlb-tech-28
+Typ: Freitext
+Frage: In welchen Zeitabständen sind Atemluftflaschen überprüfen zu lassen?
+Antwort: Alle 10 Jahre.
+Quelle: S. 25, Nr. 28
+
+ID: wwlb-tech-29
+Typ: Freitext
+Frage: Welche Hebezeuge sind im Feuerwehrdienst hauptsächlich gebräuchlich?
+Antwort: Seilwinden, Greifzüge, Flaschenzüge, Winden, hydraulische Hebezeuge, hydraulische Rettungssätze, Hebekissen.
+Quelle: S. 25, Nr. 29
+
+ID: wwlb-tech-30
+Typ: Freitext
+Frage: Was ist ein Zillenhaft?
+Antwort: Ein Zillenhaft ist eine Leine zum Befestigen der Zille, auch den "einfachen Ring" nennt man Zillenhaft.
+Quelle: S. 25, Nr. 30
+
+ID: wwlb-tech-31
+Typ: Freitext
+Frage: Welche Länge und welchen Durchmesser müssen Rettungsleinen haben?
+Antwort: 20 oder 30 m Länge, 12 mm Durchmesser.
+Quelle: S. 26, Nr. 31
+
+ID: wwlb-tech-32
+Typ: Freitext
+Frage: Welche tragbaren Leitern werden im Feuerwehrdienst hauptsächlich verwendet?
+Antwort: Steckleiter, Schiebleiter, Hakenleiter, Strickleiter, Klappleiter.
+Quelle: S. 26, Nr. 32
+
+ID: wwlb-tech-33
+Typ: Freitext
+Frage: Welche Arten von Schiebleitern gibt es?
+Antwort: Zweigeteilte und dreigeteilte Schiebleitern
+Quelle: S. 26, Nr. 33
+
+ID: wwlb-tech-34
+Typ: Freitext
+Frage: Woraus besteht eine Steckleiter aus Leichtmetall (ÖNORM F 4024)?
+Antwort: Sie besteht aus 4 gleichen Leiterteilen mit je 2,70m Länge. Ihre Gesamtlänge beträgt 8,40 m.
+Quelle: S. 26, Nr. 34
+
+ID: wwlb-tech-35
+Typ: Freitext
+Frage: Aus welchen Lichtern bestehen die Positionslichter?
+Antwort: Topplicht weiß, Seitenlichter: Backbord rot und Steuerbord grün sowie dem Hecklicht (weiß).
+Quelle: S. 26, Nr. 35
+
+ID: wwlb-tech-36
+Typ: Freitext
+Frage: Beschreiben Sie einen Schiffshaken?
+Antwort: Der Schiffshaken besteht aus der Schiffshakenstange und dem Beschlag (Krail, Stecher usw.) und ist 390 - 410 cm lang.
+Quelle: S. 26, Nr. 36
+
+ID: wwlb-tech-37
+Typ: Freitext
+Frage: Wo werden die Fahrbehelfe in der Feuerwehrzille abgelegt?
+Antwort: Die Fahrbehelfe (Ruder und Schiffshaken) werden wasserseitig, die Handsöße in der Söß-Stelle (Zillenmitte) oder im Heck abgelegt.
+Quelle: S. 26, Nr. 37
+
+ID: wwlb-tech-38
+Typ: Freitext
+Frage: Wo befindet sich die Söß-Stelle?
+Antwort: Zwischen den beiden Bodenstreuen in der Zillenmitte.
+Quelle: S. 26, Nr. 38
+
+ID: wwlb-tech-39
+Typ: Freitext
+Frage: Wozu dient die Handsöße?
+Antwort: Zum Ausschöpfen der Zille.
+Quelle: S. 26, Nr. 39
+
+ID: wwlb-tech-40
+Typ: Freitext
+Frage: Welche Wasserfahrzeuge verwendet die Feuerwehr?
+Antwort: Feuerwehrzillen, Zillenglieder, Motorboote, Arbeitsboote, Katastropheneinsatzboote, Schlauchboote, Pontons und behelfsmäßige Flöße.
+Quelle: S. 26, Nr. 40
+
+ID: wwlb-tech-41
+Typ: Freitext
+Frage: Was gehört zur Mindest-Normalausrüstung einer Feuerwehrzille?
+Antwort: Drei Ruder, drei Schiffshaken, eine Handsösse, ein Rettungsring und eine Heftleine (Zillenhaft).
+Quelle: S. 26, Nr. 41
+
+ID: wwlb-tech-42
+Typ: Freitext
+Frage: Welche Abmessungen und Tragkraft hat eine Feuerwehrzille?
+Antwort: Länge 7 m, Breite - Zillenmitte oben 1,25 m, Bordwandhöhe 0,40 - 0,42 m, Tragkraft 600 kg.
+Quelle: S. 26, Nr. 42
+
+ID: wwlb-tech-43
+Typ: Freitext
+Frage: Wie heißt der vordere, in der Regel spitze Teil und wie der rückwärtige, abgestumpfte Teil der Feuerwehrzille?
+Antwort: Kranzl bzw. Steuer (oder Stur).
+Quelle: S. 26, Nr. 43
+
+ID: wwlb-tech-44
+Typ: Freitext
+Frage: Welche Vorteile bringt der Einsatz von hydraulischen Rettungsgeräten?
+Antwort: Schnelle, erschütterungs- und funkenfreie Arbeit vor allem beim Rettten von eingeklemmten Personen.
+Quelle: S. 26, Nr. 44
+
+ID: wwlb-tech-45
+Typ: Freitext
+Frage: Welche Funksprechgeräte werden im Feuerwehrfunknetz verwendet?
+Antwort:
+  Funkfixstationen,
+  Fahrzeugfunksprechgeräte und
+  Handfunksprechgeräte.
+Quelle: S. 27, Nr. 45
+
+ID: wwlb-tech-46
+Typ: Freitext
+Frage: Nennen Sie einige wasserführende Armaturen!
+Antwort:
+  Kupplungen, Verteiler, Sammelstück, Übergangsstück, Saugkopf, Strahlrohr,
+  Standrohr, usw.
+Quelle: S. 27, Nr. 46
+
+ID: wwlb-tech-47
+Typ: Freitext
+Frage: Worin besteht der Vorteil von Hebekissen?
+Antwort: Sie sind leicht und schnell in jedem Gelände einzusetzen und heben große Lasten.
+Quelle: S. 27, Nr. 47
+
+ID: wwlb-tech-48
+Typ: Freitext
+Frage: Woran erkennt man ein Greifzugseil?
+Antwort: An der angeschmiedeten Spitze und einem Haken am anderen Seilende.
+Quelle: S. 27, Nr. 48
+
+ID: wwlb-tech-49
+Typ: Freitext
+Frage: Welche Bauweisen unterscheidet man?
+Antwort: Holzbau, Massivbau, Skelettbauweise, Gemischtbauweise.
+Quelle: S. 27, Nr. 49
+
+ID: wwlb-tech-50
+Typ: Freitext
+Frage: Wie müssen Öffnungen in Brandwänden verschlossen werden?
+Antwort: Durch einen brandbeständigen Bauteil oder durch eine Brandschutztüre.
+Quelle: S. 27, Nr. 50

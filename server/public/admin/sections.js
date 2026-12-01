@@ -130,6 +130,8 @@
         { key: "body", label: "Beschreibung", type: "textarea", rows: 5 },
         { key: "image_url", label: "Bild", type: "image", folder: "Geschichte" },
         { key: "image_caption", label: "Bildunterschrift" },
+        { key: "image_full", label: "Bildausschnitt", type: "checkbox", checkLabel: "Bild vollständig zeigen (nicht zuschneiden)" },
+        { key: "source", label: "Quelle (intern)", type: "textarea", rows: 3, hint: "Nur für die Redaktion sichtbar, z. B. Chronik-Seite" },
         { key: "placeholder", label: "Platzhalter", type: "checkbox", checkLabel: "Angaben noch ungeprüft - auf der Website als Platzhalter kennzeichnen" },
         { key: "active", label: "Sichtbar", type: "checkbox", checkLabel: "Auf der Website anzeigen" },
       ],

@@ -50,7 +50,7 @@ Schutzmaßnahmen: [SECURITY.md](SECURITY.md).
 | **Einsätze** | Titel, Kurzfassung, Datum, Einsatzart, Fahrzeuge, Organisationen, Bericht, Titelbild, Fotos, Entwurf/Veröffentlicht |
 | **Kategorien** | Einsatz- und Tätigkeitsarten (inkl. „Art“), Fahrzeuge (Kurz-/Langname), weitere Organisationen |
 | **Medien** | Bilder hochladen (auch per Drag & Drop), URL kopieren, löschen |
-| **Kennzahlen** | Mitglieder, Fahrzeuge, Gründungsjahr; die Einsatzzahl des Jahres wird berechnet und nur angezeigt |
+| **Kennzahlen** | Mitglieder, Fahrzeuge, Gründungsjahr (keine Einsatzzahlen) |
 
 Der Bericht wird in Absätzen geschrieben, eine Leerzeile trennt sie – das HTML
 für das Frontend entsteht daraus automatisch. Enthält ein Beitrag Markup, das
@@ -127,7 +127,7 @@ Anmeldung (`POST /auth/login`, Sitzungscookie) und bei Änderungen den Header
 | GET | `/media-folders` | Ordner der Mediathek mit Anzahl (angemeldet) |
 | PATCH | `/media-folders` | Ordner umbenennen/zusammenlegen (angemeldet) |
 | PATCH | `/media/<id>` | Bild umbenennen oder verschieben (angemeldet) |
-| GET | `/settings` | Kennzahlen der Startseite (Einsatzzahl berechnet) |
+| GET | `/settings` | Kennzahlen der Startseite (ohne Einsatzzahlen) |
 | PATCH | `/settings` | Kennzahlen ändern (angemeldet) |
 | POST | `/auth/login`, `/auth/logout` | Anmelden (setzt Cookie, liefert CSRF-Token) / Abmelden |
 | GET | `/auth/session` | aktuelle Sitzung |
@@ -283,10 +283,10 @@ im Adminbereich unter *Kennzahlen*:
 curl -X PATCH http://localhost:4000/api/v1/settings   -H "Content-Type: application/json" -b cookies.txt -H "X-CSRF-Token: $CSRF"   -d '{"stats.members": "106"}'
 ```
 
-`stats.year` und `stats.operationsThisYear` werden berechnet und lassen sich
-**nicht** setzen (PATCH darauf ergibt 400). Die Einsatzzahl ergibt sich aus den
-veröffentlichten Beiträgen des laufenden Jahres, deren Art `kind = einsatz`
-trägt — sie kann also nicht veralten und nicht von der Wirklichkeit abweichen.
+Einsatzzahlen gibt es bewusst nicht: Auf der Website werden nicht alle
+Einsätze veröffentlicht, eine aus den Berichten gezählte Jahreszahl wäre
+falsch. Die früheren Schlüssel `stats.year` und `stats.operationsThisYear`
+werden weder geliefert noch angenommen (PATCH darauf ergibt 400).
 
 ## Konfiguration
 

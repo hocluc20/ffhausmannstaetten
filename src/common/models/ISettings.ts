@@ -2,15 +2,13 @@
  * Kennzahlen der Startseite.
  *
  * members/vehicles/foundedYear pflegt die Redaktion im Adminbereich.
- * operationsThisYear wird vom Server aus den erfassten Einsätzen gezählt und
- * ist bewusst nicht editierbar.
+ * Eine Einsatzzahl gibt es bewusst nicht: Auf der Website werden nicht alle
+ * Einsätze veröffentlicht, eine daraus gezählte Zahl wäre falsch.
  */
 export interface ISettings {
     members: number;
     vehicles: number;
     foundedYear: number;
-    operationsThisYear: number;
-    year: number;
     /** false blendet die Seite „Mannschaft“ samt Menüpunkt aus. */
     membersVisible: boolean;
     /** Ansprechperson für Interessierte; im Adminbereich unter „Einstellungen“. */
@@ -32,8 +30,6 @@ export const DEFAULT_SETTINGS: ISettings = {
     members: 104,
     vehicles: 5,
     foundedYear: 1889,
-    operationsThisYear: 0,
-    year: new Date().getFullYear(),
     membersVisible: true,
     // Bisher fest auf der Kontaktseite hinterlegt - gilt, solange das
     // Backend (noch) keine Angaben liefert.

@@ -255,12 +255,9 @@ test("Kennzahlen lassen sich speichern, die Einsatzzahl bleibt berechnet", async
   const settings = await (await api("/settings")).json();
   assert.equal(settings["stats.members"], "111");
 
-  // Der berechnete Wert steht als Text da, nicht als Eingabefeld.
-  assert.ok($("settings-form").querySelector(".computed"), "berechnete Zahl muss angezeigt werden");
-  assert.equal(
-    $("settings-form").querySelector(".computed").textContent,
-    settings["stats.operationsThisYear"]
-  );
+  // Keine Einsatzzahl im Adminbereich.
+  assert.equal($("settings-form").querySelector(".computed"), null);
+  assert.equal(/Einsätze \d{4}/.test($("settings-form").textContent), false);
 });
 
 test("Ein Einsatz lässt sich löschen", async () => {

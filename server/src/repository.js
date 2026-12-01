@@ -488,31 +488,12 @@ const setSettings = (patch = {}) => {
   return listSettings();
 };
 
-/**
- * Zaehlt die Beitraege eines Jahres, deren Art als "einsatz" gefuehrt wird.
- * Uebungen und sonstige Taetigkeiten bleiben dabei aussen vor.
- *
- * Nur Unterkategorien von "einsatze" zaehlen als Art. Fahrzeuge und
- * Einsatzmittel tragen zwar ebenfalls eine kind-Spalte (Standardwert), sind
- * aber keine Einsatzart - ohne diese Einschraenkung wuerde jeder Beitrag
- * ueber sein Fahrzeug mitgezaehlt.
- */
-const countOperations = (year) => db.prepare(`
-  SELECT COUNT(DISTINCT p.id) AS n
-  FROM posts p
-  JOIN post_categories pc ON pc.post_id = p.id
-  JOIN categories c       ON c.id = pc.category_id
-  WHERE p.status = 'publish'
-    AND c.kind = 'einsatz'
-    AND c.parent = (SELECT id FROM categories WHERE slug = 'einsatze')
-    AND strftime('%Y', p.date) = @year
-`).get({ year: String(year) }).n;
 
 module.exports = {
   findMediaByUrl,
   replaceMediaFiles,
   slugify,
-  listSettings, setSettings, countOperations, SETTING_DEFAULTS,
+  listSettings, setSettings, SETTING_DEFAULTS,
   listMembers, getMember, createMember, updateMember, deleteMember,
   listVehicles, getVehicle, getVehicleBySlug, createVehicle, updateVehicle, deleteVehicle,
   listCategories, getCategory, createCategory, updateCategory, deleteCategory,

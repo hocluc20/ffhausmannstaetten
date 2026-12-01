@@ -1,0 +1,377 @@
+# Wissenstestspiel Silber – Feuerwehrjugend Steiermark
+# Fragen der Stationen aus den Ausbildungsunterlagen Wissenstestspiel SILBER.
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+## Abschnitt: Station 1 – Organisation der Feuerwehr
+
+ID: wts-s-1-01
+Typ: Freitext
+Frage: Ab wann darf man am Feuerwehrjugendleistungsbewerb teilnehmen?
+Antwort: Ab dem Jahr, in dem ich 12 Jahre alt werde.
+Quelle: S. 5, Station 1, Nr. 1
+
+ID: wts-s-1-02
+Typ: Freitext
+Frage: Aus wie vielen Jugendlichen besteht eine Gruppe beim Feuerwehrjugendleistungsbewerb?
+Antwort: Aus 9 (10) Jugendlichen der Feuerwehrjugend 2
+Quelle: S. 5, Station 1, Nr. 2
+
+ID: wts-s-1-03
+Typ: Freitext
+Frage: Bis wann darf ich am Feuerwehrjugendleistungsbewerb teilnehmen?
+Antwort: Bis zu dem Jahr, in dem ich 16 Jahre alt werde.
+Quelle: S. 5, Station 1, Nr. 3
+
+ID: wts-s-1-04
+Typ: Freitext
+Frage: Bei welchen Bewerben bekomme ich das Feuerwehrjugendleistungsabzeichen in Bronze und Silber bzw. die Wissenstestabzeichen in Bronze, Silber und Gold?
+Antwort: Die Feuerwehrjugendleistungsabzeichen beim Landesfeuerwehrjugendleistungsbewerb, die Wissenstestabzeichen beim Wissenstest.
+Quelle: S. 5, Station 1, Nr. 4
+
+ID: wts-s-1-05
+Typ: Freitext
+Frage: Bei welchen Veranstaltungen oder Bewerben darf ich in der Feuerwehrjugend 2 mitmachen?
+Antwort:
+  • Wintersporttag der Feuerwehrjugend
+  • Wissenstest
+  • Bereichs- und Landesjugendlager
+  • Jugendleistungsbewerb Bronze und Silber
+  • Feuerwehrjugendleistungsbewerb Gold
+  • Friedenslichtübergabe
+  • Alle Veranstaltungen in der eigenen Feuerwehr, sofern es das Gesetz zulässt
+Quelle: S. 5, Station 1, Nr. 5
+
+ID: wts-s-1-06
+Typ: Freitext
+Frage: Was gehört zur Dienstkleidung eines Mitgliedes der Feuerwehrjugend?
+Antwort:
+  • Dienstjacke blau
+  • Diensthose blau
+  • Hosengürtel schwarz
+  • Poloshirt blau, T-Shirt blau oder Jugend T-Shirt
+  • Baseballkappe, Strickhaube oder Jugendhelm,
+  • Regen- und Kälteschutzjacke der Feuerwehrjugend
+Quelle: S. 6, Station 1, Nr. 6
+
+ID: wts-s-1-07
+Typ: Freitext
+Frage: Erkenne die Dienstgrade der Feuerwehrjugend 1!
+Lösungsbild: /quiz/wissenstestspiel-silber/1-07-loesung.webp 900x394
+Quelle: S. 6, Station 1, Nr. 7
+
+ID: wts-s-1-08
+Typ: Freitext
+Frage: Wann darf man mit einem Feuerwehrfahrzeug mitfahren?
+Antwort:
+  • Wenn man Mitglied der Feuerwehrjugend ist.
+  • Bei Einsätzen nur die aktiven Feuerwehrmitglieder.
+  • Die Jugend nur bei Tätigkeiten der Feuerwehrjugend
+Quelle: S. 6, Station 1, Nr. 8
+
+ID: wts-s-1-09
+Typ: Freitext
+Frage: Muss man die Sicherheitsgurte in Feuerwehrfahrzeugen verwenden?
+Antwort: Ja, wenn ein Gurt vorhanden ist, ist er zu verwenden.
+Quelle: S. 6, Station 1, Nr. 9
+
+ID: wts-s-1-10
+Typ: Freitext
+Frage: Welche Verpflichtung habe ich in Bezug auf meine Uniform?
+Antwort: Die Uniform ist laut Richtlinie zu tragen. Ich muss diese sorgfältig behandeln und darauf achten, dass ich sie nicht verliere oder diese kaputt geht
+Quelle: S. 7, Station 1, Nr. 10
+
+ID: wts-s-1-11
+Typ: Freitext
+Frage: Welche Verpflichtung habe ich als Mitglied der Feuerwehrjugend?
+Antwort: Teilnahme an Übungen, an Bewerben und bei sonstigen Veranstaltungen mitarbeiten.
+Quelle: S. 7, Station 1, Nr. 11
+
+ID: wts-s-1-12
+Typ: Freitext
+Frage: Was sind die Aufgaben des Gruppenkommandanten der Feuerwehrjugend?
+Antwort: Unterstützt den Ortsfeuerwehrjugendbeauftragten und ist Ansprechpartner für alle weiteren Jugendlichen.
+Quelle: S. 7, Station 1, Nr. 12
+
+## Abschnitt: Station 2 – Fahrzeug- und Gerätekunde
+
+ID: wts-s-2-01
+Typ: Freitext
+Frage: Warum haben Feuerwehrfahrzeuge Blaulicht und Folgetonhorn?
+Antwort: Wenn die Feuerwehr im Einsatz ist, wird das Blaulicht und das Folgetonhorn eingeschaltet, damit alle anderen Verkehrsteilnehmer der Feuerwehr Vorrang geben können.
+Quelle: S. 8, Station 2, Nr. 1
+
+ID: wts-s-2-02
+Typ: Freitext
+Frage: Welche Fahrzeuge gibt es bei der Feuerwehr?
+Antwort: Fahrzeuge für Brand- und technische Einsätze, Sonderfahrzeuge und Stützpunktfahrzeuge.
+Quelle: S. 8, Station 2, Nr. 2
+
+ID: wts-s-2-03
+Typ: Freitext
+Frage: Wozu wird ein MTF (Mannschaftstransportfahrzeug) verwendet?
+Antwort: Das MTF verwendet man zum Mannschaftstransport und für die Feuerwehrjugend.
+Quelle: S. 8, Station 2, Nr. 3
+
+ID: wts-s-2-04
+Typ: Freitext
+Frage: Wozu dient der Allradantrieb bei Feuerwehrfahrzeugen?
+Antwort: Damit sie auf schlechtem Untergrund (Schnee) besser voran kommen. Diese Fahrzeuge sind mit einem „A“ gekennzeichnet (z.B. MTF-A, LKW-A)
+Quelle: S. 8, Station 2, Nr. 4
+
+ID: wts-s-2-05
+Typ: Freitext
+Frage: Wie heißen die unterschiedlichen „Stellen“ aus denen das Löschwasser kommt?
+Antwort: Löschfahrzeug (HLF), Seen, Flüsse, Hydranten (Über- und Unterflurhydranten)
+Quelle: S. 8, Station 2, Nr. 5
+
+ID: wts-s-2-06
+Typ: Freitext
+Frage: Was ist ein Hydrant und wofür wird er verwendet?
+Antwort: Ein Hydrant ist an eine Wasserleitung angeschlossen und dient im Einsatzfall der Feuerwehr zur Entnahme von Löschwasser
+Quelle: S. 8, Station 2, Nr. 6
+
+ID: wts-s-2-07
+Typ: Freitext
+Frage: Welche Löschmittel verwenden Feuerwehren bei Fahrzeugbränden?
+Antwort: Wasser, Pulver, Schaum
+Quelle: S. 8, Station 2, Nr. 7
+
+ID: wts-s-2-08
+Typ: Freitext
+Frage: Welche Löschmittel können in einem Feuerwehrfahrzeug mitgeführt werden?
+Antwort: Wasser, Schaummittel, Pulver- und Co² Löscher
+Quelle: S. 9, Station 2, Nr. 8
+
+ID: wts-s-2-09
+Typ: Freitext
+Frage: Wozu braucht die Feuerwehr Schläuche und Strahlrohr?
+Antwort:
+  Mit dem Schlauch wird das Löschwasser zur Brandstelle transportiert.
+  Mit dem Strahlrohr kann man Löschwasser gezielt einsetzen.
+Quelle: S. 9, Station 2, Nr. 9
+
+ID: wts-s-2-10
+Typ: Freitext
+Frage: Wozu haben Feuerwehren Pumpen?
+Antwort: Für die Löschwasserförderung
+Quelle: S. 9, Station 2, Nr. 10
+
+## Abschnitt: Station 3 – Unfall und Nachrichtendienst
+
+ID: wts-s-3-01
+Typ: Freitext
+Frage: Wie wird die Bevölkerung im Katastrophenfall gewarnt?
+Antwort: Sirene - 3 Minuten langer Dauerton
+Lösungsbild: /quiz/wissenstestspiel-silber/3-01-bild.webp 663x205
+Quelle: S. 10, Station 3, Nr. 1
+
+ID: wts-s-3-02
+Typ: Freitext
+Frage: Wie wird die Bevölkerung im Katastrophenfall alarmiert?
+Antwort: Sirene - 1 Minute auf- und abschwellender Heulton
+Lösungsbild: /quiz/wissenstestspiel-silber/3-02-bild.webp 385x201
+Quelle: S. 10, Station 3, Nr. 2
+
+ID: wts-s-3-03
+Typ: Freitext
+Frage: Wie wird die Bevölkerung im Katastrophenfall entwarnt?
+Antwort: Sirene - 1 Minute langer Dauerton
+Lösungsbild: /quiz/wissenstestspiel-silber/3-03-bild.webp 455x200
+Quelle: S. 10, Station 3, Nr. 3
+
+ID: wts-s-3-04
+Typ: Freitext
+Frage: Welche Gefahr droht einem Bewusstlosen, der auf dem Rücken liegt?
+Antwort: Ersticken
+Quelle: S. 10, Station 3, Nr. 4
+
+ID: wts-s-3-05
+Typ: Freitext
+Frage: Nenne die wichtigsten Lebensfunktionen in der Ersten Hilfe?
+Antwort: BAK – Bewusstsein, Atmung, Kreislauf
+Quelle: S. 10, Station 3, Nr. 5
+
+ID: wts-s-3-06
+Typ: Freitext
+Frage: Wann benötigen Feuerwehrmänner Atemschutzgeräte?
+Antwort: Wenn keine atembare Luft vorhanden ist (verrauchte Räume, Silo mit Gärgasen)
+Quelle: S. 11, Station 3, Nr. 6
+
+ID: wts-s-3-07
+Typ: Freitext
+Frage: Warum tragen Feuerwehrleute bei Einsätzen und Übungen immer einen Helm?
+Antwort: Zum Schutz des Kopfes, vor herabfallenden Teilen.
+Quelle: S. 11, Station 3, Nr. 7
+
+ID: wts-s-3-08
+Typ: Freitext
+Frage: Nenne mindestens 3 Geräte für die Absicherung einer Unfallstelle?
+Antwort:
+  • Faltdreieck
+  • Verkehrsleitkegel
+  • Blinklicht
+  • Pannendreieck
+  • Absperrband
+  • …
+Quelle: S. 11, Station 3, Nr. 8
+
+ID: wts-s-3-09
+Typ: Freitext
+Frage: Was machst Du, wenn du jemanden siehst, der in einen Silo oder in einem Gärkeller liegt?
+Antwort: Sich niemals zu dem Verletzten begeben, sondern sofort die Feuerwehr über Notruf 122 alarmieren.
+Quelle: S. 11, Station 3, Nr. 9
+
+ID: wts-s-3-10
+Typ: Freitext
+Frage: Die Rettungskette besteht aus 5 Gliedern. Reihe die entsprechenden Maßnahmen? (Abbildung 12)
+Antwort:
+  1. Absichern
+  2. Notruf 144 und
+  3. Erste Hilfe leisten (zeitgleich)
+  4.Versorgung durch den Rettungsdienst
+  5. Weitere Versorgung im Krankenhaus
+Quelle: S. 11, Station 3, Nr. 10
+
+ID: wts-s-3-11
+Typ: Freitext
+Frage: Nenne Ausrüstungsgegenstände für den Eigenschutz?
+Antwort:
+  • Helm
+  • Warnweste
+  • Einsatzuniform
+  • Handschuhe
+  • Stiefel
+  • …
+Quelle: S. 12, Station 3, Nr. 11
+
+ID: wts-s-3-12
+Typ: Freitext
+Frage: Kann man mit Funkgeräten auch zu anderen Einsatzorganisationen Kontakt aufnehmen?
+Antwort: Ja, mit Digitalfunkgeräten ist es möglich
+Quelle: S. 12, Station 3, Nr. 12
+
+## Abschnitt: Station 4 – Löschlehre und Brandverhütung
+
+ID: wts-s-4-01
+Typ: Freitext
+Frage: Wenn die Grillkohle nicht richtig brennt, welche Hilfsmittel darf man nicht verwenden?
+Antwort: Benzin, Spiritus, …
+Quelle: S. 13, Station 4, Nr. 1
+
+ID: wts-s-4-02
+Typ: Freitext
+Frage: Wie verhält man sich bei Rauchentwicklung?
+Antwort: Sich sofort aus der Gefahrenzone entfernen
+Quelle: S. 13, Station 4, Nr. 2
+
+ID: wts-s-4-03
+Typ: Freitext
+Frage: Wodurch können Brände entstehen?
+Antwort:
+  • Glimmende Zigarette
+  • eingeschaltetes Elektrogerät
+  • brennende Kerze,
+  • defektes Stromkabel
+  • Blitzschlag
+  • Ladegeräte
+  • …
+Quelle: S. 13, Station 4, Nr. 3
+
+ID: wts-s-4-04
+Typ: Freitext
+Frage: Wie sieht das Zeichen für „Fluchtweg“ aus?
+Antwort:
+  Grünes Schild mit einer flüchtenden Person.
+  Der Pfeil zeigt die Fluchtrichtung zur Türe.
+Lösungsbild: /quiz/wissenstestspiel-silber/4-04-bild.webp 449x216
+Quelle: S. 13, Station 4, Nr. 4
+
+ID: wts-s-4-05
+Typ: Freitext
+Frage: Wie verlässt man ein brennendes Gebäude?
+Antwort: Auf gekennzeichneten Fluchtwegen
+Quelle: S. 13, Station 4, Nr. 5
+
+ID: wts-s-4-06
+Typ: Freitext
+Frage: Darf man bei einem Brand den Lift benutzen?
+Antwort: Nein
+Quelle: S. 13, Station 4, Nr. 6
+
+ID: wts-s-4-07
+Typ: Freitext
+Frage: Was sollte man tun, wenn während des Kochens das Handy läutet?
+Antwort: Pfanne vom heißen Kochfeld bzw. Herd nehmen und Herdplatte abschalten
+Quelle: S. 14, Station 4, Nr. 7
+
+ID: wts-s-4-08
+Typ: Freitext
+Frage: Warum sollte in jedem Haushalt ein Feuerlöscher vorhanden sein?
+Antwort: Um mit den tragbaren Feuerlöschern Entstehungsbrände löschen zu können.
+Quelle: S. 14, Station 4, Nr. 8
+
+ID: wts-s-4-09
+Typ: Freitext
+Frage: Nenne mindestens drei brennbare Stoffe?
+Antwort:
+  • Holz
+  • Gas
+  • Fett
+  • Textilien
+  • Benzin
+  • Stroh
+  • …
+Quelle: S. 14, Station 4, Nr. 9
+
+ID: wts-s-4-10
+Typ: Freitext
+Frage: Nenne mindestens drei nichtbrennbare Stoffe?
+Antwort:
+  • Stein
+  • Beton
+  • Sand
+  • Glas
+  • Eisen
+  • …
+Quelle: S. 14, Station 4, Nr. 10
+
+ID: wts-s-4-11
+Typ: Freitext
+Frage: Nenne mindestens drei Stoffe, die bei sehr hohen Temperaturen schmelzen?
+Antwort:
+  • Eisen
+  • Glas
+  • Porzellan
+  • Kunststoff
+  • …
+Quelle: S. 14, Station 4, Nr. 11
+
+ID: wts-s-4-12
+Typ: Freitext
+Frage: Erkenne und erkläre die Atemschutzmaske!
+Antwort:
+  Wird bei Atemschutzeinsätzen benötigt.
+  Gemeinsam mit dem Atemschutzgerät wird das Einatmen von gefährlichen Stoffen verhindert.
+Lösungsbild: /quiz/wissenstestspiel-silber/4-12-bild.webp 232x271
+Quelle: S. 15, Station 4, Nr. 12
+
+ID: wts-s-4-13
+Typ: Freitext
+Frage: Erkenne und erkläre das Strahlrohr!
+Antwort: Dient bei einem Brand dazu, das Löschwasser gezielt einzusetzen und den Brand zu löschen
+Lösungsbild: /quiz/wissenstestspiel-silber/4-13-bild.webp 317x265
+Quelle: S. 15, Station 4, Nr. 13
+
+ID: wts-s-4-14
+Typ: Freitext
+Frage: Erkenne und erkläre den Druckschlauch!
+Antwort: Mit den verschiedenen Schläuchen befördert man das Löschwasser zum Brandherd
+Lösungsbild: /quiz/wissenstestspiel-silber/4-14-bild.webp 326x278
+Quelle: S. 15, Station 4, Nr. 14
+
+ID: wts-s-4-15
+Typ: Freitext
+Frage: Erkenne und erkläre das hydraulische Rettungsgerät!
+Antwort: Wird bei Verkehrsunfällen für die Menschenrettung aus eingeschlossenen Fahrzeugen verwendet.
+Lösungsbild: /quiz/wissenstestspiel-silber/4-15-bild.webp 269x276
+Quelle: S. 15, Station 4, Nr. 15

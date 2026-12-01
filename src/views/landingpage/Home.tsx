@@ -25,28 +25,17 @@ const dateFormatter = new Intl.DateTimeFormat('de-AT', {
 const Home: React.FC = () => {
     const { operations, isLoading, error, reload, settings } = useAPI();
 
-    const facts = useMemo<HeroFact[]>(() => {
-        const currentYear = settings.year || new Date().getFullYear();
-
-        // Die Einsatzzahl ist bewusst nicht im Adminbereich pflegbar: sie
-        // zaehlt die tatsaechlich erfassten Einsaetze des laufenden Jahres.
-        // Bevorzugt der vom Server gezaehlte Wert (kennt auch Beitraege, die
-        // hier gerade nicht geladen sind); sonst aus den geladenen Daten.
-        const operationsThisYear =
-            settings.operationsThisYear ||
-            operations.filter(
-                (operation) =>
-                    operation.kind === "einsatz" && operation.date.getFullYear() === currentYear
-            ).length;
-
-        return [
-            { value: operationsThisYear, label: `Einsätze ${currentYear}` },
+    // Bewusst ohne Einsatzzahl: Auf der Website werden nicht alle Einsätze
+    // veröffentlicht, eine daraus gezählte Jahreszahl wäre falsch.
+    const facts = useMemo<HeroFact[]>(
+        () => [
             { value: settings.members, label: "Mitglieder" },
             { value: settings.vehicles, label: "Fahrzeuge" },
             // Gründungsjahr aus dem Adminbereich; eine Jahreszahl zählt nicht hoch.
             { value: settings.foundedYear, label: "Gegründet", count: false },
-        ];
-    }, [operations, settings]);
+        ],
+        [settings]
+    );
 
     const highlights = operations.slice(0, HIGHLIGHT_COUNT);
 

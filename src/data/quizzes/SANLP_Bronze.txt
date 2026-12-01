@@ -1,0 +1,403 @@
+# Sanitätsleistungsprüfung (SANLP) – Bronze
+# Theoretische Prüfung (Station 1). Mehrfachauswahl: alle richtigen und keine falsche Antwort wählen.
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+ID: san-1
+Typ: Mehrfachauswahl
+Frage: In welchem Abstand vom Unfallgeschehen wird bei einem Verkehrsunfall das Warndreieck aufgestellt?
+A: Ortsgebiet 10 m (in beiden Richtungen), Landstraße 50 m (in beiden Richtungen), Autobahn/Schnellstraße 100 m
+B: Ortsgebiet ca. 50 m (in beiden Richtungen), Landstraße ca. 150 m (in beiden Richtungen), Autobahn/Schnellstraße ca. 250 m bis ca. 400 m
+C: Ortsgebiet 100 m (in beiden Richtungen), Landstraße 200 m (in beiden Richtungen), Autobahn/Schnellstraße 500 m
+D: Ortsgebiet 25 m (in beiden Richtungen), Landstraße 65 m (in beiden Richtungen), Autobahn/Schnellstraße 150 m
+Richtig: B
+Quelle: S. 16, Nr. 1
+
+ID: san-2
+Typ: Mehrfachauswahl
+Frage: Was besagt die Kemler-Nummer?
+A: Nummer zur Kennzeichnung des Stoffes
+B: Allgemeiner Hinweis auf das Gefahrengut
+C: Chemische Bezeichnung des transportierten Stoffes
+D: Die Gefährlichkeit eines Stoffes
+Richtig: D
+Quelle: S. 16, Nr. 2
+
+ID: san-3
+Typ: Mehrfachauswahl
+Frage: Welche Erste Hilfe Ausrüstung schützt den Helfer vor Infektionen?
+A: Beatmungstuch
+B: Einmalhandschuhe
+C: Taschentuch
+D: Warnblinkanlage
+Richtig: A, B
+Quelle: S. 16, Nr. 3
+
+ID: san-4
+Typ: Mehrfachauswahl
+Frage: Welche Farben haben die Warntafeln bei Gefahrenguttransporten?
+A: Blau
+B: Orange mit schwarzer Umrandung
+C: Rot
+D: Gelb
+Richtig: B
+Quelle: S. 17, Nr. 4
+
+ID: san-5
+Typ: Mehrfachauswahl
+Frage: Nennen Sie Möglichkeiten einer raschen Rettung aus der Gefahrenzone (Crash-Rettung)?
+A: Rautekgriff
+B: Wegziehen
+C: Ast-Trage
+D: Tragegurt
+Richtig: A, B
+Quelle: S. 17, Nr. 5
+
+ID: san-6
+Typ: Mehrfachauswahl
+Frage: Welche Beschwerden erhärten den Verdacht auf Herzinfarkt?
+A: Kopfschmerzen und Ohrensausen
+B: Atemnot und Engegefühl im Brustbereich
+C: Stechende und brennende Schmerzen in der Herzgegend
+D: Vernichtungsgefühl und Todesangst
+Richtig: B, C, D
+Quelle: S. 17, Nr. 6
+
+ID: san-7
+Typ: Mehrfachauswahl
+Frage: Welche Beschwerden erhärten den Verdacht auf Schlaganfall?
+A: Halbseitenlähmung, Gesichtslähmung
+B: Querschnittslähmung
+C: akute Bauchschmerzen
+D: Hängender Mundwinkel, Sprachstörung, Bewusstseinsstörung
+Richtig: A, D
+Quelle: S. 17, Nr. 7
+
+ID: san-8
+Typ: Mehrfachauswahl
+Frage: Welche Erste-Hilfe-Maßnahmen sind bei einem Sonnenstich oder Hitzschlag durchzuführen?
+A: Betroffenen an einen kühlen/schattigen Ort bringen, mit kalten, feuchten Tüchern kühlen
+B: Lagerung mit erhöhtem Oberkörper, beengende Kleidungsstücke öffnen bzw. entfernen.
+C: Notruf
+D: Den Patienten nicht bewegen
+Richtig: A, B, C
+Quelle: S. 17, Nr. 8
+
+ID: san-9
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die allgemeinen Erste-Hilfe-Maßnahmen bei Knochen- und Gelenksverletzungen.
+A: Bei offenen Verletzungen keimfreien Verband anlegen und bei Schwellungen kalte Umschläge
+B: Beengende Kleidungsstücke über der Verletzung lockern
+C: Ruhigstellung
+D: Schockbekämpfung/Basismaßnahmen und Notruf
+Richtig: A, B, C, D
+Quelle: S. 17, Nr. 9
+
+ID: san-10
+Typ: Mehrfachauswahl
+Frage: Nennen Sie mögliche Kennzeichen bei Verdacht auf eine Wirbelsäulenverletzung.
+A: Kribbeln oder Gefühllosigkeit in Armen und Beinen
+B: Krampfanfälle
+C: Schmerzen im Rückenbereich, gegebenenfalls Unvermögen, sich aufzurichten bzw. die Beine zu bewegen
+D: Lähmungserscheinungen, Atemnot
+Richtig: A, C, D
+Quelle: S. 17, Nr. 10
+
+ID: san-11
+Typ: Mehrfachauswahl
+Frage: Woran erkennen Sie eine Knochen- und Gelenksverletzung?
+A: Schmerzen, Schwellung, Schonhaltung
+B: abnorme Stellung
+C: vermehrte Beweglichkeit
+D: Bewegungsunfähigkeit oder Bewegungseinschränkung
+Richtig: A, B, D
+Quelle: S. 18, Nr. 11
+
+ID: san-12
+Typ: Mehrfachauswahl
+Frage: In welche Lage ist ein bewusstloser Notfallpatient zu bringen?
+A: Stabile Seitenlage zum Freihalten der Atemwege
+B: Auf den Rücken mit überstrecktem Kopf zur Erleichterung der Atmung
+C: Flache Rückenlagerung und Beine hoch lagern
+D: Erhöhter Oberkörper - ist die optimale Lagerung
+Richtig: A
+Quelle: S. 18, Nr. 12
+
+ID: san-13
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die wichtigsten Lebensfunktionen.
+A: Bewusstsein, Atmung und Kreislauf
+B: Essen und Trinken
+C: Wärmehaushalt, Säure-Basen-Haushalt und Stoffwechsel
+D: Sauerstoff und Wasser
+Richtig: A
+Quelle: S. 18, Nr. 13
+
+ID: san-14
+Typ: Mehrfachauswahl
+Frage: Sie stellen bei einem Patienten die Notfalldiagnose Atem-Kreislauf-Stillstand fest. Nennen Sie die Erste-Hilfe-Maßnahmen (=lebensrettende Sofortmaßnahmen). Sie sind alleine am Notfallort.
+A: Zweimalige Beatmung und danach den Notfallpatienten in die stabile Seitenlage bringen
+B: Notruf - um rasch einen Defibrillator am Notfallort zur Verfügung zu haben, fehlende Atmung und Kreislauf durch Herzdruckmassage und Beatmung ersetzen.
+C: Zeigt der Notfallpatient während der Durchführung der Maßnahmen eine normale Atmung, so ist er in die stabile Seitenlage zu bringen.
+D: Diese Maßnahmen werden bis zur Übernahme der Reanimation durch eine Ablösemannschaft oder einen professionellen Rettungsdienst durchgeführt.
+Richtig: B, C, D
+Quelle: S. 18, Nr. 14
+
+ID: san-15
+Typ: Mehrfachauswahl
+Frage: Welche Symptome zeigt ein "bewusstloser Notfallpatient"?
+A: Atemzeichen fehlen, Bewusstsein fehlt
+B: Atem- und Kreislaufzeichen feststellbar, reagiert auf Ansprechen
+C: Bewusstsein fehlt, normale Atemzeichen eindeutig feststellbar
+D: Atemzeichen feststellbar, Bewusstseinslage kann durch den Ersthelfer nicht überprüft werden
+Richtig: C
+Quelle: S. 18, Nr. 15
+
+ID: san-16
+Typ: Mehrfachauswahl
+Frage: Wie ist die Kontrolle des Bewusstseins durchzuführen?
+A: Notfallpatient massieren, Schmerzreiz setzen
+B: Notfallpatient laut ansprechen, berühren, sanftes schütteln an der Schulter
+C: Pupillenreflexe des Patienten mit einer Taschenlampe überprüfen
+D: Bewusstsein kann nicht festgestellt werden.
+Richtig: B
+Quelle: S. 18, Nr. 16
+
+ID: san-17
+Typ: Mehrfachauswahl
+Frage: Wie oft atmet ein Erwachsener (=Atemzüge) pro Minute im Ruhezustand?
+A: ca. 25 mal pro Minute
+B: ca. 12 mal pro Minute
+C: ca. 40 mal pro Minute
+D: ca. 5 mal pro Minute
+Richtig: B
+Quelle: S. 19, Nr. 17
+
+ID: san-18
+Typ: Mehrfachauswahl
+Frage: Wie oft muss die Herzdruckmassage (Frequenz) pro Minute bei einem Erwachsenen Notfallpatienten durchgeführt werden?
+A: 100 – 120 mal pro Minute
+B: etwa 70-mal pro Minute bis max. 90-mal pro Minute
+C: 60-mal pro Minute
+D: 50-mal pro Minute
+Richtig: A
+Quelle: S. 19, Nr. 18
+
+ID: san-19
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die Erste-Hilfe-Maßnahmen zur Schockbekämpfung/Basismaßnahmen.
+A: Rasche, exakte Blutstillung, Wundversorgung, schmerzfreie Lagerung
+B: Zudecken des Verletzten, Frischluftzufuhr in geschlossenen Räumen, guten Zuspruch und Beruhigen, für Ruhe sorgen
+C: Öffnen beengender Kleidungsstücke
+D: Anhalten des Verletzten zu ruhiger, langsamer Atmung
+Richtig: A, B, C, D
+Quelle: S. 19, Nr. 19
+
+ID: san-20
+Typ: Mehrfachauswahl
+Frage: Nennen Sie lebensbedrohliche Folgen eines Schocks.
+A: Kreislaufversagen
+B: Sehstörungen
+C: Bewusstlosigkeit
+D: Tod
+Richtig: A, C, D
+Quelle: S. 19, Nr. 20
+
+ID: san-21
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die Zeichen eines im Schockzustand befindlichen Notfallpatienten.
+A: Blasse, kalte, schweißige Haut
+B: Fieber im septischen Schock möglich
+C: Teilnahmslosigkeit oder im Gegenteil eine auffallende Unruhe
+D: Kann nur vom Rettungssanitäter oder Notfallsanitäter festgestellt werden
+Richtig: A, B, C
+Quelle: S. 19, Nr. 21
+
+ID: san-22
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die Erste-Hilfe-Maßnahmen bei Verätzungen.
+A: Kleider nicht entfernen, um nicht die bereits geschädigte Haut weiter zu verletzen
+B: Weitere Schockbekämpfung/Basismaßnahmen und Notruf
+C: Sofort mit reinem Wasser intensiv spülen, darauf achten, dass das abfließende Wasser den kürzesten Weg über die Haut nimmt, um unverletzte Körperstellen zu schützen, Selbstschutz beachten!
+D: Sofort die mit ätzender Substanz getränkte Kleidung entfernen
+Richtig: B, C, D
+Quelle: S. 19, Nr. 22
+
+ID: san-23
+Typ: Mehrfachauswahl
+Frage: Warum ist eine schwere Verbrennung abhängig von der Ausdehnung lebensbedrohlich?
+A: Blutverlust
+B: Sauerstoffmangel durch Ausfall der Hautatmung
+C: Auflösung der roten Blutkörperchen (Erythrozyten)
+D: Verbrennungsschock, Infektionsgefahr
+Richtig: D
+Quelle: S. 20, Nr. 23
+
+ID: san-24
+Typ: Mehrfachauswahl
+Frage: Welche Körperstellen sind besonders bei einer Erfrierung gefährdet?
+A: Körperstellen, die von eng anliegender Bekleidung (z. B. Schuhwerk) umgeben sind
+B: Rücken
+C: Körperstellen, die von locker sitzender Bekleidung umgeben sind, da diese wenig Kälteschutz bietet
+D: Besonders gefährdet sind Körperstellen, die wenig Schutz durch Muskulatur und Gewebe haben (Zehen, Finger, Wangen, Nase und Ohren)
+Richtig: A, D
+Quelle: S. 20, Nr. 24
+
+ID: san-25
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die Erste-Hilfe-Maßnahmen bei einer starken Blutung am Unterschenkel.
+A: Verletzten niederlegen
+B: Verletzten stehen lassen
+C: Der Ersthelfer soll nur den Notruf absetzen
+D: Bein hoch lagern und manuellen Druck ausüben / Druckverband anlegen
+Richtig: A, D
+Quelle: S. 20, Nr. 25
+
+ID: san-26
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die Gefahren, die bei einer starken Blutung entstehen können.
+A: Tod
+B: Kreislaufversagen
+C: Schockzustand
+D: Unterkühlung
+Richtig: A, B, C
+Quelle: S. 20, Nr. 26
+
+ID: san-27
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die Möglichkeiten zur Blutstillung bei einer starken Blutung.
+A: Abbindeversuche mit Draht oder Rettungsleine
+B: Manueller Druck
+C: Druckverband
+D: Es ist nur das Hochlagern der verletzten Extremität notwendig
+Richtig: B, C
+Quelle: S. 20, Nr. 27
+
+ID: san-28
+Typ: Mehrfachauswahl
+Frage: Ist Kohlendioxid schwerer oder leichter als Luft bzw. wo kann sich dieses Gas in einem Raum ansammeln?
+A: Schwerer als Luft und sammelt sich unten an
+B: Leichter als Luft und sammelt sich oben
+C: Gleich schwer wie Luft und verteilt sich gleichmäßig
+D: Schwerer als Luft und sammelt sich oben
+Richtig: A
+Quelle: S. 20, Nr. 28
+
+ID: san-29
+Typ: Mehrfachauswahl
+Frage: Erste-Hilfe-Maßnahmen, wenn der vergiftete Notfallpatient reglos ist.
+A: Giftentfernung durch provoziertes Erbrechen, Notruf
+B: Zu Beginn Kontrolle der Lebensfunktionen (Notfallcheck) und wenn nötig, lebensrettende Sofortmaßnahmen durchführen, Notruf
+C: Vergiftungsinformationszentrale (VIZ) 01 - 406 43 43 befragen
+D: Patienten in der vorgefundenen Lage belassen, nicht anrühren und sofort den Notruf absetzen
+Richtig: B
+Quelle: S. 21, Nr. 29
+
+ID: san-30
+Typ: Mehrfachauswahl
+Frage: Beschreiben Sie das Prinzip der Wundversorgung.
+A: Fremdkörper in der Wunde belassen
+B: Kein Anwenden von Salben, Pudern…
+C: Kein Berühren der Wunde
+D: Einmalhandschuhe für den Ersthelfer nicht unbedingt notwendig
+Richtig: A, B, C
+Quelle: S. 21, Nr. 30
+
+ID: san-31
+Typ: Mehrfachauswahl
+Frage: Nennen Sie den richtigen Druckpunkt bei der Herzdruckmassage beim Erwachsenen
+A: Mitte des Brustbeines-Verbindungslinie der Brustwarzen
+B: Anfang der unteren Hälfte des Brustbeines-zwei Fingerbreit davon korrekt abmessen
+C: Mitte des Brustkorbes
+D: Obere Hälfte des Brustbeines
+Richtig: C
+Quelle: S. 21, Nr. 31
+
+ID: san-32
+Typ: Mehrfachauswahl
+Frage: Wodurch können Verbrennungen bzw. Verbrühungen entstehen?
+A: Kontakt mit elektrischen Strom
+B: Heiße Flüssigkeiten bzw. heiße Dämpfe
+C: Hitzestrahlung
+D: Flüssig gelagerte Gase
+Richtig: A, B, C
+Quelle: S. 21, Nr. 32
+
+ID: san-33
+Typ: Mehrfachauswahl
+Frage: Was ist zu tun, wenn die Kleidung einer Person Feuer gefangen hat?
+A: Betroffene auf den Boden wälzen
+B: Brennende Person am Weglaufen hindern
+C: Flammen mit geeigneten Tüchern, Decken oder Kleidungsstücken ersticken
+D: Gar nichts, da diese Situation eine Gefahr für den Helfer darstellt
+Richtig: A, B, C
+Quelle: S. 21, Nr. 33
+
+ID: san-34
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die Gefahren bei einer Unterkühlung.
+A: Bewusstlosigkeit, Atem-Kreislauf-Stillstand infolge Absinkens der Körpertemperatur unter 30 Grad Celsius
+B: Lebensbedrohliche Steigerung der Atem- und Kreislauffrequenz
+C: Schock
+D: Absinken der Körpertemperatur
+Richtig: A, C, D
+Quelle: S. 21, Nr. 34
+
+ID: san-35
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die Maßnahmen durch den Ersthelfer, wenn der Abtransport eines Unterkühlten in absehbarer Zeit nicht möglich ist (z.B. Gebirge)
+A: Den Unterkühlten, wenn möglich, an einen windstillen Ort oder in einen warmen Raum (Schutzhütte) bringen. Heiße Getränke verabreichen, warme, trockene Umschläge auf Brust, Bauch und Nacken legen
+B: Alkohol verabreichen, massieren – frottieren
+C: Kalte, nasse Kleidung vorsichtig entfernen – in angewärmte Decken hüllen und eventuell Erfrierungen keimfrei verbinden
+D: Den Unterkühlten ständig bewegen
+Richtig: A, C
+Quelle: S. 22, Nr. 35
+
+ID: san-36
+Typ: Mehrfachauswahl
+Frage: Was ist zu tun, wenn es trotz eines angelegten Druckverbandes weiterhin stark blutet?
+A: Auf den Rettungsdienst warten
+B: Sofort den Druckverband entfernen und einen neuen, festeren anlegen
+C: Einen zweiten Druckverband darüberlegen oder manuellen Druck ausüben, Wirkung des Druckverbandes ständig kontrollieren
+D: Kalte Umschläge anlegen
+Richtig: C
+Quelle: S. 22, Nr. 36
+
+ID: san-37
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die Erste Hilfe Maßnahmen, die nach einem Biss einer heimischen Giftschlange durchzuführen sind!
+A: Verletzten Körperteil ruhig stellen, warme Umschläge auf die Bissstelle, Schockbekämpfung / Basismaßnahmen
+B: Verletzten Körperteil ruhig stellen, kalte Umschläge auf die Bissstelle, Schockbekämpfung /Basismaßnahmen, Notruf
+C: Verletzten Körperteil heftig bewegen lassen, kalte Umschläge auf die Bissstelle, Schockbekämpfung/Basismaßnahmen, Transport durchführen
+D: Bisswunde aussaugen, Gliedmaßen abbinden, kalte Umschläge auf die Bissstelle, Schockbekämpfung/Basismaßnahmen, Transport ins Krankenhaus veranlassen
+Richtig: B
+Quelle: S. 22, Nr. 37
+
+ID: san-38
+Typ: Mehrfachauswahl
+Frage: Welche Gefahren bestehen bei einem Insektenstich?
+A: Wundinfektion
+B: Schock
+C: Akute Erstickungsgefahr durch Schwellung
+D: HIV (Aids) Infektion
+Richtig: A, B, C
+Quelle: S. 22, Nr. 38
+
+ID: san-39
+Typ: Mehrfachauswahl
+Frage: Worauf sollte der Feuerwehrsanitäter im Einsatz achten?
+A: Ausrüstung vor der Ersten Hilfeleistung kontrollieren
+B: Hektik verbreiten
+C: Mit den anderen Feuerwehrsanitätern über die Verletzungen und deren Folgen neben dem Verletzten zu diskutieren
+D: Ruhiges und kompetentes Arbeiten an der Verletzten Person. Bis weitere Hilfe kommt den Betroffenen beruhigen und beobachten
+Richtig: D
+Quelle: S. 22, Nr. 39
+
+ID: san-40
+Typ: Mehrfachauswahl
+Frage: Was bewirkt die Wasseranwendung bei Verbrennungen bzw. wie und wann muss diese durchgeführt werden?
+A: Verhindert das Nachbrennen im Gewebe und führt zur Schmerzlinderung
+B: So lange unter reines, fließendes Wasser halten, bis der Schmerz nachlässt
+C: Führt zu einer erhöhten Infektionsgefahr und Blutvergiftung
+D: Wenn der Patient fröstelt, die Kühlung stoppen.
+Richtig: A, B, D
+Quelle: S. 22, Nr. 40

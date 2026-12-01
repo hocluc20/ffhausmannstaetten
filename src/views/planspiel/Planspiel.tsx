@@ -168,7 +168,7 @@ const Planspiel: React.FC = () => {
                             sx={{ mt: 1.5, color: "rgba(255,255,255,.62)", maxWidth: "46ch" }}
                         >
                             {preview
-                                ? "Die Plattform befindet sich im Aufbau. Der Link führt derzeit zu einer Vorschau und öffnet sich in einem neuen Tab."
+                                ? "Die Plattform befindet sich im Aufbau. Der Link öffnet sich in einem neuen Tab."
                                 : "Öffnet sich in einem neuen Tab."}
                         </Typography>
                     </Box>

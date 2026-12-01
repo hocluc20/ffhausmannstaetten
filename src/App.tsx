@@ -9,6 +9,7 @@ import Layout from "./components/layout/Layout";
 import {APIProvider} from "./common/context/DataContext";
 import CookiePopup from "./components/popups/CookiePopup";
 import ErrorBoundary from "./components/feedback/ErrorBoundary";
+import {QuizSessionProvider} from "./quiz/session";
 
 // Routen werden einzeln nachgeladen, damit nicht jede Seite das gesamte
 // Bundle (Karussell, Tabelle, Animationen) mitbringt.
@@ -24,6 +25,11 @@ const Planspiel = lazy(() => import("./views/planspiel/Planspiel"));
 const Geschichte = lazy(() => import("./views/geschichte/Geschichte"));
 const Feuerwehrhaus = lazy(() => import("./views/feuerwehrhaus/Feuerwehrhaus"));
 const Events = lazy(() => import("./views/events/Events"));
+const QuizHome = lazy(() => import("./views/quiz/QuizHome"));
+const QuizCompetition = lazy(() => import("./views/quiz/QuizCompetition"));
+const QuizSetup = lazy(() => import("./views/quiz/QuizSetup"));
+const QuizRun = lazy(() => import("./views/quiz/QuizRun"));
+const QuizResult = lazy(() => import("./views/quiz/QuizResult"));
 const NotFound = lazy(() => import("./views/notfound/NotFound"));
 
 const RouteFallback = () => (
@@ -39,6 +45,8 @@ function App() {
             <ErrorBoundary>
                 <APIProvider>
                     <BrowserRouter>
+                        {/* Lernstatistik des Quiz: nur im Arbeitsspeicher, bleibt beim Seitenwechsel erhalten. */}
+                        <QuizSessionProvider>
                         <CookiePopup/>
                         <Suspense fallback={<RouteFallback/>}>
                             <Routes>
@@ -55,10 +63,16 @@ function App() {
                                     <Route path="geschichte" element={<Geschichte/>}/>
                                     <Route path="feuerwehrhaus" element={<Feuerwehrhaus/>}/>
                                     <Route path="events" element={<Events/>}/>
+                                    <Route path="quiz" element={<QuizHome/>}/>
+                                    <Route path="quiz/:competitionId" element={<QuizCompetition/>}/>
+                                    <Route path="quiz/:competitionId/:subId" element={<QuizSetup/>}/>
+                                    <Route path="quiz/:competitionId/:subId/durchgang" element={<QuizRun/>}/>
+                                    <Route path="quiz/:competitionId/:subId/ergebnis" element={<QuizResult/>}/>
                                     <Route path="*" element={<NotFound/>}/>
                                 </Route>
                             </Routes>
                         </Suspense>
+                        </QuizSessionProvider>
                     </BrowserRouter>
                 </APIProvider>
             </ErrorBoundary>

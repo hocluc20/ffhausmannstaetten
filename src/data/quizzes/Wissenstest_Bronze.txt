@@ -1,0 +1,598 @@
+# Wissenstest Bronze – Feuerwehrjugend Steiermark
+# Fragen der Stationen aus den Ausbildungsunterlagen Wissenstest BRONZE.
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+## Abschnitt: Station 1 – Organisation der Feuerwehr
+
+ID: wt-b-1-01
+Typ: Freitext
+Frage: Nenne die wichtigsten Funktionen in deiner Feuerwehr:
+Antwort:
+  • der Feuerwehrkommandant
+  • der Feuerwehrkommandant–Stellvertreter
+  • der Schriftführer
+  • der Kassier
+  • die Zugskommandanten
+  • die Gruppenkommandanten
+  • die verschiedenen Beauftragten
+Quelle: S. 5, Station 1, Nr. 1
+
+ID: wt-b-1-02
+Typ: Freitext
+Frage: Nenne die Organe deiner Feuerwehr:
+Antwort:
+  • der Feuerwehrkommandant
+  • der Feuerwehrkommandant–Stellvertreter
+  • der Feuerwehrausschuss
+  • die Wehrversammlung
+  • die Wahlversammlung
+Quelle: S. 5, Station 1, Nr. 2
+
+ID: wt-b-1-03
+Typ: Freitext
+Frage: Was sind die wichtigsten Regeln für die Benützung von Feuerwehrhaus und Geräten?
+Antwort:
+  Feuerwehrhaus und Geräte dürfen nur benützt werden bei:
+  • Einsätze
+  • Übungen
+  • angeordnete Tätigkeiten
+Quelle: S. 5, Station 1, Nr. 3
+
+ID: wt-b-1-04
+Typ: Freitext
+Frage: Welche Dienstgrade gibt es in deiner Feuerwehr?
+Antwort:
+  • Offiziere
+  • Chargen
+  • Mannschaftsdienstgrade
+  • Dienstgrade der Beauftragten
+Quelle: S. 5, Station 1, Nr. 4
+
+ID: wt-b-1-05
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Wie heißen dein Feuerwehrkommandant und dein Feuerwehrkommandant-Stellvertreter?
+Antwort:
+  Feuerwehrkommandant:
+  DGR Vorname Nachname
+  Feuerwehrkommandant-Stellvertreter:
+  DGR Vorname Nachname
+Quelle: S. 6, Station 1, Nr. 5
+
+ID: wt-b-1-06
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Wie heißen dein Ortsfeuerwehrjugendbeauftragter und der Schriftführer deiner Feuerwehr?
+Antwort:
+  Ortsfeuerwehrjugendbeauftragter:
+  DGR Vorname Nachname
+  Schriftführer:
+  DGR Vorname Nachname
+Quelle: S. 6, Station 1, Nr. 6
+
+ID: wt-b-1-07
+Typ: Freitext
+Frage: Was ist eine der Hauptaufgaben des Feuerwehrkommandanten?
+Antwort: Er ist für die Einsatzbereitschaft und Leistungsfähigkeit der Feuerwehr verantwortlich.
+Quelle: S. 6, Station 1, Nr. 7
+
+ID: wt-b-1-08
+Typ: Freitext
+Frage: Was ist eine der Hauptaufgaben des Ortsfeuerwehrjugendbeauftragten?
+Antwort: Vorbereitung der Feuerwehrjugend für den aktiven Dienst.
+Quelle: S. 6, Station 1, Nr. 8
+
+## Abschnitt: Station 2 – Formalexerzieren
+
+ID: wt-b-2-01
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe – im Quiz nicht abbildbar.
+Frage: Die Bewerber treten gruppenweise an und ein Bewerter kommandiert die Gruppe. Eine Gruppe besteht aus zumindest 4 Bewerbern.
+Antwort:
+  Tätigkeiten der Gruppe: Grundstellung (Habt Acht), Ruht – Stellung, Wendungen (links um; rechts um), Marsch, Richtungsänderung, Anhalten und Abtreten.
+  Die Bewerber stellen sich in der Formation „Linie zu einem Glied“ auf.
+  Der Bewerter gibt folgende Kommandos:
+  • Bewerber auf mein Kommando, ich spreche Sie an als erste Gruppe
+  • Erste Gruppe!
+  • Rechts um!
+  • Links um!
+  • Gruppe ruht!
+  • Habt Acht!
+  • Rechts um!
+  • Im Schritt Marsch!
+  • Richtung links / rechts!
+  • Gruppe halt!
+  • Links um!
+  • Gruppe ruht!
+  • Habt Acht!
+  • Auf der Stelle Abtreten!
+Quelle: S. 7, Station 2, Nr. 1
+
+## Abschnitt: Station 3 – Fahrzeug- und Gerätekunde
+
+ID: wt-b-3-01
+Typ: Freitext
+Frage: Wie werden Feuerwehrfahrzeuge eingeteilt?
+Antwort:
+  • Fahrzeuge zur Brandbekämpfung
+  • Fahrzeuge zur technischen Hilfeleistung
+  • Fahrzeuge für spezielle Aufgaben
+  • Kombinationen sind möglich
+Quelle: S. 8, Station 3, Nr. 1
+
+ID: wt-b-3-02
+Typ: Freitext
+Frage: Was ist ein „HLF 2/2000“?
+Antwort: Ein Hilfeleistungsfahrzeug 2/2000 ist ein Feuerwehrfahrzeug zur Brandbekämpfung und technischen Hilfeleistung.
+Quelle: S. 8, Station 3, Nr. 2
+
+ID: wt-b-3-03
+Typ: Freitext
+Frage: Was bedeutet die der taktischen Bezeichnung HLF 2/2000 nachgesetzte Zahl 2000?
+Antwort: Das Fahrzeug verfügt über 2000 l Löschwasser.
+Quelle: S. 8, Station 3, Nr. 3
+
+ID: wt-b-3-04
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Welche(s) Fahrzeug(e) besitzt deine Feuerwehr? Taktische Bezeichnung Fahrzeugname
+Antwort: Mannschaftstransportfahrzeug z. B. MTF
+Quelle: S. 8, Station 3, Nr. 4
+
+ID: wt-b-3-05
+Typ: Freitext
+Frage: Wer erteilt den Auftrag zum Auf- und Absitzen auf das und vom Feuerwehrfahrzeug?
+Antwort: Der Gruppenkommandant, beziehungsweise der Jugendbeauftragte.
+Quelle: S. 9, Station 3, Nr. 5
+
+ID: wt-b-3-06
+Typ: Freitext
+Frage: Warum wird der Auftrag zum Auf- und Absitzen gegeben?
+Antwort: Um die Sicherheit der Fahrzeugmannschaft beim Auf- und Absitzen zu gewährleisten.
+Quelle: S. 9, Station 3, Nr. 6
+
+ID: wt-b-3-07
+Typ: Freitext
+Frage: Welche Voraussetzungen sind zum Lenken eines Feuerwehrfahrzeuges nötig?
+Antwort:
+  • Führerschein
+  • Fahrtauglichkeit
+  • Einschulung in der Feuerwehr
+  • Fahrberechtigung durch den Feuerwehrkommandanten
+  • Fahrauftrag durch den Feuerwehrkommandanten
+Quelle: S. 9, Station 3, Nr. 7
+
+ID: wt-b-3-08
+Typ: Freitext
+Frage: Wer trägt bei Einsatzfahrten die Verantwortung für Fahrzeug, Mannschaft und Geräte?
+Antwort: Der Kraftfahrer.
+Quelle: S. 9, Station 3, Nr. 8
+
+## Abschnitt: Station 4 – Dienstgrade
+
+ID: wt-b-dg-01
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Feuerwehrjugend 1
+Bild: /quiz/wissenstest-bronze/dienstgrad-01.webp 177x177
+Antwort:
+  JFM
+  blau, ohne Streifen
+  Mitglied der Feuerwehrjugend 1
+Quelle: S. 10, Feuerwehrjugend 1
+
+ID: wt-b-dg-02
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Feuerwehrjugend 1
+Bild: /quiz/wissenstest-bronze/dienstgrad-02.webp 177x175
+Antwort:
+  JFM
+  blau, mit einem roten Streifen
+  Mitglied der Feuerwehrjugend 1, Wissenstestspiel oder Bewerbsspiel in Bronze
+Quelle: S. 10, Feuerwehrjugend 1
+
+ID: wt-b-dg-03
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Feuerwehrjugend 1
+Bild: /quiz/wissenstest-bronze/dienstgrad-03.webp 177x176
+Antwort:
+  JFM
+  blau, mit zwei roten Streifen
+  Mitglied der Feuerwehrjugend 1, Wissenstestspiel oder Bewerbsspiel in Silber
+Quelle: S. 10, Feuerwehrjugend 1
+
+ID: wt-b-dg-04
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Feuerwehrjugend 1
+Bild: /quiz/wissenstest-bronze/dienstgrad-04.webp 177x181
+Antwort:
+  JFM
+  blau, mit drei roten Streifen
+  Mitglied der Feuerwehrjugend 2, kommend aus der Feuerwehrjugend 1 bis zur Absolvierung des Wissenstestabzeichen in Bronze
+Quelle: S. 10, Feuerwehrjugend 1
+
+ID: wt-b-dg-05
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Feuerwehrjugend 2
+Bild: /quiz/wissenstest-bronze/dienstgrad-05.webp 177x177
+Antwort:
+  JFM
+  rote Schlaufe ohne Streifen
+  Mitglied der Feuerwehrjugend 2, Neuaufnahme im 12. Jahrgang
+Quelle: S. 10, Feuerwehrjugend 2
+
+ID: wt-b-dg-06
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Feuerwehrjugend 2
+Bild: /quiz/wissenstest-bronze/dienstgrad-06.webp 177x176
+Antwort:
+  JFM
+  rote Schlaufe, 1 Erprobungsstreifen
+  Mitglied der Feuerwehrjugend 2, erfolgreich abgelegter Wissenstest in Bronze
+Quelle: S. 10, Feuerwehrjugend 2
+
+ID: wt-b-dg-07
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Feuerwehrjugend 2
+Bild: /quiz/wissenstest-bronze/dienstgrad-07.webp 177x177
+Antwort:
+  JFM
+  rote Schlaufe, 2 Erprobungsstreifen
+  Mitglied der Feuerwehrjugend 2, erfolgreich abgelegter Wissenstest in Silber
+Quelle: S. 11, Feuerwehrjugend 2
+
+ID: wt-b-dg-08
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Feuerwehrjugend 2
+Bild: /quiz/wissenstest-bronze/dienstgrad-08.webp 177x176
+Antwort:
+  JFM
+  rote Schlaufe, 3 Erprobungsstreifen
+  Mitglied der Feuerwehrjugend 2, erfolgreich abgelegter Wissenstest in Gold
+Quelle: S. 11, Feuerwehrjugend 2
+
+ID: wt-b-dg-09
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Feuerwehrjugend 2
+Bild: /quiz/wissenstest-bronze/dienstgrad-09.webp 177x176
+Antwort:
+  JFM
+  rote Schlaufe, Gruppenkommandant
+  Mitglied der Feuerwehrjugend 2, Kommandant in einer Jugendgruppe oder eines Teams, erfolgreich abgelegter Wissenstest in Gold und Besitz des Feuerwehrjugendleistungsabzeichens in Silber
+Quelle: S. 11, Feuerwehrjugend 2
+
+ID: wt-b-dg-10
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Mannschaftsdienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-10.webp 177x282
+Antwort:
+  Probefeuerwehrfrau (PFF) / Probefeuerwehrmann (PFM)
+  Vorbereitung für den Feuerwehrdienst, vollendetes 15. Lebensjahr
+Quelle: S. 11, Mannschaftsdienstgrade
+
+ID: wt-b-dg-11
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Mannschaftsdienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-11.webp 177x278
+Antwort:
+  Feuerwehrfrau (FF) / Feuerwehrmann (FM)
+  mindestens ein Jahr Feuerwehrmitgliedschaft, abgeschlossene Grundausbildung
+Quelle: S. 11, Mannschaftsdienstgrade
+
+ID: wt-b-dg-12
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Mannschaftsdienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-12.webp 177x280
+Antwort:
+  Oberfeuerwehrfrau (OFF) / Oberfeuerwehrmann (OFM)
+  sechs Jahre Feuerwehrmitglied, mindestens ein Jahr Feuerwehrmann / -frau, ein erworbenes Leistungsabzeichen
+Quelle: S. 11, Mannschaftsdienstgrade
+
+ID: wt-b-dg-13
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Mannschaftsdienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-13.webp 177x283
+Antwort:
+  Hauptfeuerwehrfrau (HFF) / Hauptfeuerwehrmann (HFM)
+  sechs Jahre Oberfeuerwehrmann/ -frau, erfolgreich absolvierter Lehrgang an der FWZS
+Quelle: S. 12, Mannschaftsdienstgrade
+
+ID: wt-b-dg-14
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Chargendienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-14.webp 177x280
+Antwort:
+  LM - Löschmeister
+  Kommandant einer Löschgruppe, Lehrgang Führen 1
+Quelle: S. 12, Chargendienstgrade
+
+ID: wt-b-dg-15
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Chargendienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-15.webp 177x280
+Antwort:
+  OLM - Oberlöschmeister
+  Kommandant einer Löschgruppe, 6 Jahren als LM
+Quelle: S. 12, Chargendienstgrade
+
+ID: wt-b-dg-16
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Chargendienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-16.webp 177x280
+Antwort:
+  HLM - Hauptlöschmeister
+  Kommandant einer Löschgruppe, 6 Jahren als OLM
+Quelle: S. 12, Chargendienstgrade
+
+ID: wt-b-dg-17
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Chargendienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-17.webp 177x281
+Antwort:
+  BM - Brandmeister
+  Kommandant eines Löschzuges, Einsatzleiterlehrgang
+Quelle: S. 12, Chargendienstgrade
+
+ID: wt-b-dg-18
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Chargendienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-18.webp 177x278
+Antwort:
+  OBM - Oberbrandmeister
+  Kommandant eines Löschzuges, 6 Jahren als BM
+Quelle: S. 13, Chargendienstgrade
+
+ID: wt-b-dg-19
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Chargendienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-19.webp 177x279
+Antwort:
+  HBM - Hauptbrandmeister
+  Kommandant eines Löschzuges, 6 Jahren als OBM
+Quelle: S. 13, Chargendienstgrade
+
+ID: wt-b-dg-20
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Offiziersdienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-20.webp 177x275
+Antwort:
+  BI - Brandinspektor
+  Kommandant eines Löschzuges, Kommandantenprüfung, Zustimmung des Bereichsfeuerwehrkommandanten nach 6 Jahren als HBM
+Quelle: S. 13, Offiziersdienstgrade
+
+ID: wt-b-dg-21
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Offiziersdienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-21.webp 177x274
+Antwort:
+  OBI - Oberbrandinspektor
+  Stellvertretender Feuerwehrkommandant
+Quelle: S. 13, Offiziersdienstgrade
+
+ID: wt-b-dg-22
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Offiziersdienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-22.webp 177x275
+Antwort:
+  HBI - Hauptbrandinspektor
+  Kommandant einer Feuerwehr
+Quelle: S. 13, Offiziersdienstgrade
+
+ID: wt-b-dg-23
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Offiziersdienstgrade
+Bild: /quiz/wissenstest-bronze/dienstgrad-23.webp 177x280
+Antwort:
+  Beispiel für Offiziere außer Dienst:
+  OBI a.D. - Oberbrandinspektor außer Dienst
+  Offiziere, welche den Dienstgrad über zehn Jahre getragen haben (sich aber nicht mehr der Wahl stellen) und weiterhin im Aktivstand verbleiben, können den Dienstgrad auch weiterhin tragen. Der Dienstgrad ist jedoch mit einer gedrehten Silberschnur einzufassen.
+Quelle: S. 14, Offiziersdienstgrade
+
+## Abschnitt: Station 5 – Warn- und Alarmsysteme
+
+ID: wt-b-5-01
+Typ: Freitext
+Frage: Wie ist das Signal für die Sirenenprobe und wann wird sie durchgeführt?
+Antwort:
+  • 15 Sekunden Dauerton
+  • Wöchentliche Sirenenprobe jeden Samstag um 12 Uhr
+Lösungsbild: /quiz/wissenstest-bronze/5-01-bild.webp 194x202
+Quelle: S. 15, Station 5, Nr. 1
+
+ID: wt-b-5-02
+Typ: Freitext
+Frage: Wie ist das Signal für den Feuerwehreinsatz?
+Antwort:
+  • 3 x 15 Sekunden langer Dauerton mit 2 x 7 Sekunden Unterbrechung
+  • Das Signal ist im Bedarfsfall zu wiederholen
+Lösungsbild: /quiz/wissenstest-bronze/5-02-bild.webp 605x259
+Quelle: S. 15, Station 5, Nr. 2
+
+ID: wt-b-5-03
+Typ: Freitext
+Frage: Wie ist das Signal für die Zivilschutz – Warnung?
+Antwort: 3 Minuten langer Dauerton
+Lösungsbild: /quiz/wissenstest-bronze/5-03-bild.webp 663x205
+Quelle: S. 15, Station 5, Nr. 3
+
+ID: wt-b-5-04
+Typ: Freitext
+Frage: Wie ist das Signal für den Zivilschutz – Alarm?
+Antwort: 1 Minute auf- und abschwellender Heulton
+Lösungsbild: /quiz/wissenstest-bronze/5-04-bild.webp 385x200
+Quelle: S. 15, Station 5, Nr. 4
+
+ID: wt-b-5-05
+Typ: Freitext
+Frage: Wie ist das Signal für die Zivilschutz – Entwarnung?
+Antwort: 1 Minute langer Dauerton
+Lösungsbild: /quiz/wissenstest-bronze/5-05-bild.webp 455x200
+Quelle: S. 15, Station 5, Nr. 5
+
+ID: wt-b-5-06
+Typ: Freitext
+Frage: Nenne die Notrufnummern von Feuerwehr, Polizei, Rettung, Bergrettung und Euro-Notruf:
+Antwort:
+  • Feuerwehr 122
+  • Polizei 133
+  • Rettung 144
+  • Bergrettung 140
+  • Euro-Notruf 112
+Quelle: S. 16, Station 5, Nr. 6
+
+ID: wt-b-5-07
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Wie heißt die Bereichsalarmzentrale in deinem Bereichsfeuerwehrverband und wo befindet sie sich?
+Antwort:
+  Florian:
+  mit Sitz im/in:
+Quelle: S. 16, Station 5, Nr. 7
+
+ID: wt-b-5-08
+Typ: Freitext
+Frage: Wie heißt die Landesleitzentrale und wo befindet sie sich?
+Antwort:
+  • Florian Steiermark
+  • In der Feuerwehr- und Zivilschutzschule Steiermark, in Lebring
+Quelle: S. 16, Station 5, Nr. 8
+
+ID: wt-b-5-09
+Typ: Freitext
+Frage: Wie kann die Landesleitzentrale erreicht werden?
+Antwort:
+  • Telefon
+  • Fax
+  • Mail
+  • Funk
+Quelle: S. 16, Station 5, Nr. 9
+
+ID: wt-b-5-10
+Typ: Freitext
+Frage: Nenne und beschreibe die 4 wichtigsten „W“ einer Alarmierung!
+Antwort:
+  • WER spricht
+  • WAS ist passiert
+  • WO wird die Feuerwehr benötigt
+  • WIE Hinweise auf besondere Umstände
+Quelle: S. 16, Station 5, Nr. 10
+
+## Abschnitt: Station 6 – Einsatz- und Dienstbekleidung
+
+ID: wt-b-6-01
+Typ: Freitext
+Frage: Was gehört zur Einsatzbekleidung (E1, E2)?
+Antwort:
+  • Einsatzbekleidung (ein- oder zweiteilig)
+  • Feuerwehrhelm
+  • Feuerwehrschutzhandschuhe
+  • Sicherheitsstiefel
+  • Schutzjacke und Schutzhose
+Quelle: S. 17, Station 6, Nr. 1
+
+ID: wt-b-6-02
+Typ: Freitext
+Frage: Warum musst du deine Einsatzbekleidung nach jedem Einsatz sofort reinigen?
+Antwort: Um Schadstoffe zu entfernen, die sich während des Einsatzes in der Einsatzbekleidung festgesetzt haben. Zu den Schadstoffen gehören z.B.: Öl, Rauch, Ruß, …
+Quelle: S. 17, Station 6, Nr. 2
+
+ID: wt-b-6-03
+Typ: Freitext
+Frage: Nenne drei Anlässe, bei denen du die blaue Dienstbekleidung D3 tragen kannst!
+Antwort:
+  • Betreuung der Feuerwehrjugend,
+  • bei Schulungen
+  • bei Leistungsbewerben,
+  • im Wasserdienst,
+  • im Innendienst,
+  • im Bereich der Logistik.
+Quelle: S. 17, Station 6, Nr. 3
+
+ID: wt-b-6-04
+Typ: Freitext
+Frage: Mit welcher Bekleidung dürfen Jugendgruppen zum Feuerwehrjugendleistungsbewerb antreten?
+Antwort:
+  • Dienstbekleidung D3
+  • Festes, geschlossenes Schuhwerk
+  • Jugendhelm
+  • Taktische Zeichen
+  • Der Gruppenkommandant trägt eine Signalpfeife
+Quelle: S. 17, Station 6, Nr. 4
+
+ID: wt-b-6-05
+Typ: Freitext
+Frage: Nenne drei Anlässe, bei denen die braune Dienstbekleidung D1 getragen werden kann!
+Antwort:
+  • Mitgliederversammlungen
+  • Festveranstaltungen,
+  • kirchliche Ausrückungen,
+  • Begräbnisse
+  • etc…
+Quelle: S. 18, Station 6, Nr. 5
+
+ID: wt-b-6-06
+Typ: Freitext
+Frage: Was gehört zur blauen Dienstbekleidung D3?
+Antwort:
+  • Dienstjacke blau
+  • Diensthose blau
+  • Hosengürtel schwarz
+  • Diensthemd weiß, Poloshirt blau, T-Shirt blau oder Jugend T-Shirt
+  • Baseballkappe, Strickhaube oder Jugendhelm,
+  • Wetterschutzjacke, Schutzjacke oder Regen- und Kälteschutzjacke der Feuerwehrjugend
+  • schwarze Socken
+  • schwarze Schuhe oder Sicherheitsstiefel
+Quelle: S. 18, Station 6, Nr. 6
+
+ID: wt-b-6-07
+Typ: Freitext
+Frage: Was gehört zur braunen Dienstbekleidung D1?
+Antwort:
+  • Dienstbluse braun
+  • Diensthose oder Dienstrock schwarz
+  • Hosengürtel schwarz
+  • Diensthemd weiß
+  • Bergmütze, Tellerkappe oder Schiffchenmütze
+  • Krawatte schwarz
+  • Schwarze Socken, oder hautfärbige Strumpfhosen zum Dienstrock
+  • Dienstschuhe schwarz,
+  • Handschuhe, Kälteschutz.
+Quelle: S. 18, Station 6, Nr. 7
+
+ID: wt-b-6-08
+Typ: Freitext
+Frage: Wie erkennt man den Ortsfeuerwehrjugendbeauftragten und den Abschnittsfeuerwehrjugendbeauftragten?
+Antwort:
+  • Ortsfeuerwehrjugendbeauftragter:
+  Funktionsabzeichen „Jugend“ mit einem schmalen roten Streifen am rechten Ärmel der D1 Dienstbluse braun.
+  • Abschnittsfeuerwehrjugendbeauftragter:
+  Funktionsabzeichen „Jugend“ mit zwei schmalen roten Streifen am rechten Ärmel der D1 Dienstbluse braun.
+Lösungsbild: /quiz/wissenstest-bronze/6-08-bild.webp 900x281
+Quelle: S. 19, Station 6, Nr. 8

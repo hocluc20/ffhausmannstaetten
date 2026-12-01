@@ -149,8 +149,6 @@ export const fetchSettings = async (): Promise<ISettings> => {
             members: toNumber(data["stats.members"], DEFAULT_SETTINGS.members),
             vehicles: toNumber(data["stats.vehicles"], DEFAULT_SETTINGS.vehicles),
             foundedYear: toNumber(data["stats.foundedYear"], DEFAULT_SETTINGS.foundedYear),
-            operationsThisYear: toNumber(data["stats.operationsThisYear"], DEFAULT_SETTINGS.operationsThisYear),
-            year: toNumber(data["stats.year"], DEFAULT_SETTINGS.year),
             // Fehlt der Schlüssel (altes Backend), bleibt die Seite sichtbar.
             membersVisible: data["pages.membersVisible"] !== "0",
             commander: {
@@ -168,7 +166,7 @@ export const fetchSettings = async (): Promise<ISettings> => {
             },
         };
     } catch {
-        return {...DEFAULT_SETTINGS, year: new Date().getFullYear()};
+        return {...DEFAULT_SETTINGS};
     }
 };
 
@@ -181,6 +179,8 @@ export interface IHistoryEvent {
     body: string;
     image?: IResponsiveImage;
     imageCaption: string;
+    /** Bild vollständig zeigen statt zuschneiden. */
+    imageFull: boolean;
     placeholder: boolean;
 }
 
@@ -214,6 +214,7 @@ export const fetchHistory = async (): Promise<IHistoryEvent[]> => {
         body: row.body ?? "",
         image: toResponsiveImage(row.image, row.image_caption || row.title),
         imageCaption: row.image_caption ?? "",
+        imageFull: row.image_full === true,
         placeholder: row.placeholder === true,
     }));
 };

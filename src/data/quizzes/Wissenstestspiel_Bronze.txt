@@ -1,0 +1,381 @@
+# Wissenstestspiel Bronze – Feuerwehrjugend Steiermark
+# Fragen der Stationen aus den Ausbildungsunterlagen Wissenstestspiel BRONZE.
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+## Abschnitt: Station 1 – Organisation der Feuerwehr
+
+ID: wts-b-1-01
+Typ: Freitext
+Frage: Wie heißt das Motto der Feuerwehrjugend?
+Antwort: Sport, Spiel, Spaß und Ausbildung
+Quelle: S. 5, Station 1, Nr. 1
+
+ID: wts-b-1-02
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Wie heißt der Kommandant deiner Feuerwehr?
+Antwort:
+  Feuerwehrkommandant:
+  DGR Vorname Nachname
+Quelle: S. 5, Station 1, Nr. 2
+
+ID: wts-b-1-03
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Wie heißt der Kommandant-Stellvertreter deiner Feuerwehr?
+Antwort:
+  Feuerwehrkommandant-Stellvertreter:
+  DGR Vorname Nachname
+Quelle: S. 5, Station 1, Nr. 3
+
+ID: wts-b-1-04
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Wie heißt der Ortsfeuerwehrjugendbeauftragte deiner Feuerwehr?
+Antwort:
+  Ortsfeuerwehrjugendbeauftragter:
+  DGR Vorname Nachname
+Quelle: S. 5, Station 1, Nr. 4
+
+ID: wts-b-1-05
+Typ: Freitext
+Frage: Wer ist für die Feuerwehrjugend in der Feuerwehr zuständig?
+Antwort: Der Ortsfeuerwehrjugendbeauftragte.
+Quelle: S. 5, Station 1, Nr. 5
+
+ID: wts-b-1-06
+Typ: Freitext
+Frage: Ab wann darf man der Feuerwehrjugend beitreten?
+Antwort: Ab dem 1. Jänner des Jahres, in welchem man seinen 10. Geburtstag feiert.
+Quelle: S. 5, Station 1, Nr. 6
+
+ID: wts-b-1-07
+Typ: Freitext
+Frage: Welche Einteilung gibt es in der Feuerwehrjugend?
+Antwort:
+  Feuerwehrjugend 1 – vom 10. bis zum vollendeten 12. Lebensjahr
+  Feuerwehrjugend 2 – ab dem 12. Geburtstag bis zum Übertritt in den Aktivstand
+Quelle: S. 6, Station 1, Nr. 7
+
+ID: wts-b-1-08
+Typ: Freitext
+Frage: Wie heißt der Schutzpatron der Feuerwehr?
+Antwort: Heiliger Florian
+Quelle: S. 6, Station 1, Nr. 8
+
+ID: wts-b-1-09
+Typ: Freitext
+Frage: Welche Aufgabe hat die Feuerwehr?
+Antwort: Die Feuerwehr rettet Menschen und Tiere, löscht Brände, hilft bei Verkehrsunfällen und schützt die Umwelt.
+Quelle: S. 6, Station 1, Nr. 9
+
+ID: wts-b-1-10
+Typ: Freitext
+Frage: Bei welchen Veranstaltungen oder Bewerben darf ich in der FJ 1 mitmachen?
+Antwort:
+  • Wintersporttag der Feuerwehrjugend
+  • Bereichs- und Landesjugendlager
+  • Wissenstestspiel
+  • Bewerbsspiel
+  • Friedenslichtübergabe
+  • Alle Veranstaltungen in der eigenen Feuerwehr, sofern es das Gesetz zulässt
+Quelle: S. 6, Station 1, Nr. 10
+
+ID: wts-b-1-11
+Typ: Freitext
+Frage: Aus wie vielen Jugendlichen besteht ein Team für das FJ Bewerbsspiel?
+Antwort: Aus zwei Jugendlichen
+Quelle: S. 6, Station 1, Nr. 11
+
+ID: wts-b-1-12
+Typ: Freitext
+Frage: Bei welchem Bewerb bekomme ich das Bewerbsspielabzeichen bzw. das Wissenstestspielabzeichen?
+Antwort:
+  Das Bewerbsspielabzeichen beim Landesjugendbewerbsspiel.
+  Das Wissenstestspielabzeichen beim Wissenstestspiel.
+Quelle: S. 6, Station 1, Nr. 12
+
+ID: wts-b-1-13
+Typ: Freitext
+Frage: Wann darfst du deine Uniform tragen?
+Antwort: Wenn seitens der Feuerwehr der Auftrag dazu erteilt wird.
+Quelle: S. 6, Station 1, Nr. 13
+
+ID: wts-b-1-14
+Typ: Freitext
+Frage: Was musst du machen, wenn dir im Feuerwehrhaus etwas Besonderes auffällt?
+Antwort: Ich muss es einem aktiven Feuerwehrmitglied (Jugendbeauftragten) mitteilen.
+Quelle: S. 7, Station 1, Nr. 14
+
+ID: wts-b-1-15
+Typ: Freitext
+Frage: Was ist zu tun, wenn ich an einer Übung nicht teilnehmen kann?
+Antwort: Ich muss vor der Übung dem Ortsjugendbeauftragten Bescheid geben.
+Quelle: S. 7, Station 1, Nr. 15
+
+## Abschnitt: Station 2 – Fahrzeug-, Gerätekunde und Knoten
+
+ID: wts-b-2-01
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Welche Feuerwehrfahrzeuge besitzt deine Feuerwehr? Taktische Fahrzeugname Bezeichnung
+Antwort: Mannschaftstransportfahrzeug z. B. MTF
+Quelle: S. 8, Station 2, Nr. 1
+
+ID: wts-b-2-02
+Typ: Freitext
+Frage: Zeige und erkläre eine Kübelspritze.
+Antwort: Die Kübelspritze dient zum Löschen von Bränden mit festen Brennstoffen in der Entstehungsphase. Die Kübelspritze hat eine doppelwirkende Pumpe, die das Wasser aus dem Behälter fördert. Bei kleineren Bränden kann rasch vorgegangen werden.
+Lösungsbild: /quiz/wissenstestspiel-bronze/2-02-bild.webp 249x433
+Quelle: S. 8, Station 2, Nr. 2
+
+ID: wts-b-2-03
+Typ: Freitext
+Status: ungeklärt
+Grund: Im Dokument ist keine Lösung angegeben.
+Frage: Zeige und erkläre einen Feuerlöscher.
+Quelle: S. 9, Station 2, Nr. 3
+
+ID: wts-b-2-04
+Typ: Freitext
+Frage: Zeige und nenne ein Beispiel für den Einsatz eines D-Druckschlauches.
+Antwort:
+  Ein D-Druckschlauch dient zum Befördern des Löschwassers bei einer Kübelspritze. Der
+  D-Druckschlauch wird an der Kübelspritze und am D-Strahlrohr angekuppelt.
+Quelle: S. 10, Station 2, Nr. 4
+
+ID: wts-b-2-05
+Typ: Freitext
+Frage: Zeige und erkläre einen A-B-C- Pulverlöscher.
+Antwort: Der ABC-Pulverlöscher dient zum Löschen von Bränden mit festen, flüssigen und gasförmigen Brennstoffen.
+Quelle: S. 10, Station 2, Nr. 5
+
+ID: wts-b-2-06
+Typ: Freitext
+Frage: Zeige und erkläre einen Wasserlöscher.
+Antwort: Der Wasserlöscher dient zum Löschen von Bränden mit festen Brennstoffen.
+Quelle: S. 10, Station 2, Nr. 6
+
+ID: wts-b-2-07
+Typ: Freitext
+Frage: Zeige und erkläre ein Pannendreieck.
+Antwort:
+  Ein Pannendreieck muss in jedem Fahrzeug vorhanden sein (auch in einem Feuerwehrfahrzeug). Das Pannendreieck wird zur Absicherung einer Unfallstelle verwendet.
+  Hinweis:
+  Bei den Fragen 8 – 10 sind die gefragten Knoten bereits an einem Knotengestell angefertigt. Die
+  Bewerber müssen den gefragten Knoten lediglich erkennen.
+Quelle: S. 10, Station 2, Nr. 7
+
+ID: wts-b-2-08
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe – im Quiz nicht abbildbar.
+Frage: Zeige den Kreuzklank (Mastwurf).
+Quelle: S. 10, Station 2, Nr. 8
+
+ID: wts-b-2-09
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe – im Quiz nicht abbildbar.
+Frage: Zeige den Kreuzknoten (Rechter Knoten)!
+Quelle: S. 11, Station 2, Nr. 9
+
+ID: wts-b-2-10
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe – im Quiz nicht abbildbar.
+Frage: Zeige den Zimmermannsklank!
+Quelle: S. 11, Station 2, Nr. 10
+
+## Abschnitt: Station 3 – Unfall und Nachrichtendienst
+
+ID: wts-b-3-01
+Typ: Freitext
+Frage: Was bedeutet das Zeichen „Achtung Lawinengefahr“ und wie sieht es aus?
+Antwort:
+  Wenn das Zeichen auf der Piste aufgestellt ist, darf ich hier nicht hinunterfahren.
+  Es zeigt eine Hand, die „STOP“ bedeutet.
+Lösungsbild: /quiz/wissenstestspiel-bronze/3-01-bild.webp 270x354
+Quelle: S. 12, Station 3, Nr. 1
+
+ID: wts-b-3-02
+Typ: Freitext
+Frage: Was bedeutet das Zeichen „Achtung Hochspannung“ und wie sieht es aus?
+Antwort:
+  Gefährliche elektrische Spannung.
+  Ein gelbes Dreieck mit schwarzem Rand. In der Mitte des Dreiecks ist ein schwarzer Blitz. Darunter ein Schild mit „Hochspannung – Lebensgefahr“.
+Lösungsbild: /quiz/wissenstestspiel-bronze/3-02-bild.webp 322x361
+Quelle: S. 12, Station 3, Nr. 2
+
+ID: wts-b-3-03
+Typ: Freitext
+Frage: Wie wird die Feuerwehr vorwiegend alarmiert?
+Antwort: Per Telefon (Handy) mit der Notrufnummer 122.
+Quelle: S. 12, Station 3, Nr. 3
+
+ID: wts-b-3-04
+Typ: Freitext
+Frage: Wann wird die wöchentliche Sirenenprobe durchgeführt und wie lautet das Signal?
+Antwort:
+  • Jeden Samstag um 12 Uhr
+  • 15 Sekunden Dauerton
+Lösungsbild: /quiz/wissenstestspiel-bronze/3-04-bild.webp 192x204
+Quelle: S. 12, Station 3, Nr. 4
+
+ID: wts-b-3-05
+Typ: Freitext
+Frage: Wie lautet das Sirenensignal für einen Feuerwehreinsatz?
+Antwort: 3 x 15 Sekunden langer Dauerton mit 2 x 7 Sekunden Unterbrechung
+Lösungsbild: /quiz/wissenstestspiel-bronze/3-05-bild.webp 605x260
+Quelle: S. 13, Station 3, Nr. 5
+
+ID: wts-b-3-06
+Typ: Freitext
+Frage: Wozu werden bei der Feuerwehr Funkgeräte benötigt?
+Antwort: Um mit anderen Feuerwehren bei Übungen und Einsätzen sprechen zu können.
+Quelle: S. 13, Station 3, Nr. 6
+
+ID: wts-b-3-07
+Typ: Freitext
+Frage: Wenn es im Stiegenhaus brennt und du das Haus nicht mehr verlassen kannst, was machst du, bis die Feuerwehr eintrifft?
+Antwort: Ruhig bleiben, Türe zum Stiegenhaus mit einem nassen Tuch abdichten, Fenster öffnen, Feuerwehr auf mich aufmerksam machen.
+Quelle: S. 13, Station 3, Nr. 7
+
+ID: wts-b-3-08
+Typ: Freitext
+Frage: Warum soll man leere Spraydosen nicht ins Feuer werfen?
+Antwort: Es besteht Explosionsgefahr.
+Quelle: S. 13, Station 3, Nr. 8
+
+ID: wts-b-3-09
+Typ: Freitext
+Frage: Warum ist es wichtig, dass alle Mitglieder einer Feuerwehr eine Erste Hilfe Ausbildung haben?
+Antwort: Um Menschen bei Unfällen helfen zu können, zur Selbst- und Kameradenhilfe.
+Quelle: S. 13, Station 3, Nr. 9
+
+ID: wts-b-3-10
+Typ: Freitext
+Frage: Was muss bei einem Alarm beim Eintreffen im Feuerwehrhaus gemacht werden?
+Antwort:
+  • Statustaste 5 am Funkgerät drücken
+  • Einsatzinformation bei „Florian Steiermark“ bzw. der Bereichsflorianstation abfragen
+Quelle: S. 13, Station 3, Nr. 10
+
+ID: wts-b-3-11
+Typ: Freitext
+Frage: Wer nimmt den Notruf unter 122 entgegen?
+Antwort: Die Landesleitzentrale in Lebring bzw. die Bereichsflorianstationen.
+Quelle: S. 13, Station 3, Nr. 11
+
+ID: wts-b-3-12
+Typ: Freitext
+Frage: Welche Einsatzorganisationen, neben der Feuerwehr, kennst du?
+Antwort: Rettung, Polizei, Bergrettung, Wasserrettung, ….
+Quelle: S. 13, Station 3, Nr. 12
+
+ID: wts-b-3-13
+Typ: Freitext
+Frage: Wie lauten die Notrufnummern der Feuerwehr, Polizei, Rettung und Bergrettung?
+Antwort:
+  Feuerwehr: 122
+  Polizei: 133
+  Rettung: 144
+  Bergrettung: 140
+Quelle: S. 14, Station 3, Nr. 13
+
+ID: wts-b-3-14
+Typ: Freitext
+Frage: Wie lautet der Euro Notruf?
+Antwort: Euro Notruf: 112
+Quelle: S. 14, Station 3, Nr. 14
+
+ID: wts-b-3-15
+Typ: Freitext
+Frage: Kann ich den Notruf auch wählen, wenn ich keinen Empfang habe?
+Antwort: Ja, den Notruf kann ich immer wählen.
+Quelle: S. 14, Station 3, Nr. 15
+
+## Abschnitt: Station 4 – Löschlehre und Brandverhütung
+
+ID: wts-b-4-01
+Typ: Freitext
+Frage: Warum gibt es Rauchmelder?
+Antwort: Rauchmelder warnen bei starker Rauchentwicklung vor der Gefahr des Erstickens.
+Quelle: S. 15, Station 4, Nr. 1
+
+ID: wts-b-4-02
+Typ: Freitext
+Frage: Was macht man, wenn heißes Fett in der Pfanne zu brennen beginnt?
+Antwort:
+  Deckel auf die Pfanne geben, um das Feuer abzusticken.
+  „Achtung“ nie mit Wasser löschen!
+Quelle: S. 15, Station 4, Nr. 2
+
+ID: wts-b-4-03
+Typ: Freitext
+Frage: Was ist zu tun, wenn es brennt?
+Antwort: Feuerwehr über den Notruf 122 anrufen.
+Quelle: S. 15, Station 4, Nr. 3
+
+ID: wts-b-4-04
+Typ: Freitext
+Frage: Nenne drei Beispiele, bei denen Feuer für den Menschen nützlich ist?
+Antwort:
+  • Kerze
+  • Fackel
+  • Lagerfeuer
+  • Grillen
+  • Friedenslichtkerze
+  • …
+Quelle: S. 15, Station 4, Nr. 4
+
+ID: wts-b-4-05
+Typ: Freitext
+Frage: Wann ist das Feuer gefährlich? Nenne drei Beispiele!
+Antwort:
+  • Im Wald, wenn es trocken ist.
+  • Kerze bei trockenem Christbaum bzw. Adventkranz.
+  • In der Nähe von Benzin und Diesel.
+  • …
+Quelle: S. 15, Station 4, Nr. 5
+
+ID: wts-b-4-06
+Typ: Freitext
+Status: ungeklärt
+Grund: Im Dokument ist keine Lösung angegeben.
+Frage: Erkläre das Verbrennungsdreieck.
+Quelle: S. 16, Station 4, Nr. 6
+
+ID: wts-b-4-07
+Typ: Freitext
+Frage: Erkenne und erkläre einen Handscheinwerfer!
+Antwort: Dient in der Dunkelheit zum Ausleuchten der Einsatzstelle (z.B. Atemschutzeinsatz). Stand-, Blinklicht und Scheinwerferfunktion
+Lösungsbild: /quiz/wissenstestspiel-bronze/4-07-bild.webp 157x298
+Quelle: S. 16, Station 4, Nr. 7
+
+ID: wts-b-4-08
+Typ: Freitext
+Frage: Erkenne und erkläre einen Feuerwehrhelm!
+Antwort: Der Feuerwehrhelm dient zum Schutz bei Übungen und Einsätzen. Zusätzlich schützt das Visier die Augen.
+Lösungsbild: /quiz/wissenstestspiel-bronze/4-08-bild.webp 320x297
+Quelle: S. 16, Station 4, Nr. 8
+
+ID: wts-b-4-09
+Typ: Freitext
+Frage: Erkenne und erkläre eine Leiter!
+Antwort:
+  Mit einer Leiter kann man verschiedene Höhen überwinden. Es gibt verschiedene Leitern:
+  Mehrzweckleiter, Schiebeleiter, Steckleiter…
+Lösungsbild: /quiz/wissenstestspiel-bronze/4-09-bild.webp 382x289
+Quelle: S. 17, Station 4, Nr. 9
+
+ID: wts-b-4-10
+Typ: Freitext
+Frage: Erkenne und erkläre die Schutzbekleidung!
+Antwort: Die Einsatzbekleidung dient zum Schutz bei Übungen und Einsätzen. Zur Einsatzbekleidung zählen: Helm, Einsatzjacke, Einsatzhose, Stiefel und Handschuhe
+Lösungsbild: /quiz/wissenstestspiel-bronze/4-10-bild.webp 323x365
+Quelle: S. 17, Station 4, Nr. 10

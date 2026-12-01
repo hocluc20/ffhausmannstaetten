@@ -254,7 +254,15 @@ const imageOut = (req, url, alt) => {
   return mediaImage(media, req, alt) ?? { src: absoluteUrl(req, url), alt: alt || "" };
 };
 
-const historyOut = (req, row) => ({ ...row, image: imageOut(req, row.image_url, row.image_caption || row.title) });
+const historyOut = (req, row) => {
+  // Die Quellenangabe ist eine interne Arbeitshilfe der Redaktion.
+  const { source, ...rest } = row;
+  return {
+    ...rest,
+    ...(canSeeDrafts(req) ? { source } : {}),
+    image: imageOut(req, row.image_url, row.image_caption || row.title),
+  };
+};
 const houseOut = (req, row) => ({
   ...row,
   images: row.images.map((img) => ({ ...img, image: imageOut(req, img.url, img.caption || row.title) })),
@@ -503,21 +511,19 @@ api.delete("/vehicles/:id", requireWrite, (req, res) => {
 /* ------------------------------------------------------------ Einstellungen */
 
 /**
- * Kennzahlen der Startseite.
+ * Kennzahlen der Startseite: nur von der Redaktion gepflegte Werte
+ * (Mitglieder, Fahrzeuge, Gruendungsjahr).
  *
- * `stats.operationsThisYear` wird berechnet und nicht gespeichert: die Zahl
- * der Einsaetze soll sich aus den erfassten Einsaetzen ergeben und nicht von
- * Hand gepflegt werden. Sie ist deshalb auch per PATCH nicht setzbar.
+ * Eine Einsatzzahl gibt es bewusst nicht mehr: Auf der Website werden nicht
+ * alle Einsaetze veroeffentlicht, eine aus den Berichten gezaehlte Zahl waere
+ * also falsch. Die frueheren Schluessel lassen sich auch nicht setzen.
  */
-const COMPUTED_SETTINGS = new Set(["stats.operationsThisYear", "stats.year"]);
+const REMOVED_SETTINGS = new Set(["stats.operationsThisYear", "stats.year"]);
 
 const settingsPayload = () => {
-  const year = new Date().getFullYear();
-  return {
-    ...repo.listSettings(),
-    "stats.year": String(year),
-    "stats.operationsThisYear": String(repo.countOperations(year)),
-  };
+  const settings = { ...repo.listSettings() };
+  for (const key of REMOVED_SETTINGS) delete settings[key];
+  return settings;
 };
 
 api.get("/settings", (req, res) => {
@@ -526,11 +532,11 @@ api.get("/settings", (req, res) => {
 
 api.patch("/settings", requireSettings, (req, res) => {
   const body = req.body ?? {};
-  const rejected = Object.keys(body).filter((key) => COMPUTED_SETTINGS.has(key));
+  const rejected = Object.keys(body).filter((key) => REMOVED_SETTINGS.has(key));
   if (rejected.length) {
     return res.status(400).json({
       code: "rest_readonly_setting",
-      message: `${rejected.join(", ")} wird aus den erfassten Einsaetzen berechnet und kann nicht gesetzt werden.`,
+      message: `${rejected.join(", ")}: Einsatzzahlen werden nicht gefuehrt.`,
       data: { status: 400, rejected },
     });
   }

@@ -8,7 +8,6 @@ import { brand, NAV_BACKGROUND } from "../../theme";
 import Presence from "../motion/Presence";
 import MenuToggle from "./MenuToggle";
 import MenuPanel from "./MenuPanel";
-import NavBadge from "./NavBadge";
 import EventsTab from "./EventsTab";
 import { useScrollLock } from "../../hooks/useScrollLock";
 
@@ -291,7 +290,6 @@ const Header: React.FC = () => {
                                         }}
                                     >
                                         {item.text}
-                                        {item.badge && <NavBadge>{item.badge}</NavBadge>}
                                     </Box>
                                 </li>
                             ))}

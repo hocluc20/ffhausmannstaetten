@@ -244,9 +244,6 @@ const reloadFleet = async () => {
 const reloadPosts = async () => {
   state.posts = await request("/posts?per_page=100&status=any&_embed=1");
   renderPostList();
-  // Die Einsatzzahl des Jahres wird berechnet und aendert sich hierdurch mit.
-  state.settings = await request("/settings");
-  renderSettings();
 };
 
 const reloadMedia = async () => {
@@ -421,6 +418,9 @@ const openPost = (post) => {
   state.current = post;
   $("post-editor").hidden = false;
   $("post-placeholder").hidden = true;
+  // Handy/Tablet hochkant: Editor ersetzt die Liste („Schließen“ führt zurück).
+  $("view-posts").classList.add("is-editing");
+  if (window.matchMedia?.("(max-width: 860px)").matches) window.scrollTo(0, 0);
   $("delete-post").hidden = !post;
   $("post-editor-title").textContent = post ? "Einsatz bearbeiten" : "Neuer Einsatz";
 
@@ -471,6 +471,7 @@ const closeEditor = () => {
   state.current = undefined;
   $("post-editor").hidden = true;
   $("post-placeholder").hidden = false;
+  $("view-posts").classList.remove("is-editing");
   renderPostList();
 };
 
@@ -546,7 +547,7 @@ const GROUPS = [
   {
     slug: PARENTS.types,
     title: "Einsatz- und Tätigkeitsarten",
-    hint: "Jeder Eintrag bekommt genau eine davon. Nur Arten vom Typ „Einsatz“ zählen in die Einsatzzahl des Jahres auf der Startseite.",
+    hint: "Jeder Eintrag bekommt genau eine davon. Die Art entscheidet, ob er auf der Website als Einsatz oder als Tätigkeit erscheint.",
     nameLabel: "Kürzel / Name",
     descriptionLabel: "Beschreibung",
     hasKind: true,
@@ -715,9 +716,8 @@ const refreshCategories = async () => {
 /* --------------------------------------------------------- Kennzahlen ---- */
 
 /**
- * Die Startseite zaehlt diese Werte hoch. `stats.operationsThisYear` steht
- * bewusst nur zum Ablesen da: die Zahl ergibt sich aus den erfassten
- * Einsaetzen, damit sie nicht von Hand nachgepflegt werden muss.
+ * Die Startseite zaehlt diese Werte hoch. Eine Einsatzzahl gibt es bewusst
+ * nicht: nicht alle Einsaetze werden veroeffentlicht.
  */
 const SETTING_FIELDS = [
   { key: "stats.members", label: "Mitglieder", hint: "Aktivstand der Wehr" },
@@ -742,16 +742,6 @@ const renderSettings = () => {
       el("div", {}, []),
     ]));
   }
-
-  const year = state.settings["stats.year"] ?? new Date().getFullYear();
-  form.append(el("div", { className: "cat-row" }, [
-    el("div", {}, [
-      el("strong", { textContent: `Einsätze ${year}` }),
-      el("div", { className: "slug", textContent: "wird aus den erfassten Einsätzen berechnet" }),
-    ]),
-    el("div", { className: "computed", textContent: state.settings["stats.operationsThisYear"] ?? "0" }),
-    el("div", {}, []),
-  ]));
 
   const save = el("button", { className: "btn primary", textContent: "Kennzahlen speichern" });
   save.addEventListener("click", async () => {
@@ -1003,14 +993,17 @@ const textToSpecs = (text) =>
 const linesToList = (text) => text.split("\n").map((l) => l.trim()).filter(Boolean);
 
 /** Fotos: eine Zeile je Bild, "URL | Bildunterschrift". */
+// Eigene Uploads relativ anzeigen und speichern: Die API liefert volle
+// Adressen (je nach Zugriff http://), gespeichert werden darf nur /uploads/…
+// bzw. https - sonst lehnt der Server unveränderte Fahrzeuge ab.
 const photosToText = (photos) =>
-  photos.map((p) => (p.caption ? `${p.url} | ${p.caption}` : p.url)).join("\n");
+  photos.map((p) => { const url = toRelative(p.url); return p.caption ? `${url} | ${p.caption}` : url; }).join("\n");
 const textToPhotos = (text) =>
   linesToList(text).map((line) => {
     const at = line.indexOf("|");
     return at === -1
-      ? { url: line.trim(), caption: "" }
-      : { url: line.slice(0, at).trim(), caption: line.slice(at + 1).trim() };
+      ? { url: toRelative(line.trim()), caption: "" }
+      : { url: toRelative(line.slice(0, at).trim()), caption: line.slice(at + 1).trim() };
   });
 
 const vehicleCard = (vehicle) => {
@@ -1390,6 +1383,45 @@ $("second-cancel").addEventListener("click", async () => {
   await postJson("/auth/second-factor/cancel", {}).catch(() => {});
   showStep("password");
 });
+
+/* ------------------------------------------------ Tabellen als Karten ---- */
+
+/**
+ * Tabellenartige Listen (Mannschaft, Kategorien) zeigen ihre Spaltenköpfe
+ * nur auf breiten Bildschirmen. Damit jedes Feld auf dem Handy trotzdem
+ * beschriftet ist, bekommt jede Zelle den Text ihres Spaltenkopfs als
+ * data-label (per CSS nur schmal sichtbar). Eingabefelder werden dafür in
+ * eine Zelle gehüllt - Ereignisse und Werte bleiben unverändert.
+ */
+const labelTableRows = (root = document) => {
+  for (const head of root.querySelectorAll(".cat-row.head")) {
+    const labels = [...head.children].map((cell) => cell.textContent.trim());
+    let row = head.nextElementSibling;
+    for (; row; row = row.nextElementSibling) {
+      if (!row.classList.contains("cat-row") || row.classList.contains("head") || row.dataset.labeled) continue;
+      row.dataset.labeled = "1";
+      [...row.children].forEach((cell, index) => {
+        const label = labels[index];
+        if (!label) return;
+        if (/^(INPUT|SELECT|TEXTAREA|BUTTON)$/.test(cell.tagName)) {
+          const wrap = el("div", { className: "cell" });
+          cell.replaceWith(wrap);
+          wrap.append(cell);
+          cell = wrap;
+        }
+        cell.dataset.label = label;
+      });
+    }
+  }
+};
+if (typeof MutationObserver !== "undefined") {
+  let pending = false;
+  new MutationObserver(() => {
+    if (pending) return;
+    pending = true;
+    queueMicrotask(() => { pending = false; labelTableRows(); });
+  }).observe(document.getElementById("app") ?? document.body, { childList: true, subtree: true });
+}
 
 $("nav-toggle").addEventListener("click", () => {
   const bar = document.querySelector(".topbar");

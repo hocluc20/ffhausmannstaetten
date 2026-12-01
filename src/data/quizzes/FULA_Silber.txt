@@ -1,0 +1,7 @@
+# Funkleistungsabzeichen (FULA) – Silber
+#
+# Die Richtlinie FULA Silber enthält keinen Fragenkatalog: alle Disziplinen
+# sind praktische Aufgaben (Einsatztagebuch, Presseinformation, Funkgespräche,
+# Lageskizze, taktische Zeichen, Übermitteln von Nachrichten).
+# Sobald Fragen vorliegen, können sie hier im gewohnten Format ergänzt werden.
+# Format und Regeln: siehe README.md in diesem Ordner.

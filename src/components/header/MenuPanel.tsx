@@ -8,7 +8,6 @@ import MailOutlineIcon from "@mui/icons-material/EmailOutlined";
 import { COMMANDER_LINK, NavItem } from "../../config/navigation";
 import { ISettings, telHref } from "../../common/models/ISettings";
 import { brand } from "../../theme";
-import NavBadge from "./NavBadge";
 import SocialLinks from "../social/SocialLinks";
 
 interface MenuPanelProps {
@@ -113,8 +112,6 @@ const MenuPanel = forwardRef<HTMLDivElement, MenuPanelProps>(({ id, items, barHe
                                         },
                                     }}
                                 >
-                                    {/* "Neu" steht links vor dem Planspiel. */}
-                                    {entry.badge && <NavBadge>{entry.badge}</NavBadge>}
                                     <span className="label">{entry.text}</span>
                                     <ArrowForwardIcon className="arrow" aria-hidden="true" />
                                 </Box>

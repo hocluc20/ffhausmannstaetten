@@ -1,0 +1,12 @@
+# Strahlenschutz – Strahlenschutz-Leistungsbewerb
+#
+# INTERN – zur weiteren Bearbeitung:
+# Noch keine Fragen. Ausgangspunkt war die Informationsseite des LFV Steiermark
+# zum Strahlenschutz-Leistungsbewerb in Bronze. Diese und die übrigen Seiten des
+# Sachgebiets Strahlenschutz enthalten keinen Fragen- und Antwortkatalog; der
+# Bewerb wird nach einem eigenen, organisationsübergreifenden Regelwerk mit
+# praktischen Stationen durchgeführt. Es wurden daher keine Fragen übernommen
+# und keine erfunden.
+#
+# Sobald offizielle Fragenunterlagen vorliegen, die Fragen hier im gewohnten
+# Format ergänzen (siehe README.md) – die Stufe wird dann automatisch freigeschaltet.

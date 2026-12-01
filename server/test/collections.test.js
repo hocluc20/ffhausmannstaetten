@@ -94,6 +94,17 @@ test("Geschichte: anlegen, chronologisch sortieren, deaktivieren", async () => {
   assert.deepEqual(mine(all), ["Früher", "Später"], "Redaktion sieht auch deaktivierte");
 });
 
+test("Geschichte: Quellenangabe nur fuer die Redaktion", async () => {
+  const created = await (await api("/history", send("POST", { year: "1877", title: "Mit Quelle", source: "Chronik S. 27" }, EDITOR))).json();
+  assert.equal(created.source, "Chronik S. 27");
+  const publicEntry = (await (await api("/history")).json()).find((e) => e.id === created.id);
+  assert.ok(publicEntry, "oeffentlich sichtbar");
+  assert.equal("source" in publicEntry, false, "keine Quelle in der oeffentlichen Antwort");
+  const editorEntry = (await (await api("/history", { headers: EDITOR })).json()).find((e) => e.id === created.id);
+  assert.equal(editorEntry.source, "Chronik S. 27");
+  await api(`/history/${created.id}`, send("DELETE", undefined, EDITOR));
+});
+
 test("Geschichte: manuelle Reihenfolge", async () => {
   await api("/settings", send("PATCH", { "history.order": "manual" }, EDITOR));
   const all = await (await api("/history?include_inactive=1", { headers: EDITOR })).json();

@@ -33,9 +33,6 @@ interface OperationFilterProps {
     onChange: (next: OperationFilterValue) => void;
     /** Alle gepflegten Arten - kommt aus dem Adminbereich. */
     types: IType[];
-    /** Wie viele Einträge die aktuelle Auswahl übrig lässt. */
-    resultCount: number;
-    totalCount: number;
 }
 
 const KIND_TABS: { value: KindFilter; label: string }[] = [
@@ -56,8 +53,6 @@ const OperationFilter: React.FC<OperationFilterProps> = ({
     value,
     onChange,
     types,
-    resultCount,
-    totalCount,
 }) => {
     const set = (patch: Partial<OperationFilterValue>) => onChange({ ...value, ...patch });
 
@@ -127,12 +122,6 @@ const OperationFilter: React.FC<OperationFilterProps> = ({
                         );
                     })}
                 </Box>
-
-                <Typography variant="body2" color="text.secondary" sx={{ fontVariantNumeric: "tabular-nums" }}>
-                    {resultCount === totalCount
-                        ? `${totalCount} Einträge`
-                        : `${resultCount} von ${totalCount} Einträgen`}
-                </Typography>
             </Box>
 
             <Box

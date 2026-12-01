@@ -11,8 +11,8 @@ export interface IOperation {
     type?: IType,
     /**
      * Einsatz oder Tätigkeit. Leitet sich aus der Art ab; ohne zugeordnete
-     * Art gilt der Beitrag als Tätigkeit, damit er die Einsatzzahl nicht
-     * fälschlich erhöht.
+     * Art gilt der Beitrag als Tätigkeit, damit er nicht fälschlich als
+     * Einsatz erscheint.
      */
     kind: OperationKind,
     content: string,

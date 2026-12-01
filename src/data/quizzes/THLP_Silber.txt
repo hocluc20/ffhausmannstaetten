@@ -1,0 +1,543 @@
+# Technische Hilfeleistungsprüfung (THLP) – Silber
+# Fragenkatalog 1–60, je Frage genau eine richtige Antwort.
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+ID: thlp-1
+Typ: Einfachauswahl
+Frage: Wer übernimmt die Absicherung der Einsatzstelle?
+A: der Sicherungstrupp
+B: der Rettungstrupp
+C: der Gerätetrupp
+Richtig: A
+Quelle: S. 17, Nr. 1
+
+ID: thlp-2
+Typ: Einfachauswahl
+Frage: Welche Aufgaben hat der Maschinist durchzuführen?
+A: Erkunden der Einsatzstelle
+B: Brandschutz aufbauen
+C: Überwachen der Feuerlöschkreiselpumpe
+Richtig: C
+Quelle: S. 17, Nr. 2
+
+ID: thlp-3
+Typ: Einfachauswahl
+Frage: Welche Aussage ist bei Verwendung von Kabeltrommeln richtig?
+A: die Kabel sind jedenfalls ganz abzurollen
+B: die Kabeltrommel muss umgelegt werden
+C: das Kabel muss schwarz sein
+Richtig: A
+Quelle: S. 17, Nr. 3
+
+ID: thlp-4
+Typ: Einfachauswahl
+Frage: Welches Material darf mit der Schere nicht geschnitten werden?
+A: gehärtete Teile
+B: Fahrersitz
+C: Windschutzscheibe
+Richtig: A
+Quelle: S. 17, Nr. 4
+
+ID: thlp-5
+Typ: Einfachauswahl
+Frage: Wer ist für die Fahrgeschwindigkeit bei der Einsatzfahrt verantwortlich?
+A: der Fahrer
+B: der Gruppenkommandant
+C: der Einsatzleiter
+Richtig: A
+Quelle: S. 17, Nr. 5
+
+ID: thlp-6
+Typ: Einfachauswahl
+Frage: Was ist beim Einsatz eines Trennschleifers zu beachten?
+A: Entzündungstemperatur verdoppelt sich
+B: Brandgefahr beachten, Augenschutz verwenden
+C: keine besonderen Maßnahmen erforderlich
+Richtig: B
+Quelle: S. 17, Nr. 6
+
+ID: thlp-7
+Typ: Einfachauswahl
+Frage: Wie werden stark blutende Wunden behandelt?
+A: mit Heilsalben bestreichen
+B: Wunde keimfrei abdecken (Druckverband)
+C: Wunde ausbluten lassen
+Richtig: B
+Quelle: S. 17, Nr. 7
+
+ID: thlp-8
+Typ: Einfachauswahl
+Frage: Wann dürfen Blaulicht und Folgetonhorn verwendet werden?
+A: bei allen Ausrückungen
+B: nur bei Gefahr in Verzug, Fahrten zum Einsatz, an der Einsatzstelle
+C: wenn der Kraftfahrer will
+Richtig: B
+Quelle: S. 17, Nr. 8
+
+ID: thlp-9
+Typ: Einfachauswahl
+Frage: Woran erkennt man ein Greifzugseil?
+A: an der geschmiedeten Spitze an der einen Seite und am Haken am anderen Ende
+B: an der speziellen Einfärbung
+C: an der genormten Länge von 5 m
+Richtig: A
+Quelle: S. 18, Nr. 9
+
+ID: thlp-10
+Typ: Einfachauswahl
+Frage: Welche Aufgaben hat der Gruppenkommandant beim Einsatz Technische Hilfeleistung?
+A: Er unterstützt den Rettungstrupp
+B: Überwachung der Feuerlöschkreiselpumpe
+C: der GK erkundet, leitet den Einsatz und ist an keinen festen Platz gebunden
+Richtig: C
+Quelle: S. 18, Nr. 10
+
+ID: thlp-11
+Typ: Einfachauswahl
+Frage: Welche Geräte entnimmt der Gerätetrupp selbst oder gemeinsam mit anderen aus dem Einsatzfahrzeug?
+A: Lichtfluter, Stativ und Kabeltrommel
+B: Warnblinkleuchten
+C: Verkehrsleitkegel
+Richtig: A
+Quelle: S. 18, Nr. 11
+
+ID: thlp-12
+Typ: Einfachauswahl
+Frage: Welcher Stoff gehört zur Brandklasse A?
+A: Holz
+B: Benzin
+C: Propangas
+Richtig: A
+Quelle: S. 18, Nr. 12
+
+ID: thlp-13
+Typ: Einfachauswahl
+Frage: Was ist die Zündtemperatur?
+A: niedrigste Temperatur, bei der sich ein brennbarer Stoff an Luft entzündet
+B: mittlere Temperatur, bei der sich ein brennbarer Stoff an Luft entzündet
+C: höchste Temperatur, bei der sich ein brennbarer Stoff an Luft entzündet
+Richtig: A
+Quelle: S. 18, Nr. 13
+
+ID: thlp-14
+Typ: Einfachauswahl
+Frage: Wie groß soll der Abstand zwischen Warnzeichen und Unfallstelle sein?
+A: mindestens 30 Meter
+B: allgemein ca. 100 Meter
+C: auf Landes-, und Bundesstraßen ca. 150 - 250 m, auf Autobahnen 250 - 400 m
+Richtig: C
+Quelle: S. 18, Nr. 14
+
+ID: thlp-15
+Typ: Einfachauswahl
+Frage: Wer trägt bei Einsätzen im Straßen- Verkehrsbereich Warnkleidung (z.B.: Warnwesten...)?
+A: Feuerwehrsanitäter
+B: alle Einsatzkräfte
+C: Gruppenkommandant und Rettungstrupp
+Richtig: B
+Quelle: S. 18, Nr. 15
+
+ID: thlp-16
+Typ: Einfachauswahl
+Frage: Welche Maßnahmen sin bei erkennbarer Strahlengefahr zu treffen?
+A: Strahlenschutztrupp alarmieren und großräumig absperren
+B: Gebäude evakuieren
+C: Strahlenbehälter mit Wasser- Sprühstrahl kühlen
+Richtig: A
+Quelle: S. 18, Nr. 16
+
+ID: thlp-17
+Typ: Einfachauswahl
+Frage: Was bedeutet der Gefahrendiamant (Hommel)?
+A: Er gibt Hinweise auf Brandgefahr, Gesundheitsgefährdung, Reaktionsgefahr und besondere Hinweise
+B: Er gibt Hinweise auf die Einteilung in Gefahrgut- Klassen
+C: Er gibt Hinweise auf die Verpackungskennzeichnung
+Richtig: A
+Quelle: S. 19, Nr. 17
+
+ID: thlp-18
+Typ: Einfachauswahl
+Frage: Welche Aussage über den Einsatz von Vollkörperschutzanzügen bei Gefahrguteinsätzen ist richtig?
+A: Beständigkeitslisten beachten
+B: Gesichtsschutz tragen
+C: Einsatzzeit maximal 60 Minuten
+Richtig: A
+Quelle: S. 19, Nr. 18
+
+ID: thlp-19
+Typ: Einfachauswahl
+Frage: Was bedeutet die Gefahrnummer 80?
+A: radioaktiver Stoff
+B: brandfördernder Stoff
+C: ätzender oder schwach ätzender Stoff
+Richtig: C
+Quelle: S. 19, Nr. 19
+
+ID: thlp-20
+Typ: Einfachauswahl
+Frage: Welche Fahrzeuge sind speziell für technische Hilfeleistung ausgerüstet?
+A: Tanklöschfahrzeug TLF
+B: Kleinlöschfahrzeug KLF
+C: Rüstlöschfahrzeug RLF
+Richtig: C
+Quelle: S. 19, Nr. 20
+
+ID: thlp-21
+Typ: Einfachauswahl
+Frage: Wie werden bewusstlose Patienten gelagert?
+A: in der Rautek Lagerung
+B: in der stabilen Seitenlagerung
+C: Kopf in Schräglage bringen
+Richtig: B
+Quelle: S. 19, Nr. 21
+
+ID: thlp-22
+Typ: Einfachauswahl
+Frage: Welche zusätzliche Schutzausrüstung ist beim Arbeiten mit Motokettensägen zu tragen?
+A: Feuerwehrhelm mit Gesichtsschutz und Schnittschutzhose verwenden
+B: keine zusätzlichen Maßnahmen erforderlich
+C: Hitzeschutzbekleidung
+Richtig: A
+Quelle: S. 19, Nr. 22
+
+ID: thlp-23
+Typ: Einfachauswahl
+Frage: Wozu dient eine feste Rolle?
+A: zum Verankern der Anschlagmittel
+B: zum Umlenken von Zugkräften
+C: zum Verdoppeln der Zugkräfte
+Richtig: B
+Quelle: S. 19, Nr. 23
+
+ID: thlp-24
+Typ: Einfachauswahl
+Frage: Welcher Stoff gehört zur Brandklasse B?
+A: Holz
+B: Benzin
+C: Propangas
+Richtig: B
+Quelle: S. 19, Nr. 24
+
+ID: thlp-25
+Typ: Einfachauswahl
+Frage: Was ist bei einem Verkehrsunfall mit eingeklemmter Person bereitzustellen?
+A: Gefahrgut Nachschlagwerke
+B: Handfeuerlöscher, betriebsbereites Strahlrohr
+C: Löschdecke
+Richtig: B
+Quelle: S. 20, Nr. 25
+
+ID: thlp-26
+Typ: Einfachauswahl
+Frage: Zu welchem Zweck werden Warnzeichen und Blinkleuchten eingesetzt?
+A: zum Absichern der Unfallstelle
+B: zum Erkennen als Einsatzfahrzeug
+C: zum Einweisen von weiteren Kräften
+Richtig: A
+Quelle: S. 20, Nr. 26
+
+ID: thlp-27
+Typ: Einfachauswahl
+Frage: Wer ist für die Verkehrsregelung an der Einsatzstelle zuständig?
+A: die Polizei
+B: die Maschinisten
+C: die Verkehrsregler der Feuerwehr
+Richtig: A
+Quelle: S. 20, Nr. 27
+
+ID: thlp-28
+Typ: Einfachauswahl
+Frage: Welche Vorschrift gilt für den Transport gefährlicher Güter auf der Straße?
+A: Bundesgesetzblatt
+B: Straßentransportgesetz
+C: Übereinkommen über Transport gefährlicher Güter (ADR), Gefahrgutbeförderungsgesetz (GGBG)
+Richtig: C
+Quelle: S. 20, Nr. 28
+
+ID: thlp-29
+Typ: Einfachauswahl
+Frage: Was sagt uns die Gefahrnummer 33?
+A: entzündbarer flüssiger Stoff (Flammpunkt über 23°C)
+B: leicht entzündbarer flüssiger Stoff (Flammpunkt unter 23°C)
+C: entzündbarer fester Stoff (Flammpunkt über 23°C)
+Richtig: B
+Quelle: S. 20, Nr. 29
+
+ID: thlp-30
+Typ: Einfachauswahl
+Frage: Was bedeutet ein 300 mm breiter, oranger umlaufender Streifen an einem Eisenbahnkesselwagen?
+A: allgemeine Firmenbezeichnung
+B: brennbare Flüssigkeiten im Kesselwaggon
+C: Kesselwaggon für flüssige Gase
+Richtig: C
+Quelle: S. 20, Nr. 30
+
+ID: thlp-31
+Typ: Einfachauswahl
+Frage: Welches sind Atemgifte mit Reiz- und Ätzwirkung?
+A: Kohlendioxid
+B: Ammoniak, Chlor
+C: Kohlenmonoxid
+Richtig: B
+Quelle: S. 20, Nr. 31
+
+ID: thlp-32
+Typ: Einfachauswahl
+Frage: Wie viele Kabeltrommeln dürfen hintereinander geschaltet werden?
+A: maximal eine Trommel 25 m
+B: unbegrenzt
+C: maximal zwei Trommeln je 50 m
+Richtig: C
+Quelle: S. 20, Nr. 32
+
+ID: thlp-33
+Typ: Einfachauswahl
+Frage: Welche Hilfsmaßnahme hat bei allen Einsätzen Vorrang?
+A: Menschenrettung
+B: Brandbekämpfung
+C: Sicherung loser Teile
+Richtig: A
+Quelle: S. 21, Nr. 33
+
+ID: thlp-34
+Typ: Einfachauswahl
+Frage: Was gehört zur persönlichen Schutzausrüstung des Rettungs- Trupps?
+A: Einsatzbekleidung, Sicherheitshandschuhe, Sicherheitsstiefel, Feuerwehrhelm mit Gesichtsschutz, gemäß Uniformierungsrichtlinie in der gültigen Fassung
+B: Einmal- Untersuchungshandschuhe
+C: Kennzeichnung "Einsatzleiter" und Handsprechfunkgerät
+Richtig: A
+Quelle: S. 21, Nr. 34
+
+ID: thlp-35
+Typ: Einfachauswahl
+Frage: Wer bedient das Hydraulikaggregat?
+A: der Maschinist
+B: der Melder
+C: der Gerätetrupp
+Richtig: A
+Quelle: S. 21, Nr. 35
+
+ID: thlp-36
+Typ: Einfachauswahl
+Frage: Welche Vorteile bringt der Einsatz von hydraulischen Rettungsgeräten?
+A: geringe Anschaffungskosten
+B: schnelle, erschütterungsfreie und funkenfreie Arbeit
+C: Umweltrentabilität
+Richtig: B
+Quelle: S. 21, Nr. 36
+
+ID: thlp-37
+Typ: Einfachauswahl
+Frage: Welche zusätzliche Schutzausrüstung ist beim Arbeiten mit dem Spreizer zu tragen?
+A: Gesichtsschutz
+B: Sicherheitsstiefel
+C: Gehörschutz
+Richtig: A
+Quelle: S. 21, Nr. 37
+
+ID: thlp-38
+Typ: Einfachauswahl
+Frage: Welche Löschmittel können bei einem Autoreifenbrand eingesetzt werden?
+A: Wasser - Vollstrahl
+B: Feuerpatsche
+C: Löschdecke
+Richtig: A
+Quelle: S. 21, Nr. 38
+
+ID: thlp-39
+Typ: Einfachauswahl
+Frage: Welcher Stoff gehört zur Brandklasse C?
+A: Holz
+B: Benzin
+C: Propangas
+Richtig: C
+Quelle: S. 21, Nr. 39
+
+ID: thlp-40
+Typ: Einfachauswahl
+Frage: In welchen Zeitabständen müssen Handfeuerlöscher überprüft werden?
+A: alle zwei Jahre
+B: alle zwei Monate
+C: Sichtprüfung monatlich
+Richtig: A
+Quelle: S. 21, Nr. 40
+
+ID: thlp-41
+Typ: Einfachauswahl
+Frage: Wie werden Einsatzfahrzeuge bei einem Verkehrsunfall aufgestellt?
+A: zwischen den Unfallfahrzeugen
+B: außerhalb der äußeren Absperrung
+C: vor der Einsatzstelle als Puffer zur Sicherung der Einsatzkräfte
+Richtig: C
+Quelle: S. 22, Nr. 41
+
+ID: thlp-42
+Typ: Einfachauswahl
+Frage: Welche Farbkennzeichnung von Druckgasflaschen ist richtig?
+A: rot ... brennbare Gase
+B: gelb ... Sauerstoff
+C: blau ... Acetylen
+Richtig: A
+Quelle: S. 22, Nr. 42
+
+ID: thlp-43
+Typ: Einfachauswahl
+Frage: Wie kann ausgetretenes Öl beseitigt werden?
+A: mit viel Wasser verdünnen
+B: Binden mit Natriumsulfat
+C: mit Ölbindemittel binden
+Richtig: C
+Quelle: S. 22, Nr. 43
+
+ID: thlp-44
+Typ: Einfachauswahl
+Frage: Wie werden Verpackungen gefährlicher Stoffe gekennzeichnet?
+A: durch Gefahrzettel
+B: durch Begleitpapiere
+C: keine direkte Kennzeichnung erforderlich
+Richtig: A
+Quelle: S. 22, Nr. 44
+
+ID: thlp-45
+Typ: Einfachauswahl
+Frage: Wann müssen Sicherheitshandschuhe getragen werden?
+A: während der Anfahrt zum Einsatzort
+B: bei offiziellen Dienstangelegenheiten
+C: beim Einsatz "Technische Hilfeleistung"
+Richtig: C
+Quelle: S. 22, Nr. 45
+
+ID: thlp-46
+Typ: Einfachauswahl
+Frage: Was bewirkt das Einscheren einer losen Rolle?
+A: Halbierung des Kraftweges
+B: Verdopplung der Zugkraft
+C: Halbierung der Zugkraft
+Richtig: B
+Quelle: S. 22, Nr. 46
+
+ID: thlp-47
+Typ: Einfachauswahl
+Frage: Wer darf einen Fremdkörper aus einer Wunde entfernen?
+A: Rettungstrupp
+B: Feuerwehrsanitäter
+C: Ärzte
+Richtig: C
+Quelle: S. 22, Nr. 47 (Antworten im Original mit d) e) f) bezeichnet)
+
+ID: thlp-48
+Typ: Einfachauswahl
+Frage: Worin besteht der Vorteil von Hebekissen?
+A: hohe Druckkompressibilität
+B: geringer Luftdruck
+C: leicht überall einsetzbar, man kann große Lasten heben
+Richtig: C
+Quelle: S. 22, Nr. 48
+
+ID: thlp-49
+Typ: Einfachauswahl
+Frage: Was ist beim Einsatz des Lichtfluters auf einem Stativ zu beachten?
+A: maximal 2 Scheinwerfer je Stativ
+B: maximale Stromstärke (Ampere) nicht überschreiten
+C: Stativ bei Wind mit Sturmleinen sichern
+Richtig: C
+Quelle: S. 23, Nr. 49
+
+ID: thlp-50
+Typ: Einfachauswahl
+Frage: Was bedeutet beim Feuerlöscher die Typenbezeichnung P6 oder alt G6?
+A: Prüffrist 6 Jahre
+B: befüllt mit 6 kg Germanium Löschpulver
+C: Handfeuerlöscher mit 6 kg Glutbrandpulver
+Richtig: C
+Quelle: S. 23, Nr. 50 (Antworten im Original mit d) e) f) bezeichnet)
+
+ID: thlp-51
+Typ: Einfachauswahl
+Frage: Welcher Stoff gehört zur Brandklasse D?
+A: Kunststoff
+B: Druckgase
+C: Magnesium
+Richtig: C
+Quelle: S. 23, Nr. 51
+
+ID: thlp-52
+Typ: Einfachauswahl
+Frage: Was ist zuerst beim Eintreffen am Verkehrsunfallort zu machen?
+A: Gefahrenzone erkunden
+B: Anzahl der Verletzten feststellen
+C: Unfallstelle absichern (Warnzeichen, Verkehrsleitkegel, Blinkleuchten...)
+Richtig: C
+Quelle: S. 23, Nr. 52
+
+ID: thlp-53
+Typ: Einfachauswahl
+Frage: Auf welcher Seite wird grundsätzlich abgesessen?
+A: auf der dem Verkehr abgewandten Seite
+B: es wird bis zur nächsten freien Stelle weitergefahren
+C: auf der dem Verkehr zugewandten Seite
+Richtig: A
+Quelle: S. 23, Nr. 53
+
+ID: thlp-54
+Typ: Einfachauswahl
+Frage: Was bedeutet die Gefahrnummer 30?
+A: brennbares Gas
+B: leicht entzündbarer Stoff
+C: entzündbarer flüssiger Stoff (Flammpunkt von 23°C bis 61°C)
+Richtig: C
+Quelle: S. 23, Nr. 54
+
+ID: thlp-55
+Typ: Einfachauswahl
+Frage: Wodurch kann die Ausbreitung von Mineralöl auf Gewässern verhindert werden?
+A: durch Senken des Wasserniveaus
+B: mit Ölsperren
+C: Besprengen der Wasseroberfläche
+Richtig: B
+Quelle: S. 23, Nr. 55
+
+ID: thlp-56
+Typ: Einfachauswahl
+Frage: Was bedeutet ein "X" vor der Gefahrnummer?
+A: der Stoff reagiert in gefährlicher Weise mit Wasser
+B: Behälter ist entleert, jedoch nicht gereinigt
+C: internationaler Transport
+Richtig: A
+Quelle: S. 23, Nr. 56
+
+ID: thlp-57
+Typ: Einfachauswahl
+Frage: Welche Behörde ist bei Unfällen mit Mineralölen auf Gewässern zu verständigen?
+A: die Bezirksverwaltungsbehörde
+B: das Straßen- und Brückenbauamt
+C: Mineralölverwaltungsbehörde
+Richtig: A
+Quelle: S. 24, Nr. 57
+
+ID: thlp-58
+Typ: Einfachauswahl
+Frage: Wie lange ist die mindeste Funktionsdauer eines tragbaren Feuerlöschers P12?
+A: ca. 15 Sekunden
+B: bis zur nächsten Überprüfung
+C: ca. 15 Minuten
+Richtig: A
+Quelle: S. 24, Nr. 58
+
+ID: thlp-59
+Typ: Einfachauswahl
+Frage: Welche zwei Tätigkeiten sind die wichtigsten auf Verkehrsflächen?
+A: Verständigung der Regionalmedien
+B: Einweisung nachkommender Kräfte
+C: Absichern der Unfallstelle und Menschenrettung
+Richtig: C
+Quelle: S. 24, Nr. 59
+
+ID: thlp-60
+Typ: Einfachauswahl
+Frage: Was bedeutet die G-A-M-S - Regel?
+A: Gefahr erkennen, Absichern, Menschenrettung durchführen, Spezialkräfte anfordern
+B: General, Adjunkt, Major, Schütze
+C: generell allgemeine Massen schätzen
+Richtig: A
+Quelle: S. 24, Nr. 60

@@ -1,0 +1,363 @@
+# Branddienstleistungsprüfung (BDLP) – Gold
+# Fragenkatalog Stufe III, je Frage genau eine richtige Antwort.
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+ID: bdlp-g-01
+Typ: Einfachauswahl
+Frage: Welche taktischen Einheiten gibt es bei der Feuerwehr?
+A: Die Gruppe und den Zug
+B: Den Trupp
+C: Kompanie
+Richtig: A
+Quelle: S. 20, Nr. 1
+
+ID: bdlp-g-02
+Typ: Einfachauswahl
+Frage: Wie heißt die kleinste taktische, selbständig einsetzbare Feuerwehreinheit?
+A: Der Trupp
+B: Der Zug
+C: Die Gruppe
+Richtig: C
+Quelle: S. 20, Nr. 2
+
+ID: bdlp-g-03
+Typ: Einfachauswahl
+Frage: Wie gliedert sich die Mannschaft einer Löschgruppe?
+A: Angriffs-, Wasser- und Schlauchtrupp
+B: Gruppenkommandant, Maschinist, Melder, Angriffs-, Wasser- und Schlauchtrupp
+C: Gruppenkommandant, Maschinist, Melder, Wasser- und Schlauchtrupp
+Richtig: B
+Quelle: S. 20, Nr. 3
+
+ID: bdlp-g-04
+Typ: Einfachauswahl
+Frage: Was ist ein Trupp?
+A: Teil eines Zuges
+B: Teil einer Gruppe, bestehend aus Truppführer und Truppmann, der mit erforderlichen Geräten eingesetzt wird
+C: Eine Gruppe mit Sonderaufgaben
+Richtig: B
+Quelle: S. 20, Nr. 4
+
+ID: bdlp-g-05
+Typ: Einfachauswahl
+Frage: Wie werden Brände nach Größe und Umfang unterteilt?
+A: Kleinbrände, Mittelbrände und Großbrände
+B: Feststoff- oder Flüssigkeitsbrände
+C: Metallbrände
+Richtig: A
+Quelle: S. 20, Nr. 5
+
+ID: bdlp-g-06
+Typ: Einfachauswahl
+Frage: Welche Aufgaben hat der Maschinist?
+A: Erkundung der Einsatzstelle
+B: Brandschutz aufbauen
+C: Bedienung und Überwachung der Feuerlöschpumpe
+Richtig: C
+Quelle: S. 20, Nr. 6
+
+ID: bdlp-g-07
+Typ: Einfachauswahl
+Frage: Welcher Stoff gehört zur Brandklasse C?
+A: Holz
+B: Propangas
+C: Benzin
+Richtig: B
+Quelle: S. 20, Nr. 7
+
+ID: bdlp-g-08
+Typ: Einfachauswahl
+Frage: Welche Angriffsarten gibt es?
+A: Innenangriff und Außenangriff
+B: Löschangriff
+C: Schaumangriff
+Richtig: A
+Quelle: S. 20, Nr. 8
+
+ID: bdlp-g-09
+Typ: Einfachauswahl
+Frage: Welche Angriffsformen unterscheidet man?
+A: Angriff mit HD-Rohr
+B: Frontalangriff und umfassender Angriff
+C: Angriff mit Schaumrohr
+Richtig: B
+Quelle: S. 20, Nr. 9
+
+ID: bdlp-g-10
+Typ: Einfachauswahl
+Frage: Wann wird ein Außenangriff durchgeführt?
+A: Wenn nicht genügend Atemluft vorhanden ist
+B: Immer
+C: Wenn ein Innenangriff nicht mehr möglich ist
+Richtig: C
+Quelle: S. 20, Nr. 10
+
+ID: bdlp-g-11
+Typ: Einfachauswahl
+Frage: Auf welcher Straßenseite wird bei stark befahrenen Straßen vom Einsatzfahrzeug abgesessen?
+A: Es wird bis zur nächsten freien Stelle gefahren
+B: Auf der dem Verkehr zugewandten Seite
+C: Auf der dem Verkehr abgewandten Seite
+Richtig: C
+Quelle: S. 20, Nr. 11
+
+ID: bdlp-g-12
+Typ: Einfachauswahl
+Frage: Was folgt der Erkundung und der Beurteilung der Lage an der Einsatzstelle?
+A: Der Einsatzbefehl
+B: Der Entschluss und der sich daraus ergebende Befehl
+C: Die Kontrolle
+Richtig: B
+Quelle: S. 21, Nr. 12
+
+ID: bdlp-g-13
+Typ: Einfachauswahl
+Frage: Wer hat beim Einsatz eine Befehlsstelle einzurichten?
+A: Jeder Kommandant einer eingesetzten taktischen Einheit
+B: Der Gruppenkommandant
+C: Der Zugskommandant
+Richtig: A
+Quelle: S. 21, Nr. 13
+
+ID: bdlp-g-14
+Typ: Einfachauswahl
+Frage: Welche Aufgaben hat der Gruppenkommandant beim Einsatz?
+A: Er unterstützt den Wassertrupp
+B: Erkundung der Lage und Führung der Gruppe
+C: Unterstützung des Angriffstrupps
+Richtig: B
+Quelle: S. 21, Nr. 14
+
+ID: bdlp-g-15
+Typ: Einfachauswahl
+Frage: Wie wirkt sich der Wind bei einem Brand aus?
+A: Er erleichtert die Löscharbeiten
+B: Er fördert die Verbrennung, erschwert die Löscharbeiten und bewirkt Funkenflug
+C: Er vermindert bzw. stoppt die Verbrennung
+Richtig: B
+Quelle: S. 21, Nr. 15
+
+ID: bdlp-g-16
+Typ: Einfachauswahl
+Frage: Welche Vorkehrungen müssen für das Eintreffen weiterer Einsatzkräfte getroffen werden?
+A: Aufstellen von Lotsen zur Einweisung und Übermittlung von Aufträgen
+B: Absperren der Einsatzstelle
+C: Absichern der Einsatzstelle
+Richtig: A
+Quelle: S. 21, Nr. 16
+
+ID: bdlp-g-17
+Typ: Einfachauswahl
+Frage: Wer bestimmt das Aufstellen einer Brandwache?
+A: Der Bürgermeister
+B: Der Abschnittsfeuerwehrkommandant
+C: Der Einsatzleiter
+Richtig: C
+Quelle: S. 21, Nr. 17
+
+ID: bdlp-g-18
+Typ: Einfachauswahl
+Frage: Welche Feuerwehr hat die Brandwache zu stellen?
+A: Eine Feuerwehr des Abschnittes
+B: Die örtlich zuständige Feuerwehr
+C: Jede beliebige Feuerwehr, welche sich am Einsatzort befindet
+Richtig: B
+Quelle: S. 21, Nr. 18
+
+ID: bdlp-g-19
+Typ: Einfachauswahl
+Frage: Wie schützt man sich gegen einen Flashover?
+A: Deckung hinter Türen, Mauervorsprüngen und dgl., Kühlen durch Wasser – Sprühstrahlstöße in die heiße Rauchgasschicht an der Decke
+B: Durch Erkundung der Lage
+C: Durch einen Innenangriff
+Richtig: A
+Quelle: S. 21, Nr. 19
+
+ID: bdlp-g-20
+Typ: Einfachauswahl
+Frage: Welche Hilfsmaßnahme hat bei allen Einsätzen Vorrang?
+A: Menschenrettung
+B: Brandbekämpfung
+C: Schutz der Nebengebäude
+Richtig: A
+Quelle: S. 21, Nr. 20
+
+ID: bdlp-g-21
+Typ: Einfachauswahl
+Frage: Welche Arten von Waldbränden unterscheidet man?
+A: Baumbrand
+B: Wipfelbrand
+C: Erdfeuer, Bodenfeuer, Vollfeuer
+Richtig: C
+Quelle: S. 21, Nr. 21
+
+ID: bdlp-g-22
+Typ: Einfachauswahl
+Frage: Mit wem hat der Einsatzleiter bei einem Waldbrand Kontakt aufzunehmen?
+A: Mit dem Bereichsfeuerwehrkommandanten
+B: Mit dem zuständigen Forstorgan
+C: Mit dem Landesfeuerwehrkommandanten
+Richtig: B
+Quelle: S. 21, Nr. 22
+
+ID: bdlp-g-23
+Typ: Einfachauswahl
+Frage: Wie werden stark blutende Wunden versorgt?
+A: Mit Heilsalben bestreichen
+B: Wunde ausbluten lassen
+C: Wunde keimfrei abdecken (z. B. Druckverband)
+Richtig: C
+Quelle: S. 22, Nr. 23
+
+ID: bdlp-g-24
+Typ: Einfachauswahl
+Frage: Welcher Stoff gehört zur Brandklasse D?
+A: Magnesium
+B: Kunststoff
+C: Druckgase
+Richtig: A
+Quelle: S. 22, Nr. 24
+
+ID: bdlp-g-25
+Typ: Einfachauswahl
+Frage: Wann dürfen Blaulicht und Folgetonhorn verwendet werden?
+A: Bei allen Ausfahrten
+B: Nur bei Gefahr im Verzug Fahrten zum Ort des Einsatzes
+C: Bei Fahrten zu Brandeinsätzen
+Richtig: B
+Quelle: S. 22, Nr. 25
+
+ID: bdlp-g-26
+Typ: Einfachauswahl
+Frage: Wann müssen umluftunabhängige Atemschutzgeräte verwendet werden?
+A: Wenn es brennt
+B: Wenn das Vorhandensein nicht atembarer Luft vermutet wird
+C: Bei einem Außenangriff
+Richtig: B
+Quelle: S. 22, Nr. 26
+
+ID: bdlp-g-27
+Typ: Einfachauswahl
+Frage: Wo wird der Zumischer eingebaut?
+A: Zweckmäßigerweise zwei Schlauchlängen vor dem Schaumrohr
+B: in die Zubringleitung
+C: beim Verteiler
+Richtig: A
+Quelle: S. 22, Nr. 27
+
+ID: bdlp-g-28
+Typ: Einfachauswahl
+Frage: Was bedeutet ein X vor der Gefahrnummer?
+A: Internationaler Transport
+B: Der Stoff reagiert in gefährlicher Weise mit Wasser
+C: Ein Behälter ist entleert, jedoch nicht gereinigt
+Richtig: B
+Quelle: S. 22, Nr. 28
+
+ID: bdlp-g-29
+Typ: Einfachauswahl
+Frage: Welche Einsatzarten gibt es?
+A: Angriff und Verteidigung
+B: Brandeinsatz
+C: Technischer Einsatz
+Richtig: A
+Quelle: S. 22, Nr. 29
+
+ID: bdlp-g-30
+Typ: Einfachauswahl
+Frage: Was ist die erste Aufgabe des Einsatzleiters an der Einsatzstelle?
+A: Erkundung der Lage
+B: Gruppe einteilen
+C: Einsatzbefehl geben
+Richtig: A
+Quelle: S. 22, Nr. 30
+
+ID: bdlp-g-31
+Typ: Einfachauswahl
+Frage: Was hat der Gruppenkommandant beim Einsatz eines Atemschutztrupps zu tun?
+A: Den Atemschutzeinsatz dem Florian melden
+B: Rettungstrupp anfordern und Außenüberwachung durchführen
+C: Außenüberwachung durchführen und den Einsatz dem Atemschutzbeauftragten melden
+Richtig: B
+Quelle: S. 22, Nr. 31
+
+ID: bdlp-g-32
+Typ: Einfachauswahl
+Frage: Wer bedient den Zumischer beim Einsatz eines Mittelschaumrohres?
+A: Der Wassertrupp
+B: Der Maschinist
+C: Der Wassertruppführer
+Richtig: C
+Quelle: S. 22, Nr. 32
+
+ID: bdlp-g-33
+Typ: Einfachauswahl
+Frage: Wer stellt die Löschwasserversorgung zwischen Hydrant und Tragkraftspritze bzw. Tanklöschfahrzeug her?
+A: Der Schlauchtrupp
+B: Der Maschinist
+C: Der Wassertrupp
+Richtig: C
+Quelle: S. 22, Nr. 33
+
+ID: bdlp-g-34
+Typ: Einfachauswahl
+Frage: Welche Arten von brennbaren Stoffen nach dem Aggregatszustand (Erscheinungsform) unterscheidet man?
+A: Holz, Kohle
+B: Benzin, Heizöl
+C: Feste, flüssige und gasförmige Stoffe
+Richtig: C
+Quelle: S. 23, Nr. 34
+
+ID: bdlp-g-35
+Typ: Einfachauswahl
+Frage: Was heißt Löschen?
+A: Beseitigen einer der Voraussetzungen für eine Verbrennung
+B: Mit Wasser löschen
+C: Mit Pulver löschen
+Richtig: A
+Quelle: S. 23, Nr. 35
+
+ID: bdlp-g-36
+Typ: Einfachauswahl
+Frage: Wo wird der Kühleffekt angewendet?
+A: Hauptsächlich bei Glutbränden (Brandklasse A)
+B: Bei Metallbränden (Brandklasse D)
+C: Bei Flüssigkeitsbränden (Brandklasse B)
+Richtig: A
+Quelle: S. 23, Nr. 36
+
+ID: bdlp-g-37
+Typ: Einfachauswahl
+Frage: Welche Geräte sind zur Erzeugung von Schwer- und Mittelschaum erforderlich?
+A: Schaumrohr und Zumischer mit Saugschlauch
+B: B-Strahlrohr
+C: HD- Strahlrohr
+Richtig: A
+Quelle: S. 23, Nr. 37
+
+ID: bdlp-g-38
+Typ: Einfachauswahl
+Frage: Soll man brennendes, unter Druck ausströmendes Gas löschen?
+A: Ja immer
+B: Nein, brennendes Gas ist immer ein kontrolliertes Gas
+C: Nein, unter Kontrolle abbrennen lassen
+Richtig: B
+Quelle: S. 23, Nr. 38
+
+ID: bdlp-g-39
+Typ: Einfachauswahl
+Frage: Welche Gefahren entstehen bei einem Rauchfangbrand?
+A: keine Gefahr, Rauchfang ausbrennen lassen
+B: Entzündung von brennbaren Stoffen und Bauteilen in Rauchfangnähe, Funkenflug
+C: Wasserschaden durch Löschwasser
+Richtig: B
+Quelle: S. 23, Nr. 39
+
+ID: bdlp-g-40
+Typ: Einfachauswahl
+Frage: Welches dieser Gase ist ein Atemgift mit Reiz- und Ätzwirkung?
+A: Kohlendioxid
+B: Ammoniak
+C: Kohlenmonoxid
+Richtig: B
+Quelle: S. 23, Nr. 40

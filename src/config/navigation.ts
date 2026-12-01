@@ -8,8 +8,6 @@ export interface NavItem {
     text: string;
     link: string;
     bar: boolean;
-    /** Kleines Abzeichen, z. B. für neue Bereiche. */
-    badge?: string;
 }
 
 export const NAV_ITEMS: NavItem[] = [
@@ -20,7 +18,8 @@ export const NAV_ITEMS: NavItem[] = [
     { text: "Geschichte", link: "/geschichte", bar: false },
     { text: "Feuerwehrhaus", link: "/feuerwehrhaus", bar: false },
     { text: "Kontakt", link: "/kontakt", bar: true },
-    { text: "Planspiel", link: "/planspiel", bar: true, badge: "Neu" },
+    { text: "Planspiel", link: "/planspiel", bar: true },
+    { text: "Quiz", link: "/quiz", bar: true },
     { text: "Impressum", link: "/impressum", bar: false },
 ];
 

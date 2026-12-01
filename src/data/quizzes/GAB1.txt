@@ -1,0 +1,1984 @@
+# GAB1 – Fragenkatalog mit Antworten (LFV Steiermark)
+# Ein gemeinsamer Fragenkatalog ohne Leistungsstufen.
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+## Abschnitt: Kapitel 2
+
+ID: ga1-k2-1
+Typ: Reihenfolge
+Frage: Was musst Du bei einem Gebäudeeinsturz tun? Ordne die Begriffe in der richtigen Reihenfolge…
+A: Absichern
+B: Räume durchsuchen
+C: Freiliegende Verletzte wegbringen
+D: Alarmieren
+E: Verschüttete orten und betreuen
+Richtig: A, D, C, B, E
+Quelle: S. 2, Nr. 1
+
+ID: ga1-k2-2
+Typ: Mehrfachauswahl
+Frage: Warum ist das Formalexerzieren für einen Feuerwehrmann wichtig?
+A: Formalexerzieren ist nicht wichtig, da das Image der Feuerwehr allein vom Erfolg der Einsätze abhängt
+B: Das Image der Feuerwehr hängt auch vom Auftreten jedes einzelnen Feuerwehrmitgliedes und der gesamten Feuerwehr bei den verschiedensten Anlässen in der Öffentlichkeit ab
+C: Weil als Feuerwehrmann Disziplin und Ordnung sonst zu wenig verinnerlicht werden
+Richtig: B
+Quelle: S. 2, Nr. 2
+
+ID: ga1-k2-3
+Typ: Mehrfachauswahl
+Frage: Was sind die wichtigsten Regeln für die Benützung von Feuerwehrhaus und Geräten?
+A: Feuerwehrhaus und Geräte dürfen nur bei Einsatz- und Übungsdienst, sowie allen angeordneten Tätigkeiten benützt werden
+B: Feuerwehrhaus und Geräte dürfen für Feste und Veranstaltungen benützt werden
+C: Feuerwehrhaus und Geräte dürfen immer von allen Feuerwehrmitgliedern benutzt werden
+Richtig: A
+Quelle: S. 2, Nr. 3
+
+ID: ga1-k2-4
+Typ: Mehrfachauswahl
+Frage: Welche Punkte muss eine Alarmierung beinhalten? Kreuze die richtigen Antworten an …
+A: Was
+B: Warum
+C: Wo
+D: Woher
+E: Wer
+F: Wie
+Richtig: A, C, E, F
+Quelle: S. 3, Nr. 4
+
+ID: ga1-k2-5
+Typ: Mehrfachauswahl
+Frage: Was musst du tun, wenn du vom Brand in einem Raum eingeschlossen bist und eine Flucht nicht mehr möglich ist? Kreuze die richtigen Antworten an …
+A: Weit weg vom Brand
+B: Türe öffnen
+C: Trotzdem versuchen ins Freie zu gelangen
+D: Fenster öffnen und Aufmerksamkeit erwecken
+E: Fenster schließen, sich verstecken und auf Rettung warten
+F: Türe schließen und abdecken
+Richtig: A, D, F
+Quelle: S. 3, Nr. 5
+
+ID: ga1-k2-6
+Typ: Reihenfolge
+Frage: Wie ist die richtige Reihenfolge bei Verhaltensmaßnahmen im Brandfall?
+A: Löschen
+B: Alarmieren
+C: Retten
+Richtig: B, C, A
+Quelle: S. 3, Nr. 6
+
+ID: ga1-k2-7
+Typ: Mehrfachauswahl
+Frage: Was musst Du bei einem Gärgasunfall beachten? Kreuze die richtigen Antworten an …
+A: Kerzentest durchführen
+B: Alarmieren (Bei der Rettung ohne einem Pressluftatmer besteht Lebensgefahr)
+C: Wenn möglich belüften
+Richtig: B, C
+Quelle: S. 4, Nr. 7
+
+ID: ga1-k2-8
+Typ: Mehrfachauswahl
+Frage: Wo soll die Feuerwehr erwartet werden?
+A: Hauptzufahrt
+B: Hintereingang
+Richtig: A
+Quelle: S. 4, Nr. 8
+
+ID: ga1-k2-9
+Typ: Reihenfolge
+Frage: Was musst Du bei Verkehrsunfällen mit Verletzten sofort tun? Ordne die Begriffe in der richtigen Reihenfolge …
+A: Zündquelle fernhalten
+B: Verletzte betreuen
+C: Unfallstelle absichern
+D: Alarmieren
+Richtig: C, D, A, B
+Quelle: S. 4, Nr. 9
+
+ID: ga1-k2-10
+Typ: Mehrfachauswahl
+Frage: Wie bist Du im Einsatz und im sonstigen Dienst versichert?
+A: Gar nicht
+B: So, als wäre es ein Arbeitsunfall
+Richtig: B
+Quelle: S. 4, Nr. 10
+
+ID: ga1-k2-11
+Typ: Mehrfachauswahl
+Frage: Was musst Du tun, wenn Du jemanden aus einem Eiseinbruch retten willst? Kreuze die richtigen Antworten an …
+A: Eine Leiter aufstellen
+B: Alarmieren
+C: Das Gewicht (eventuell unter Zuhilfenahme von Hilfsmitteln) auf eine möglichst große Fläche verteilen
+Richtig: B, C
+Quelle: S. 5, Nr. 11
+
+ID: ga1-k2-12
+Typ: Mehrfachauswahl
+Frage: Die Feuerwehren in Österreich werden unterteilt in … Kreuze die richtigen Antworten an …
+A: Betriebsfeuerwehren
+B: Unfreiwillige Feuerwehren
+C: Unternehmensfeuerwehren
+D: Berufsfeuerwehren
+E: Freiwillige Feuerwehren
+Richtig: A, D, E
+Quelle: S. 5, Nr. 12
+
+ID: ga1-k2-13
+Typ: Mehrfachauswahl
+Frage: Wem bist du zu Gehorsam verpflichtet?
+A: Dem Bürgermeister
+B: Meinen Vorgesetzten
+C: Niemanden
+Richtig: B
+Quelle: S. 5, Nr. 13
+
+ID: ga1-k2-14
+Typ: Zuordnung
+Frage: Ordne das jeweilige Fahrzeug der entsprechenden taktischen Bezeichnung zu!
+1: RLF
+2: DL-K
+3: KDOF
+4: ASF
+5: ÖEF (ÖL, OEF)
+A: Rüstlöschfahrzeug
+B: Atemschutzfahrzeug
+C: Öleinsatzfahrzeug
+D: Drehleiter mit Korb
+E: Kommandofahrzeug
+Richtig: 1-A, 2-D, 3-E, 4-B, 5-C
+Quelle: S. 6, Nr. 14
+
+ID: ga1-k2-15
+Typ: Mehrfachauswahl
+Frage: Was sind die grundsätzlichen Aufgaben der Feuerwehr?
+A: Straßenerhaltung
+B: Katastrophenschutz / -hilfe
+C: Technischer Hilfsdienst
+D: Feste veranstalten
+E: Übungsdienst / Erhaltung der Schlagkraft
+F: Brandschutz
+Richtig: B, C, E, F
+Quelle: S. 6, Nr. 15
+
+ID: ga1-k2-16
+Typ: Reihenfolge
+Frage: Was müssen Sie bei einem Stromunfall im Niederspannungsbereich (230 V, 400 V) zuerst tun? Ordne die Begriffe in der Reihenfolge …
+A: Notruf absetzen
+B: Erste-Hilfe Maßnahmen durchführen
+C: Den Verunglückten von einem gut isolierten Standort aus wegziehen.
+D: Die Stromleitung spannungsfrei schalten.
+Richtig: D, C, A, B
+Quelle: S. 6, Nr. 16
+
+## Abschnitt: Kapitel 3
+
+ID: ga1-k3-1
+Typ: Mehrfachauswahl
+Frage: Wie kann man sich vor gefährlichen Stoffen schützen?
+A: Durch Schutzanzüge bzw. Atemschutz oder ausreichenden Abstand
+B: Durch längere Aufenthaltszeit im Gefahrenbereich
+Richtig: A
+Quelle: S. 7, Nr. 1
+
+ID: ga1-k3-2
+Typ: Mehrfachauswahl
+Frage: Erkläre die GAMS Regel! Kreuze die richtigen Antworten an …
+A: Motoren warten
+B: Gefahr erkennen
+C: Spitzenkräfte anfordern
+D: Menschenrettung
+E: Grundsätze erklären
+F: Spezialkräfte anfordern
+G: Absperren, Absichern
+H: Alarmieren
+Richtig: B, D, F, G
+Quelle: S. 7, Nr. 2
+
+ID: ga1-k3-3
+Typ: Mehrfachauswahl
+Frage: Wann musst du als Feuerwehr- außer bei Verkehrsunfällen- noch absichern? Kreuze die richtigen Antworten an …
+A: … wenn Bauarbeiten auf der Fahrbahn durchgeführt werden
+B: … wenn eine Festveranstaltung auf der Fahrbahn stattfindet
+C: … wenn Gefahr für Einsatzkräfte besteht
+Richtig: C
+Quelle: S. 7, Nr. 3
+
+ID: ga1-k3-4
+Typ: Mehrfachauswahl
+Frage: Wie weit musst du auf Autobahnen absichern?
+A: mind. 80m; max. 200m
+B: ca. 250m und 400m
+C: Unmittelbar vor der Unfallstelle jedoch mind. ca. 100m
+Richtig: B
+Quelle: S. 8, Nr. 4
+
+ID: ga1-k3-5
+Typ: Mehrfachauswahl
+Frage: Welche Schritte werden im Rahmen der Patientenkontrolle aus Sicht der Ersten Hilfeleistung vorrangig durchgeführt?
+A: Zuerst Bewusstsein und dann Atmung kontrollieren
+B: Zuerst Blutung stillen und dann Atmung kontrollieren
+C: Beine und Arme hochlagern
+Richtig: A
+Quelle: S. 8, Nr. 5
+
+ID: ga1-k3-6
+Typ: Mehrfachauswahl
+Frage: Wie kann man gefährliche Stoffe erkennen?
+A: überhaupt nicht
+B: Durch die richtige Kennzeichnung bzw. Rauch, Flamme, Geräusche, Geruch (Reizwirkung)
+C: Auskunft beim Gemeindeamt
+Richtig: B
+Quelle: S. 8, Nr. 6
+
+ID: ga1-k3-7
+Typ: Mehrfachauswahl
+Frage: Welche spezielle Schutzausrüstung verwendest Du im Wasserdienst?
+A: Rettungsweste
+B: Helm
+C: Einsatzhandschuhe
+Richtig: A
+Quelle: S. 8, Nr. 7
+
+ID: ga1-k3-8
+Typ: Mehrfachauswahl
+Frage: Wodurch kannst Du Unfälle mit Einsatzgeräten vermeiden? Kreuze die richtigen Antworten an …
+A: Durch richtige Einschulung
+B: Durch den Verzicht auf Handschuhe, Stiefel und Helm
+C: Durch Tragen der Zivilbekleidung
+D: Durch richtige Handhabung und richtige Bedienung
+Richtig: A, D
+Quelle: S. 9, Nr. 8
+
+ID: ga1-k3-9
+Typ: Mehrfachauswahl
+Frage: Wie werden bewusstlose Personen gelagert?
+A: Rückenlage
+B: Beine hochlagern
+C: Stabile Seitenlage
+Richtig: C
+Quelle: S. 9, Nr. 9
+
+ID: ga1-k3-10
+Typ: Mehrfachauswahl
+Frage: Nenne Tätigkeiten bei deren Ausführung im Feuerwehrdienst Unfälle passieren können? Kreuze die richtigen Antworten an …
+A: Beim Wegräumen nach Übungen und Einsätzen
+B: Bei praktischen Übungen
+C: Bei Fahrten ins Feuerwehrhaus
+D: Bei Leistungsbewerben und praktische Prüfungen
+E: Bei Einsatzfahrten
+F: Bei Tätigkeiten am Einsatzort
+G: Bei Wartungsarbeiten
+Richtig: A, B, C, D, E, F, G
+Quelle: S. 9, Nr. 10
+
+ID: ga1-k3-11
+Typ: Mehrfachauswahl
+Frage: Was bedeutet die 3-A Regel bei Einsätzen mit gefährlichen Stoffen?
+A: Abstand – Aufenthalt – Abschirmung
+B: Ausbreitung – Atemgifte – Angstreaktion
+C: Atemschutz- Ablöschen - Abseilen
+Richtig: A
+Quelle: S. 10, Nr. 11
+
+ID: ga1-k3-12
+Typ: Mehrfachauswahl
+Frage: Wie kannst du dich gegen eine Infektion bei der Versorgung von Verunfallten schützen?
+A: Durch Tragen von Infektionshandschuhen
+B: Durch Tragen des Helmes und der Schutzjacke
+Richtig: A
+Quelle: S. 10, Nr. 12
+
+ID: ga1-k3-13
+Typ: Mehrfachauswahl
+Frage: Welche persönlichen Maßnahmen sind nach dem Einsatz mit gefährlichen Stoffen zu treffen?
+A: sofortige Nachbesprechung im Gasthaus
+B: Bekleidung wechseln und Körperreinigung (Duschen)
+C: Lagemeldung an den Kommandanten
+Richtig: B
+Quelle: S. 10, Nr. 13
+
+ID: ga1-k3-14
+Typ: Mehrfachauswahl
+Frage: Wie weit musst du auf Freilandstraßen außerhalb des Ortsgebietes absichern?
+A: ca. 150m – 250m
+B: Unmittelbar vor der Unfallstelle jedoch mind. 30m
+C: mind. 50m – max. 100m
+Richtig: A
+Quelle: S. 10, Nr. 14
+
+ID: ga1-k3-15
+Typ: Mehrfachauswahl
+Frage: Nenne 4 Unfallgefahren, welche beim Transport bzw. beim Tragen von Einsatzgeräten bestehen: Kreuze die richtigen Antworten an …
+A: Quetschen
+B: Vergiftung
+C: Stolpern
+D: Stürzen
+E: Ausrutschen
+Richtig: A, C, D, E
+Quelle: S. 11, Nr. 15
+
+ID: ga1-k3-16
+Typ: Mehrfachauswahl
+Frage: Wofür stehen die 4 E bei der Gefahrenmatrix (4A-1C-4E-Regel)?
+A: Eintreffen, Erkunden, Entscheiden, Entwickeln
+B: Erkrankung, Explosion, Elektrizität, Einsturz
+C: Elektrizität, Entlüftung, Explosion, Erdrutsch
+Richtig: B
+Quelle: S. 11, Nr. 16
+
+ID: ga1-k3-17
+Typ: Einfachauswahl
+Frage: Welcher der dargestellten Gefahrzettel symbolisiert einen ätzenden Stoff?
+A: Bild 1
+A-Bild: /quiz/ga1/k3-17-1.webp 227x248
+B: Bild 2
+B-Bild: /quiz/ga1/k3-17-2.webp 254x248
+C: Bild 3
+C-Bild: /quiz/ga1/k3-17-3.webp 237x248
+Richtig: B
+Quelle: S. 11, Nr. 17
+
+ID: ga1-k3-18
+Typ: Mehrfachauswahl
+Frage: Wo kommen gefährliche Stoffe vor?
+A: Krankenhäuser und Labor
+B: Freizeitanlagen (z.B. Freibad, …)
+C: Landwirtschaft
+D: Haushalt
+E: in der Natur
+F: Transport
+G: Mülldeponie
+H: Gewerbe und Industrie
+Richtig: A, B, C, D, F, G, H
+Quelle: S. 12, Nr. 18
+
+ID: ga1-k3-19
+Typ: Mehrfachauswahl
+Frage: Wie sind Gefahrstofftransporte auf der Straße ohne Schiene gekennzeichnet?
+A: Gar nicht
+B: Durch eine orangefarbene Warntafel im Ausmaß von 40 x 30 cm oder 30 x 12 cm
+C: Durch Gefahrenzettel
+Richtig: B, C
+Quelle: S. 12, Nr. 19
+
+ID: ga1-k3-20
+Typ: Mehrfachauswahl
+Frage: Welche Gerätschaften werden zur Verkehrsabsicherung verwendet?
+A: Winkerkelle / Anhalte-Stab
+B: Warnlampe-Blinklicht
+C: Verkehrsleitkegel
+D: Feuerlöscher
+E: Feuerwehr-Faltsignal
+F: Lichtfluter
+G: Feuerwehr-Warnweste / -Warnüberwurf
+Richtig: A, B, C, E, G
+Quelle: S. 13, Nr. 20
+
+ID: ga1-k3-21
+Typ: Mehrfachauswahl
+Frage: Welche Eigenschaften hat Kohlendioxid (CO2)?
+A: farb-, geruchs- und geschmackslos
+B: Entsteht bei unvollkommener Verbrennung und ist somit brennbar
+C: Ist schwerer als Luft
+D: Ist leichter als Luft
+E: Steuert die Atmung, bei zu hoher Konzentration = giftig
+F: Entsteht bei vollkommener Verbrennung und ist somit nicht brennbar
+Richtig: A, C, E, F
+Quelle: S. 13, Nr. 21
+
+ID: ga1-k3-22
+Typ: Einfachauswahl
+Frage: Welcher der dargestellten Gefahrzettel symbolisiert einen entzündbaren flüssigen Stoff?
+A: Bild 1
+A-Bild: /quiz/ga1/k3-22-1.webp 234x259
+B: Bild 2
+B-Bild: /quiz/ga1/k3-22-2.webp 250x259
+C: Bild 3
+C-Bild: /quiz/ga1/k3-22-3.webp 234x259
+Richtig: A
+Quelle: S. 14, Nr. 22
+
+ID: ga1-k3-23
+Typ: Mehrfachauswahl
+Frage: Welche Eigenschaften hat Kohlenmonoxid (CO)?
+A: Ist schwerer als Luft
+B: Farb-, geruchs- und geschmacklos
+C: Entsteht bei vollkommener Verbrennung und ist somit nicht brennbar
+D: Entsteht bei unvollkommener Verbrennung und ist somit brennbar
+E: Ist giftig (Blut- und Nervengift)
+F: Ist leichter als Luft
+G: Ist ungiftig
+Richtig: B, D, E, F
+Quelle: S. 14, Nr. 23
+
+ID: ga1-k3-24
+Typ: Mehrfachauswahl
+Frage: Vervollständigen Sie die nachfolgend angegebene 4A-1C-4E-Regel. A…, Angstreaktion, A…, Atomare Strahlung, Chemische Stoffe, Erkrankung, E…, E…
+A: Alkohol
+B: Explosion
+C: Abschirmung
+D: Elektrizität
+E: Atemgifte
+F: Ausbreitung
+G: Erdrutsch
+Richtig: B, D, E, F
+Quelle: S. 15, Nr. 24
+
+## Abschnitt: Kapitel 4
+
+ID: ga1-k4-1
+Typ: Mehrfachauswahl
+Frage: Welchem Zweck dient der Kupplungsschlüssel? Kreuze die richtigen Antworten an …
+A: Zum vollständigen Schließen der A-, B- und C-Kupplungen, die sich nicht immer mit der Hand festziehen lassen
+B: Zum Öffnen festgezogener/-sitzender Kupplungen
+C: Zum gewaltsamen Öffnen verschlossener Türen
+D: Zum Aufhängen der Schläuche
+Richtig: A, B
+Quelle: S. 16, Nr. 1
+
+ID: ga1-k4-2
+Typ: Mehrfachauswahl
+Frage: Was ist ein Mehrzweckstrahlrohr?
+A: Ist ein spezielles Strahlrohr für den Hochdruck
+B: Ist ein Strahlrohr mit welchem alle Löscharbeiten durchgeführt werden können
+C: Ist eine Armatur, mit der man das Löschmittel Wasser als Voll- oder Sprühstrahl abgeben kann
+D: Ist ein Strahlrohr mit welchem sowohl Wasser als auch Schaum abgegeben werden kann
+Richtig: C
+Quelle: S. 16, Nr. 2
+
+ID: ga1-k4-3
+Typ: Mehrfachauswahl
+Frage: Welche Funktion hat die Ventilkappe des Sammelstückes?
+A: Regelt den Druck in einer Löschleitung
+B: Die im Gehäuse des Sammelstückes angebrachte Ventilklappe wird durch den Druck des Wassers gesteuert und schließt den nicht benützten Zugang wasserdicht ab
+C: Verteilt das Wasser einer Löschleitung auf mehreren Leitungen
+D: Keine, sie ist nur durch die Produktionstechnik vorhanden
+Richtig: B
+Quelle: S. 16, Nr. 3
+
+ID: ga1-k4-4
+Typ: Mehrfachauswahl
+Frage: Welche Arten von Verteiler gibt es? Kreuze die richtigen Antworten an …
+A: Verteiler ohne Absperrventile
+B: Verteiler mit Schwenkklappe
+C: Verteiler mit Niederschraubventilen
+D: Verteiler mit Kugelhähnen
+Richtig: C, D
+Quelle: S. 17, Nr. 4
+
+ID: ga1-k4-5
+Typ: Mehrfachauswahl
+Frage: Welche zusätzliche persönliche Ausrüstung ist beim Besteigen von Leitern immer zu tragen?
+A: Der Feuerwehrgurt
+B: Eine Leine
+C: Ein Atemschutzgerät
+Richtig: A
+Quelle: S. 17, Nr. 5
+
+ID: ga1-k4-6
+Typ: Mehrfachauswahl
+Frage: Worauf ist bei der Geräteentnahme aus Geräteräumen zu achten? Kreuze die richtigen Antworten an …
+A: Auf Verletzungsgefahren
+B: Dass die Aufstiegshilfen (Haltegriffe, Trittbretter, Leitern, usw.) benützt werden
+C: Dass der Maschinist wegfahren kann, auch wenn sich Feuerwehrmänner auf den Aufstiegshilfen befinden
+D: Dass schwere Geräte von mehreren Feuerwehrmitgliedern getragen werden
+Richtig: A, B, D
+Quelle: S. 17, Nr. 6
+
+ID: ga1-k4-7
+Typ: Mehrfachauswahl
+Frage: Warum haben Mittelschaumrohre Manometer?
+A: Zur Kontrolle des Druckes, weil Mittelschaumrohre nur dann funktionieren, wenn sie mit dem Druck betrieben werden, für den sie gebaut sind (normalerweise 2,5 bar oder 5 bar)
+B: Um die Durchflussmenge ablesen zu können
+C: Um die Wassermenge dem bereits zugemischten Schaummittel anpassen zu können
+D: Um die Verschäumungszahl richtig einzustellen
+Richtig: A
+Quelle: S. 18, Nr. 7
+
+ID: ga1-k4-8
+Typ: Mehrfachauswahl
+Frage: Welche Geräte dienen zur Herstellung einer Saugleitung? Kreuze die richtigen Antworten an …
+A: Tragkraftspritze
+B: Saugschlauch
+C: Druckschlauch
+D: Hydroschild
+E: Saugkorb
+F: Verteiler
+Richtig: A, B, E
+Quelle: S. 18, Nr. 8
+
+ID: ga1-k4-9
+Typ: Mehrfachauswahl
+Frage: Worauf ist bei der Lagerung von Einsatzgeräten in Fahrzeugen zu achten? Kreuze die richtigen Antworten an …
+A: Dass Ladungssicherungen verwendet werden
+B: Dass in den Halterungen nur die dafür vorgesehenen Geräte gelagert werden
+Richtig: A, B
+Quelle: S. 18, Nr. 9
+
+ID: ga1-k4-10
+Typ: Mehrfachauswahl
+Frage: Welche genormten Übergangsstücke gibt es? Kreuze die richtigen Antworten an …
+A: C/Gardenakupplung 3/4“
+B: C/D
+C: A/AD
+D: A125/A
+E: B/C
+F: B/Gardenakupplung 1“
+G: A/B
+Richtig: B, D, E, G
+Quelle: S. 19, Nr. 10
+
+ID: ga1-k4-11
+Typ: Mehrfachauswahl
+Frage: Wo kannst Du ein Hydroschild einsetzen?
+A: Mit einem Hydroschild kann eine Wasserwand zur Abschirmung von Rauch, Wärmestrahlung, toxischen Gasen und Dampfschwanden aufgebaut werden
+B: Bei der Schaumerzeugung
+C: Beim Innenangriff
+Richtig: A
+Quelle: S. 19, Nr. 11
+
+ID: ga1-k4-12
+Typ: Mehrfachauswahl
+Frage: Warum musst Du deine Einsatzbekleidung nach einem Einsatz reinigen? Kreuze die richtigen Antworten an …
+A: Um die Luft im Umkleideraum sauber zu halten
+B: Damit der Spind nicht verschmutzt wird
+C: Zum Entfernen von Schadstoffen, die sich während des Einsatzes in der Einsatzbekleidung festgesetzt haben
+D: Um die Lebensdauer zu verlängern
+Richtig: A, B, C, D
+Quelle: S. 19, Nr. 12
+
+ID: ga1-k4-13
+Typ: Mehrfachauswahl
+Frage: Wozu dient ein Stützkrümmer?
+A: Zur Reduzierung der Wassermenge am Strahlrohr
+B: Zum Verbinden zweier B-Schläuche
+C: Da die Rückstoßkraft des Wasserstrahls über das B-Strahlrohr, den Stützkrümmer und die Schlauchleitung zum Erdboden abgeleitet wird, kann das B-Rohr mit nur zwei Mann eingesetzt werden
+D: Zur Schonung von Schläuchen
+Richtig: C
+Quelle: S. 20, Nr. 13
+
+ID: ga1-k4-14
+Typ: Mehrfachauswahl
+Frage: Wer entnimmt grundsätzlich die Tragkraftspritze aus dem Fahrzeug?
+A: Wassertrupp (3,4), Melder (ME) und Maschinist (MA)
+B: Wassertrupp (3,4) und Schlauchtrupp (5,6)
+C: Angriffstrupp (1,2) und Wassertrupp (3,4)
+Richtig: B
+Quelle: S. 20, Nr. 14
+
+ID: ga1-k4-15
+Typ: Mehrfachauswahl
+Frage: Wie funktioniert ein Zumischer?
+A: Das Schaummittel fließt durch das natürliche Gefälle in den Zumischer und wird dort mit dem Löschwasser gemischt
+B: Das den Zumischer durchströmende Löschwasser erzeugt einen Unterdruck. Durch diesen wird das Schaummittel angesaugt und mit dem Löschwasser gemischt.
+C: Ein Teil des Löschwassers wird in den Schaummittelkanister gepumpt und drückt dadurch das Schaummittel aus dem Kanister in die Löschleitung
+Richtig: B
+Quelle: S. 20, Nr. 15
+
+ID: ga1-k4-16
+Typ: Mehrfachauswahl
+Frage: Warum sollten nur absperrbare Strahlrohe verwendet werden? Kreuze die richtigen Antworten an …
+A: Um auch geringste Mengen Löschwasser aufbringen zu können
+B: Um Unfälle zu vermeiden
+C: Um den Löschvorgang kurzzeitig unterbrechen zu können
+Richtig: A, B, C
+Quelle: S. 21, Nr. 16
+
+ID: ga1-k4-17
+Typ: Mehrfachauswahl
+Frage: Was gehört zur Einsatzbekleidung? Kreuze die richtigen Antworten an …
+A: Sonnenbrille
+B: Schutzjacke und Schutzhose
+C: Feuerwehrhelm
+D: Sicherheitsstiefel
+E: Baseballmütze
+F: Feuerwehrsicherheitshandschuhe
+Richtig: B, C, D, F
+Quelle: S. 21, Nr. 17
+
+ID: ga1-k4-18
+Typ: Mehrfachauswahl
+Frage: Wie nennt man das bei der Feuerwehr gebräuchliche Kupplungssystem?
+A: Schraubgewindekupplungssystem
+B: Storz-Kupplung
+C: Gardena-Kupplung
+D: Steckkupplungssystem
+Richtig: B
+Quelle: S. 21, Nr. 18
+
+ID: ga1-k4-19
+Typ: Mehrfachauswahl
+Frage: Wann musst Du den Feuerwehrhelm grundsätzlich aufsetzen?
+A: Nur bei extrem kalten Einsätzen
+B: Nur bei extrem heißen Einsätzen
+C: Bei jedem Einsatz und bei jeder Übung – ausgenommen Wasserdienst
+Richtig: C
+Quelle: S. 22, Nr. 19
+
+ID: ga1-k4-20
+Typ: Mehrfachauswahl
+Frage: Warum sollst du in fließenden Gewässern den Saugkorb im Regelfall gegen die Fließrichtung des Wassers legen? Kreuze die richtigen Antworten an …
+A: Der Saugkorb kann in dieser Stellung besser gehalten werden
+B: Damit die Pumpe besser ansaugt weil das Wasser in den Saugschlauch gedrückt wird
+C: Damit der Schmutz am Saugkorb leichter weggespült wird
+D: In dieser Stellung wird die Bildung eines Luftsoges (Wasserstrudel) und damit Ansaugschwierigkeiten vermieden
+Richtig: B, D
+Quelle: S. 22, Nr. 20
+
+ID: ga1-k4-21
+Typ: Mehrfachauswahl
+Frage: Wozu dient ein Schlauchhalter?
+A: Zum Tragen der Druckschläuche
+B: Zum Aufziehen von Strahlrohren und sonstigen Geräten
+C: Zum Befestigen von gefüllten Schläuchen, zur Zugentlastung von Schlauchleitungen
+D: Zum Aufhängen der Schläuche bei Schlauchtrocknung
+Richtig: C
+Quelle: S. 22, Nr. 21
+
+ID: ga1-k4-22
+Typ: Mehrfachauswahl
+Frage: Welche Leinen werden im Feuerwehrdienst verwendet? Kreuze die richtigen Antworten an …
+A: Fangleinen
+B: Verlängerungsleinen
+C: Saugschlauchleinen
+D: Wäscheleinen
+E: Arbeitsleinen
+F: Rettungsleinen
+G: Ventilleinen
+Richtig: C, E, F, G
+Quelle: S. 23, Nr. 22
+
+ID: ga1-k4-23
+Typ: Mehrfachauswahl
+Frage: Wo werden Festkupplungen verwendet? Kreuze die richtigen Antworten an …
+A: Bei Hydranten
+B: Bei C-Schläuchen
+C: Bei Zumischer
+D: Bei Saugstellen
+E: Bei B-Schläuchen
+F: Bei Zu- und Abgängen an Pumpen
+G: Bei A-Schläuchen
+Richtig: A, C, D, F
+Quelle: S. 23, Nr. 23
+
+ID: ga1-k4-24
+Typ: Mehrfachauswahl
+Frage: In welche drei Gruppen werden Kupplungen eingeteilt? Kreuze die richtigen Antworten an …
+A: Festkupplungen
+B: Steckkupplungen
+C: Schlauchkupplungen
+D: Quetschkupplungen
+E: Schraubenkupplungen
+F: Blindkupplungen
+Richtig: A, C, F
+Quelle: S. 24, Nr. 24
+
+ID: ga1-k4-25
+Typ: Mehrfachauswahl
+Frage: Wie verhält man sich als Uniformträger? Kreuze die richtigen Antworten an …
+A: Vorbildlich
+B: Egoistisch
+C: Pflichtbewusst
+D: Hilfsbereit
+E: Rüpelhaft
+F: Kameradschaftlich
+G: Anständig
+Richtig: A, C, D, F, G
+Quelle: S. 24, Nr. 25
+
+ID: ga1-k4-26
+Typ: Mehrfachauswahl
+Frage: Wozu dient die große Dreikantöffnung am Überflurhydrantenschlüssel?
+A: Zum Öffnen von Schachtabdeckungen
+B: Zum Öffnen des Deckels am Ausgang des Hydranten
+C: Zum Öffnen von Kamintürchen
+Richtig: B
+Quelle: S. 25, Nr. 26
+
+ID: ga1-k4-27
+Typ: Mehrfachauswahl
+Frage: Welche Geräte werden zusätzlich für die Schaumerzeugung benötigt?
+A: Schaummittel
+B: Verteiler
+C: Übergansstücke
+D: D-Saugschlauch
+E: Schaumrohr
+F: Drucksammelstück
+G: Zumischer
+H: Druckbegrenzungsventil
+Richtig: A, D, E, G
+Quelle: S. 25, Nr. 27
+
+ID: ga1-k4-28
+Typ: Mehrfachauswahl
+Frage: Aus wie vielen Teilen besteht eine Steckleiter?
+A: Maximal 4 Teile
+B: Maximal 8 Teile
+C: Aus beliebig vielen
+Richtig: A
+Quelle: S. 25, Nr. 28
+
+## Abschnitt: Kapitel 5
+
+ID: ga1-k5-1
+Typ: Mehrfachauswahl
+Frage: Warum muss die Feuerwehr Pressluftatmer verwenden?
+A: Weil Rauch kein Atemgift ist
+B: Weil sie bei einem innenangriff immer mit Atemgiften und Sauerstoffmangel rechnen muss
+C: Weil sie Standardschutzausrüstung bei Brandeinsätzen sind
+Richtig: B
+Quelle: S. 26, Nr. 1
+
+ID: ga1-k5-2
+Typ: Mehrfachauswahl
+Frage: Welche Möglichkeiten gibt es, eine Löschleitung für einen Atemschutzeinsatz vorzubereiten?
+A: Schlauchbuchten auslegen, bei geöffnetem Stahlrohr füllen
+B: Leitungen möglichst gerade und ohne Schlauchreserve auslegen
+Richtig: A
+Quelle: S. 26, Nr. 2
+
+ID: ga1-k5-3
+Typ: Mehrfachauswahl
+Frage: Wann musst du eine Schutzausrüstung tragen?
+A: Nur wenn es der Einsatzleiter direkt anordnet
+B: Bei allen Einsätzen und Übungen jeweils der Gefahr angepasst.
+Richtig: B
+Quelle: S. 26, Nr. 3
+
+ID: ga1-k5-4
+Typ: Mehrfachauswahl
+Frage: Wie wird die Schutzbekleidung nach vier Schutzstufen eingeteilt?
+A: Brandschutzbekleidung, Teilschutzbekleidung, Vollschutzbekleidung, Spezialschutzbekleidung
+B: Brandschutzbekleidung, Kopfschutzbekleidung, Schutzhandschuhe, Schutzstiefel
+Richtig: A
+Quelle: S. 26, Nr. 4
+
+## Abschnitt: Kapitel 6
+
+ID: ga1-k6-1
+Typ: Mehrfachauswahl
+Frage: Aus welchen Bestandteilen besteht jedes Funkgerät? Kreuze die richtigen Antworten an …
+A: Antenne
+B: Akku oder Stromversorgung (bei Fahrzeugfunkgerät oder Funkfixstation)
+C: Empfänger
+D: Tragetasche
+E: Mikrophon
+F: Sender
+G: Lautsprecher
+Richtig: A, B, C, E, F, G
+Quelle: S. 27, Nr. 1
+
+ID: ga1-k6-2
+Typ: Mehrfachauswahl
+Frage: Nenne die zwei wichtigsten Alarmierungsmittel für die Feuerwehr:
+A: Sirene, Funkrufempfänger
+B: Funkgerät, Handy
+Richtig: A
+Quelle: S. 27, Nr. 2
+
+ID: ga1-k6-3
+Typ: Mehrfachauswahl
+Frage: Welche Notrufnummern sind richtig?
+A: Feuerwehr 122 / Polizei 144 / Rettung 133 / Euronotruf 112
+B: Feuerwehr 133 / Polizei 144 / Rettung 122 / Euronotruf 130
+C: Feuerwehr 122 / Polizei 133 / Rettung 144 / Euronotruf 112
+Richtig: C
+Quelle: S. 27, Nr. 3
+
+ID: ga1-k6-4
+Typ: Mehrfachauswahl
+Frage: Dürfen im Sprechfunkverkehr Abkürzungen verwendet werden?
+A: Ja, wenn sie allgemein üblich sind
+B: Nein, keine
+Richtig: A
+Quelle: S. 28, Nr. 4
+
+ID: ga1-k6-5
+Typ: Mehrfachauswahl
+Frage: Was bedeutet die Ankündigung „Achtung Spruch“?
+A: Diese Ankündigung verwendet nur der Funker der Einsatzleitung
+B: Der durchgegebene Text ist schriftlich aufzunehmen
+Richtig: B
+Quelle: S. 28, Nr. 5
+
+ID: ga1-k6-6
+Typ: Mehrfachauswahl
+Frage: Was bzw. wann ist zu buchstabieren?
+A: Schwer verständliche Wörter
+B: Immer wenn die Verständigung schlecht ist
+Richtig: A
+Quelle: S. 28, Nr. 6
+
+## Abschnitt: Kapitel 7
+
+ID: ga1-k7-1
+Typ: Mehrfachauswahl
+Frage: Welcher Stoff wirkt brandfördernd?
+A: Sauerstoff
+B: Kohlendioxid
+C: Stickstoff
+Richtig: A
+Quelle: S. 29, Nr. 1
+
+ID: ga1-k7-2
+Typ: Mehrfachauswahl
+Frage: Für welche Brandklasse ist ein tragbarer Feuerlöscher mit Löschschaum geeignet?
+A: ABC
+B: CD
+C: AB
+Richtig: C
+Quelle: S. 29, Nr. 2
+
+ID: ga1-k7-3
+Typ: Mehrfachauswahl
+Frage: Wann soll der Sprühstrahl eingesetzt werden?
+A: Zur Erzielung eines optimalen Kühleffektes
+B: Beim Kaminbrand
+C: Bei gefährlichen Stoffen die auf der Warntafel mit X gekennzeichnet sind
+Richtig: A
+Quelle: S. 29, Nr. 3
+
+ID: ga1-k7-4
+Typ: Mehrfachauswahl
+Frage: Nenne die Durchflussmenge eines B-Stahlrohres ohne Mundstück (Durchmesser von 22mm bei einem Strahlrohdruck von 7 bar)?
+A: 400l/min
+B: 800l/min
+C: 600l/min
+Richtig: B
+Quelle: S. 29, Nr. 4
+
+ID: ga1-k7-5
+Typ: Mehrfachauswahl
+Frage: Welche Brände darfst Du nicht mit Wasser löschen?
+A: Fettbrände, Brände von Benzin, Metallbrände, Kaminbrände
+B: Heustockbrände und Papierbrände
+C: Koks und Kohlebrände
+Richtig: A
+Quelle: S. 30, Nr. 5
+
+ID: ga1-k7-6
+Typ: Mehrfachauswahl
+Frage: Was heißt Löschen?
+A: Löschen heißt: Zumindest eine der Voraussetzungen für eine Verbrennung zu ändern
+B: Löschen heißt: Den Kohlenstoffmonoxidgehalt auf unter 14 Vol% reduzieren
+C: Löschen heißt: Die Voraussetzung für die Verbrennung fördern
+Richtig: A
+Quelle: S. 30, Nr. 6
+
+ID: ga1-k7-7
+Typ: Mehrfachauswahl
+Frage: Welche Arten von Bränden umfasst die Brandklasse D?
+A: Sie umfasst Brände von flüssigen oder flüssig werdenden Stoffen
+B: Sie umfasst Brände von Metallen
+C: Sie umfasst Brände fester Stoffe z.B. Holz, Papier, Kohle, Textilien
+Richtig: B
+Quelle: S. 30, Nr. 7
+
+ID: ga1-k7-8
+Typ: Mehrfachauswahl
+Frage: Ab welcher Temperatur entwickeln brennbare Flüssigkeiten brennbare Dämpfe?
+A: Im Bereich der Kerntemperatur
+B: ca. 21°C-25°C
+C: Ab dem Flammpunkt
+Richtig: C
+Quelle: S. 30, Nr. 8
+
+ID: ga1-k7-9
+Typ: Mehrfachauswahl
+Frage: Durch wie viele Feuerwehrmitglieder wird ein CM-Strahlrohr vorgenommen?
+A: zwei
+B: einen
+C: egal
+Richtig: A
+Quelle: S. 31, Nr. 9
+
+ID: ga1-k7-10
+Typ: Mehrfachauswahl
+Frage: Welche Brandklassen gibt es?
+A: A,B,C,D,F
+B: A,B,C,D
+C: A,B,C,D,E,F
+Richtig: A
+Quelle: S. 31, Nr. 10
+
+ID: ga1-k7-11
+Typ: Mehrfachauswahl
+Frage: Worin besteht die Hauptlöschwirkung von Wasser?
+A: antikatalytische Wirkung
+B: Kühlende Wirkung – durch sein großes Wärmebindungsvermögen
+C: erstickende Wirkung
+Richtig: B
+Quelle: S. 31, Nr. 11
+
+ID: ga1-k7-12
+Typ: Mehrfachauswahl
+Frage: Welche Löschmittel kennst Du?
+A: Kohlenstoffmonoxid, Ammoniak
+B: Löschdecke, Kübelspritze, Löscheimer, Einreißhaken
+C: Wasser, Schaum, Pulver, Gas, Sonderlöschmittel
+Richtig: C
+Quelle: S. 31, Nr. 12
+
+ID: ga1-k7-13
+Typ: Mehrfachauswahl
+Frage: Wie kannst du die Voraussetzung SAUERSTOFF beim Löschen beeinflussen?
+A: Durch den Einsatz von Löschwasser
+B: Durch Beseitigen des brennbaren Materials
+C: Durch Verdrängen und Abdecken
+Richtig: C
+Quelle: S. 32, Nr. 13
+
+ID: ga1-k7-14
+Typ: Mehrfachauswahl
+Frage: Welchen Hauptlöscheffekt wendest du bei Flammbränden unter Einsatz von Pulver an?
+A: Störung der chemischen Reaktion (antikatalytischer Effekt)
+B: Entzug des brennbaren Stoffes
+C: Überdruckeffekt
+Richtig: A
+Quelle: S. 32, Nr. 14
+
+ID: ga1-k7-15
+Typ: Mehrfachauswahl
+Frage: Wie kannst Du die Voraussetzung WÄRME beim Löschen beeinflussen?
+A: Durch Erhitzen
+B: Durch Abkühlen
+C: Durch Ersticken
+D: Durch Abdecken
+Richtig: B
+Quelle: S. 32, Nr. 15
+
+ID: ga1-k7-16
+Typ: Zuordnung
+Frage: Wie lautet die Grundsatzregel für Sicherheitsabstände in Meter bei Verwendung von Löschwasser (CM-Rohr, HD) in elektrischen Anlagen bei Hochspannung (über 1000 V):
+1: Sprühstrahl
+2: Vollstrahl
+A: 10
+B: 5
+Richtig: 1-B, 2-A
+Quelle: S. 32, Nr. 16
+
+ID: ga1-k7-17
+Typ: Mehrfachauswahl
+Frage: Nenne die Vorteile des Vollstrahles: Kreuze die richtigen Antworten an …
+A: große Flächenwirkung
+B: große Wurfweite
+C: kleine Wassermenge
+D: Punktwirkung
+E: Tiefenwirkung
+Richtig: B, D, E
+Quelle: S. 33, Nr. 17
+
+ID: ga1-k7-18
+Typ: Mehrfachauswahl
+Frage: Welche Voraussetzungen müssen für eine Verbrennung gegeben sein?
+A: Brennbarer Stoff, Sauerstoff, Wärme, richtiges Mischungsverhältnis
+B: Expl. Benzin Luftgemisch mit einem O2 Gehalt zwischen 10 und 13 Vol%
+C: Brennbarer Stoff, Wärme, richtiges Mischungsverhältnis
+Richtig: A
+Quelle: S. 33, Nr. 18
+
+ID: ga1-k7-19
+Typ: Zuordnung
+Frage: Wie lautet die Grundsatzregel für Sicherheitsabstände in Meter bei Verwendung von Löschwasser (CM-Rohr, HD) in elektrischen Anlagen bei Niederspannung (bis 1000 V):
+1: Sprühstrahl
+2: Vollstrahl
+A: 1
+B: 5
+Richtig: 1-A, 2-B
+Quelle: S. 33, Nr. 19
+
+ID: ga1-k7-20
+Typ: Einfachauswahl
+Frage: Welches Bild zeigt die Betriebsstellung Sprühstrahl?
+A: Bild 1
+A-Bild: /quiz/ga1/k7-20-1.webp 282x136
+B: Bild 2
+B-Bild: /quiz/ga1/k7-20-2.webp 304x136
+C: Bild 3
+C-Bild: /quiz/ga1/k7-20-3.webp 304x136
+Richtig: B
+Quelle: S. 33, Nr. 20
+
+ID: ga1-k7-21
+Typ: Mehrfachauswahl
+Frage: Was ist eine Oxidation?
+A: Das Entfernen von Rostrückständen
+B: Die Verbindung eines brennbaren Stoffes mit Sauerstoff
+C: Der Vorgang des schnellen Löschens mit Löschpulver
+Richtig: B
+Quelle: S. 34, Nr. 21
+
+ID: ga1-k7-22
+Typ: Mehrfachauswahl
+Frage: Welche Löschmittel werden bei Bränden von Metallen (Klasse D) verwendet?
+A: Metallbrandpulver, trockener Sand, Zement
+B: Wasser, Schaum
+C: Glutbrandpulver, CO2
+Richtig: A
+Quelle: S. 34, Nr. 22
+
+ID: ga1-k7-23
+Typ: Mehrfachauswahl
+Frage: Nenne die Regeln für den Einsatz eines Pulverlöschers: Kreuze die richtigen Antworten an …
+A: Lösche von vorne nach hinten und von unten nach oben
+B: Setze immer einen Feuerlöscher nach dem anderen ein
+C: Lösche Tropf- und Fließbrände von oben nach unten
+D: Gebrauchte Feuerlöscher brauchen (mind. Halbvoll) nicht extra gefüllt werden, sie werden wieder in die Halterung gegeben
+E: Lass gebrauchte Feuerlöscher immer sofort nachfüllen
+F: Greife das Feuer gegen die Windrichtung an
+G: Greife das Feuer in Windrichtung an
+H: Setze immer mehrere Feuerlöscher gleichzeitig ein
+Richtig: A, C, E, G, H
+Quelle: S. 34, Nr. 23
+
+ID: ga1-k7-24
+Typ: Mehrfachauswahl
+Frage: Was musst du tun, um Diesel mit einem Streichholz anzünden zu können?
+A: Auf mindestens 36°C (=Flammpunkt) erwärmen
+B: Auf mindestens 55°C (=Flammpunkt) erwärmen
+C: Auf mindestens 21°C (=Flammpunkt) erwärmen
+Richtig: B
+Quelle: S. 35, Nr. 24
+
+ID: ga1-k7-25
+Typ: Mehrfachauswahl
+Frage: Welche Schaumarten kannst Du mit Zumischer und Schaumrohr herstellen?
+A: Feuerschaum und Füllschaum
+B: Chemischer Schaum
+C: Schwerschaum, Mittelschaum
+Richtig: C
+Quelle: S. 35, Nr. 25
+
+ID: ga1-k7-26
+Typ: Mehrfachauswahl
+Frage: Welches Erscheinungsbild einer schnellen Oxidation sehen wir?
+A: Flammen, Glut, Wärme, Licht, Rauch
+B: Rost
+C: Kälte, durch das schnelle Entspannen des unter Druck stehenden Sauerstoff
+Richtig: A
+Quelle: S. 35, Nr. 26
+
+ID: ga1-k7-27
+Typ: Mehrfachauswahl
+Frage: Bei welchen Bränden wird mit Löschschaum gelöscht?
+A: Vorwiegend Brände der Brandklasse B
+B: Kaminbrände und Brände in elektrischen Anlagen
+C: Brände der Brandklasse C
+Richtig: A
+Quelle: S. 35, Nr. 27
+
+ID: ga1-k7-28
+Typ: Mehrfachauswahl
+Frage: Welche Gefahren können für Dich beim Löschen entstehen?
+A: Ich kann mich z.B. durch Wasserdampf verbrühen bzw. kann meine Sicht beeinträchtigt werden
+B: Durch die Pulverwolke entsteht ein giftiges Gas
+Richtig: A
+Quelle: S. 36, Nr. 28
+
+ID: ga1-k7-29
+Typ: Mehrfachauswahl
+Frage: Welche Hauptlöschwirkung nützt man bei Glutbränden bei Einsatz von Wasser?
+A: antikatalytische Wirkung
+B: kühlende Wirkung
+C: erstickende Wirkung
+Richtig: B
+Quelle: S. 36, Nr. 29
+
+ID: ga1-k7-30
+Typ: Mehrfachauswahl
+Frage: Was ist beim Einsatz von CO2 (Kohlendioxid) als Löschmittel zu beachten?
+A: CO2 verdrängt den Sauerstoff und wirkt somit erstickend. Hier ist besonders bei stationären Löschanlagen, die zum Fluten von Räumen benutzt werden, darauf zu achten.
+B: CO2 tritt beim Löschvorgang mit -78°C aus und kann bei Unachtsamkeit zu Erfrierungen führen
+C: Leichtmetallbrände dürfen nicht mit CO2 gelöscht werden, da dadurch die Verbrennung gefördert wird.
+D: CO2 darf keinesfalls in elektrischen Anlagen verwendet werden.
+Richtig: A, B, C
+Quelle: S. 36, Nr. 30
+
+ID: ga1-k7-31
+Typ: Mehrfachauswahl
+Frage: Welche Vorteile hat das Löschmittel „Wasser“?
+A: Es hat das größte Wärmebindungsvermögen
+B: Es ist das preiswerteste Löschmittel
+C: Es lässt sich leicht befördern
+D: Keine
+E: Es ist in unseren Breiten in ausreichender Menge vorhanden
+F: Es können große Wurfweiten und –höhen erreicht werden
+Richtig: A, B, C, E, F
+Quelle: S. 37, Nr. 31
+
+ID: ga1-k7-32
+Typ: Mehrfachauswahl
+Frage: Wie groß ist die prozentuelle Zumischrate von synthetischem Schaummittel bei der Schaumerzeugung?
+A: 3 %
+B: 1 %
+C: 10 – 12 %
+Richtig: A
+Quelle: S. 37, Nr. 32
+
+ID: ga1-k7-33
+Typ: Mehrfachauswahl
+Frage: Was hat der Strahlrohrführer beim Löschen zu beachten?
+A: Die Position immer wieder wechseln, um den Brand von allen Seiten bekämpfen zu können.
+B: Die Wasserabgabe immer wieder einstellen, damit der Wasserdampf abziehen und die Entwicklung der Löscharbeiten kontrolliert werden kann.
+C: Eine doppelte Rückwegsicherung mit Schlauch und Leine beim Innenangriff durchführen.
+D: Ausreichende Schlauchreserve
+E: Die Sicherheitsabstände zu elektrischen Anlagen einhalten.
+F: Gegen den Wind angreifen
+G: Keinesfalls das Gebäude betreten.
+Richtig: A, B, D, E
+Quelle: S. 38, Nr. 33
+
+ID: ga1-k7-34
+Typ: Mehrfachauswahl
+Frage: In welchen Zeitabständen müssen tragbare Feuerlöscher einer periodischen Überprüfung unterzogen werden?
+A: Jährlich
+B: Alle 5 Jahre
+C: Nie
+D: Alle 2 Jahre
+Richtig: D
+Quelle: S. 38, Nr. 34
+
+ID: ga1-k7-35
+Typ: Mehrfachauswahl
+Frage: Für welche Brandklassen ist ein Pulverlöscher mit Glutbrandpulver geeignet?
+Hinweis: Brandklassen auswählen (im Original: Buchstaben in die leeren Felder schreiben).
+Bild: /quiz/ga1/k7-35-brandklassen.webp 385x325
+A: Brandklasse A
+B: Brandklasse B
+C: Brandklasse C
+D: Brandklasse D
+E: Brandklasse F
+Richtig: A, B, C
+Quelle: S. 39, Nr. 35
+
+ID: ga1-k7-36
+Typ: Mehrfachauswahl
+Frage: Wie werden tragbare Feuerlöscher gekennzeichnet?
+A: Nach der Art des Löschmittels (Schaumlöscher, Pulverlöscher, …)
+B: Nach der Mindesteinsatzdauer des Geräts
+C: Nach der Füllmenge des Löschmittels
+Richtig: A
+Quelle: S. 39, Nr. 36
+
+ID: ga1-k7-37
+Typ: Mehrfachauswahl
+Frage: Welche der unten angeführten Gerätschaften sind unter dem Begriff „Kleinlöschgeräte“ einzuordnen?
+A: C-Mehrzweckstrahlrohr
+B: Löschdecke
+C: Kübelspritze
+D: Tragbare Feuerlöscher
+E: Feuerpatsche
+F: HD-Schnellangriff
+Richtig: B, C, D, E
+Quelle: S. 40, Nr. 37
+
+ID: ga1-k7-38
+Typ: Mehrfachauswahl
+Frage: Welche der nachfolgend angeführten tragbaren Feuerlöscher können bei Bränden fester Stoffe eingesetzt werden?
+A: CO2-Löscher
+B: Pulverlöscher mit Glutbrandpulver
+C: Nasslöscher
+D: Pulverlöscher mit Flammbrandpulver
+E: Schaumlöscher
+F: Feuerlöscher mit Metallbrandpulver
+Richtig: B, C, E
+Quelle: S. 40, Nr. 38
+
+ID: ga1-k7-39
+Typ: Mehrfachauswahl
+Frage: Welche Löschwasserentnahmestellen gibt es?
+A: Überflurhydrant
+B: Offene und gedeckte Löschwasserbehälter
+C: Bäche, Flüsse, Teiche, Seen (natürliche Wasserentnahmestellen)
+D: Unterflurhydrant
+Richtig: A, B, C, D
+Quelle: S. 41, Nr. 39
+
+ID: ga1-k7-40
+Typ: Einfachauswahl
+Frage: Welcher der unten abgebildeten tragbaren Feuerlöscher ist ein Feuerlöscher mit außen liegender Treibgaspatrone?
+A: Bild 1
+A-Bild: /quiz/ga1/k7-40-1.webp 257x400
+B: Bild 2
+B-Bild: /quiz/ga1/k7-40-2.webp 302x400
+C: Bild 3
+C-Bild: /quiz/ga1/k7-40-3.webp 257x400
+Richtig: C
+Quelle: S. 41, Nr. 40
+
+ID: ga1-k7-41
+Typ: Zuordnung
+Frage: Welche Brandklasse steht für welche Stoffgruppe?
+1: B
+2: F
+3: A
+4: D
+5: C
+A: Brände fester Stoffe
+B: Brände von Speiseölen/-fetten
+C: Brände von Metallen
+D: Brände von Gasen
+E: Brände flüssiger und flüssig werdender Stoffe
+Richtig: 1-E, 2-B, 3-A, 4-C, 5-D
+Quelle: S. 41, Nr. 41
+
+ID: ga1-k7-42
+Typ: Mehrfachauswahl
+Frage: Für welche Brandklasse ist ein CO2 Löscher geeignet? Schreibe den Buchstaben in das leere Feld.
+Hinweis: Brandklassen auswählen (im Original: Buchstaben in die leeren Felder schreiben).
+Bild: /quiz/ga1/k7-42-brandklassen.webp 394x514
+A: Brandklasse A
+B: Brandklasse B
+C: Brandklasse C
+D: Brandklasse D
+E: Brandklasse F
+Richtig: B
+Quelle: S. 42, Nr. 42
+
+ID: ga1-k7-43
+Typ: Einfachauswahl
+Frage: Welcher der unten abgebildeten tragbaren Feuerlöscher ist ein Dauerdrucklöscher?
+A: Bild 1
+A-Bild: /quiz/ga1/k7-43-1.webp 262x400
+B: Bild 2
+B-Bild: /quiz/ga1/k7-43-2.webp 303x400
+C: Bild 3
+C-Bild: /quiz/ga1/k7-43-3.webp 252x400
+Richtig: B
+Quelle: S. 42, Nr. 43
+
+ID: ga1-k7-44
+Typ: Mehrfachauswahl
+Frage: Welche der nachfolgend angeführten tragbaren Feuerlöscher können bei Bränden flüssiger Stoffe eingesetzt werden?
+A: CO2-Löscher
+B: Pulverlöscher mit Glutbrandpulver
+C: Nasslöscher
+D: Pulverlöscher mit Flammbrandpulver
+E: Schaumlöscher
+F: Feuerlöscher mit Metallbrandpulver
+Richtig: A, B, D, E
+Quelle: S. 43, Nr. 44
+
+ID: ga1-k7-45
+Typ: Zuordnung
+Frage: Welcher tragbare Feuerlöscher ist für welche Brandklasse geeignet?
+1: Pulverlöscher mit Glutbrandpulver
+2: Schaumlöscher
+3: Wasserlöscher
+4: Pulverlöscher mit Flammbrandpulver
+5: CO₂-Löscher
+A: A
+B: B
+C: A, B und C
+D: A und B
+E: B und C
+Richtig: 1-C, 2-D, 3-A, 4-E, 5-B
+Quelle: S. 43, Nr. 45
+
+ID: ga1-k7-46
+Typ: Mehrfachauswahl
+Frage: Wie viel Mann benötigt man um ein B-Mehrzweckstrahlrohr zu führen?
+A: 4 Mann
+B: bei Verwendung eines Stützkrümmers 2 Mann
+C: 6 Mann
+D: bei Verwendung eines Stützkrümmers 4 Mann
+Richtig: A, B
+Quelle: S. 43, Nr. 46
+
+ID: ga1-k7-47
+Typ: Mehrfachauswahl
+Frage: Für welche Brandklassen ist ein Pulverlöscher mit Flammbrandpulver geeignet?
+Hinweis: Brandklassen auswählen (im Original: Buchstaben in die leeren Felder schreiben).
+Bild: /quiz/ga1/k7-47-brandklassen.webp 385x325
+A: Brandklasse A
+B: Brandklasse B
+C: Brandklasse C
+D: Brandklasse D
+E: Brandklasse F
+Richtig: B, C
+Quelle: S. 44, Nr. 47
+
+ID: ga1-k7-48
+Typ: Einfachauswahl
+Frage: Welcher der unten abgebildeten tragbaren Feuerlöscher ist ein Feuerlöscher mit innen liegender Treibgaspatrone?
+A: Bild 1
+A-Bild: /quiz/ga1/k7-48-1.webp 260x400
+B: Bild 2
+B-Bild: /quiz/ga1/k7-48-2.webp 302x400
+C: Bild 3
+C-Bild: /quiz/ga1/k7-48-3.webp 254x400
+Richtig: A
+Quelle: S. 44, Nr. 48
+
+ID: ga1-k7-49
+Typ: Mehrfachauswahl
+Frage: Wovon ist es abhängig, welche Zumischrate am Zumischer bei der Schaumerzeugung eingestellt wird?
+A: von der Länge der Schlauchleitung
+B: von der Schaumart
+C: von der Wasserdurchflussmenge
+D: Vom Schaummittel (und von der Art des brennenden Stoffes)
+Richtig: D
+Quelle: S. 45, Nr. 49
+
+ID: ga1-k7-50
+Typ: Mehrfachauswahl
+Frage: Welche Löschpulverarten kommen in Pulverlöschern zum Einsatz?
+A: Fettbrandpulver, Glutbrandpulver, Metallbrandpulver
+B: Glutbrandpulver, Flammbrandpulver, Metallbrandpulver
+Richtig: B
+Quelle: S. 45, Nr. 50
+
+ID: ga1-k7-51
+Typ: Mehrfachauswahl
+Frage: Darf Schaum grundsätzlich als Löschmittel in spannungsführenden Anlagen eingesetzt werden?
+A: Nein, keinesfalls – Ausnahme: Schaumlöscher, wenn dies auf dem Bedienschild des Feuerlöschers angegeben ist.
+B: Ja, wenn der Sicherheitsabstand eingehalten wird und somit keine Gefahr besteht.
+Richtig: A
+Quelle: S. 45, Nr. 51
+
+ID: ga1-k7-52
+Typ: Mehrfachauswahl
+Frage: Für welche Brandklassen ist ein Schaumlöscher geeignet?
+Hinweis: Brandklassen auswählen (im Original: Buchstaben in die leeren Felder schreiben).
+Bild: /quiz/ga1/k7-52-brandklassen.webp 384x327
+A: Brandklasse A
+B: Brandklasse B
+C: Brandklasse C
+D: Brandklasse D
+E: Brandklasse F
+Richtig: A, B
+Quelle: S. 46, Nr. 52
+
+ID: ga1-k7-53
+Typ: Zuordnung
+Frage: Welche Deckungsbreiten in m werden mit welchem Strahlrohr erreicht?
+1: B-Mehrzweckstrahlrohr ohne Mundstück
+2: C-Mehrzweckstrahlrohr mit Mundstück
+3: C-Mehrzweckstrahlrohr ohne Mundstück
+4: B-Mehrzweckstrahlrohr mit Mundstück
+A: 15
+B: 10
+C: 20
+D: 30
+Richtig: 1-D, 2-B, 3-A, 4-C
+Quelle: S. 46, Nr. 53
+
+## Abschnitt: Kapitel 8
+
+ID: ga1-k8-1
+Typ: Mehrfachauswahl
+Frage: Was heißt „Bergen“?
+A: Das Helfen von Personen die sich in akuter Bergnot befinden
+B: Personen oder Tiere aus einer Zwangslage befreien
+C: Bergen heißt: Leblose Personen oder leblose Tiere oder gefährdete Sachwerte aus dem Gefahrenbereich zu bringen
+Richtig: C
+Quelle: S. 47, Nr. 1
+
+ID: ga1-k8-2
+Typ: Mehrfachauswahl
+Frage: Welcher Pol der Batterie eines verunfallten Fahrzeuges ist zuerst abzuklemmen?
+A: Der Minuspol
+B: Der Pluspol
+Richtig: A
+Quelle: S. 47, Nr. 2
+
+ID: ga1-k8-3
+Typ: Mehrfachauswahl
+Frage: Wie stellst Du bei einem Verkehrsunfall mit PKW den Brandschutz sicher?
+A: Durch die Bereitstellung von zumindest zwei unabhängigen Löschmitteln (z.B. Wasser, Pulver)
+B: Durch einen ausreichenden Mannschaftsstand z.B.: 1:8
+Richtig: A
+Quelle: S. 47, Nr. 3
+
+ID: ga1-k8-4
+Typ: Mehrfachauswahl
+Frage: Was heißt „Retten“?
+A: Retten heißt: Einen lebensbedrohlichen Zustand von Menschen oder Tieren durch Befreien aus einer lebensbedrohlichen Zwangslage abwenden
+B: Retten heißt: Der Transport von Menschen oder Tieren in das nächste Krankenhaus oder Tierklinik
+C: Sachgegenstände aus dem Wasser fischen
+Richtig: A
+Quelle: S. 47, Nr. 4
+
+ID: ga1-k8-5
+Typ: Mehrfachauswahl
+Frage: Flüssigkeiten, die beispielsweise aus dem Leck eines Fahrzeuges austreten, müssen so rasch als möglich aufgefangen werden. Dafür gibt es:
+A: Holzbretter, Schläuche, Zeitungen, Karton, Autoreifen, usw. …
+B: Auffangbehälter und Planen, Abdichtmaterial, Ölbindemittel und behelfsmäßige Ölsperren
+Richtig: B
+Quelle: S. 48, Nr. 5
+
+ID: ga1-k8-6
+Typ: Mehrfachauswahl
+Frage: Womit kannst Du kleinere Mengen von ausgelaufenem Treibstoff abdecken?
+A: Mit Ölbindemittel
+B: Mit Erde, Sägespäne
+Richtig: A, B
+Quelle: S. 48, Nr. 6
+
+ID: ga1-k8-7
+Typ: Mehrfachauswahl
+Frage: Welche Tätigkeiten sind bei einem technischen Einsatz mit verletzten Personen als erstes zu tun?
+A: Sichere grundsätzlich immer den Brandschutz und kümmere Dich anschließend um die Alarmierung eines Rettungsdienstes
+B: Sichere grundsätzlich immer Sachgegenstände und kümmere Dich anschließend um die Unfallursachen
+C: Sichere grundsätzlich immer zuerst die Einsatzstelle ab und kümmere Dich anschließend um die Person
+Richtig: C
+Quelle: S. 48, Nr. 7
+
+ID: ga1-k8-8
+Typ: Einfachauswahl
+Frage: Welches Bild zeigt den Kreuzklank?
+A: Bild 1
+A-Bild: /quiz/ga1/k8-8-1.webp 167x166
+B: Bild 2
+B-Bild: /quiz/ga1/k8-8-2.webp 183x166
+C: Bild 3
+C-Bild: /quiz/ga1/k8-8-3.webp 229x166
+Richtig: B
+Quelle: S. 48, Nr. 8
+
+ID: ga1-k8-9
+Typ: Mehrfachauswahl
+Frage: Wann ist eine Rettungsleine auszuscheiden?
+A: Immer wenn sie Beschädigungen oder starke Verschmutzungen aufweist.
+B: Nie
+C: Nach einmaligen Gebrauch
+D: Nachdem mit der Leine eine Person aufgegangen wurde.
+E: Nachdem sie 20 Jahre in Verwendung war.
+F: Nach 6 Jahren
+Richtig: A, D, F
+Quelle: S. 49, Nr. 9
+
+ID: ga1-k8-10
+Typ: Mehrfachauswahl
+Frage: Woran ist der Unterschied zwischen Rettungsleine und Arbeitsleine zu erkennen?
+A: Die Arbeitsleine sollte in einem blauen Leinenbeutel gelagert sein.
+B: Das Leinenende einer Arbeitsleine ist farblich zu erkennen (meistens rot).
+C: Am Durchmesser der Leinen.
+D: Es gibt keine Unterscheidungskriterien.
+Richtig: A, B
+Quelle: S. 49, Nr. 10
+
+ID: ga1-k8-11
+Typ: Einfachauswahl
+Frage: Welches Bild zeigt den „rechten Knoten“ (Kreuzknoten)?
+A: Bild 1
+A-Bild: /quiz/ga1/k8-11-1.webp 165x166
+B: Bild 2
+B-Bild: /quiz/ga1/k8-11-2.webp 195x166
+C: Bild 3
+C-Bild: /quiz/ga1/k8-11-3.webp 220x166
+Richtig: C
+Quelle: S. 49, Nr. 11
+
+ID: ga1-k8-12
+Typ: Mehrfachauswahl
+Frage: Wie erkennt man das Ölbindemittel getränkt sind?
+A: Sie lösen sich auf.
+B: Sie verfärben sich und können in speziellen Fällen auch aufquellen.
+C: Die Körnung oder Substanz verliert an Größe.
+Richtig: B
+Quelle: S. 50, Nr. 12
+
+ID: ga1-k8-13
+Typ: Mehrfachauswahl
+Frage: Worauf ist beim Arbeiten mit der Motorsäge zu achten?
+A: Auf den Gefahrenbereich
+B: Auf Verspannungen im Material (z.B. Sturmschaden, …)
+C: Grundsätzlich sollen nur jene damit arbeiten, welche mit dem Gerät vertraut sind
+D: Verwendung der dafür vorhergesehenen Schutzbekleidung (Schnittschutzhose, …)
+Richtig: A, B, C, D
+Quelle: S. 50, Nr. 13
+
+## Abschnitt: Kapitel 9 Teil 1
+
+ID: ga1-k9-1-1
+Typ: Mehrfachauswahl
+Frage: Was musst Du am Einsatzende nach dem Einrücken ins Feuerwehrhaus tun?
+A: Die Schutzkleidung in die Garderobe hängen und den Ehrenmitgliedern berichten
+B: Einsatzbereitschaft wiederherstellen
+C: Die nassen Schläuche rollen und verstauen
+Richtig: B
+Quelle: S. 51, Nr. 1
+
+ID: ga1-k9-1-2
+Typ: Mehrfachauswahl
+Frage: Was müssen einzelne an die Einsatzstelle nachkommende Feuerwehrmitglieder zuerst tun?
+A: Irgendwo anpacken – dort wo sie denken, es ist jetzt wichtig
+B: Sich beim (Gruppen-)Kommandanten melden
+C: Sofort die Passanten befragen, was sie gesehen haben
+Richtig: B
+Quelle: S. 51, Nr. 2
+
+ID: ga1-k9-1-3
+Typ: Mehrfachauswahl
+Frage: Welche Trupps zählen zur Gruppe im technischen Einsatz? Kreuze die richtigen Antworten an …
+A: Schlauchtrupp
+B: Angriffstrupp
+C: Wassertrupp
+D: Rettungstrupp
+E: Sicherungstrupp
+F: Gerätetrupp
+Richtig: D, E, F
+Quelle: S. 51, Nr. 3
+
+ID: ga1-k9-1-4
+Typ: Mehrfachauswahl
+Frage: Menschenrettung bei Unfällen – nenne die Aufgabe des Rettungstrupps:
+A: Führt alle Maßnahmen zur Rettung aus dem Gefahrenbereich durch, leistet Erste Hilfe, bedient die technischen Geräte zur Rettung von Menschen und Tieren
+B: Ausleuchten der Unfallstelle
+C: Absichern der Unfallstelle
+Richtig: A
+Quelle: S. 52, Nr. 4
+
+ID: ga1-k9-1-5
+Typ: Mehrfachauswahl
+Frage: An welchem Ausgang am Verteiler schließt du die 2. Löschleitung an?
+A: egal
+B: am rechten Ausgang des Verteilers
+C: am linken Ausgang des Verteilers
+Richtig: B
+Quelle: S. 52, Nr. 5
+
+ID: ga1-k9-1-6
+Typ: Mehrfachauswahl
+Frage: Wie wird der Zumischer richtig eingebaut?
+A: Pfeil in Fließrichtung des Löschwassers
+B: Pfeilrichtung ist egal
+C: Pfeil in Richtung Verteiler
+Richtig: A
+Quelle: S. 52, Nr. 6
+
+ID: ga1-k9-1-7
+Typ: Mehrfachauswahl
+Frage: Was musst du dem Gruppenkommandanten im Einsatz laufend melden?
+A: Alle drei Minuten den aktuellen Fortschritt der Arbeiten
+B: Den Ausgangsdruck der Tragkraftspritze
+C: Wichtige Beobachtungen, Erfolg und Misserfolg deiner Bemühungen, Schwierigkeiten
+Richtig: C
+Quelle: S. 52, Nr. 7
+
+ID: ga1-k9-1-8
+Typ: Mehrfachauswahl
+Frage: Wer ist während der Anfahrt für die Sicherheit der Mannschaft verantwortlich?
+A: Der Gruppenkommandant
+B: Der Fahrer
+C: Der Kommandant
+Richtig: B
+Quelle: S. 53, Nr. 8
+
+ID: ga1-k9-1-9
+Typ: Mehrfachauswahl
+Frage: Wer teilt die Mannschaft ein und erteilt die Befehle?
+A: Der (Gruppen-)Kommandant
+B: Die Florianbesetzung
+C: Der Einsatzerfahrenste
+Richtig: A
+Quelle: S. 53, Nr. 9
+
+ID: ga1-k9-1-10
+Typ: Mehrfachauswahl
+Frage: Was musst du nach einem Alarm sofort tun?
+A: Sofort ins Feuerwehrhaus einrücken, Einsatzbereitschaft herstellen
+B: Mit Höchstgeschwindigkeit zum Einsatzort fahren
+C: Den Kommandanten anrufen und ihm sagen, dass du nicht kommen kannst
+Richtig: A
+Quelle: S. 53, Nr. 10
+
+ID: ga1-k9-1-11
+Typ: Mehrfachauswahl
+Frage: Bei Schlauchleitungen die aufgezogen, im Stiegenhaus oder im steilen Gelände verlegt werden, ist zu beachten?
+A: ohne Kupplungsschlüssel kuppeln
+B: mit Schlauchhalter gegen Abrutschen bzw. zur Zugentlastung sichern
+C: gerade verlegen
+Richtig: B
+Quelle: S. 53, Nr. 11
+
+ID: ga1-k9-1-12
+Typ: Mehrfachauswahl
+Frage: Welche tragbaren Leitern verwendet die Feuerwehr?
+A: Steckleiter, Schiebleiter
+B: Drehleiter
+C: Schulleiter, Betriebsleiter
+D: Einsatzleiter
+E: Stehleiter
+Richtig: A
+Quelle: S. 54, Nr. 12
+
+ID: ga1-k9-1-13
+Typ: Mehrfachauswahl
+Frage: Menschenrettung bei Unfällen – nenne die Aufgabe des Sicherungstrupps:
+A: Sichert die Umwelt
+B: Sichert die Einsatzstelle (Verkehrsabsicherung, mehrfacher Brandschutz) und die Einsatzkräfte (z.B. bei der Menschenrettung nach einem Eiseinbruch)
+C: Sichert die Brandermittlung (z.B. Betroffene am Verlassen der Einsatzstelle hindern)
+Richtig: B
+Quelle: S. 54, Nr. 13
+
+ID: ga1-k9-1-14
+Typ: Mehrfachauswahl
+Frage: Menschenrettung bei Unfällen – nenne die Aufgabe des Gerätetrupps:
+A: Bereitet die befohlenen Geräte für den Einsatz vor, betreibt und überwacht sie zusammen mit dem Maschinisten, sorg für die Beleuchtung der Einsatzstelle, unterstützt bei Bedarf den Rettungstrupp
+B: Geräte ordnungsgemäß verladen
+C: Bereitet den Rettungssatz für den Einsatz vor, betreut etwaige verletzte Personen, sichert bei Bedarf den PKW
+Richtig: A
+Quelle: S. 54, Nr. 14
+
+ID: ga1-k9-1-15
+Typ: Mehrfachauswahl
+Frage: Wie kann die Feuerwehr beispielsweise eingeschlossenen Personen helfen? Kreuze die richtigen Antworten an …
+A: Freimachen von Fluchtwegen
+B: Vordringen im Innenangriff und retten
+C: Gar nicht
+D: Rettung von außen (z.B. über eine Leiter)
+Richtig: A, B, D
+Quelle: S. 55, Nr. 15
+
+ID: ga1-k9-1-16
+Typ: Mehrfachauswahl
+Frage: Mit welcher Leine sind Personen zu sichern?
+A: Arbeitsleine, Bindeleine
+B: Ventil und Saugschlauchleine
+C: Rettungsleine
+Richtig: C
+Quelle: S. 55, Nr. 16
+
+ID: ga1-k9-1-17
+Typ: Mehrfachauswahl
+Frage: An welchem Ausgang am Verteiler schließt du die 3. C-Löschleitung an?
+A: am mittleren Ausgang des Verteilers
+B: am linken Ausgang des Verteilers
+C: egal
+Richtig: A
+Quelle: S. 55, Nr. 17
+
+ID: ga1-k9-1-18
+Typ: Mehrfachauswahl
+Frage: Welches Stockwerk kann man in der Regel mit 2-teiligen Schiebeleiter höchstens erreichen?
+A: 2. Obergeschoss
+B: Keller
+C: 3. Obergeschoss
+Richtig: A
+Quelle: S. 55, Nr. 18
+
+ID: ga1-k9-1-19
+Typ: Mehrfachauswahl
+Frage: Welche Aufgaben hat der Maschinist in der Löschgruppe?
+A: Ist für die Verpflegung der Einsatzkräfte bei länger andauernden Einsätzen verantwortlich.
+B: Ist für die Wasserentnahmestelle und die Saugleitung verantwortlich.
+C: Ist für die Reparatur von Gerätschaften, welche im Einsatz kaputtgegangen sind verantwortlich.
+D: Bedient die Tragkraftspritze und sonstige motorisch betriebenen Gerätschaften.
+E: Fahrzeuglenker
+F: Unterstützt bei der Geräteausgabe aus dem Fahrzeug.
+Richtig: B, D, E, F
+Quelle: S. 56, Nr. 19
+
+ID: ga1-k9-1-20
+Typ: Mehrfachauswahl
+Frage: Welche Funktionen haben tragbare Leitern in der Feuerwehr?
+A: Rettungsgerät
+B: Hilfsmittel
+C: Angriffsweg
+Richtig: A, B, C
+Quelle: S. 56, Nr. 20
+
+ID: ga1-k9-1-21
+Typ: Mehrfachauswahl
+Frage: Was bedeutet ein mindestens 30 Sekunden langer Dauerton der Fahrzeughupe und wie haben die Mitglieder der Löschgruppe darauf zu reagieren?
+A: „Brand aus“. Der Abbau der Löschleitungen kann gestartet werden.
+B: Alle Mitglieder der Löschgruppe sollen sich der Verpflegung beim Fahrzeug einfinden.
+C: „Alle Mann zurück“! Die Mitglieder der Löschgruppe haben sich unverzüglich bei ihrem Fahrzeug oder beim Verteiler einzufinden.
+Richtig: C
+Quelle: S. 56, Nr. 21
+
+ID: ga1-k9-1-22
+Typ: Mehrfachauswahl
+Frage: Was hat der Angriffsbefehl zu beinhalten?
+A: „Zum Angriff fertig“
+B: Angriffsziel
+C: Angriffsmittel
+D: Angriffsweg
+E: „Vor“
+F: Truppbezeichung
+G: Schutzmaßnahmen
+H: Standort des Verteilers
+Richtig: B, C, D, E, F, G
+Quelle: S. 57, Nr. 22
+
+ID: ga1-k9-1-23
+Typ: Mehrfachauswahl
+Frage: Warum sollten Einsatzkräfte beim Innenangriff in Bodennähe vorgehen?
+A: Damit sie nicht über einen Stuhl oder andere Gegenstände fallen.
+B: Damit sich der Trupp besser verständigen kann.
+C: In Bodennähe ist die Hitze geringer und die Sicht besser.
+Richtig: C
+Quelle: S. 57, Nr. 23
+
+ID: ga1-k9-1-24
+Typ: Mehrfachauswahl
+Frage: Welche Aufgaben hat der Maschinist im technischen Feuerwehreinsatz?
+A: Er unterstützt bei der Entnahme der Gerätschaften
+B: Er arbeitet am hydraulischen Rettungsgerät
+C: Er bedient die Aggregate
+D: Er lenkt das Einsatzfahrzeug
+Richtig: A, C, D
+Quelle: S. 57, Nr. 24
+
+ID: ga1-k9-1-25
+Typ: Mehrfachauswahl
+Frage: Welche Aufgaben hat der Wassertruppführer bei der Inbetriebnahme eines Unterflurhydranten?
+A: Den Absperrschieber öffnen und den Hydranten spülen.
+B: Das Standrohr setzen.
+C: Kontakt zum Wasserversorgungsunternehmen herstellen und den Druck in der Wasserleitung erhöhen lassen.
+D: Die Verbindung zur Tragkraftspritze herstellen.
+E: Die Tragkraftspritze in Betrieb nehmen.
+F: Das Standrohr und den Unterflurhydrantenschlüssel mitnehmen.
+Richtig: A, B, F
+Quelle: S. 58, Nr. 25
+
+ID: ga1-k9-1-26
+Typ: Mehrfachauswahl
+Frage: Welche Gerätschaften entnimmt der Maschinist für die Herstellung einer Saugleitung aus dem Fahrzeug?
+A: 3 Stk. Kupplungsschlüssel
+B: Ventil- und Saugschlauchleine
+C: Hydrantenschlüssel
+D: Treibstoffkanister
+E: Saugkorb
+F: Bei Bedarf Drahtschutzkorb
+Richtig: A, B, E, F
+Quelle: S. 58, Nr. 26
+
+ID: ga1-k9-1-27
+Typ: Mehrfachauswahl
+Frage: Was wird unter dem Begriff „Schlauchreserve“ verstanden?
+A: Dass beim Außenangriff ausreichend Schläuche ausgelegt sind, damit der Löschtrupp jederzeit seine Position wechseln kann.
+B: Dass beim Innenangriff ausreichend Schläuche in Buchten vor dem Zugang ins Brandobjekt ausgelegt sind, um mit dieser Schlauchlänge ungehindert bis zum Brandraum vordringen zu können.
+C: Dass bei der Verwendung von Schläuchen ein weiteres Löschfahrzeug als „Schlauchreserve“ alarmiert wird.
+D: Dass ausreichend Reserveschläuche beim Verteiler abgelegt sind, die bei Bedarf unverzüglich eingesetzt werden können
+Richtig: A, B
+Quelle: S. 59, Nr. 27
+
+ID: ga1-k9-1-28
+Typ: Mehrfachauswahl
+Frage: Wer hat sich im Bedarfsfall mit der Rettungsleine auszurüsten?
+A: Gruppenkommandant
+B: Truppführer
+C: Melder
+Richtig: B
+Quelle: S. 59, Nr. 28
+
+ID: ga1-k9-1-29
+Typ: Mehrfachauswahl
+Frage: Aus welchen Personen / Trupps besteht die kleinste, taktisch selbstständig, einsetzbare Feuerwehreinheit (Löschgruppe)?
+A: Angriffstruppführer (ATRF) und Angriffstruppmann (ATRM)
+B: Gruppenkommandant (GRKDT), Melder (ME), Maschinist (MA), Angriffstrupp (1,2), Wassertrupp (3,4), Schlauchtrupp (5,6)
+C: Wasserentnahmestelle, Brandobjekt und Einsatzkräften
+D: Gruppenkommandant (GRKDT) und Melder (ME)
+Richtig: B
+Quelle: S. 59, Nr. 29
+
+ID: ga1-k9-1-30
+Typ: Mehrfachauswahl
+Frage: Welches Mitglied der Löschgruppe besetzt grundsätzlich den Verteiler?
+A: Schlauchtruppführer (5)
+B: Melder (ME)
+C: Wassertruppführer (3)
+D: Gruppenkommandant (GRKDT)
+Richtig: A
+Quelle: S. 60, Nr. 30
+
+ID: ga1-k9-1-31
+Typ: Mehrfachauswahl
+Frage: Wer ist grundsätzlich für die Herstellung der Saugleitung verantwortlich?
+A: Maschinist, Wassertrupp (3,4) und Schlauchtrupp (5,6)
+B: Angriffstrupp (1,2) und Wassertrupp (3,4)
+C: Maschinist, Melder und Angriffstrupp (1,2)
+Richtig: A
+Quelle: S. 60, Nr. 31
+
+ID: ga1-k9-1-32
+Typ: Mehrfachauswahl
+Frage: Wo endet der Entwicklungsbefehl?
+A: Beim Verteiler
+B: Beim Verteiler. „Wasser marsch“ bis zum Verteiler wurde bereits gegeben.
+C: Der Löschangriff wird bereits gestartet
+Richtig: B
+Quelle: S. 60, Nr. 32
+
+ID: ga1-k9-1-33
+Typ: Mehrfachauswahl
+Frage: Worauf ist beim Besteigen einer Leiter zu achten?
+A: Dass die Sprossen im Ristgriff (Daumen unter der Sprosse) erfasst werden.
+B: Dass beim Besteigen der Leiter ein Feuerwehrhelm getragen wird und der Karabiner des Feuerwehrgurtes ausgehängt ist.
+C: Dass zuerst ein Kontrollgang durch den GRKDT erfolgt.
+D: Dass die Leiter durch 2 Mann gesichert wird.
+E: Es darf sich nur 1 Person auf der Leiter befindet, ausgenommen bei der Menschenrettung.
+F: Dass die Sprossen im „Affengriff“ erfasst werden.
+Richtig: A, B, D, E
+Quelle: S. 61, Nr. 33
+
+ID: ga1-k9-1-34
+Typ: Mehrfachauswahl
+Frage: Welche Arbeiten sind nach der Rückkehr ins Feuerwehrhaus durchzuführen?
+A: Einsatzbereitschaft herstellen und an die alarmierenden Stelle melden
+B: Einsatzbericht verfassen
+C: Unverzüglich die Presse über den Einsatz informieren
+D: Sofort nach Hause fahren
+E: Hygienemaßnahmen durchführen
+F: Reinigung der Fahrzeuge und Gerätschaften
+G: Einsatznachbesprechung durchführen
+Richtig: A, B, E, F, G
+Quelle: S. 61, Nr. 34
+
+ID: ga1-k9-1-35
+Typ: Mehrfachauswahl
+Frage: Wer ist grundsätzlich für die Herstellung der Wasserversorgung bei Verwendung eines Über- bzw. Unterflurhydranten zuständig?
+A: Schlauchtrupp (5,6)
+B: Wassertrupp (3,4)
+C: Angriffstrupp (1,2)
+D: Melder (ME)
+Richtig: B
+Quelle: S. 62, Nr. 35
+
+ID: ga1-k9-1-36
+Typ: Mehrfachauswahl
+Frage: Der Wassertrupp erhält den Befehl „Feuerwehr Dorf, 2. Rohr zurück!“. Wie verhält sich der Wassertrupp?
+A: Strahlrohr absperren und beim Verteiler ablegen.
+B: Strahlrohr abkuppeln und mitnehmen.
+C: Strahlrohr hinlegen und weggehen.
+Richtig: A
+Quelle: S. 62, Nr. 36
+
+ID: ga1-k9-1-37
+Typ: Mehrfachauswahl
+Frage: Welche Informationen hat der Entwicklungsbefehl zu beinhalten?
+A: Brandobjekt; Wasserentnahmestell; „Zum Angriff fertig“
+B: Brandobjekt; Standort des Verteilers; Wasserentnahmestelle; „Vor“
+C: Brandobjekt, Standort des Verteilers; Wasserentnahmestelle; soweit bekannt: Angriffsmittel, Schutzmaßnahmen; „Zum Angriff fertig“
+Richtig: C
+Quelle: S. 62, Nr. 37
+
+ID: ga1-k9-1-38
+Typ: Mehrfachauswahl
+Frage: Worauf ist beim Aufstellen einer tragbaren Leiter zu achten?
+A: Dass die Leiter bis zur Fensterunterkante reicht.
+B: Auf eine sichere Verriegelung der Sicherungsbolzen und Fallhaken.
+C: Dass eine Schiebleiter nur im ausgezogenen Zustand aufgerichtet wird.
+D: Dass ein Anstellwinkel von ca. 70° eingehalten wird.
+E: Dass ausreichend Abstand zu spannungsführenden Teilen gehalten wird.
+F: Dass die Leiter nicht vor Fluchtwegen / Eingangstüren in Stellung gebracht wird
+G: Dass 3 Sprossen bzw. 1 m Überstand eingehalten wird.
+H: Dass der Untergrund waagrecht und tragfähig ist.
+Richtig: B, D, E, F, G, H
+Quelle: S. 63, Nr. 38
+
+## Abschnitt: Kapitel 9 Teil 2
+
+ID: ga1-k9-2-1
+Typ: Mehrfachauswahl
+Frage: Wer gibt das Kommando: „Erstes Rohr – Wasser marsch!“?
+A: Gruppenkommandant (GRKDT), Melder (ME)
+B: Angriffstruppmann (2)
+C: Angriffstruppführer (1)
+D: Wassertrupp (3,4)
+E: Schlauchtruppführer (5)
+Richtig: C
+Quelle: S. 64, Nr. 1
+
+ID: ga1-k9-2-2
+Typ: Mehrfachauswahl
+Frage: Wer gibt das Kommando: „Zweites Rohr – Wasser marsch!“?
+A: Gruppenkommandant (GRKDT), Melder (ME)
+B: Angriffstruppmann (2)
+C: Angriffstruppführer (1)
+D: Wassertruppführer (3)
+E: Wassertruppmann (4)
+Richtig: D
+Quelle: S. 64, Nr. 2
+
+ID: ga1-k9-2-3
+Typ: Lageskizze
+Frage: Welcher Trupp legt im Regelfall die 3. bis 6. B-Länge der Zubringleitung?
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-3-loesung.webp 900x463
+Quelle: S. 65, Nr. 3
+
+ID: ga1-k9-2-4
+Typ: Lageskizze
+Frage: Welcher Trupp legt im Regelfall die Schlauchleitung zwischen Tragkraftspritze und Hydrant?
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-4-loesung.webp 900x484
+Quelle: S. 65, Nr. 4
+
+ID: ga1-k9-2-5
+Typ: Lageskizze
+Frage: Wie sieht die Aufstellung der Löschgruppe nach der Entwicklung aus?
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-5-loesung.webp 900x533
+Quelle: S. 66, Nr. 5
+
+ID: ga1-k9-2-6
+Typ: Lageskizze
+Frage: Welche Trupps führen den Schaumangriff durch?
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-6-loesung.webp 900x536
+Quelle: S. 66, Nr. 6
+
+ID: ga1-k9-2-7
+Typ: Lageskizze
+Frage: Welcher Trupp stellt im Regelfall die Wasserversorgung zum TLF her?
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-7-loesung.webp 900x589
+Quelle: S. 67, Nr. 7
+
+ID: ga1-k9-2-8
+Typ: Lageskizze
+Frage: Schreibe die Abkürzung aller Truppmitglieder der Löschgruppe, welche auf dem Bild zu sehen sind in die leeren Felder!
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-8-loesung.webp 900x480
+Quelle: S. 67, Nr. 8
+
+ID: ga1-k9-2-9
+Typ: Lageskizze
+Frage: Welcher Trupp der Tanklöschgruppe nimmt das 1. Rohr (hier HD-Rohr) vor?
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-9-loesung.webp 900x523
+Quelle: S. 68, Nr. 9
+
+ID: ga1-k9-2-10
+Typ: Lageskizze
+Frage: Welcher Trupp der Tanklöschgruppe ist für die Wasserversorgung zuständig?
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-10-loesung.webp 900x531
+Quelle: S. 68, Nr. 10
+
+ID: ga1-k9-2-11
+Typ: Lageskizze
+Frage: Schreiben Sie die Abkürzung aller Truppmitglieder der Löschgruppe, welche auf dem Bild zu sehen sind in die leeren Felder!
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-11-loesung.webp 900x570
+Quelle: S. 69, Nr. 11
+
+ID: ga1-k9-2-12
+Typ: Lageskizze
+Frage: Welcher Trupp sichert den Fußteil der Leiter?
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-12-loesung.webp 900x578
+Quelle: S. 69, Nr. 12
+
+ID: ga1-k9-2-13
+Typ: Lageskizze
+Frage: Welche Truppmitglieder der Löschgruppe kuppeln die Saugleitung?
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-13-loesung.webp 900x566
+Quelle: S. 70, Nr. 13
+
+ID: ga1-k9-2-14
+Typ: Lageskizze
+Frage: Schreibe die Abkürzung aller Truppmitglieder der Löschgruppe, welche auf dem Bild zu sehen sind in die leeren Felder!
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-14-loesung.webp 900x547
+Quelle: S. 70, Nr. 14
+
+ID: ga1-k9-2-15
+Typ: Lageskizze
+Frage: Wer bedient den Überflurhydranten? Schreibe die Abkürzung des Truppmitglieds in das leere Feld.
+Hinweis: Überlege die Antwort, decke dann die Lösung aus dem Fragenkatalog auf und bewerte dich selbst.
+Lösungsbild: /quiz/ga1/k9-2-15-loesung.webp 900x488
+Quelle: S. 71, Nr. 15

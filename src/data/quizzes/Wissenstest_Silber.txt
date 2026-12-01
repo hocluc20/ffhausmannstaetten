@@ -1,0 +1,787 @@
+# Wissenstest Silber – Feuerwehrjugend Steiermark
+# Fragen der Stationen aus den Ausbildungsunterlagen Wissenstest SILBER.
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+## Abschnitt: Station 1 – Organisation des Bereichsfeuerwehrverbandes
+
+ID: wt-s-1-01
+Typ: Freitext
+Frage: Nenne die wichtigsten Funktionen in deinem Bereichsfeuerwehrverband:
+Antwort:
+  • der Bereichsfeuerwehrkommandant
+  • der Bereichsfeuerwehrkommandant–Stellvertreter
+  • die Abschnittsfeuerwehrkommandanten
+  • der Bereichsfeuerwehrschriftführer
+  • der Bereichsfeuerwehrkassier
+  • die Bereichsbeauftragten
+Quelle: S. 5, Station 1, Nr. 1
+
+ID: wt-s-1-02
+Typ: Freitext
+Frage: Nenne die Organe in deinem Bereichsfeuerwehrverband:
+Antwort:
+  • der Bereichsfeuerwehrkommandant
+  • der Bereichsfeuerwehrkommandant–Stellvertreter
+  • der Bereichsfeuerwehrausschuss
+  • der Bereichsfeuerwehrtag
+  • die Wahlversammlung
+Quelle: S. 5, Station 1, Nr. 2
+
+ID: wt-s-1-03
+Typ: Freitext
+Frage: Wer ist stimmberechtigtes Mitglied beim Bereichsfeuerwehrtag?
+Antwort:
+  • der Bereichsfeuerwehrkommandant
+  • der Bereichsfeuerwehrkommandant–Stellvertreter
+  • die Abschnittsfeuerwehrkommandanten
+  • die Feuerwehrkommandanten
+  • die Feuerwehrkommandanten-Stellvertreter
+Quelle: S. 5, Station 1, Nr. 3
+
+ID: wt-s-1-04
+Typ: Freitext
+Frage: Was ist die Hauptaufgabe des Bereichsfeuerwehrtages?
+Antwort: Die Beschlussfassung über rechtzeitig eingebrachte Anträge.
+Quelle: S. 5, Station 1, Nr. 4
+
+ID: wt-s-1-05
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: In wie viele Abschnitte ist dein Bereich unterteilt und in welchem Abschnitt befindet sich deine Feuerwehr?
+Antwort:
+  Mein Bereichsfeuerwehrverband ist in
+  Feuerwehrabschnitte unterteilt.
+  Meine Feuerwehr liegt im Abschnitt
+Quelle: S. 5, Station 1, Nr. 5
+
+ID: wt-s-1-06
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Wie heißt der zuständige Abschnittsfeuerwehrkommandant?
+Antwort:
+  Abschnittsfeuerwehrkommandant:
+  DGR Vorname Nachname
+Quelle: S. 6, Station 1, Nr. 6
+
+ID: wt-s-1-07
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Wie heißen der zuständige Bereichsfeuerwehrkommandant und der Bereichsfeuerwehrkommandant-Stellvertreter in deinem Bereich?
+Antwort:
+  Bereichsfeuerwehrkommandant:
+  DGR Vorname Nachname
+  Bereichsfeuerwehrkommandant-
+  Stellvertreter:
+  DGR Vorname Nachname
+Quelle: S. 6, Station 1, Nr. 7
+
+ID: wt-s-1-08
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Wie heißt der zuständige Bereichsfeuerwehrjugendbeauftragte?
+Antwort:
+  Bereichsfeuerwehrjugendbeauftragter:
+  DGR Vorname Nachname
+Quelle: S. 6, Station 1, Nr. 8
+
+## Abschnitt: Station 2 – Formalexerzieren
+
+ID: wt-s-2-01
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe – im Quiz nicht abbildbar.
+Frage: Die Bewerber treten gruppenweise an und jeder Jugendliche kommandiert die Gruppe. Eine Gruppe besteht aus zumindest 4 Bewerbern.
+Antwort:
+  Tätigkeiten der Gruppe: Antreten der Gruppe in Linie zu einem Glied, Ausrichten, Ehrenbezeigung – Meldung an den Bewerter und Abtreten.
+  Der Bewerber gibt folgende Kommandos:
+  • Bewerber auf mein Kommando, ich spreche Sie an als erste Gruppe
+  • Erste Gruppe!
+  • Linie zu einem Glied – Vergatterung!
+  • Rechts richt euch!
+  • Habt Acht!
+  • Zur Meldung an den Bewerter, Gruppe rechts schaut!
+  • Herr / Frau Bewerter, Bewerber (DGR und Nachname) meldet Erste Gruppe zum Formalexerzieren angetreten
+  Bewerter:
+  • Abtreten lassen!
+  Bewerber:
+  • Abtreten lassen!
+  • Habt Acht!
+  • Auf der Stelle abtreten!
+Quelle: S. 7, Station 2, Nr. 1
+
+## Abschnitt: Station 3 – Fahrzeug- und Gerätekunde
+
+ID: wt-s-3-01
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-01.webp 262x353
+Antwort:
+  Saugkopf A
+  Zur Wasserentnahme mittels Saugleitung.
+  Das Sieb schützt vor Verunreinigungen.
+  Das Ventil verhindert das Abfließen des Wassers.
+Quelle: S. 8, Station 3, Nr. 1
+
+ID: wt-s-3-02
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-02.webp 364x354
+Antwort:
+  Löschdecke
+  Ersticken von Bränden (Kleidung, Gefäße, usw.).
+  Auseinanderfalten der Decke und Abdecken der Brandfläche.
+  Löschwirkung durch Stickeffekt
+  (Sauerstoffentzug).
+Quelle: S. 8, Station 3, Nr. 2
+
+ID: wt-s-3-03
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-03.webp 196x354
+Antwort:
+  Handscheinwerfer
+  Bei Dunkelheit (Atemschutzeinsätze, Nachteinsätze und Warneinrichtung).
+  Standlicht-, Scheinwerfer- und Blinklichtfunktion.
+  Umfeld ausleuchten bzw. vor Gefahr warnen.
+Quelle: S. 8, Station 3, Nr. 3
+
+ID: wt-s-3-04
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-04.webp 206x354
+Antwort:
+  Kübelspritze
+  Zum Löschen von Bränden in der
+  Entstehungsphase.
+  Eine doppelwirkende Pumpe fördert das Wasser aus dem Behälter.
+  Bei kleineren Bränden kann rasch und handlich vorgegangen werden.
+Quelle: S. 9, Station 3, Nr. 4
+
+ID: wt-s-3-05
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-05.webp 520x136
+Antwort:
+  Kupplungsschlüssel ABC
+  Zum Kuppeln der im Feuerwehrdienst verwendeten Schläuche.
+  Ansetzen des der Kupplungsgröße entsprechenden Gabelteils auf der Kupplung (A, B oder C).
+  Zum Verdrehen von Kupplungspaaren
+Quelle: S. 9, Station 3, Nr. 5
+
+ID: wt-s-3-06
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-06.webp 483x347
+Antwort:
+  Verteiler B-CBC
+  Zum Aufteilen der Zubringleitung in Löschleitungen.
+  Verteilt eine B-Leitung in zwei C-Leitungen und eine B-Leitung. Öffnen und Schließen der Ventile mit Schraub oder Kugelhahnventil
+Quelle: S. 9, Station 3, Nr. 6
+
+ID: wt-s-3-07
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-07.webp 510x235
+Antwort:
+  Feuerwehrgurt
+  Um sich in gefährlichen Positionen zu sichern und zur Mitnahme von leichten Geräten.
+  Wird um die Hüfte angelegt.
+Quelle: S. 9, Station 3, Nr. 7
+
+ID: wt-s-3-08
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-08.webp 478x350
+Antwort:
+  Mehrzweckstrahlrohr C
+  Als Endstück der Löschleitung.
+  Man kann damit einen Voll-, einen Sprühstrahl sowie eine Absperrung des Wasserstrahles durchführen.
+  Der Einsatz von Löschwasser kann gezielt durchgeführt werden.
+Quelle: S. 10, Station 3, Nr. 8
+
+ID: wt-s-3-09
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-09.webp 239x360
+Antwort:
+  Faltsignal
+  Zur Ankündigung, dass die Feuerwehr in unmittelbarer Nähe im Einsatz ist.
+  Durch Auseinanderklappen der drei Beine wird die Stabilität der Standfläche gesichert.
+  Zum Hinweisen und Warnen, dass sich das eingesetzte Personal in der Umgebung bewegt (für nachkommende Fahrzeuge).
+Quelle: S. 10, Station 3, Nr. 9
+
+ID: wt-s-3-10
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-10.webp 264x359
+Antwort:
+  Erste Hilfe Rucksack
+  Um bei Verletzungen an Personen eine Erstversorgung durchführen zu können.
+  Damit Rettungsmaßnahmen sofort eingeleitet werden können.
+Quelle: S. 10, Station 3, Nr. 10
+
+ID: wt-s-3-11
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-11.webp 392x351
+Antwort:
+  Sammelstück A-BB
+  Zum Sammeln von zwei Druckleitungen bei einem Pumpeneingang bzw. nächstgrößerem Durchmesser.
+  Der kleinere Durchmesser ist, die Eingangs- und der größere Durchmesser ist die Ausgangsseite.
+  Um geringere Wassermengen von zwei unabhängigen Fördereinrichtungen zu sammeln.
+Quelle: S. 11, Station 3, Nr. 11
+
+ID: wt-s-3-12
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-12.webp 344x340
+Antwort:
+  C-Druckschlauch
+  Zum Befördern des Löschwassers über eine längere Wegstrecke (Löschleitung mind. 15m).
+  Wird am Verteiler- und Strahlrohr-Eingang angekuppelt.
+  Man kann beliebig lange Strecken durch Zusammenkuppeln der Schläuche erreichen.
+Quelle: S. 11, Station 3, Nr. 12
+
+ID: wt-s-3-13
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-13.webp 198x359
+Antwort:
+  Verkehrsleitkegel
+  Um den Fahrzeugverkehr in bestimmte Bereiche zu leiten.
+  Um den Schadensort bzw. die Arbeitsflächen umfangreich abzusichern.
+Quelle: S. 11, Station 3, Nr. 13
+
+ID: wt-s-3-14
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-14.webp 186x356
+Antwort:
+  Arbeitsleine
+  Zum Befestigen bzw. Hochziehen von Geräten, sowie zum Absperren von Einsatzstellen.
+Quelle: S. 12, Station 3, Nr. 14
+
+ID: wt-s-3-15
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-15.webp 390x350
+Antwort:
+  B-Druckschlauch
+  Zubringleitung zum Befördern des Löschwassers über eine längere Wegstrecke
+  (mind. 20m).
+  Wird am Pumpen- oder Hydrantenausgang bzw.
+  Sammelstück, Übergangsstück, Verteiler- oder Strahlrohreingang angekuppelt. Man kann beliebig lange Strecken durch
+  Zusammenkuppeln mehrerer Schläuche überwinden.
+Quelle: S. 12, Station 3, Nr. 15
+
+ID: wt-s-3-16
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-16.webp 179x359
+Antwort:
+  Rettungsleine
+  Wird für die Rettung und Sicherung von Personen verwendet.
+  Wird in Zusammenhang mit dem Notrettungsset bzw. zur Selbstrettung eingesetzt. 20 oder 30
+  Meter Länge.
+Quelle: S. 12, Station 3, Nr. 16
+
+ID: wt-s-3-17
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-17.webp 482x359
+Antwort:
+  Schlauchträger
+  Zum Tragen von doppelt gerollten Druckschläuchen.
+  Mittig durch den gerollten Schlauch einbringen und mit der Klemme befestigen.
+  Die Druckschläuche können platzsparend gelagert werden.
+Quelle: S. 13, Station 3, Nr. 17
+
+ID: wt-s-3-18
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-18.webp 457x348
+Antwort:
+  Hebelschlauchbinde
+  Zum Abdichten von Leckstellen bei Druckschläuchen.
+  Schlauchbinde wird in der entsprechenden Größe über das Leck gelegt und mittels Klemme befestigt.
+  Damit im Einsatz, ein beschädigter Druckschlauch weiterverwendet werden kann.
+Quelle: S. 13, Station 3, Nr. 18
+
+ID: wt-s-3-19
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-silber/geraet-3-19.webp 554x343
+Antwort:
+  Schlauchhalter
+  Zum Halten von Schlauchleitungen bei der Überwindung von größeren Höhen.
+  Um den betreffenden Schlauch legen und mit dem Haken an einem Vorsprung oder dergleichen befestigen (keine Leiter).
+  Schlauch und eventuelle Kupplungen werden entlastet.
+Quelle: S. 13, Station 3, Nr. 19
+
+## Abschnitt: Station 4 – Dienstgrade
+
+ID: wt-s-dg-01
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Verwaltungsdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-01.webp 177x281
+Antwort:
+  LM d. V.
+  Löschmeister der Verwaltung
+  Schriftführer, Kassier, EDV- oder Pressebeauftragter einer Feuerwehr und Absolvierung der Grundausbildung
+Quelle: S. 14, Verwaltungsdienst
+
+ID: wt-s-dg-02
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Verwaltungsdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-02.webp 177x278
+Antwort:
+  OLM d. V.
+  Oberlöschmeister der Verwaltung
+  Schriftführer, Kassier, EDV- oder Pressebeauftragtereiner Feuerwehr, nach 6 Jahren als LM d. V. und Absolvierung des entsprechenden Fachlehrganges
+Quelle: S. 14, Verwaltungsdienst
+
+ID: wt-s-dg-03
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Verwaltungsdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-03.webp 177x280
+Antwort:
+  HLM d. V.
+  Hauptlöschmeister der Verwaltung
+  Schriftführer, Kassier, EDV- oder Pressebeauftragter einer Feuerwehr, nach 6 Jahren als OLM d. V.
+Quelle: S. 14, Verwaltungsdienst
+
+ID: wt-s-dg-04
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Verwaltungsdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-04.webp 177x278
+Antwort:
+  BM d. V.
+  Brandmeister der Verwaltung
+  Schriftführer, Kassier, EDV- oder Pressebeauftragter einer Feuerwehr oder. des Bereichsfeuerwehrverbandes
+Quelle: S. 14, Verwaltungsdienst
+
+ID: wt-s-dg-05
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Verwaltungsdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-05.webp 177x279
+Antwort:
+  OBM d. V.
+  Oberbrandmeister der Verwaltung
+  Schriftführer, Kassier, EDV- oder Pressebeauftragter einer Feuerwehr oder. des Bereichsfeuerwehrverbandes nach 6 Jahren als BM d. V.
+Quelle: S. 15, Verwaltungsdienst
+
+ID: wt-s-dg-06
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Verwaltungsdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-06.webp 177x279
+Antwort:
+  HBM d. V.
+  Hauptbrandmeister der Verwaltung
+  Schriftführer, Kassier, EDV- oder Pressebeauftragter einer Feuerwehr bzw. des Bereichsfeuerwehrverbandes nach 6 Jahren als OBM d. V.
+Quelle: S. 15, Verwaltungsdienst
+
+ID: wt-s-dg-07
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Fachdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-07.webp 177x280
+Antwort:
+  LM d. F.
+  Löschmeister des Fachdienstes
+  Beauftragter für ein Sachgebiet einer Feuerwehr Feuerwehrgrundausbildung mit jeweiligen Fachkenntnissen.
+Quelle: S. 15, Fachdienst
+
+ID: wt-s-dg-08
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Fachdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-08.webp 177x280
+Antwort:
+  OLM d. F.
+  Oberlöschmeister des Fachdienstes
+  Beauftragter für ein Sachgebiet einer Feuerwehr Feuerwehrgrundausbildung mit jeweiligen Fachkenntnissen, nach 6 Jahren als LM d. F.
+Quelle: S. 15, Fachdienst
+
+ID: wt-s-dg-09
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Fachdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-09.webp 177x286
+Antwort:
+  HLM d. F.
+  Hauptlöschmeister des Fachdienstes
+  Beauftragter für ein Sachgebiet einer Feuerwehr Feuerwehrgrundausbildung mit jeweiligen Fachkenntnissen, nach 6 Jahren als OLM d. F.
+Quelle: S. 15, Fachdienst
+
+ID: wt-s-dg-10
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Fachdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-10.webp 177x277
+Antwort:
+  BM d. F.
+  Brandmeister des Fachdienstes
+  Beauftragter für ein Sachgebiet einer Feuerwehr oder des Bereichsfeuerwehrverbandes
+Quelle: S. 16, Fachdienst
+
+ID: wt-s-dg-11
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Fachdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-11.webp 177x280
+Antwort:
+  OBM d. F.
+  Oberbrandmeister des Fachdienstes
+  Beauftragter für ein Sachgebiet einer Feuerwehr oder des Bereichsfeuerwehrverbandes, nach 6 Jahren als BM d. F.
+Quelle: S. 16, Fachdienst
+
+ID: wt-s-dg-12
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Fachdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-12.webp 177x278
+Antwort:
+  HBM d. F.
+  Hauptbrandmeister des
+  Fachdienstes
+  Beauftragter für ein Sachgebiet einer Feuerwehr oder des Bereichsfeuerwehrverbandes, nach 6 Jahren als OBM d. F.
+Quelle: S. 16, Fachdienst
+
+ID: wt-s-dg-13
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Sanitätsdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-13.webp 177x281
+Antwort:
+  LM d. S.
+  Löschmeister des Sanitätsdienstes
+  Beauftragter für den Sanitätsdienst in der Feuerwehr, Feuerwehrgrundausbildung mit jeweiligen Fachkenntnissen
+Quelle: S. 16, Sanitätsdienst
+
+ID: wt-s-dg-14
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Sanitätsdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-14.webp 177x279
+Antwort:
+  OLM d. S.
+  Oberlöschmeister des
+  Sanitätsdienstes
+  Beauftragter für den Sanitätsdienst in der Feuerwehr, nach 6 Jahren als LM d. S.
+Quelle: S. 16, Sanitätsdienst
+
+ID: wt-s-dg-15
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Sanitätsdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-15.webp 177x279
+Antwort:
+  HLM d. S.
+  Hauptlöschmeister des
+  Sanitätsdienstes
+  Beauftragter für den Sanitätsdienst in der Feuerwehr, nach 6 Jahren als OLM d. S.
+Quelle: S. 17, Sanitätsdienst
+
+ID: wt-s-dg-16
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Sanitätsdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-16.webp 177x279
+Antwort:
+  BM d. S.
+  Brandmeister des Sanitätsdienstes
+  Beauftragter für den Sanitätsdienst in der Feuerwehr oder des Bereichsfeuerwehrverbandes
+Quelle: S. 17, Sanitätsdienst
+
+ID: wt-s-dg-17
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Sanitätsdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-17.webp 177x279
+Antwort:
+  OBM d. S.
+  Oberbrandmeister des
+  Sanitätsdienstes
+  Beauftragter für den Sanitätsdienst in der Feuerwehr oder des Bereichsfeuerwehrverbandes, nach 6 Jahren als BM d. S.
+Quelle: S. 17, Sanitätsdienst
+
+ID: wt-s-dg-18
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Sanitätsdienst
+Bild: /quiz/wissenstest-silber/dienstgrad-18.webp 177x279
+Antwort:
+  HBM d. S.
+  Hauptbrandmeister des
+  Sanitätsdienstes
+  Beauftragter für den Sanitätsdienst in der Feuerwehr oder des Bereichsfeuerwehrverbandes, nach 6 Jahren als OBM d. S.
+Quelle: S. 17, Sanitätsdienst
+
+ID: wt-s-dg-19
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Feuerwehrarzt (FA) oder Feuerwehrveterinär (FVET)
+Bild: /quiz/wissenstest-silber/dienstgrad-19.webp 177x277
+Antwort:
+  Feuerwehrarzt (FA) oder
+  Feuerwehrveterinär (FVET)
+  Arzt oder Veterinär im Feuerwehrdienst, Feuerwehrgrundausbildung, der FVET hat zusätzlich das Funktionsabzeichen für Veterinär zu tragen.
+Quelle: S. 17, Feuerwehrarzt (FA) oder Feuerwehrveterinär (FVET)
+
+ID: wt-s-dg-20
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Seelsorglicher Dienst
+Bild: /quiz/wissenstest-silber/dienstgrad-20.webp 177x277
+Antwort:
+  Feuerwehrkurat (FKUR)
+  Seelsorger im Feuerwehrdienst, Feuerwehrgrundausbildung
+Quelle: S. 18, Seelsorglicher Dienst
+
+ID: wt-s-dg-21
+Typ: Freitext
+Frage: Benenne das abgebildete Funktionsabzeichen.
+Bild: /quiz/wissenstest-silber/dienstgrad-21.webp 177x182
+Antwort: Schriftführer
+Quelle: S. 18, Funktionsabzeichen
+
+ID: wt-s-dg-22
+Typ: Freitext
+Frage: Benenne das abgebildete Funktionsabzeichen.
+Bild: /quiz/wissenstest-silber/dienstgrad-22.webp 177x177
+Antwort: Kassier
+Quelle: S. 18, Funktionsabzeichen
+
+ID: wt-s-dg-23
+Typ: Freitext
+Frage: Benenne das abgebildete Funktionsabzeichen.
+Bild: /quiz/wissenstest-silber/dienstgrad-23.webp 177x177
+Antwort: Presse
+Quelle: S. 18, Funktionsabzeichen
+
+ID: wt-s-dg-24
+Typ: Freitext
+Frage: Benenne das abgebildete Funktionsabzeichen.
+Bild: /quiz/wissenstest-silber/dienstgrad-24.webp 177x174
+Antwort: EDV
+Quelle: S. 18, Funktionsabzeichen
+
+ID: wt-s-dg-25
+Typ: Freitext
+Frage: Benenne das abgebildete Funktionsabzeichen.
+Bild: /quiz/wissenstest-silber/dienstgrad-25.webp 177x173
+Antwort: Atem- und Körperschutz
+Quelle: S. 18, Funktionsabzeichen
+
+ID: wt-s-dg-26
+Typ: Freitext
+Frage: Benenne das abgebildete Funktionsabzeichen.
+Bild: /quiz/wissenstest-silber/dienstgrad-26.webp 177x176
+Antwort: Funk
+Quelle: S. 18, Funktionsabzeichen
+
+ID: wt-s-dg-27
+Typ: Freitext
+Frage: Benenne das abgebildete Funktionsabzeichen.
+Bild: /quiz/wissenstest-silber/dienstgrad-27.webp 177x177
+Antwort: Geräte- und Maschinenmeister
+Quelle: S. 19, Funktionsabzeichen
+
+ID: wt-s-dg-28
+Typ: Freitext
+Frage: Benenne das abgebildete Funktionsabzeichen.
+Bild: /quiz/wissenstest-silber/dienstgrad-28.webp 177x176
+Antwort: Jugendbeauftragter
+Quelle: S. 19, Funktionsabzeichen
+
+ID: wt-s-dg-29
+Typ: Freitext
+Frage: Benenne das abgebildete Funktionsabzeichen.
+Bild: /quiz/wissenstest-silber/dienstgrad-29.webp 177x177
+Antwort: Ausbildungsbeauftragter
+Quelle: S. 19, Funktionsabzeichen
+
+ID: wt-s-dg-30
+Typ: Freitext
+Frage: Benenne das abgebildete Funktionsabzeichen.
+Bild: /quiz/wissenstest-silber/dienstgrad-30.webp 169x171
+Antwort: Schiffsführer
+Quelle: S. 19, Funktionsabzeichen
+
+ID: wt-s-dg-31
+Typ: Freitext
+Frage: Benenne das abgebildete Funktionsabzeichen.
+Bild: /quiz/wissenstest-silber/dienstgrad-31.webp 169x168
+Antwort: Sanitäter
+Quelle: S. 19, Funktionsabzeichen
+
+## Abschnitt: Station 5 – Nachrichtendienst
+
+ID: wt-s-5-01
+Typ: Freitext
+Frage: Wann ist ein Funkgerät in Betrieb zu nehmen?
+Antwort: Nach der Alarmierung, um den Einsatzbefehl von der Landesleitzentrale oder der Bereichsalarmzentrale zu erhalten bzw. wenn eine Meldung oder ein Auftrag abzusetzen ist.
+Quelle: S. 20, Station 5, Nr. 1
+
+ID: wt-s-5-02
+Typ: Freitext
+Frage: Wie wird meine Feuerwehr alarmiert?
+Antwort:
+  • Durch die Landesleitzentrale oder die Bereichsalarmzentrale mit Sirene oder Personenrufempfänger.
+  • Örtlich/manuell z. B. durch Druckknopfmelder für die Sirene am Feuerwehrhaus
+  Hinweis:
+  Zusätzliche Benachrichtigung über SMS oder Alarm-App möglich.
+Quelle: S. 20, Station 5, Nr. 2
+
+ID: wt-s-5-03
+Typ: Freitext
+Frage: Welche Nachrichtenmittel sind in der Feuerwehr vorhanden und für welchen Zweck werden sie verwendet?
+Antwort:
+  • Digitalfunk Hand-, Mobil- und Fixstationsfunkgeräte
+  • Analogfunk 70 cm Band oder 4 m Band
+  • Personenrufempfänger Empfangen der Alarmierung in einem beschränkten bzw.
+  unbeschränkten Bereich möglich
+  • Mobiltelefon
+Quelle: S. 20, Station 5, Nr. 3
+
+ID: wt-s-5-04
+Typ: Freitext
+Frage: Wie heißt das flächendeckende Funknetz in der Steiermark?
+Antwort: BOS-Digitalfunk
+Quelle: S. 20, Station 5, Nr. 4
+
+ID: wt-s-5-05
+Typ: Freitext
+Frage: Welche Tasten bzw. Statusmeldungen sind im Digitalfunk für die Feuerwehren relevant?
+Antwort:
+  • Taste 3 Auf Anfahrt
+  • Taste 5 Sprechwunsch
+  • Taste 6 Am Einsatzort eingetroffen
+  • Taste 9 Fahrzeug wieder einsatzbereit Die Tasten müssen jeweils mind. 2 Sekunden gedrückt werden.
+Quelle: S. 20, Station 5, Nr. 5
+
+ID: wt-s-5-06
+Typ: Freitext
+Frage: Wie stelle ich im BOS-Digitalfunk eine Sprechverbindung mit der Bereichsalarmzentrale oder der Landesleitzentrale her?
+Antwort: Durch Drücken der Taste 5 am Digitalfunkgerät wird ein Sprechwunsch an die Landesleitzentrale oder Bereichsalarmzentrale abgesetzt. Der diensthabende Disponent meldet sich anschließend.
+Quelle: S. 21, Station 5, Nr. 6
+
+ID: wt-s-5-07
+Typ: Freitext
+Frage: Woran erkennt man das Handfunksprechgerät des Einsatzleiters?
+Antwort: Am gelben Tastaturrahmen.
+Lösungsbild: /quiz/wissenstest-silber/5-07-bild.webp 150x422
+Quelle: S. 21, Station 5, Nr. 7
+
+ID: wt-s-5-08
+Typ: Freitext
+Frage: Auf welche Sprechgruppe sind Funkgeräte eingestellt und wann darf diese gewechselt werden?
+Antwort:
+  Auf die Sprechgruppe „FW-______ -HAUPT“.
+  Bei Einsätzen und Übungen muss auf die jeweilige Abschnittssprechgruppe gewechselt werden.
+Quelle: S. 21, Station 5, Nr. 8
+
+## Abschnitt: Station 6 – Menschenrettung und Absturzsicherung
+
+ID: wt-s-6-01
+Typ: Freitext
+Frage: Welche Knoten werden bei der Feuerwehrjugend angewendet?
+Antwort:
+  • Kreuzklank (Mastwurf)
+  • Rechter Knoten (Kreuzknoten)
+  • Zimmermannsklank
+  • Kreuzklank und Schlag am Strahlrohr
+Quelle: S. 22, Station 6, Nr. 1
+
+ID: wt-s-6-02
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe – im Quiz nicht abbildbar.
+Frage: Fertige den Zimmermannsklank an.
+Quelle: S. 22, Station 6, Nr. 2
+
+ID: wt-s-6-03
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe – im Quiz nicht abbildbar.
+Frage: Fertige den Kreuzklank (Mastwurf) an.
+Quelle: S. 22, Station 6, Nr. 3
+
+ID: wt-s-6-04
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe – im Quiz nicht abbildbar.
+Frage: Fertige den Kreuzknoten (Rechter Knoten) an.
+Quelle: S. 23, Station 6, Nr. 4
+
+ID: wt-s-6-05
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe – im Quiz nicht abbildbar.
+Frage: Fertige den Kreuzklank und Schlag am Strahlrohr an.
+Quelle: S. 23, Station 6, Nr. 5
+
+ID: wt-s-6-06
+Typ: Freitext
+Frage: Was ist eine Rettungsleine?
+Antwort: Eine Leine zum Retten und Halten von Personen. Sie ist 20 oder 30 m lang und wird in einem orangen Beutel aufbewahrt.
+Lösungsbild: /quiz/wissenstest-silber/6-06-bild.webp 179x359
+Quelle: S. 23, Station 6, Nr. 6
+
+ID: wt-s-6-07
+Typ: Freitext
+Frage: Wann ist eine Rettungsleine auszuscheiden?
+Antwort: Bei einer Beschädigung oder nach einem Fall einer Person in das Seil. Spätestens jedoch nach sechs Jahren.
+Quelle: S. 24, Station 6, Nr. 7
+
+ID: wt-s-6-08
+Typ: Freitext
+Frage: Was ist eine Arbeitsleine?
+Antwort:
+  Für Arbeitsleinen gibt es keine Vorschriften.
+  Ausgeschiedene Rettungsleinen können als Arbeitsleinen verwendet werden, müssen jedoch beim Ende und beim Karabiner rot eingefärbt sein.
+  Arbeitsleinen dürfen nicht zum Sichern von Personen verwendet werden.
+  Arbeitsleinen werden in einem blauen Beutel aufbewahrt.
+Lösungsbild: /quiz/wissenstest-silber/6-08-bild.webp 186x355
+Quelle: S. 24, Station 6, Nr. 8
+
+ID: wt-s-6-09
+Typ: Freitext
+Frage: Wer ist für die Wartung und Prüfung der Rettungsleinen und Sicherungsgeräte zuständig?
+Antwort: Fachkundige Personen wie zum Beispiel der Beauftragte für Menschenrettung und Absturzsicherung.
+Quelle: S. 24, Station 6, Nr. 9
+
+ID: wt-s-6-10
+Typ: Freitext
+Frage: Zeige ein Sicherungsgerät, welches zur Sicherung von Personen zugelassen ist.
+Antwort: Das Rettungsgeschirr bzw. der Auffanggurt.
+Lösungsbild: /quiz/wissenstest-silber/6-10-bild.webp 412x422
+Quelle: S. 24, Station 6, Nr. 10
+
+ID: wt-s-6-11
+Typ: Freitext
+Frage: Welche Ausbildung ist für eine Rettung von Personen aus Höhen und Tiefen erforderlich?
+Antwort: Der Lehrgang Menschenrettung und Absturzsicherung an der Feuerwehr- und Zivilschutzschule.
+Quelle: S. 25, Station 6, Nr. 11
+
+ID: wt-s-6-12
+Typ: Freitext
+Frage: Nenne drei Beispiele für Ausrüstungsgegenstände der Feuerwehren, welche regelmäßig geprüft werden müssen.
+Antwort:
+  • Leiter
+  • Seilwinde
+  • Rettungsleine
+  • Seile
+  • Technische Geräte
+  • …
+Quelle: S. 25, Station 6, Nr. 12

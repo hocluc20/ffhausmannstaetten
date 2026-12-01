@@ -1,0 +1,381 @@
+# Funkleistungsabzeichen (FULA) – Bronze
+# Nur die Bewerbsdisziplin „Fragen“ (Fragenkatalog der Richtlinie).
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+ID: fula-b-01
+Typ: Freitext
+Frage: Welche Funkgespräche sind grundsätzlich verboten?
+Antwort: Alle Funkgespräche, deren Inhalt nicht feuerwehrdienstlichen Zwecken dient.
+Quelle: S. 12, Nr. 1
+
+ID: fula-b-02
+Typ: Freitext
+Frage: Wie soll eine Funknachricht abgefasst sein?
+Antwort: Eine Funknachricht soll unter Fortfall alles Nebensächlichen so kurz als möglich abgefasst sein.
+Quelle: S. 12, Nr. 2
+
+ID: fula-b-03
+Typ: Freitext
+Frage: Darf die Sprechtaste gedrückt werden, ohne dass ein Gespräch geführt wird?
+Antwort: Nein.
+Quelle: S. 12, Nr. 3
+
+ID: fula-b-04
+Typ: Freitext
+Frage: Was ist ein Reihenruf?
+Antwort: Derselbe Nachrichteninhalt wird gleichzeitig an mehrere eingesetzte Funkstellen durchgegeben.
+Quelle: S. 12, Nr. 4
+
+ID: fula-b-05
+Typ: Freitext
+Frage: Was ist ein Sammelruf?
+Antwort: Derselbe Nachrichteninhalt wird gleichzeitig an alle eingesetzten Funkstellen durchgegeben.
+Quelle: S. 12, Nr. 5
+
+ID: fula-b-06
+Typ: Freitext
+Frage: Wie wird ein Irrtum bei der Durchgabe einer Nachricht richtig gestellt?
+Antwort: Mit den Worten „Ich berichtige“.
+Quelle: S. 12, Nr. 6
+
+ID: fula-b-07
+Typ: Freitext
+Frage: Wie wird die Wiederholung einer Nachricht gefordert?
+Antwort: Mit der Aufforderung „Wiederholen - kommen“.
+Quelle: S. 12, Nr. 7
+
+ID: fula-b-08
+Typ: Freitext
+Frage: Warum muss eine Einsatzsofortmeldung abgesetzt werden?
+Antwort: Um die Florianstation vom Einsatz in Kenntnis zu setzen..
+Quelle: S. 12, Nr. 8
+
+ID: fula-b-09
+Typ: Freitext
+Frage: Warum ist bei der Durchgabe von Funkgesprächen in Sprechpausen die Sprechtaste freizugeben?
+Antwort:
+  Um anderen Funkstellen bei Gefahr im Verzug die Möglichkeit einer
+  Funkdurchsage zu geben
+Quelle: S. 12, Nr. 9
+
+ID: fula-b-10
+Typ: Freitext
+Status: ungeklärt
+Grund: Das zu buchstabierende Wort wird erst bei der Prüfung vorgegeben – keine feste Antwort im Dokument.
+Frage: Buchstabiere nach der in der Funkordnung vorgesehenen Buchstabiertafel das Wort ......!
+Antwort: (ca. 10 Buchstaben)
+Quelle: S. 12, Nr. 10
+
+ID: fula-b-11
+Typ: Freitext
+Frage: Was versteht man unter Sternverkehr?
+Antwort: Sämtliche Funkgespräche müssen über eine Leitstelle abgewickelt werden.
+Quelle: S. 12, Nr. 11
+
+ID: fula-b-12
+Typ: Freitext
+Frage: Welche Verbindungsmöglichkeiten zwischen zwei Funkstellen gibt es?
+Antwort:
+  a) direkt (Sender - Empfänger)
+  b) indirekt (Übermittlungsverkehr)
+Quelle: S. 12, Nr. 12
+
+ID: fula-b-13
+Typ: Freitext
+Frage: Wie ist die Beurteilung der Hörbarkeit?
+Antwort:
+  Sehr gut: Die Sprache kann klar und deutlich aufgenommen werden.
+  Brauchbar: Die Sprache kann aufgenommen werden. Zeitweilige Störungen oder Lautstärkeschwankungen machen jedoch Rückfragen und Wiederholungen erforderlich.
+  Unbrauchbar: Das Signal der Gegenstelle ist zwar noch erkennbar, doch ist die Sprache nicht mehr verständlich.
+Quelle: S. 12, Nr. 13
+
+ID: fula-b-14
+Typ: Freitext
+Frage: Wie lautet die Regel des Funkers vor dem Gespräch?
+Antwort: Denken, drücken, schlucken, sprechen.
+Quelle: S. 13, Nr. 14
+
+ID: fula-b-15
+Typ: Freitext
+Frage: Wenn ein Funkgespräch nicht abgesetzt werden kann, wem ist dies zu melden?
+Antwort: Dem Einsatzleiter bzw. dem Verfasser des Funkgespräches.
+Quelle: S. 13, Nr. 15
+
+ID: fula-b-16
+Typ: Freitext
+Frage: Wie ist das Kennzeichen z.B. RA 44 ULW entsprechend der Funkordnung durchzugeben?
+Antwort: „Ich buchstabiere: Richard, Anton, vier, nochmals vier, Ulrich, Ludwig, Wilhelm.
+Quelle: S. 13, Nr. 16
+
+ID: fula-b-17
+Typ: Freitext
+Frage: Was versteht man unter Wechselsprechverkehr?
+Antwort: Dass man nicht gleichzeitig senden und empfangen kann. z.B. Feuerwehrfunk
+Quelle: S. 13, Nr. 17
+
+ID: fula-b-18
+Typ: Freitext
+Frage: Was versteht man unter Gegensprechverkehr?
+Antwort: Dass man gleichzeitig senden und empfangen kann. z.B. Telefon
+Quelle: S. 13, Nr. 18
+
+ID: fula-b-19
+Typ: Freitext
+Frage: Welche Funktionen hat die Antenne eines Feuerwehrfunkgerätes zu erfüllen?
+Antwort: Das Empfangen bzw. Ausstrahlen von hochfrequenten elektromagnetischen Wellen.
+Quelle: S. 13, Nr. 19
+
+ID: fula-b-20
+Typ: Freitext
+Frage: Welche Antennenart ist für Fahrzeugfunkgeräte geeignet
+Antwort: Ein vertikaler Rundstrahler (z.B. Stabantenne).
+Quelle: S. 13, Nr. 20
+
+ID: fula-b-21
+Typ: Freitext
+Frage: Was ist die Ursache, wenn trotz geschlossener Rauschsperre ein Rauschen im Lautsprecher auftritt?
+Antwort: Die Batteriespannung ist zu niedrig, Funkgerät defekt oder Störungen auf der Frequenz.
+Quelle: S. 13, Nr. 21
+
+ID: fula-b-22
+Typ: Freitext
+Frage: Was ist bei einer schlechten Funkverbindung zwischen zwei Fahrzeugfunk- geräten (Handfunkgeräten) zu unternehmen?
+Antwort: Besseren Standort aufsuchen.
+Quelle: S. 13, Nr. 22
+
+ID: fula-b-23
+Typ: Freitext
+Frage: Wovon ist die Reichweite eines Senders abhängig?
+Antwort: Von der Art und vom Standort der Antenne, von der Sendeleistung und von den geographischen Verhältnissen.
+Quelle: S. 13, Nr. 23
+
+ID: fula-b-24
+Typ: Freitext
+Frage: Wie erfolgt die Stromversorgung bei Handfunksprechgeräten?
+Antwort: Durch Akkus.
+Quelle: S. 13, Nr. 24
+
+ID: fula-b-25
+Typ: Freitext
+Frage: Was versteht man unter Frequenz?
+Antwort: Die Anzahl der Schwingungen pro Sekunde. Sie wird in Hertz gemessen.
+Quelle: S. 13, Nr. 25
+
+ID: fula-b-26
+Typ: Freitext
+Frage: Was sind Funkwellen?
+Antwort:
+  Funkwellen sind hochfrequente elektromagnetische Wellen, die sich mit
+  Lichtgeschwindigkeit ausbreiten.
+Quelle: S. 13, Nr. 26
+
+ID: fula-b-27
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der jeweiligen Feuerwehr ab („Feuerwehr …….“) – keine feste Antwort im Dokument.
+Frage: Wie lautet der Rufname einer fallweise besetzten Fixstation?
+Antwort: Feuerwehr .......
+Quelle: S. 13, Nr. 27
+
+ID: fula-b-28
+Typ: Freitext
+Frage: Aus welchen Hauptgruppen besteht ein Funkgerät?
+Antwort: Sender, Empfänger, Antenne, Stromversorgung.
+Quelle: S. 13, Nr. 28
+
+ID: fula-b-29
+Typ: Freitext
+Frage: Was ist nach dem einschalten des Funkgerätes zu überprüfen?
+Antwort: Ob der richtige Kanal eingestellt ist
+Quelle: S. 14, Nr. 29
+
+ID: fula-b-30
+Typ: Freitext
+Frage: Welche Gefahr besteht, wenn in unmittelbarer Nähe mehrere Funkgeräte eingeschaltet sind?
+Antwort: Gefahr der Rückkopplung
+Quelle: S. 14, Nr. 30
+
+ID: fula-b-31
+Typ: Freitext
+Frage: Welche Modulationsart haben die Funkgeräte der Feuerwehren?
+Antwort: Die Funkgeräte der Feuerwehren arbeiten frequenzmoduliert.
+Quelle: S. 14, Nr. 31
+
+ID: fula-b-32
+Typ: Freitext
+Frage: Welche Standorte sind beim Funken zu vermeiden?
+Antwort: Stahlbauten, Hochspannungsleitungen, Tunnel, Hochwald.
+Quelle: S. 14, Nr. 32
+
+ID: fula-b-33
+Typ: Freitext
+Frage: Welcher Kanal ist die allgemeine Feuerwehrfrequenz der Stmk. Feuerwehren?
+Antwort: Der Kanal 1.
+Quelle: S. 14, Nr. 33
+
+ID: fula-b-34
+Typ: Freitext
+Frage: Was ist für die Erhaltung einer hohen Kapazitätsbereitschaft des Akkus erforderlich?
+Antwort: Regelmäßige Lade- und Entladezyklen.
+Quelle: S. 14, Nr. 34
+
+ID: fula-b-35
+Typ: Freitext
+Frage: Mit welchen Kanälen ist jedes Funkgerät in der Steiermark mindestens ausgestattet?
+Antwort: K 1 und K 2
+Quelle: S. 14, Nr. 35
+
+ID: fula-b-36
+Typ: Freitext
+Frage: Was ist zu tun wenn bei der Sirenenprobe die Sirene nicht funktioniert?
+Antwort: Kontrolle der Stromversorgung der Sirene im Feuerwehrhaus und anschließend Meldung an die Florianstation.
+Quelle: S. 14, Nr. 36
+
+ID: fula-b-37
+Typ: Freitext
+Frage: Was hat der Funker nach einer Alarmierung zu tun?
+Antwort: Er holt sich Informationen über den Einsatz von der Florianstation.
+Quelle: S. 14, Nr. 37
+
+ID: fula-b-38
+Typ: Freitext
+Frage: Aufgrund welcher Anordnung kann im Einsatz auf Kanal 1 gearbeitet werden?
+Antwort: Auf Anordnung des Einsatzleiters bei bezirksüberschreitenden oder parallel laufenden Einsätzen.
+Quelle: S. 14, Nr. 38
+
+ID: fula-b-39
+Typ: Freitext
+Frage: Auf welchem Kanal funktioniert in Straßentunnels der Feuerwehrfunk?
+Antwort: Auf Kanal 1
+Quelle: S. 14, Nr. 39
+
+ID: fula-b-40
+Typ: Freitext
+Frage: Wo ist die Durchführung der Funkgrundausbildung vorgesehen?
+Antwort: Vorbereitend in der Feuerwehr und im Funkgrundlehrgang des BFV.
+Quelle: S. 14, Nr. 40
+
+ID: fula-b-41
+Typ: Freitext
+Frage: Wer ist der Bewilligungsinhaber für alle Feuerwehr Funkanlagen?
+Antwort: Der Landesfeuerwehrverband.
+Quelle: S. 14, Nr. 41
+
+ID: fula-b-42
+Typ: Freitext
+Frage: Wie lautet die Einheitskurzrufnummer des FW Notrufes?
+Antwort: 122
+Quelle: S. 14, Nr. 42
+
+ID: fula-b-43
+Typ: Freitext
+Frage: Wen hat die Florianstation nach Entgegennahme der Alarmierung zu verständigen?
+Antwort: Die örtlich zuständige Feuerwehr
+Quelle: S. 14, Nr. 43
+
+ID: fula-b-44
+Typ: Freitext
+Frage: Wie erfolgt die Alarmierung einer Feuerwehr durch die Florianstation?
+Antwort: Durch den Sirenenalarm oder über einen „Stillen Alarm“ mittels Rufempfänger. Auch beides gleichzeitig möglich.
+Quelle: S. 14, Nr. 44
+
+ID: fula-b-45
+Typ: Freitext
+Frage: Wofür hat der Funker im Einsatz zu sorgen?
+Antwort: Das Funkgerät muss immer besetzt sein.
+Quelle: S. 15, Nr. 45
+
+ID: fula-b-46
+Typ: Freitext
+Frage: Welche Taste ist vor der ersten Verbindungsaufnahme mit der Florianstation zu drücken?
+Antwort: Die Ruftontaste.
+Quelle: S. 15, Nr. 46
+
+ID: fula-b-47
+Typ: Freitext
+Frage: Wer setzt die Einsatzsofortmeldung ab?
+Antwort: Die erstankommende Feuerwehr.
+Quelle: S. 15, Nr. 47
+
+ID: fula-b-48
+Typ: Freitext
+Frage: Mit welcher Stelle ist am Einsatzort Kontakt/Verbindung aufzunehmen?
+Antwort: Mit der Einsatzleitung.
+Quelle: S. 15, Nr. 48
+
+ID: fula-b-49
+Typ: Freitext
+Frage: Was hat der Funker nach Einsatzende zu tun?
+Antwort: Beim Florian wieder Einsatzbereit melden.
+Quelle: S. 15, Nr. 49
+
+ID: fula-b-50
+Typ: Freitext
+Frage: Wie lautet das Feuerwehr-Alarmsignal?
+Antwort:
+  15 Sekunden Sirenenton, 7 Sekunden Pause, 15 Sekunden Sirenenton, 7 Sekunden
+  Pause, 15 Sekunden Sirenenton
+Quelle: S. 15, Nr. 50
+
+ID: fula-b-51
+Typ: Freitext
+Frage: Was sagt das Feuerwehr-Alarmsignal aus und was haben die Feuerwehrleute dabei zu tun?
+Antwort: Einsatz für die Feuerwehr, Feuerwehrhaus besetzen, Funkgerät in Betrieb nehmen und bei Florian Alarmmeldung abfragen.
+Quelle: S. 15, Nr. 51
+
+ID: fula-b-52
+Typ: Freitext
+Frage: Wie lauten die Warn- und Alarmsignale für den Zivilschutzfall?
+Antwort:
+  Warnung: 3 Minuten gleichbleibender Dauerton
+  Alarm: 1Minute auf und abschwellender Heulton
+  Entwarnung: 1 Minute gleichbleibender Dauerton
+Quelle: S. 15, Nr. 52
+
+ID: fula-b-53
+Typ: Freitext
+Frage: In welchem Frequenzband arbeiten die Funkgeräte des Stmk. Feuerwehr- Funknetzes?
+Antwort: Im 4m-Band.
+Quelle: S. 15, Nr. 53
+
+ID: fula-b-54
+Typ: Freitext
+Frage: Was versteht man allgemein unter einer Landkarte?
+Antwort: Das verkleinerte Abbild eines Teiles der Erdoberfläche.
+Quelle: S. 15, Nr. 54
+
+ID: fula-b-55
+Typ: Freitext
+Frage: Was besagt die Angabe des Maßstabes 1:50.000?
+Antwort: 1 cm auf der Karte entspricht 500m, in der Wirklichkeit.
+Quelle: S. 15, Nr. 55
+
+ID: fula-b-56
+Typ: Freitext
+Frage: Welche Gradeinteilung wird beim Kompass üblicherweise verwendet?
+Antwort: Die Unterteilung eines Kreises in 360 Grade.
+Quelle: S. 15, Nr. 56
+
+ID: fula-b-57
+Typ: Freitext
+Frage: Was bedeutet das Einnorden einer Karte?
+Antwort: Die Karte mittels des Kompasses in jene Lage zu bringen, die der Wirklichkeit entspricht.
+Quelle: S. 15, Nr. 57
+
+ID: fula-b-58
+Typ: Freitext
+Frage: Was gibt die Zahl bei Ortsnamen an?
+Antwort: Höhe des Ortes über dem Meeresspiegel.
+Quelle: S. 15, Nr. 58
+
+ID: fula-b-59
+Typ: Freitext
+Frage: Welche Himmelsrichtung befindet sich am oberen Kartenrand?
+Antwort: Norden
+Quelle: S. 15, Nr. 59
+
+ID: fula-b-60
+Typ: Freitext
+Frage: Wie groß ist auf der ÖK 50 ein Gitterquadrat von 4 cm x 4 cm in der Natur?
+Antwort: 2000 x 2000 Meter.
+Quelle: S. 15, Nr. 60

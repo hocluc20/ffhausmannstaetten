@@ -56,6 +56,18 @@ db.exec(`
   );
 `);
 
+/**
+ * Interne Quellenangabe je Geschichtseintrag (z. B. Chronik-Seite). Nur fuer
+ * die Redaktion sichtbar, nie auf der oeffentlichen Website.
+ */
+if (!db.prepare("PRAGMA table_info(history_events)").all().some((c) => c.name === "source")) {
+  db.exec("ALTER TABLE history_events ADD COLUMN source TEXT NOT NULL DEFAULT ''");
+}
+/** Bild ohne Zuschnitt zeigen (z. B. breite Gruppenfotos). */
+if (!db.prepare("PRAGMA table_info(history_events)").all().some((c) => c.name === "image_full")) {
+  db.exec("ALTER TABLE history_events ADD COLUMN image_full INTEGER NOT NULL DEFAULT 0");
+}
+
 /* -------------------------------------------------------------- Feldtypen */
 
 const fail = (message) => {
@@ -133,7 +145,9 @@ const SPECS = {
       title: text(160, { required: true }),
       body: text(4000),
       image_url: imageUrl(),
-      image_caption: text(200),
+      image_caption: text(300),
+      source: text(1000),
+      image_full: flag(),
       placeholder: flag(),
       sort_order: order(),
       active: flag(),
@@ -185,6 +199,7 @@ const hydrate = (spec, row) => {
   const out = { ...row, active: row.active === 1 };
   if ("placeholder" in row) out.placeholder = row.placeholder === 1;
   if ("all_day" in row) out.all_day = row.all_day === 1;
+  if ("image_full" in row) out.image_full = row.image_full === 1;
   for (const key of spec.json ?? []) {
     try {
       out[key] = JSON.parse(row[key] || "[]");

@@ -25,7 +25,7 @@ const childrenOf = (categories: ICategory[], slug: string): ICategory[] => {
  * undefined heißt "kein Filter" (globale Abfrage, etwa für die Filterleiste),
  * eine leere Liste heißt "diesem Beitrag ist nichts zugeordnet". Früher galt
  * beides als "kein Filter" - ein Beitrag ohne Kategorien bekam dadurch die
- * erste Einsatzart zugewiesen und wurde als Einsatz gezählt.
+ * erste Einsatzart zugewiesen und erschien als Einsatz.
  */
 const restrictToPost = (categories: ICategory[], postCategoryIds?: number[]): ICategory[] => {
     if (postCategoryIds === undefined) return categories;

@@ -1,0 +1,749 @@
+# Wissenstest Gold – Feuerwehrjugend Steiermark
+# Fragen der Stationen aus den Ausbildungsunterlagen Wissenstest GOLD.
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+## Abschnitt: Station 1 – Organisation des Landesfeuerwehrverbandes
+
+ID: wt-g-1-01
+Typ: Freitext
+Frage: Nenne die Funktionen im Landesfeuerwehrverband!
+Antwort:
+  • der Landesfeuerwehrkommandant
+  • der Landesfeuerwehrkommandant – Stellvertreter
+  • die Referenten des Landesfeuerwehrverbandes
+  • die Beauftragten des Landesfeuerwehrverbandes
+  • die Bediensteten des Landesfeuerwehrkommandos
+Quelle: S. 5, Station 1, Nr. 1
+
+ID: wt-g-1-02
+Typ: Freitext
+Frage: Nenne die Organe im Landesfeuerwehrverband!
+Antwort:
+  • der Landesfeuerwehrkommandant
+  • der Landesfeuerwehrkommandant – Stellvertreter
+  • der Landesfeuerwehrausschuss
+  • der Landesfeuerwehrtag
+  • die Wahlversammlung
+Quelle: S. 5, Station 1, Nr. 2
+
+ID: wt-g-1-03
+Typ: Freitext
+Frage: Wer ist stimmberechtigtes Mitglied im Landesfeuerwehrausschuss?
+Antwort:
+  • der Landesfeuerwehrkommandant
+  • der Landesfeuerwehrkommandant – Stellvertreter
+  • die Bereichsfeuerwehrkommandanten
+  • der Landesfeuerwehrfinanzreferent
+  • ein Vertreter der Berufsfeuerwehr
+  • ein Vertreter der Betriebsfeuerwehren
+  • ein Vertreter der Freiwilligen Feuerwehren an Universitäten und Fachhochschulen
+Quelle: S. 5, Station 1, Nr. 3
+
+ID: wt-g-1-04
+Typ: Freitext
+Frage: Wo befindet sich die Feuerwehr- und Zivilschutzschule Steiermark?
+Antwort: In Lebring, Florianistraße 24 (Politischer Bezirk Leibnitz).
+Quelle: S. 5, Station 1, Nr. 4
+
+ID: wt-g-1-05
+Typ: Freitext
+Frage: Wo befindet sich das Landesfeuerwehrkommando?
+Antwort: In Lebring, Florianistraße 22 – (Politischer Bezirk Leibnitz)
+Quelle: S. 5, Station 1, Nr. 5
+
+ID: wt-g-1-06
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Wie heißt der Landesfeuerwehrjugendbeauftragte?
+Antwort:
+  Landesfeuerwehrjugendbeauftragter:
+  DGR Vorname Nachname
+Quelle: S. 6, Station 1, Nr. 6
+
+ID: wt-g-1-07
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Wie heißen der Landesfeuerwehrkommandant und der Landesfeuerwehrkommandant-Stellvertreter in der Steiermark?
+Antwort:
+  Landesfeuerwehrkommandant:
+  DGR Vorname Nachname
+  Landessfeuerwehrkommandant-
+  Stellvertreter:
+  DGR Vorname Nachname
+Quelle: S. 6, Station 1, Nr. 7
+
+ID: wt-g-1-08
+Typ: Freitext
+Frage: Was ist eine der Hauptaufgaben des Landesfeuerwehrtages?
+Antwort: Erlassung der Dienstordnung sowie der Wahlordnung.
+Quelle: S. 6, Station 1, Nr. 8
+
+## Abschnitt: Station 2 – Formalexerzieren
+
+ID: wt-g-2-01
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe – im Quiz nicht abbildbar.
+Frage: Die Bewerber treten gruppenweise an und jeder Jugendliche kommandiert die Gruppe. Eine Gruppe besteht aus zumindest 4 Bewerbern.
+Antwort:
+  Tätigkeiten der Gruppe: Antreten der Gruppe in Linie zu einem Glied, Ausrichten, Wendung, Marschieren, Halt, Wendung, Schließen, Ehrenbezeigung – Meldung an den Bewerter und Abtreten.
+  Der Bewerber gibt folgende Kommandos:
+  • Bewerber auf mein Kommando, ich spreche Sie an als erste Gruppe
+  • Erste Gruppe!
+  • Linie zu einem Glied – Vergatterung!
+  • Rechts richt euch!
+  • Habt Acht!
+  • Rechts um!
+  • Im Schritt marsch!
+  • Gruppe halt!
+  • Links um!
+  • Schließen!
+  • Zur Meldung an den Bewerter, Gruppe rechts schaut!
+  • Herr / Frau Bewerter, Bewerber (DGR und Nachname) meldet Erste Gruppe zum Formalexerzieren angetreten
+  Bewerter:
+  • Abtreten lassen!
+  Bewerber:
+  • Abtreten lassen!
+  • Habt Acht!
+  • Auf der Stelle abtreten!
+Quelle: S. 7, Station 2, Nr. 1
+
+## Abschnitt: Station 3 – Fahrzeug- und Gerätekunde
+
+ID: wt-g-3-01
+Typ: Freitext
+Frage: Was bedeutet die GAMS Regel?
+Antwort:
+  G – Gefahr erkennen.
+  A – Absichern.
+  M – Menschenrettung durchführen.
+  S – Spezialkräfte anfordern.
+Quelle: S. 8, Station 3, Nr. 1
+
+ID: wt-g-3-02
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Nenne den Standort folgender Sonderfahrzeuge in deinem Bereich:
+Antwort:
+  Schweres Rüstfahrzeug (SRF):
+  Gefährliche Stoffe Fahrzeug (GSF) oder Ölschadenfahrzeug (ÖF):
+  Einsatzleitfahrzueg (ELF):
+  Wechselladefahrzeug (WLF):
+  Teleskopmastbühne (TMB) oder Drehleiter (DL):
+Quelle: S. 8, Station 3, Nr. 2
+
+ID: wt-g-3-03
+Typ: Freitext
+Status: ungeklärt
+Grund: Antwort hängt von der eigenen Feuerwehr bzw. dem eigenen Bereich ab – keine feste Antwort im Dokument.
+Frage: Nenne folgende Stützpunktfeuerwehren in deinem Bereich:
+Antwort:
+  Wasserdienst:
+  Atemschutz:
+  Strahlenschutz:
+Quelle: S. 8, Station 3, Nr. 3
+
+ID: wt-g-3-04
+Typ: Freitext
+Frage: Welche Geräte werden beim Löschangriff 1:8 verwendet? Nenne mindestens acht Geräte:
+Antwort:
+  • Tragkraftspritze
+  • Kupplungsschlüssel
+  • Saugschlauch
+  • Saugkopf
+  • Ventilleine
+  • Saugschlauchleine
+  • Schlauchbindentasche
+  • C-Druckschlauch
+  • B-Druckschlauch
+  • C-Strahlrohr
+  • Schlauchhalter
+  • Schlauchträger
+  • Verteiler
+Quelle: S. 9, Station 3, Nr. 4
+
+ID: wt-g-3-05
+Typ: Freitext
+Frage: Wie setzt sich eine Löschgruppe beim Löschangriff 1:8 zusammen?
+Antwort:
+  • Gruppenkommandant
+  • Melder
+  • Maschinist
+  • Angriffstrupp
+  • Wassertrupp
+  • Schlauchtrupp
+  Der Teilnehmer muss die Geräte der folgenden Fragen erkennen, sowie ihre Verwendung und Funktion erklären.
+Quelle: S. 9, Station 3, Nr. 5
+
+ID: wt-g-3-06
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-06.webp 474x353
+Antwort:
+  Hydraulische Rettungsgeräte
+  Dienen zum Befreien von eingeklemmten Personen aus verunfallten Fahrzeugen. Zu den hydraulischen Rettungsgeräten zählen Spreizer, Schere und Rettungszylinder. Antrieb durch Hydraulikantrieb, Schlauchgebunden oder mit Akku.
+Quelle: S. 10, Station 3, Nr. 6
+
+ID: wt-g-3-07
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-07.webp 602x349
+Antwort:
+  Pneumatische Hebekissen
+  Dient zum Heben von schweren Lasten.
+  Versorgung durch eine Pressluftflasche.
+Quelle: S. 10, Station 3, Nr. 7
+
+ID: wt-g-3-08
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-08.webp 603x219
+Antwort:
+  Greifzug
+  Dient zum Ziehen von schweren Lasten. Muss mit einem Anschlagmittel wie z.B. einer Schlinge an einem festen Punkt oder einer Freilandverankerung befestigt werden.
+Quelle: S. 10, Station 3, Nr. 8
+
+ID: wt-g-3-09
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-09.webp 414x352
+Antwort:
+  Notstromaggregat
+  Dient zur Stromversorgung an der Einsatzstelle. Antrieb mit Benzin- oder Dieselmotor.
+Quelle: S. 10, Station 3, Nr. 9
+
+ID: wt-g-3-10
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-10.webp 447x338
+Antwort:
+  Atemschutzgerät
+  Umluftunabhängiger Atemschutz. Schützt den Atemschutzgeräteträger vor lebensgefährlichen Schadstoffen in der Umgebungsluft oder bei Sauerstoffmangel.
+  Luftversorgung durch eine Pressluftflasche.
+Quelle: S. 11, Station 3, Nr. 10
+
+ID: wt-g-3-11
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-11.webp 599x266
+Antwort:
+  Motorkettensäge
+  Dient zum Ab. und Aufschneiden holzähnlicher Teile, freimachen von Wegen oder z.B. zum Zerkleinern von Holz. Antrieb mit Benzin- oder Elektromotor.
+Quelle: S. 11, Station 3, Nr. 11
+
+ID: wt-g-3-12
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-12.webp 353x237
+Antwort:
+  Umlenkrolle
+  Dient zum Umlenken bzw. zur Änderung der Richtung eines Seiles. Wird mit einem Anschlagmittel wie z.B. einem Schäkel oder einer Schlinge befestigt.
+Quelle: S. 11, Station 3, Nr. 12
+
+ID: wt-g-3-13
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-13.webp 605x339
+Antwort:
+  Schanzwerkzeuge
+  Schanzwerkzeuge sind z.B. Schaufel, Haue, Besen,…
+  Dienen z.B. zum Schaufeln, Aufhacken, entfernen von Verklausungen, Grabungsarbeiten,…
+Quelle: S. 11, Station 3, Nr. 13
+
+ID: wt-g-3-14
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-14.webp 119x341
+Antwort:
+  Winde
+  Dient zum Heben von schweren Lasten. Durch drehen der Kurbel wird die Zahnstange gehoben oder gesenkt.
+Quelle: S. 12, Station 3, Nr. 14
+
+ID: wt-g-3-15
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-15.webp 505x230
+Antwort:
+  Trennschleifer
+  Dient zum Entfernen von sperrigen Metallteilen. Antrieb mit Benzin- oder Elektromotor.
+Quelle: S. 12, Station 3, Nr. 15
+
+ID: wt-g-3-16
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-16.webp 245x402
+Antwort:
+  Leitern
+  Dient zum Überwinden von Höhen und Tiefen.
+  Es gibt Schiebeleitern, Steckleitern-, Teleskopleitern, Anhängeleitern-, und Drehleitern.
+Quelle: S. 12, Station 3, Nr. 16
+
+ID: wt-g-3-17
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-17.webp 190x346
+Antwort:
+  Tauchpumpe
+  Dient zum Fördern von Wasser aus Tiefen.
+  Wird elektrisch angetrieben. Leichte
+  Handhabung durch geringes Gewicht beim Transport.
+Quelle: S. 12, Station 3, Nr. 17
+
+ID: wt-g-3-18
+Typ: Freitext
+Frage: Erkenne das abgebildete Gerät und erkläre seine Verwendung und Funktion.
+Bild: /quiz/wissenstest-gold/geraet-3-18.webp 538x515
+Antwort:
+  Zumischer und Schaumrohr
+  Der Zumischer dient zum Hinzufügen von Schaummittel zum Löschwasser. Mit einem D- Saugschlauch wird das Schaummitel aus einem Kanister gesaugt.
+  Das Schaumrohr dient zum Aufbringen von Schaum. Zum Wasser-Schaummittel-Gemisch wird Luft zugeführt und es entsteht Löschschaum.
+Quelle: S. 13, Station 3, Nr. 18
+
+## Abschnitt: Station 4 – Dienstgrade
+
+ID: wt-g-dg-01
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Branddienst
+Bild: /quiz/wissenstest-gold/dienstgrad-01.webp 177x273
+Antwort:
+  ABI
+  Abschnittsbrandinspektor
+  Kommandant eines Feuerwehrabschnittes im Bereich oder Kommandant des Katastrophenhilfsdienstes (KHD) im Bereich
+Quelle: S. 14, Branddienst
+
+ID: wt-g-dg-02
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Branddienst
+Bild: /quiz/wissenstest-gold/dienstgrad-02.webp 177x274
+Antwort:
+  BR
+  Brandrat
+  Stellvertretender Breichsfeuerwehrkommandant
+Quelle: S. 14, Branddienst
+
+ID: wt-g-dg-03
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Branddienst
+Bild: /quiz/wissenstest-gold/dienstgrad-03.webp 177x274
+Antwort:
+  OBR
+  Oberbrandrat
+  Bereichsfeuerwehrkommandant
+Quelle: S. 14, Branddienst
+
+ID: wt-g-dg-04
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Branddienst
+Bild: /quiz/wissenstest-gold/dienstgrad-04.webp 177x312
+Antwort:
+  LFR
+  Landesfeuerwehrrat
+  Leiter eines Referates im Landesfeuerwehrverband, zur Unterstützung des Landesfeuerwehrkommandanten
+Quelle: S. 14, Branddienst
+
+ID: wt-g-dg-05
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Branddienst
+Bild: /quiz/wissenstest-gold/dienstgrad-05.webp 177x305
+Antwort:
+  LBDS
+  Landesbranddirektorstellvertreter
+  Stellvertretender Landesfeuerwehrkommandant
+Quelle: S. 15, Branddienst
+
+ID: wt-g-dg-06
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Branddienst
+Bild: /quiz/wissenstest-gold/dienstgrad-06.webp 177x309
+Antwort:
+  Landesbranddirektor
+  Landesfeuerwehrkommandant
+Quelle: S. 15, Branddienst
+
+ID: wt-g-dg-07
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Verwaltungsdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-07.webp 177x275
+Antwort:
+  BI d. V.
+  Brandinspektor der Verwaltung
+  Beauftragter für ein Sachgebiet der Verwaltung einer Feuerwehr bzw. des Bereichsfeuerwehrverbandes, mit erfolgreich abgelegter Kommandantenprüfung. Auf Feuerwehrebene nach sechs Jahren als HBM d. V. und Zustimmung des Bereichsfeuerwehrkommandos
+Quelle: S. 15, Verwaltungsdienst
+
+ID: wt-g-dg-08
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Verwaltungsdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-08.webp 177x275
+Antwort:
+  OBI d. V.
+  Oberbrandinspektor der Verwaltung
+  Beauftragter eines Sachgebietes der Verwaltung des Bereichsfeuerwehrverbandes, nach sechs Jahren als BI d. V.
+Quelle: S. 15, Verwaltungsdienst
+
+ID: wt-g-dg-09
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Verwaltungsdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-09.webp 177x272
+Antwort:
+  HBI d. V.
+  Hauptbrandinspektor der Verwaltung
+  Beauftragter eines Sachgebietes der Verwaltung des Bereichsfeuerwehrverbandes, nach sechs Jahren als OBI d. V.
+Quelle: S. 15, Verwaltungsdienst
+
+ID: wt-g-dg-10
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Verwaltungsdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-10.webp 177x277
+Antwort:
+  ABI d. V.
+  Abschnittsbrandinspektor der Verwaltung
+  Beauftragter eines Sachgebietes der Verwaltung des Bereichsfeuerwehrverbandes, nach sechs Jahren als HBI d. V., oder Beauftragter eines Sachgebietes der Verwaltung des Landesfeuerwehrverbandes
+Quelle: S. 16, Verwaltungsdienst
+
+ID: wt-g-dg-11
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Verwaltungsdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-11.webp 177x275
+Antwort:
+  BR d. V.
+  Brandrat der Verwaltung
+  Beauftragter eines Sachgebietes der Verwaltung des Landesfeuerwehrverbandes, nach sechs Jahren als ABI d. V.
+Quelle: S. 16, Verwaltungsdienst
+
+ID: wt-g-dg-12
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Fachdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-12.webp 177x275
+Antwort:
+  BI d. F.
+  Brandinspektor des Fachdienstes
+  Beauftragter für ein Sachgebiet des Fachdienstes einer Feuerwehr bzw. des Bereichsfeuerwehrverbandes, mit erfolgreich abgelegter Kommandantenprüfung. Auf Feuerwehrebene nach sechs Jahren als HBM d. F. und Zustimmung des Bereichsfeuerwehrkommandos
+Quelle: S. 16, Fachdienst
+
+ID: wt-g-dg-13
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Fachdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-13.webp 177x276
+Antwort:
+  OBI d. F.
+  Oberbrandinspektor des
+  Fachdienstes
+  Beauftragter eines Sachgebietes des Fachdienstes des Bereichsfeuerwehrverbandes, nach sechs Jahren als BI d. F.
+Quelle: S. 16, Fachdienst
+
+ID: wt-g-dg-14
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Fachdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-14.webp 177x274
+Antwort:
+  HBI d. F.
+  Hauptbrandinspektor des
+  Fachdienstes
+  Beauftragter eines Sachgebietes des Fachdienstes des Bereichsfeuerwehrverbandes, nach sechs Jahren als OBI d. F.
+Quelle: S. 16, Fachdienst
+
+ID: wt-g-dg-15
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Fachdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-15.webp 177x274
+Antwort:
+  ABI d. F.
+  Abschnittsbrandinspektor der Verwaltung
+  Beauftragter eines Sachgebietes des Fachdienstes des Bereichsfeuerwehrverbandes, nach sechs Jahren als HBI d. F., oder Beauftragter eines Sachgebietes des Fachdienstes des Landesfeuerwehrverbandes
+Quelle: S. 17, Fachdienst
+
+ID: wt-g-dg-16
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Fachdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-16.webp 177x277
+Antwort:
+  BR d. F.
+  Brandrat des Fachdienstes
+  Beauftragter eines Sachgebietes des Fachdienstes des Landesfeuerwehrverbandes, nach sechs Jahren als ABI d. F.
+Quelle: S. 17, Fachdienst
+
+ID: wt-g-dg-17
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Fachdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-17.webp 177x277
+Antwort:
+  OBR. d. F.
+  Oberbrandrat des Fachdienstes
+  Vorsitzender des Fachausschusses Betriebsfeuerwehren
+Quelle: S. 17, Fachdienst
+
+ID: wt-g-dg-18
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Sanitätsdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-18.webp 177x276
+Antwort:
+  BI d. S.
+  Brandinspektor des Sanitätsdienstes
+  Beauftragter für den Sanitätsdienst einer Feuerwehr bzw. des Bereichsfeuerwehrverbandes, mit erfolgreich abgelegter Kommandantenprüfung. Auf Feuerwehrebene nach sechs Jahren als HBM d. S. und Zustimmung des Bereichsfeuerwehrkommandos
+Quelle: S. 17, Sanitätsdienst
+
+ID: wt-g-dg-19
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Sanitätsdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-19.webp 177x273
+Antwort:
+  OBI d. S.
+  Oberbrandinspektor des
+  Sanitätsdienstes
+  Beauftragter für den Sanitätsdienst des Bereichsfeuerwehrverbandes, nach sechs Jahren als BI d. S.
+Quelle: S. 17, Sanitätsdienst
+
+ID: wt-g-dg-20
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Sanitätsdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-20.webp 177x277
+Antwort:
+  HBI d. S.
+  Hauptbrandinspektor des
+  Sanitätsdienstes
+  Beauftragter für den Sanitätsdienst des Bereichsfeuerwehrverbandes, nach sechs Jahren als OBI d. S.
+Quelle: S. 18, Sanitätsdienst
+
+ID: wt-g-dg-21
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Sanitätsdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-21.webp 177x275
+Antwort:
+  ABI d. S.
+  Abschnittsbrandinspektor des
+  Sanitätsdienstes
+  Beauftragter für den Sanitätsdienst Bereichsfeuerwehrverbandes, nach sechs Jahren als HBI d. S., oder Beauftragter des Sanitätsdienstes des Landesfeuerwehrverbandes
+Quelle: S. 18, Sanitätsdienst
+
+ID: wt-g-dg-22
+Typ: Freitext
+Frage: Benenne den abgebildeten Dienstgrad.
+Hinweis: Gruppe: Sanitätsdienst
+Bild: /quiz/wissenstest-gold/dienstgrad-22.webp 177x276
+Antwort:
+  BR d. S.
+  Brandrat des Sanitätsdienstes
+  Beauftragter des Sanitätsdienstes des Landesfeuerwehrverbandes, nach sechs Jahren als ABI d. S.
+Quelle: S. 18, Sanitätsdienst
+
+## Abschnitt: Station 5 – Verhalten im Einsatz
+
+ID: wt-g-5-01
+Typ: Freitext
+Frage: Was musst du bei Verkehrsunfällen mit Verletzten sofort tun?
+Antwort:
+  1. Unfallstelle absichern
+  2. Alarmieren
+  3. Zündquellen fernhalten
+  4. Verletzte betreuen
+Quelle: S. 19, Station 5, Nr. 1
+
+ID: wt-g-5-02
+Typ: Freitext
+Frage: Was musst du im Brandfall sofort tun?
+Antwort:
+  1. Alarmieren
+  2. Personen retten
+  3. Erste Löschhilfe leisten
+  4. Eintreffende Einsatzkräfte informieren
+Quelle: S. 19, Station 5, Nr. 2
+
+ID: wt-g-5-03
+Typ: Freitext
+Frage: Was musst du bei einem Stromunfall sofort tun?
+Antwort:
+  Alarmieren
+  Achtung:
+  Retten von Personen nur im spannungsfreien Zustand möglich.
+Quelle: S. 19, Station 5, Nr. 3
+
+ID: wt-g-5-04
+Typ: Freitext
+Frage: Was musst du bei einem Gärgasunfall sofort tun?
+Antwort:
+  Sofort alarmieren
+  Umluftunabhängiger (schwerer) Atemschutz ist erforderlich
+  Achtung:
+  Kerzentest ist nicht geeignet.
+Quelle: S. 19, Station 5, Nr. 4
+
+ID: wt-g-5-05
+Typ: Freitext
+Frage: Was musst du tun, wenn du jemandem aus einem Eiseinbruch retten willst?
+Antwort:
+  Sofort alarmieren
+  Körpergewicht vollflächig und gleichmäßig verteilen (hinlegen)
+  Hilfsmittel verwenden (Leitern, Sträucher, Äste,…)
+Quelle: S. 19, Station 5, Nr. 5
+
+ID: wt-g-5-06
+Typ: Freitext
+Frage: Wie werden die Einsatzleitung und der Einsatzleiter bei einem Einsatz gekennzeichnet?
+Antwort:
+  Die Einsatzleitung ist mit einer eingeschalteten roten Rundum- oder Blitzleuchte am Fahrzeug erkennbar.
+  Der Einsatzleiter ist mit einem gelben Warnüberwurf mit der Aufschrift „Einsatzleiter
+  Feuerwehr“ gekennzeichnet.
+Quelle: S. 20, Station 5, Nr. 6
+
+ID: wt-g-5-07
+Typ: Freitext
+Frage: Welche Geräte werden bei der Absicherung der Unfallstelle verwendet?
+Antwort:
+  • Faltsignal
+  • Verkehrsleitkegel
+  • Warnlampe
+  • Fahrzeug mit Blaulicht und Verkehrsleiteinrichtung
+  • Im Bedarfsfall Absperrband
+Quelle: S. 20, Station 5, Nr. 7
+
+ID: wt-g-5-08
+Typ: Freitext
+Frage: Wann dürfen Blaulicht und Folgetonhorn verwendet werden?
+Antwort:
+  Blaulicht und Folgetonhorn dürfen nur auf Fahrten zum Einsatzort verwendet werden.
+  Das Blaulicht darf aus Gründen der Verkehrssicherheit auch am Einsatzort verwendet werden.
+Quelle: S. 20, Station 5, Nr. 8
+
+## Abschnitt: Station 6 – Kleinlöschgeräte und Uniformierung
+
+ID: wt-g-6-01
+Typ: Freitext
+Frage: Was zählt zu den Kleinlöschgeräten?
+Lösungsbild: /quiz/wissenstest-gold/6-01-loesung.webp 900x806
+Quelle: S. 21, Station 6, Nr. 1
+
+ID: wt-g-6-02
+Typ: Freitext
+Status: ungeklärt
+Grund: Im Dokument ist keine Lösung angegeben.
+Frage: Zeige und erkläre die Anwendung von tragbaren Feuerlöschern!
+Quelle: S. 22, Station 6, Nr. 2
+
+ID: wt-g-6-03
+Typ: Freitext
+Frage: In welchem zeitlichen Abstand muss ein tragbarer Feuerlöscher überprüft werden?
+Antwort: Alle zwei Jahre.
+Quelle: S. 23, Station 6, Nr. 3
+
+ID: wt-g-6-04
+Typ: Freitext
+Frage: Welche Arten von tragbaren Feuerlöschern gibt es?
+Antwort:
+  • Nasslöscher (Wasser)
+  • Pulverlöscher
+  • Schaumlöscher
+  • Gaslöscher
+Quelle: S. 23, Station 6, Nr. 4
+
+ID: wt-g-6-05
+Typ: Freitext
+Frage: Nenne mindestens vier Regeln für den Einsatz eines Pulverlöschers!
+Antwort:
+  • Greife das Feuer in Windrichtung an
+  • Lösche von vorne nach hinten und von unten nach oben
+  • Lösche Tropf- und Fließbrände von oben nach unten
+  • Mehrere Löscher gleichzeitig einsetzen, nicht hintereinander
+  • Lösche Glutnester immer mit Wasser nach
+  • Lasse gebrauchte tragbare Feuerlöscher immer sofort nachfüllen
+Quelle: S. 23, Station 6, Nr. 5
+
+ID: wt-g-6-06
+Typ: Freitext
+Frage: Nenne die Voraussetzungen für einen Brand!
+Antwort:
+  • Brennbarer Stoff
+  • Sauerstoff
+  • Wärme
+  • Richtiges Verhältnis
+Lösungsbild: /quiz/wissenstest-gold/6-06-bild.webp 672x423
+Quelle: S. 23, Station 6, Nr. 6
+
+ID: wt-g-6-07
+Typ: Freitext
+Frage: Was heißt Löschen?
+Antwort: Die Beseitigung mindestens einer der vier Voraussetzungen für einen Brand.
+Quelle: S. 23, Station 6, Nr. 7
+
+ID: wt-g-6-08
+Typ: Freitext
+Frage: Nenne und beschreibe die fünf Brandklassen!
+Lösungsbild: /quiz/wissenstest-gold/6-08-loesung.webp 900x803
+Quelle: S. 24, Station 6, Nr. 8
+
+ID: wt-g-6-09
+Typ: Freitext
+Frage: Welche Löschmittel kennst du?
+Antwort:
+  • Wasser
+  • Schaum
+  • Pulver
+  • Metallbrandpulver
+  • CO2
+  • Löschgase
+Quelle: S. 25, Station 6, Nr. 9
+
+ID: wt-g-6-10
+Typ: Freitext
+Frage: Warum musst du bei Einsätzen und Übungen eine Einsatzbekleidung (E1, E2) tragen?
+Antwort: Zum persönlichen Schutz vor allgemeinen Gefahren an der Einsatzstelle.
+Quelle: S. 25, Station 6, Nr. 10
+
+ID: wt-g-6-11
+Typ: Freitext
+Frage: Wie erkennt man den Bereichsfeuerwehrjugendbeauftragten und den Landesfeuerwehrjugendbeauftragten?
+Antwort:
+  • Bereichsfeuerwehrjugendbeauftragter:
+  Funktionsabzeichen „Jugend“ mit einem breiten silbernen Streifen am rechten Ärmel der D1 Dienstbluse braun.
+  • Landesfeuerwehrjugendbeauftragter:
+  Funktionsabzeichen „Jugend“ mit einem breiten goldenen Streifen am rechten Ärmel der D1 Dienstbluse braun.
+Lösungsbild: /quiz/wissenstest-gold/6-11-bild.webp 900x292
+Quelle: S. 25, Station 6, Nr. 11
+
+ID: wt-g-6-12
+Typ: Freitext
+Frage: Erkläre die Bedeutung der Jahresstreifen am linken Ärmel der D1 Dienstbluse braun:
+Antwort:
+  • 5 Dienstjahre
+  Ein roter Ärmelstreifen
+  • 10 Dienstjahre
+  Zwei rote Ärmelsteifen
+  • 15 Dienstjahre
+  Drei rote Ärmelstreifen
+  • 20 Dienstjahre
+  Ein silberner Ärmelsteifen
+  • 25 Dienstjahre
+  Zwei silberne Ärmelsteifen
+  • 30 Dienstjahre
+  Drei silberne Ärmelsteifen
+  • 35 Dienstjahre
+  Ein goldener Ärmelsteifen
+  • 40 Dienstjahre
+  Zwei goldene Ärmelsteifen
+  • 45 Dienstjahre
+  Drei goldene Ärmelsteifen
+Lösungsbild: /quiz/wissenstest-gold/6-12-bild.webp 495x1471
+Quelle: S. 26, Station 6, Nr. 12

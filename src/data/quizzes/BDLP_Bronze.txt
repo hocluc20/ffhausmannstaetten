@@ -1,0 +1,183 @@
+# Branddienstleistungsprüfung (BDLP) – Bronze
+# Fragenkatalog Stufe I, je Frage genau eine richtige Antwort.
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+ID: bdlp-b-01
+Typ: Einfachauswahl
+Frage: Welche taktischen Einheiten gibt es bei der Feuerwehr?
+A: Die Gruppe und den Zug
+B: Den Trupp
+C: Kompanie
+Richtig: A
+Quelle: S. 11, Nr. 1
+
+ID: bdlp-b-02
+Typ: Einfachauswahl
+Frage: Wie heißt die kleinste taktische, selbständig einsetzbare Feuerwehreinheit?
+A: Der Trupp
+B: Der Zug
+C: Die Gruppe
+Richtig: C
+Quelle: S. 11, Nr. 2
+
+ID: bdlp-b-03
+Typ: Einfachauswahl
+Frage: Wie gliedert sich die Mannschaft einer Löschgruppe?
+A: Angriffs-, Wasser- und Schlauchtrupp
+B: Gruppenkommandant, Maschinist, Melder, Angriffs-, Wasser- und Schlauchtrupp
+C: Gruppenkommandant, Maschinist, Melder, Wasser- und Schlauchtrupp
+Richtig: B
+Quelle: S. 11, Nr. 3
+
+ID: bdlp-b-04
+Typ: Einfachauswahl
+Frage: Was ist ein Trupp?
+A: Teil eines Zuges
+B: Teil einer Gruppe, bestehend aus Truppführer und Truppmann, der mit erforderlichen Geräten eingesetzt wird
+C: Eine Gruppe mit Sonderaufgaben
+Richtig: B
+Quelle: S. 11, Nr. 4
+
+ID: bdlp-b-05
+Typ: Einfachauswahl
+Frage: Wie werden Brände nach Größe und Umfang unterteilt?
+A: Kleinbrände, Mittelbrände und Großbrände
+B: Feststoff- oder Flüssigkeitsbrände
+C: Metallbrände
+Richtig: A
+Quelle: S. 11, Nr. 5
+
+ID: bdlp-b-06
+Typ: Einfachauswahl
+Frage: Welche Aufgaben hat der Maschinist?
+A: Erkundung der Einsatzstelle
+B: Brandschutz aufbauen
+C: Bedienung und Überwachung der Feuerlöschpumpe
+Richtig: C
+Quelle: S. 11, Nr. 6
+
+ID: bdlp-b-07
+Typ: Einfachauswahl
+Frage: Welcher Stoff gehört zur Brandklasse C?
+A: Holz
+B: Propangas
+C: Benzin
+Richtig: B
+Quelle: S. 11, Nr. 7
+
+ID: bdlp-b-08
+Typ: Einfachauswahl
+Frage: Welche Angriffsarten gibt es?
+A: Innenangriff und Außenangriff
+B: Löschangriff
+C: Schaumangriff
+Richtig: A
+Quelle: S. 11, Nr. 8
+
+ID: bdlp-b-09
+Typ: Einfachauswahl
+Frage: Welche Angriffsformen unterscheidet man?
+A: Angriff mit HD-Rohr
+B: Frontalangriff und umfassender Angriff
+C: Angriff mit Schaumrohr
+Richtig: B
+Quelle: S. 11, Nr. 9
+
+ID: bdlp-b-10
+Typ: Einfachauswahl
+Frage: Wann wird ein Außenangriff durchgeführt?
+A: Wenn nicht genügend Atemluft vorhanden ist
+B: Immer
+C: Wenn ein Innenangriff nicht mehr möglich ist
+Richtig: C
+Quelle: S. 11, Nr. 10
+
+ID: bdlp-b-11
+Typ: Einfachauswahl
+Frage: Auf welcher Straßenseite wird bei stark befahrenen Straßen vom Einsatzfahrzeug abgesessen?
+A: Es wird bis zur nächsten freien Stelle gefahren
+B: Auf der dem Verkehr zugewandten Seite
+C: Auf der dem Verkehr abgewandten Seite
+Richtig: C
+Quelle: S. 11, Nr. 11
+
+ID: bdlp-b-12
+Typ: Einfachauswahl
+Frage: Was folgt der Erkundung und der Beurteilung der Lage an der Einsatzstelle?
+A: Der Einsatzbefehl
+B: Der Entschluss und der sich daraus ergebende Befehl
+C: Die Kontrolle
+Richtig: B
+Quelle: S. 12, Nr. 12
+
+ID: bdlp-b-13
+Typ: Einfachauswahl
+Frage: Wer hat beim Einsatz eine Befehlsstelle einzurichten?
+A: Jeder Kommandant einer eingesetzten taktischen Einheit
+B: Der Gruppenkommandant
+C: Der Zugskommandant
+Richtig: A
+Quelle: S. 12, Nr. 13
+
+ID: bdlp-b-14
+Typ: Einfachauswahl
+Frage: Welche Aufgaben hat der Gruppenkommandant beim Einsatz?
+A: Er unterstützt den Wassertrupp
+B: Erkundung der Lage und Führung der Gruppe
+C: Unterstützung des Angrifftrupps
+Richtig: B
+Quelle: S. 12, Nr. 14
+
+ID: bdlp-b-15
+Typ: Einfachauswahl
+Frage: Wie wirkt sich der Wind bei einem Brand aus?
+A: Er erleichtert die Löscharbeiten
+B: Er fördert die Verbrennung, erschwert die Löscharbeiten und bewirkt Funkenflug
+C: Er vermindert bzw. stoppt die Verbrennung
+Richtig: B
+Quelle: S. 12, Nr. 15
+
+ID: bdlp-b-16
+Typ: Einfachauswahl
+Frage: Welche Vorkehrungen müssen für das Eintreffen weiterer Einsatzkräfte getroffen werden?
+A: Aufstellen von Lotsen zur Einweisung und Übermittlung von Aufträgen
+B: Absperren der Einsatzstelle
+C: Absichern der Einsatzstelle
+Richtig: A
+Quelle: S. 12, Nr. 16
+
+ID: bdlp-b-17
+Typ: Einfachauswahl
+Frage: Wer bestimmt das Aufstellen einer Brandwache?
+A: Der Bürgermeister
+B: Der Abschnittsfeuerwehrkommandant
+C: Der Einsatzleiter
+Richtig: C
+Quelle: S. 12, Nr. 17
+
+ID: bdlp-b-18
+Typ: Einfachauswahl
+Frage: Welche Feuerwehr hat die Brandwache zu stellen?
+A: Eine Feuerwehr des Abschnittes
+B: Die örtlich zuständige Feuerwehr
+C: Jede beliebige Feuerwehr, welche sich am Einsatzort befindet
+Richtig: B
+Quelle: S. 12, Nr. 18
+
+ID: bdlp-b-19
+Typ: Einfachauswahl
+Frage: Wie schützt man sich gegen einen Flashover?
+A: Deckung hinter Türen, Mauervorsprüngen und dgl., Kühlen durch Wasser – Sprühstrahlstöße in die heiße Rauchgasschicht an der Decke
+B: Durch Erkundung der Lage
+C: Durch einen Innenangriff
+Richtig: A
+Quelle: S. 12, Nr. 19
+
+ID: bdlp-b-20
+Typ: Einfachauswahl
+Frage: Welche Hilfsmaßnahme hat bei allen Einsätzen Vorrang?
+A: Menschenrettung
+B: Brandbekämpfung
+C: Schutz der Nebengebäude
+Richtig: A
+Quelle: S. 12, Nr. 20

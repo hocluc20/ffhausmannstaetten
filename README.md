@@ -92,8 +92,9 @@ Vorplatz-Foto (`components/fahrzeuge/scene.ts`). Ein Fahrzeug ohne Fotos (z. B.
 MTFA 2) zeigt automatisch einen Platzhalter. Fotos im Adminbereich ergänzen
 genügt, Code muss dafür nicht geändert werden.
 
-**Planspiel:** Ziel-URL nur in `src/config/planspiel.ts`. Für die endgültige
-Adresse dort `url` tauschen und `status` auf `"live"` setzen.
+**Planspiel:** Offizielle Adresse https://planspiel.ff-hausmannstaetten.at, zentral
+in `src/config/planspiel.ts`. Sobald die Plattform in Betrieb ist, dort `status`
+auf `"live"` setzen.
 
 ## Technik und Paketstand (November 2026)
 

@@ -67,8 +67,6 @@ const Taetigkeiten: React.FC = () => {
                     value={filter}
                     onChange={setFilter}
                     types={types}
-                    resultCount={visible.length}
-                    totalCount={operations.length}
                 />
 
                 {visible.length === 0 ? (
@@ -110,7 +108,7 @@ const Taetigkeiten: React.FC = () => {
                                     >
                                         {showMore
                                             ? "Weniger anzeigen"
-                                            : `Weitere ${remaining.length} anzeigen`}
+                                            : "Weitere anzeigen"}
                                     </Button>
                                 </Box>
 

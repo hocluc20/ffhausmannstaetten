@@ -262,7 +262,7 @@ textarea { resize: vertical; font-family: inherit; line-height: 1.6; }
 
 /* --------------------------------------------------------------- Hinweise */
 
-.toasts { position: fixed; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 10px; z-index: 100; }
+.toasts { position: fixed; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 10px; z-index: 100; pointer-events: none; }
 .toast {
   background: var(--ink); color: #fff; padding: 11px 16px; border-radius: 10px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, .25); font-size: 14px; max-width: 380px;
@@ -552,4 +552,131 @@ textarea { resize: vertical; font-family: inherit; line-height: 1.6; }
 
 @media (prefers-reduced-motion: reduce) {
   .is-sorting .collection-card { transition: none; }
+}
+
+
+/* ================================================================ Responsive
+   Drei eigenständige Layouts:
+   - Breiter Desktop (ab 1800 px): Bereiche als Reiter in der Kopfleiste -
+     erst dort passen alle zehn Bereiche ohne verstecktes Scrollen.
+   - Tablet quer, Laptops und Desktop (861–1799 px): Seitenleiste links,
+     Liste und Editor nebeneinander.
+   - Handy und Tablet hochkant (bis 860 px): kompakte Kopfleiste mit
+     ausklappbarem Menü (inkl. Abmelden), Einsatz-Editor ersetzt die Liste,
+     Tabellen werden zu beschrifteten Karten.
+   Touch-Geräte bekommen unabhängig von der Breite Bedienflächen ab 44 px. */
+
+.brand-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.cat-row .cell { min-width: 0; }
+.cat-row [data-label]::before { display: none; }
+
+/* --------------------------------------------- Tablet quer: Seitenleiste */
+@media (min-width: 861px) and (max-width: 1799px) {
+  .topbar { flex-wrap: nowrap; height: 58px; min-height: 58px; padding: 0 16px; }
+  .brand { flex: 0 1 auto; }
+  .nav-toggle { display: none; }
+  .topbar-right { margin-left: auto; }
+  .account-name { display: inline; }
+  .tabs, .topbar.nav-open .tabs {
+    display: flex; position: fixed; top: 58px; left: 0; bottom: 0; width: 210px;
+    flex-direction: column; gap: 2px; padding: 12px 10px; overflow-y: auto;
+    background: #2a2523; z-index: 15;
+  }
+  .tab { text-align: left; padding: 11px 14px; min-height: 44px; }
+  .view, .view.is-active { margin-left: 210px; height: calc(100vh - 58px); min-height: 0; }
+  #view-posts.is-active { grid-template-columns: minmax(260px, 320px) minmax(0, 1fr); }
+}
+@media (min-width: 861px) and (max-width: 1100px) {
+  .form-grid { grid-template-columns: 1fr; }
+}
+
+/* ------------------------------------- Mannschaft als Karten (bis 1100 px) */
+@media (max-width: 1100px) {
+  .cat-row.member.head { display: none; }
+  .cat-row.member [data-label]::before {
+    display: block; content: attr(data-label);
+    font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 4px;
+  }
+  .cat-row.member {
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px; align-items: end;
+    margin: 12px; padding: 14px;
+    border: 1px solid var(--line); border-radius: 12px; background: #fff;
+  }
+  .cat-row.member > :first-child,
+  .cat-row.member > :last-child { grid-column: 1 / -1; }
+  .cat-row.member > :last-child { display: flex; flex-wrap: wrap; gap: 8px; }
+  .portrait-cell { flex-direction: row; align-items: center; flex-wrap: wrap; gap: 10px; }
+}
+
+/* ------------------------------------------- Handy und Tablet hochkant */
+@media (max-width: 860px) {
+  .topbar { flex-wrap: wrap; height: auto; min-height: 56px; padding: 8px 12px; gap: 8px; }
+  .brand { flex: 1 1 0; min-width: 0; }
+  .nav-toggle { display: inline-flex; align-items: center; gap: 8px; max-width: 55%; }
+  .nav-toggle::after { content: "▾"; font-size: 12px; opacity: .8; transition: transform .2s ease; }
+  .topbar.nav-open .nav-toggle::after { transform: rotate(180deg); }
+  /* Abmelden und Kontoname wandern ins aufgeklappte Menü. */
+  .topbar-right {
+    order: 6; width: 100%; display: none; justify-content: space-between; margin: 0;
+    padding: 10px 2px 4px; border-top: 1px solid rgba(255, 255, 255, .2);
+  }
+  .topbar.nav-open .topbar-right { display: flex; }
+  .account-name { display: inline; }
+  .tabs { display: none; order: 5; width: 100%; flex-direction: column; gap: 2px; padding: 4px 0 6px; }
+  .topbar.nav-open .tabs { display: flex; }
+  .view, .view.is-active { margin-left: 0; height: auto; min-height: calc(100vh - 56px); }
+
+  /* Einsätze: entweder Liste oder Editor. */
+  #view-posts.is-active { grid-template-columns: minmax(0, 1fr); align-content: start; }
+  #view-posts .placeholder { display: none; }
+  #view-posts.is-editing .list-pane { display: none; }
+  .edit-pane .pane-head { position: static; flex-wrap: wrap; }
+  .edit-pane .pane-head h2 { flex: 1 1 100%; }
+  .edit-pane .pane-head .btn { flex: 1 1 auto; }
+
+  /* Tabellen als beschriftete Karten. */
+  .cat-row.head { display: none; }
+  .cat-row [data-label]::before {
+    display: block; content: attr(data-label);
+    font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 4px;
+  }
+  .cat-row, .cat-row.with-kind { grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 14px; }
+  .cat-row > :last-child:not(input):not(select) { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cat-row > :last-child .btn { flex: 1 1 auto; }
+  .user-row { grid-template-columns: 1fr; gap: 10px; }
+}
+
+@media (max-width: 420px) {
+  .brand-place { display: none; }
+}
+
+/* ---------------------------------------------- Medien auf dem Handy */
+@media (max-width: 640px) {
+  .media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .media-card img { height: 110px; }
+  .media-card .body { padding: 8px 10px; }
+  .media-card .actions { flex-wrap: wrap; }
+  .media-card .actions .btn { flex: 1 1 auto; padding: 8px 10px; font-size: 13px; }
+  .dropzone { margin: 12px 0; padding: 16px; }
+  .cat-row.member { margin: 10px 8px; }
+}
+
+/* ------------------------------------------- Touch: Flächen ab 44 px */
+@media (pointer: coarse), (max-width: 640px) {
+  .btn, .btn.tiny { min-height: 44px; min-width: 44px; }
+  .btn.tiny { padding: 8px 12px; font-size: 13px; }
+  .portrait-actions .btn { min-height: 44px; padding: 8px 10px; font-size: 12px; }
+  .folder-chip, .chip { min-height: 44px; }
+  .folder-chip { padding: 8px 14px; font-size: 13.5px; }
+  .switch, .check-inline { min-height: 44px; }
+  .switch input { width: 20px; height: 20px; }
+  .vehicle > summary { min-height: 48px; align-items: center; }
+  .tab { min-height: 44px; }
+  input[type="text"], input[type="search"], input[type="password"], input[type="number"],
+  input[type="datetime-local"], input[type="date"], select { min-height: 44px; }
+  .login-card .check { min-height: 44px; }
+}
+@media (max-width: 860px) {
+  .edit-pane .pane-head .spacer { display: none; }
 }

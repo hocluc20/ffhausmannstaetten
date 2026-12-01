@@ -313,22 +313,17 @@ test("Unbekannte kind-Werte fallen auf einsatz zurueck", () => {
   repo.deleteCategory(created.id);
 });
 
-test("GET /settings liefert gepflegte und berechnete Kennzahlen", async () => {
+test("GET /settings liefert die gepflegten Kennzahlen und keine Einsatzzahl", async () => {
   const response = await fetch(`${baseUrl}/api/v1/settings`);
   assert.equal(response.status, 200);
   const settings = await response.json();
 
-  // Genau die Schluessel, die fetchSettings() und die Adminoberflaeche lesen.
-  for (const key of [
-    "stats.members",
-    "stats.vehicles",
-    "stats.foundedYear",
-    "stats.year",
-    "stats.operationsThisYear",
-  ]) {
+  for (const key of ["stats.members", "stats.vehicles", "stats.foundedYear"]) {
     assert.ok(key in settings, `${key} fehlt`);
   }
-  assert.equal(settings["stats.year"], String(new Date().getFullYear()));
+  // Nicht alle Einsaetze werden veroeffentlicht - es gibt keine Jahreszahl.
+  assert.equal("stats.operationsThisYear" in settings, false);
+  assert.equal("stats.year" in settings, false);
 });
 
 test("Kennzahlen lassen sich pflegen, die Einsatzzahl aber nicht", async () => {
@@ -356,41 +351,17 @@ test("Kennzahlen lassen sich pflegen, die Einsatzzahl aber nicht", async () => {
   assert.equal(withoutKey.status, 401);
 });
 
-test("Die Einsatzzahl zaehlt nur Arten vom kind 'einsatz'", async () => {
+test("Keine Einsatzstatistik: auch neue Einsaetze erzeugen keine Zahl", async () => {
   const year = new Date().getFullYear();
-  const before = repo.countOperations(year);
-
-  // Ein Einsatz und eine Taetigkeit im laufenden Jahr.
   const einsatz = repo.createPost({
-    title: "Zaehltest Brand",
+    title: "Kein Zaehltest",
     date: `${year}-03-04T10:00:00`,
     categories: [ids.einsatze, ids.brand],
   });
-  const taetigkeit = repo.createPost({
-    title: "Zaehltest Übung",
-    date: `${year}-03-05T10:00:00`,
-    categories: [ids.einsatze, ids.uebung],
-  });
-
-  assert.equal(repo.countOperations(year), before + 1, "nur der Einsatz zaehlt");
-
-  // Wird die Art im Adminbereich auf "einsatz" umgestellt, zaehlt der
-  // Eintrag ab sofort mit - genau das erwartet die Redaktion.
-  repo.updateCategory(ids.uebung, { kind: "einsatz" });
-  assert.equal(repo.countOperations(year), before + 2);
-  repo.updateCategory(ids.uebung, { kind: "taetigkeit" });
-
-  // Fahrzeuge sind keine Einsatzart, auch wenn sie die Standard-kind tragen.
-  const nurFahrzeug = repo.createPost({
-    title: "Zaehltest ohne Art",
-    date: `${year}-03-06T10:00:00`,
-    categories: [ids.einsatze, ids.tlfa],
-  });
-  assert.equal(repo.countOperations(year), before + 1, "Fahrzeug allein zaehlt nicht");
-
+  const settings = await (await fetch(`${baseUrl}/api/v1/settings`)).json();
+  assert.equal(Object.keys(settings).some((key) => /operation|einsatz/i.test(key)), false);
+  assert.equal(typeof repo.countOperations, "undefined", "keine Zaehlfunktion mehr");
   repo.deletePost(einsatz.row.id);
-  repo.deletePost(taetigkeit.row.id);
-  repo.deletePost(nurFahrzeug.row.id);
 });
 
 

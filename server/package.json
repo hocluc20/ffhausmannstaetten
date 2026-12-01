@@ -18,7 +18,8 @@
     "images:migrate": "node src/cli/optimize-existing.js",
     "backup": "node src/cli/backup.js",
     "audit": "npm audit --omit=dev",
-    "2fa:set": "node src/cli/second-factor.js"
+    "2fa:set": "node src/cli/second-factor.js",
+    "chronik:import": "node src/cli/import-chronik.js"
   },
   "engines": {
     "node": ">=24.7"

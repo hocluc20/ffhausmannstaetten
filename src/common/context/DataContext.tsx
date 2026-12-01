@@ -66,8 +66,8 @@ const toOperation = (post: IPost, categories: ICategory[]): IOperation => {
     organisations: filterOrganizationsFromCategories(categories, post.categories),
     photos: post.images,
     type,
-    // Ohne zugeordnete Art gilt der Beitrag als Tätigkeit - so kann ein
-    // unvollständig erfasster Eintrag die Einsatzzahl nicht verfälschen.
+    // Ohne zugeordnete Art gilt der Beitrag als Tätigkeit - so erscheint ein
+    // unvollständig erfasster Eintrag nicht fälschlich als Einsatz.
     kind: type?.kind ?? "taetigkeit",
     vehicles: filterVehiclesFromCategories(categories, post.categories),
     headline_image_rendered: post.featured_media_url,

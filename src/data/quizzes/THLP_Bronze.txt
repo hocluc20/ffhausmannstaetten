@@ -1,0 +1,5 @@
+# Technische Hilfeleistungsprüfung (THLP) – Bronze
+#
+# Bei Stufe I (Bronze) werden laut Richtlinie keine Fragen aus dem
+# Fragenkatalog gestellt – geprüft wird zweimal Gerätekunde.
+# Format und Regeln: siehe README.md in diesem Ordner.

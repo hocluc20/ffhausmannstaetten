@@ -1,0 +1,555 @@
+# Atemschutzleistungsprüfung (ASLP) – Silber
+# Fragen 1–60 (Stufe I und Ergänzungen Stufe II), je Frage genau eine richtige Antwort.
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+## Abschnitt: Atmung
+
+ID: aslp-01
+Typ: Einfachauswahl
+Frage: Woraus setzt sich die Umgebungsluft (Einatemluft) zusammen?
+A: 17 %Sauerstoff, 78 % Stickstoff, 4,00 % Kohlendioxid, 1,00 % Edelgas
+B: 21 % Sauerstoff, 78 % Stickstoff, 0,04 % Kohlenstoffdioxid, 0,96 % Edelgase
+C: 21 % Stickstoff, 78 % Sauerstoff, 0,04 % Kohlendioxid, 0,96 % Edelgase
+Richtig: B
+Quelle: S. 33, Nr. 1
+
+ID: aslp-02
+Typ: Einfachauswahl
+Frage: Wie kann eine Atemkrise ausgelöst werden?
+A: Durch eine falsche Atemtechnik (z.B. durch flaches, hastiges Atmen) bzw. Sauerstoffmangel
+B: Gar nicht
+C: Durch zu viel Feuchtigkeit in der Atemluft
+Richtig: A
+Quelle: S. 33, Nr. 2
+
+ID: aslp-03
+Typ: Einfachauswahl
+Frage: Wie lange kann ein Mensch ohne Sauerstoff (Atmung), ohne Schäden zu bekommen, auskommen?
+A: ca. 3 Minuten
+B: ca. 5 Minuten
+C: ca. 1,5 Minuten
+Richtig: A
+Quelle: S. 33, Nr. 3
+
+ID: aslp-04
+Typ: Einfachauswahl
+Frage: Aus welchen Bestandteilen setzt sich die ausgeatmete Atemluft zusammen?
+A: 14% Sauerstoff, 81 %Stickstoff, 4,00% Edelgase, 1% Kohlendioxid
+B: 20% Sauerstoff, 79 %Kohlendioxid, 1 % Stickstoff
+C: 17% Sauerstoff, 78 % Stickstoff, 4.04 % Kohlenstoffdioxid, 0,96% Edelgase
+Richtig: C
+Quelle: S. 33, Nr. 4
+
+ID: aslp-05
+Typ: Einfachauswahl
+Frage: Welches Atemgift wirkt nur auf die äußere Atmung?
+A: Kohlenstoffdioxid (CO₂)
+B: Kohlenstoffmonoxid (CO)
+C: Blausäuredämpfe (HCN)
+Richtig: A
+Quelle: S. 33, Nr. 5
+
+## Abschnitt: Gerätekunde
+
+ID: aslp-06
+Typ: Einfachauswahl
+Frage: Was sind Atemschutzgeräte?
+A: Geräte, mit welchen man sich vor heißer Einatemluft schützt
+B: Geräte, welche es ermöglichen, sich in nicht atembarer Atmosphäre aufzuhalten
+C: Geräte, für Gas- und Taucheinsätze
+Richtig: B
+Quelle: S. 33, Nr. 6
+
+ID: aslp-07
+Typ: Einfachauswahl
+Frage: Welche Schutzwirkung hat der Pressluftatmer?
+A: Schützt den Träger vor Pressluft
+B: Schützt den Träger vor Atemgiften und Sauerstoffmangel
+C: Kann Schadstoffe aus der Umgebungsluft filtern
+Richtig: B
+Quelle: S. 33, Nr. 7
+
+ID: aslp-08
+Typ: Einfachauswahl
+Frage: Wann muss man die Atemmasken reinigen und überprüfen?
+A: Nach jeder Verwendung
+B: Monatlich
+C: 4-mal im Jahr
+Richtig: A
+Quelle: S. 33, Nr. 8
+
+ID: aslp-09
+Typ: Einfachauswahl
+Frage: Welcher Sauerstoffgehalt ist für den Einsatz von Filtergeräten bzw. Brandfluchthauben notwendig?
+A: mindestens 15Vol% Sauerstoff
+B: mindestens 17Vol% Sauerstoff
+C: mindestens 21Vol% Sauerstoff
+Richtig: B
+Quelle: S. 33, Nr. 9
+
+ID: aslp-10
+Typ: Einfachauswahl
+Frage: Welche Prüfungen müssen nach einem Atemschutzeinsatz durchgeführt werden, um den Pressluftatmer wieder zu verwenden?
+A: Sichtprüfung, Flaschenventilprüfung, Überprüfung der Warneinrichtung
+B: Überprüfung des Flaschendruckes und Sichtprüfung, Warnsignal Funktionstest
+C: Sichtprüfung (NSG, Haltegurt), Flaschendruckprüfung, Hochdruckdichtprüfung, Flaschenventilprüfung, Warnsignal Funktionstest,
+Richtig: C
+Quelle: S. 33, Nr. 10
+
+ID: aslp-11
+Typ: Einfachauswahl
+Frage: Wie viel Druckabfall ist bei der Hochdruckdichtprüfung innerhalb einer Minute maximal zulässig?
+A: 20 bar
+B: 10 bar
+C: gar keiner
+Richtig: B
+Quelle: S. 34, Nr. 11
+
+ID: aslp-12
+Typ: Einfachauswahl
+Frage: Welchen Mindestdruck benötigen Pressluftatmer (PA) um einsatzbereit zu sein?
+A: Mind. 200 bar beim 200 bar PA und mind. 300 bar beim 300 bar PA
+B: Mind. 180 bar beim 200 bar PA und mind. 270 bar beim 300 bar PA
+C: Mind. 150 bar beim 200 bar PA und mind. 250 bar beim 300 bar PA
+Richtig: B
+Quelle: S. 34, Nr. 12
+
+ID: aslp-13
+Typ: Einfachauswahl
+Frage: Welcher Druck ist für den Rückmarsch des AS-Trupps erforderlich?
+A: Mindestens 60 bar
+B: Rückmarschdruck= doppelter Vormarschdruckabfall, bzw. spätestens beim Ansprechen des akustischen Warnsignals
+C: Mindestens 50 bar
+Richtig: B
+Quelle: S. 34, Nr. 13
+
+ID: aslp-14
+Typ: Einfachauswahl
+Frage: Welchen Zweck erfüllen Brandfluchthauben?
+A: Sie dienen zum Retten von Personen aus sicheren Bereichen durch leicht verrauchte (unsichere) Bereiche mit mind. 17Vol% Sauerstoff ins Freie bzw. sicheren Brandabschnitt
+B: Sie verhindern das unkontrollierte Flüchten von Personen bei Brandeinsätzen
+C: Sie dienen dem Einsatzleiter als Erkundungsgerät, welcher der beste Fluchtweg ist
+Richtig: A
+Quelle: S. 34, Nr. 14
+
+ID: aslp-15
+Typ: Einfachauswahl
+Frage: Wozu dient ein Notsignalgeber?
+A: Zur Kennzeichnung des Atemschutzgeräteträgers
+B: Zur Warnung des Trupps, das eine aufgefundene Person bereits tot sein könnte
+C: Zur manuellen oder automatischen Abgabe eines Notsignales
+Richtig: C
+Quelle: S. 34, Nr. 15
+
+ID: aslp-16
+Typ: Einfachauswahl
+Frage: Wozu dient ein Atemschutz-Außenüberwachungsgerät (AÜwG)?
+A: Zur Kontrolle der Bewegung der Atemschutztrupps
+B: Zur Kontrolle der Einsatzzeit (Resteinsatzzeit) und Registrierung der AS-Geräteträger
+C: Zur Kontrolle des Rettungstrupps
+Richtig: B
+Quelle: S. 34, Nr. 16
+
+## Abschnitt: Allgemeine Fragen
+
+ID: aslp-17
+Typ: Einfachauswahl
+Frage: Wann darf ein Atemschutzeinsatz begonnen werden?
+A: Wenn es der Einsatzleiter befiehlt
+B: Wenn ein Rettungstrupp vor Ort ist bzw. sich auf der bestätigten Anfahrt befindet
+C: Wenn mind. zwei Atemschutzgeräteträger verfügbar sind
+Richtig: B
+Quelle: S. 34, Nr. 17
+
+ID: aslp-18
+Typ: Einfachauswahl
+Frage: Wie oft muss jeder Atemschutzträger eine Atemschutzübung machen?
+A: 2-mal im Jahr
+B: 1-mal monatlich
+C: 1-mal in 3 Jahren
+Richtig: A
+Quelle: S. 34, Nr. 18
+
+ID: aslp-19
+Typ: Einfachauswahl
+Frage: Wie sichert sich ein Atemschutztrupp seinen Rückmarschweg?
+A: Mittels Bandschlingen
+B: Durch markieren mit Leuchtmittel
+C: Mittels Schlauchleitung oder Leine
+Richtig: C
+Quelle: S. 34, Nr. 19
+
+ID: aslp-20
+Typ: Einfachauswahl
+Frage: Aus wie vielen Personen besteht in der Regel ein Atemschutztrupp?
+A: Drei
+B: Vier
+C: Zwei
+Richtig: A
+Quelle: S. 34, Nr. 20
+
+ID: aslp-21
+Typ: Einfachauswahl
+Frage: Dürfen Pressluftflaschen vollkommen entleert werden?
+A: Nein, ein Restdruck muss erhalten bleiben
+B: Ja, um die Luftqualität sicher zu stellen
+C: Nein, der Druck in der Flasche muss min. 50 bar betragen
+Richtig: A
+Quelle: S. 34, Nr. 21
+
+ID: aslp-22
+Typ: Einfachauswahl
+Frage: Wie verhält sich der Atemschutztrupp, wenn bei einem Atemschutzgeräteträger (AGT) die Restdruckwarneinrichtung (akustisches Warnsignal) anspricht?
+A: Der Truppführer wird informiert und der Auftrag weiter ausgeführt
+B: Der gesamte Trupp tritt nach Meldung an den GK den Rückzug an
+C: Der Geräteträger bei dem das Warnsignal angesprochen hat, tritt den Rückzug sofort an.
+Richtig: B
+Quelle: S. 35, Nr. 22
+
+ID: aslp-23
+Typ: Einfachauswahl
+Frage: Welche Aufgabe hat der Atemschutz-Truppführer (ASTRF) unter anderen?
+A: Funkgerät bedienen, Strahlrohr führen, Türen öffnen, Leinen tragen, Verletzte Personen reanimieren
+B: Regelmäßige Druckkontrolle und rechtzeitiger Antritt des Rückzuges
+C: Er ist für das Funktionieren der Geräte im Trupp verantwortlich
+Richtig: B
+Quelle: S. 35, Nr. 23
+
+ID: aslp-24
+Typ: Einfachauswahl
+Frage: Was versteht man unter Atemschutztauglichkeit?
+A: positiver AKL-Test, ÖFAST (jährlich absolviert) und Tagesverfassung des AGT
+B: Aus Pressluftatmer, Träger und Material
+C: Es gibt keine Voraussetzungen zur Tauglichkeit
+Richtig: A
+Quelle: S. 35, Nr. 24
+
+ID: aslp-25
+Typ: Einfachauswahl
+Frage: Warum ist ein Pressluftatmer mit einer Restdruckwarneinrichtung ausgestattet?
+A: Um sich akustisch bei null Sicht bemerkbar machen zu können
+B: Um erinnert zu werden, dass dem Gruppenkommandanten der Flaschendruck über Funk mitgeteilt werden muss.
+C: Um auf den zu Ende gehenden Atemluftvorrat aufmerksam zu machen
+Richtig: C
+Quelle: S. 35, Nr. 25
+
+ID: aslp-26
+Typ: Einfachauswahl
+Frage: Welche Aufgabe hat der Atemschutz-Rettungstrupp beim Atemschutzeinsatz?
+A: Er muss für Notfälle bereitstehen und kann, wenn notwendig unterstützende Tätigkeiten durchführen
+B: Er ist für die Rettung von Personen über Leitern zuständig
+C: Er ist für die Reserveluft zuständig
+Richtig: A
+Quelle: S. 35, Nr. 26
+
+ID: aslp-27
+Typ: Einfachauswahl
+Frage: Wo meldet sich der, aus dem Einsatz kommende Atemschutztrupp zurück?
+A: Beim Atemschutzsammelplatz
+B: Bei dem für den Atemschutzeinsatz zuständigen Gruppenkommandanten mit der Außenüberwachung
+C: Bei der Einsatzleitung
+Richtig: B
+Quelle: S. 35, Nr. 27
+
+ID: aslp-28
+Typ: Einfachauswahl
+Frage: Was ist zu tun, wenn durch die Atemmaske oder Lungenautomat Rauch eindringt?
+A: Luft anhalten und Einsatzstelle sofort verlassen
+B: Wenn vorhanden, mittels Zuschuss(Dusch)knopf am Lungenautomaten Atemluft zuschießen und Einsatzstelle sofort gemeinsam (ganzer AS-Trupp) verlassen
+C: Lungenautomat abschrauben und wechseln
+Richtig: B
+Quelle: S. 35, Nr. 28
+
+ID: aslp-29
+Typ: Einfachauswahl
+Frage: In welchen Abständen ist der ÖFAST in der Feuerwehr durchzuführen?
+A: jährlich (+ 5 Monate)
+B: einmal im Jahr (+/- 4 Monate)
+C: jährlich (+/- 3 Monate)
+Richtig: C
+Quelle: S. 35, Nr. 29
+
+ID: aslp-30
+Typ: Einfachauswahl
+Frage: Wie ist die Allgemeine Vorgehensweise in Räumen mit wenig bzw. NULL Sicht?
+A: Seitenkriechgang, der Wand entlang, Rauchabzug herstellen, Rückzug sichern, zusammenbleiben
+B: Einzeln eintreten, Rauchabzug herstellen
+C: Im Trupp zusammenbleiben und der Wand entlang aufrecht gehen, Rauchabzug herstellen
+Richtig: A
+Quelle: S. 35, Nr. 30
+
+## Abschnitt: Atmung
+
+ID: aslp-31
+Typ: Einfachauswahl
+Frage: Was ist Kohlenstoffmonoxid für ein Atemgift?
+A: Erstickend wirkendes Gift
+B: Blut und Nervengift
+C: Reiz- und Ätzgift
+Richtig: B
+Quelle: S. 36, Nr. 31
+
+ID: aslp-32
+Typ: Einfachauswahl
+Frage: Wie kann man Sauerstoffmangel in der Umgebungsluft erkennen?
+A: nur mit speziellen Messgeräten
+B: an der blauen Färbung der Luft
+C: durch Kerzen Schnelltests
+Richtig: A
+Quelle: S. 36, Nr. 32
+
+ID: aslp-33
+Typ: Einfachauswahl
+Frage: Woran erkennt man eine gesunde Atemtechnik?
+A: Am ruhigen Ein- und Ausatmen
+B: An der langsamen Brustatmung
+C: An der beständigen, pausenlosen Atmung unter Beachtung der Atemgymnastik
+Richtig: A
+Quelle: S. 36, Nr. 33
+
+ID: aslp-34
+Typ: Einfachauswahl
+Frage: Welche Folge kann eine gestörte Atmung (Atemkrise) hervorrufen?
+A: Rauschzustände
+B: Lebensgefahr
+C: Depressionen
+Richtig: B
+Quelle: S. 36, Nr. 34
+
+ID: aslp-35
+Typ: Einfachauswahl
+Frage: Was geschieht mit der Atemluft in der Lunge?
+A: Teile des Stickstoffes werden vom Blut aufgenommen, Kohlendioxid abtransportiert
+B: Sauerstoff wird vom Blut aufgenommen, Kohlenstoffdioxid vom Blut in die Lunge (Gasaustausch) abgegeben
+C: Kohlendioxid (CO2) wird an das Blut übertragen, um das Atemzentrum anzuregen.
+Richtig: B
+Quelle: S. 36, Nr. 35
+
+ID: aslp-36
+Typ: Einfachauswahl
+Frage: In welcher Form können atemschädliche Stoffe in der Luft vorkommen?
+A: Nur gasförmig
+B: Als Partikel, Gase und Dämpfe
+C: Nur in Kombination mit Aerosolen
+Richtig: B
+Quelle: S. 36, Nr. 36
+
+ID: aslp-37
+Typ: Einfachauswahl
+Frage: Wann muss ein Atemschutzgeräteträger zur ärztlichen Nachuntersuchung (AKL-Test)?
+A: jährlich
+B: Bis zum 40.Lebensjahr alle 5 Jahre, zwischen 40. und 50. Lebensjahr alle 3 Jahre, ab dem 50. Lebensjahr alle 2 Jahre oder nach schwerer Erkrankung
+C: Alle 3 Jahre bis zum 40. Lebensjahr, alle 2 Jahre bis zum 60 Lebensjahr, danach jährlich
+Richtig: B
+Quelle: S. 36, Nr. 37
+
+ID: aslp-38
+Typ: Einfachauswahl
+Frage: Wie kann man einer Atemkrise entgegenwirken?
+A: durch schnelle Atemzüge
+B: durch ruhiges, tiefes Ein- und Ausatmen
+C: durch Drücken des Zuschussknopfes am Lungenautomaten
+Richtig: B
+Quelle: S. 36, Nr. 38
+
+ID: aslp-39
+Typ: Einfachauswahl
+Frage: Wie viel Luft veratmet ein AGT durchschnittlich bei einem Atemschutzeinsatz?
+A: 20 - 30 Liter/min
+B: 60 – 90 Liter/min
+C: 40 – 50 Liter/min
+Richtig: C
+Quelle: S. 36, Nr. 39
+
+## Abschnitt: Gerätekunde
+
+ID: aslp-40
+Typ: Einfachauswahl
+Frage: Was hat auf jedem Pressluftatmer (PA) zumindest montiert zu sein?
+A: ein Notsignalgeber
+B: Keile und Bandschlingen
+C: ein Haltegurt mit zusätzlichen Karabinern
+Richtig: A
+Quelle: S. 37, Nr. 40
+
+ID: aslp-41
+Typ: Einfachauswahl
+Frage: Warum werden bei der Feuerwehr Kombinationsfilter verwendet?
+A: Weil er in Kombination mit der Atemschutzmaske Schutz vor mehreren Gase bietet
+B: Damit ein Schutz vor Gasen und Partikeln gegeben ist
+C: Kombinationsfilter sind mit allen Masken kompatibel
+Richtig: B
+Quelle: S. 37, Nr. 41
+
+ID: aslp-42
+Typ: Einfachauswahl
+Frage: Schützen Filtergeräte gegen Sauerstoffmangel?
+A: Ja
+B: Bedingt
+C: Nein
+Richtig: C
+Quelle: S. 37, Nr. 42
+
+ID: aslp-43
+Typ: Einfachauswahl
+Frage: Wogegen schützt die Brandfluchthaube?
+A: gegen Brandrauch ausschließlich Kohlenstoffmonoxid
+B: Nur gegen Kohlenstoffmonoxid
+C: Kurzzeitig gegen verschiedene Atemgifte einschließlich Kohlenstoffmonoxid
+Richtig: C
+Quelle: S. 37, Nr. 43
+
+ID: aslp-44
+Typ: Einfachauswahl
+Frage: Welcher Bauteil der Atemmaske sorgt für die Sprechverbindung nach außen?
+A: Die Sprechmembrane
+B: Das Mikrofon bei Funkmasken
+C: Der Hohlraum in der Innenmaske
+Richtig: A
+Quelle: S. 37, Nr. 44
+
+ID: aslp-45
+Typ: Einfachauswahl
+Frage: Welches Ventil ist für die Dichtheit der Maske besonders wichtig?
+A: Das Einatemventil
+B: Das Ausatemventil
+C: Das Steuerventil
+Richtig: B
+Quelle: S. 37, Nr. 45
+
+ID: aslp-46
+Typ: Einfachauswahl
+Frage: Wer führt die Pflege der Atemmasken nach der Verwendung durch?
+A: Der Atemschutzwart mit Unterstützung der Geräteträger
+B: Der Geräteträger
+C: Der Gerätemeister, der Atemschutzwart überwacht und prüft.
+Richtig: A
+Quelle: S. 37, Nr. 46
+
+ID: aslp-47
+Typ: Einfachauswahl
+Frage: Warum sind Atemmasken mit einer Innenmaske ausgestattet?
+A: Zur Erleichterung der Wartung
+B: Um eine angenehme Luftführung zu erreichen
+C: Verkleinerung des Totraumes, das Beschlagen der Sichtscheibe wird weitgehend verhindert
+Richtig: C
+Quelle: S. 37, Nr. 47
+
+ID: aslp-48
+Typ: Einfachauswahl
+Frage: Wie viele AS-Trupps können mit einem Außenüberwachungsgerät (Modell Steiermark) zeitgleich überwacht werden?
+A: Zwei
+B: Drei
+C: Vier
+Richtig: B
+Quelle: S. 37, Nr. 48
+
+ID: aslp-49
+Typ: Einfachauswahl
+Frage: Welche Funktion hat der Lungenautomat?
+A: Abgabe der Atemluft an den Atemschutzgeräteträger entsprechend seines Bedarfs
+B: Er verringert den Widerstand beim Atmen.
+C: Er reduziert den Luftdruck von Hochdruck auf Niederdruck.
+Richtig: A
+Quelle: S. 37, Nr. 49
+
+ID: aslp-50
+Typ: Einfachauswahl
+Frage: Darf mit einem Pressluftatmer getaucht werden?
+A: Nur bis fünf Meter.
+B: Nein.
+C: Ja, aber nur mit Tauchmaske.
+Richtig: B
+Quelle: S. 37, Nr. 50
+
+ID: aslp-51
+Typ: Einfachauswahl
+Frage: Wer darf defekte Atemschutzgeräte und Atemmasken reparieren?
+A: Die Hersteller und autorisierte Atemschutzwerkstätten (z.B.: LFV Steiermark)
+B: Der Atemschutzwart der Feuerwehr
+C: Jeder mit Atemschutzgeräteträger Lehrgang
+Richtig: A
+Quelle: S. 37, Nr. 51
+
+ID: aslp-52
+Typ: Einfachauswahl
+Frage: Welches Volumen / Druck können Pressluftflaschen für Atemschutzgeräte haben?
+A: 4 Liter / 200 bar; 6 Liter / 300 bar; 6,8 Liter / 300 bar
+B: 2 Liter / 300 bar; 4 Liter / 300 bar; 15 Liter / 200 bar
+C: 6,8 Liter / 200 bar; 6 Liter / 200 bar; 4 Liter / 300 bar
+Richtig: A
+Quelle: S. 38, Nr. 52
+
+## Abschnitt: Allgemeine Fragen
+
+ID: aslp-53
+Typ: Einfachauswahl
+Frage: Kann ein (Voll)Bartträger als Atemschutzgeräteträger eingesetzt werden?
+A: Ja, mit Überdruckmaske
+B: Es ist egal ob man einen Vollbart hat
+C: Nein, der dichte Sitz der Atemmaske ist nicht mehr gewährleistet
+Richtig: C
+Quelle: S. 38, Nr. 53
+
+ID: aslp-54
+Typ: Einfachauswahl
+Frage: Im Trupp löst ein Notsignalgeber aus. Was ist sofort zu tun?
+A: Einsatzauftrag abschließen, danach sich um das Signal kümmern
+B: Einsatzauftrag abbrechen, Kontakt mit dem Truppmitglied aufnehmen, Hilfe leisten
+C: Trupp teilen, ein Mitglied kümmert sich um das Notsignal, das andere setzt den Einsatzauftrag fort
+Richtig: B
+Quelle: S. 38, Nr. 54
+
+ID: aslp-55
+Typ: Einfachauswahl
+Frage: Wann muss der GK als Außenüberwacher mit dem Atemschutztrupp Funkkontakt aufnehmen?
+A: Alle 5 Minuten um den Flaschendruck zu kontrollieren
+B: Bei Einsatzbeginn (Funkprobe); gegebenenfalls bei 20, immer bei 10, und 0 Minuten Resteinsatzzeit
+C: Bei Einsatzbeginn und bei Einsatz Ende
+Richtig: B
+Quelle: S. 38, Nr. 55
+
+ID: aslp-56
+Typ: Einfachauswahl
+Frage: Wer trägt für die Außenüberwachung des AS-Trupps die Verantwortung?
+A: Der Gruppenkommandant
+B: Der Leiter des Atemschutzsammelplatzes
+C: Der Atemschutzbeauftragte der Feuerwehr
+Richtig: A
+Quelle: S. 38, Nr. 56
+
+ID: aslp-57
+Typ: Einfachauswahl
+Frage: Mindestalter für Atemschutzgeräteträger?
+A: 20 Jahre ohne Grundausbildung
+B: 16 Jahre mit Grundausbildung
+C: vollendetes 18. Lebensjahr
+Richtig: C
+Quelle: S. 38, Nr. 57
+
+ID: aslp-58
+Typ: Einfachauswahl
+Frage: Was ist vor Beendigung des Atemschutzeinsatzes (z.B. Brandeinsatz) zu beachten?
+A: Alarmierung des Atemschutzbereichsbeauftragten
+B: Organisation von Speisen, Getränken und Rauchwaren
+C: Eine Grobdekontamination ist noch am Einsatzort durchzuführen
+Richtig: C
+Quelle: S. 38, Nr. 58
+
+ID: aslp-59
+Typ: Einfachauswahl
+Frage: Warum soll jedes mit Atemschutz ausgestattete Feuerwehrfahrzeug mit einem Außenüberwachungsgerät ausgestattet sein?
+A: Damit jeder Atemschutztrupp von Beginn des Einsatzes an überwacht werden kann
+B: Damit ausreichend Reservegeräte vorhanden sind
+C: Damit eine Funkverbindung zu den eingesetzten Atemschutztrupps aufgebaut werden kann
+Richtig: A
+Quelle: S. 38, Nr. 59
+
+ID: aslp-60
+Typ: Einfachauswahl
+Frage: Wann hat ein in Bereitschaft stehender AS-Rettungstrupp die Atemmaske nicht aufgesetzt?
+A: Wenn sich nur ein Angriffstrupp im Gefahrenbereich befindet
+B: Wenn durch die Witterung oder die Technik der Atemmaske, die Sichtscheibe innen beschlägt
+C: Wenn eine Lagerung in der Maskendose möglich ist
+Richtig: B
+Quelle: S. 38, Nr. 60
