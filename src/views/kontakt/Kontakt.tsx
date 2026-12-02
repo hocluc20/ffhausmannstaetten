@@ -36,6 +36,12 @@ const MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${encodeURICo
 /** Weitere Ansprechpersonen; der Kommandant kommt aus dem Adminbereich. */
 const OTHER_CONTACTS = [
     {
+        role: "Feuerwehrkommandant-Stellvertreter",
+        name: "OBI Johannes Lafer",
+        phone: "+43 664 0000000",
+        tel: "+436640000000",
+    },
+    {
         role: "EDV-Beauftragter",
         name: "LM d.V. Lukas Hochfellner",
         phone: "+43 664 1822812",

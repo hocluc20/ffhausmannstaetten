@@ -37,11 +37,18 @@ describe("TXT-Fragenkataloge", () => {
         expect([count("ASLP_Bronze.txt"), count("ASLP_Silber.txt"), count("ASLP_Gold.txt")]).toEqual([30, 60, 100]);
         // WWLB: 3 x 50 Fragen, davon 4 praktische Aufgaben zurückgestellt
         expect(count("WWLB_Gold.txt") + parsed["WWLB_Gold.txt"].deferred).toBe(150);
-        // FULA: Bronze 60 Fragen, Gold 35 allgemeine + 30 planbezogene (zurückgestellt), Silber ohne Fragenkatalog
+        // FULA (Richtlinien 2024/2026): Bronze 60 Fragen, Silber 40 (davon 20 Kartenzeichen),
+        // Gold 37 allgemeine + 35 planbezogene (zurückgestellt, Antwort nur mit Prüfungsplan)
         expect(count("FULA_Bronze.txt") + parsed["FULA_Bronze.txt"].deferred).toBe(60);
-        expect([count("FULA_Gold.txt"), parsed["FULA_Gold.txt"].deferred]).toEqual([35, 30]);
-        expect(count("FULA_Silber.txt")).toBe(0);
-        expect(count("Strahlenschutz.txt")).toBe(0);
+        expect(count("FULA_Silber.txt")).toBe(40);
+        expect([count("FULA_Gold.txt"), parsed["FULA_Gold.txt"].deferred]).toEqual([37, 35]);
+        const silber = parsed["FULA_Silber.txt"].questions as Extract<Question, { type: "open" }>[];
+        expect(silber.filter((q) => q.answerImages?.length).length).toBe(20);
+        expect((parsed["FULA_Gold.txt"].questions as Extract<Question, { type: "open" }>[]).filter((q) => q.answerImages?.length).length).toBe(14);
+        // FLA Gold (Station 5): 300 Fragen, davon 8 Tafel-Aufgaben (Dienstgrade zeigen) zurückgestellt
+        expect([count("FLA_Gold.txt"), parsed["FLA_Gold.txt"].deferred]).toEqual([292, 8]);
+        // FJLA Gold: 20 Erste Hilfe + 6 x 7 Planspiel + 45 Theorie; 2 Lückentexte ohne Lösung zurückgestellt
+        expect([count("FJLA_Gold.txt"), parsed["FJLA_Gold.txt"].deferred]).toEqual([107, 2]);
         for (const f of ["Wissenstest_Bronze.txt", "Wissenstest_Silber.txt", "Wissenstest_Gold.txt", "Wissenstestspiel_Bronze.txt", "Wissenstestspiel_Silber.txt"]) expect(count(f), f).toBeGreaterThan(40);
     });
 
@@ -66,7 +73,7 @@ describe("TXT-Fragenkataloge", () => {
     });
 
     it("FULA enthält nur Fragen (keine Aufgaben anderer Disziplinen)", () => {
-        for (const f of ["FULA_Bronze.txt", "FULA_Gold.txt"]) {
+        for (const f of ["FULA_Bronze.txt", "FULA_Silber.txt", "FULA_Gold.txt"]) {
             for (const q of parsed[f].questions) {
                 expect(q.type).toBe("open");
                 expect(q.question.length).toBeGreaterThan(5);
@@ -260,7 +267,7 @@ describe("Auswertung", () => {
     });
 
     it("Prüfung: zufällige Auswahl ohne Lageskizzen, Antworten gemischt", () => {
-        const run = buildRun({ competitionId: "ga1", subCompetitionId: "gesamt", mode: "exam", selection: "exam", questions: gab1, count: 50, random: () => 0.3 });
+        const run = buildRun({ competitionId: "gab1", subCompetitionId: "gesamt", mode: "exam", selection: "exam", questions: gab1, count: 50, random: () => 0.3 });
         expect(run.items).toHaveLength(50);
         expect(run.items.every((i) => i.question.type !== "reveal")).toBe(true);
         expect(new Set(run.items.map((i) => i.question.id)).size).toBe(50);

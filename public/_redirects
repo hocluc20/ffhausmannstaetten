@@ -1,1 +1,8 @@
-/*    /index.html   200
+# Netlify: vorgerenderte Seiten (z. B. quiz/fula/bronze.html) werden direkt
+# ausgeliefert; nur Seiten ohne eigene HTML-Datei gehen an die App.
+/quiz/:c/:s/durchgang   /index.html   200
+/quiz/:c/:s/ergebnis    /index.html   200
+/quiz/:c                /index.html   200
+/fahrzeuge/:slug        /index.html   200
+/taetigkeit/:id         /index.html   200
+/*                      /404.html     404

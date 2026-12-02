@@ -96,6 +96,19 @@ genügt, Code muss dafür nicht geändert werden.
 in `src/config/planspiel.ts`. Sobald die Plattform in Betrieb ist, dort `status`
 auf `"live"` setzen.
 
+## SEO
+
+Jede Seite bekommt eigenen Titel, Beschreibung, Canonical und strukturierte
+Daten; `npm run build` rendert alle Seiten vor und erzeugt `sitemap.xml`,
+`robots.txt` und `404.html`. Aufbau, Pflege und die Schritte für Google
+(Search Console, HTTPS, Unternehmensprofil) stehen in [SEO.md](SEO.md).
+
+## Veröffentlichen
+
+Website und Backend laufen gemeinsam auf einem eigenen Server (netcup, Docker,
+Caddy mit automatischem HTTPS). Ersteinrichtung, Updates (`deploy/deploy.sh`),
+Sicherungen und das Einbinden des Planspiels: [DEPLOY.md](DEPLOY.md).
+
 ## Technik und Paketstand (November 2026)
 
 | Bereich | Paket | Version |

@@ -29,26 +29,45 @@ export const FALLBACK_MEMBERS: IMember[] = [
 
     member(6, "Gruppenkommandanten", "OBI a.D. Thomas Maier-Pongratz", "Gruppenkommandant", "ÖFAST-Beauftragter"),
     member(7, "Gruppenkommandanten", "HLM Roland Helm", "Gruppenkommandant", "MRAS-Beauftragter"),
-    member(8, "Gruppenkommandanten", "HLM Robert Matzer", "Gruppenkommandant", ""),
+    member(8, "Gruppenkommandanten", "BM Robert Matzer", "Gruppenkommandant", ""),
     member(9, "Gruppenkommandanten", "OLM Martin Pechmann", "Gruppenkommandant", "Geräte- und Maschinenmeister"),
     member(10, "Gruppenkommandanten", "LM Lukas Barrett", "Gruppenkommandant", "Geräte- und Maschinenmeister"),
     member(11, "Gruppenkommandanten", "LM Thomas Lechner", "Gruppenkommandant", "Kassier"),
 
     member(12, "Beauftragte", "LM d.V. Christoph Winkler", "Verwaltungsbeauftragter", "Schriftführer"),
     member(13, "Beauftragte", "LM d.V. Lukas Hochfellner", "Verwaltungsbeauftragter", "EDV-Beauftragter"),
-    member(14, "Beauftragte", "LM d.F. Fabian Pußwald", "Fachdienstbeauftragter", "Funkbeauftragter"),
+    member(14, "Beauftragte", "LM d.F. Fabian Pusswald", "Fachdienstbeauftragter", "Funkbeauftragter"),
     member(15, "Beauftragte", "OLM d.F. Daniel Laipold", "Fachdienstbeauftragter", "Küchenbeauftragter"),
     member(16, "Beauftragte", "OLM d.F. Clemens Lafer", "Fachdienstbeauftragter", "Hydrantenbeauftragter"),
     member(17, "Beauftragte", "LM d.S. Matthias Gfall", "Sanitätsbeauftragter", "Sanitätsbeauftragter"),
+    member(18, "Beauftragte", "BM d.F. Peter Böhler", "Fachdienstbeauftragter", "Beauftragter für vorbeugenden Brandschutz"),
+    member(19, "Beauftragte", "LM d.F. Jakob Pusswald", "Fachdienstbeauftragter", "Atemschutzbeauftragter"),
+    member(20, "Beauftragte", "OLM d.F. Harald Krois", "Fachdienstbeauftragter", "Beauftragter für Brandsicherheitswachen"),
+    member(21, "Beauftragte", "LM d.F. Simon Tantscher", "Fachdienstbeauftragter", "Jugendbeauftragter"),
+    member(22, "Beauftragte", "FA Christian Sohnle", "Feuerwehrarzt", ""),
+    member(23, "Beauftragte", "FKUR Josef Wilfing", "Feuerwehrkurat", ""),
 ];
 
 /** Backend bevorzugt, mitgelieferte Liste als Rückfallebene. */
 export const resolveMembers = (fromApi: IMember[]): IMember[] =>
     fromApi.length > 0 ? fromApi : FALLBACK_MEMBERS;
 
+const collator = new Intl.Collator("de", { sensitivity: "base" });
+
+/** Der Name steht als „<Dienstgrad> Vorname Nachname“ - Nachname ist das letzte Wort. */
+const lastWord = (name: string) => name.trim().split(/\s+/).pop() ?? "";
+
+const byLastName = (a: IMember, b: IMember) =>
+    collator.compare(lastWord(a.name), lastWord(b.name)) || collator.compare(a.name, b.name);
+
+/** Gruppen, deren Reihenfolge die Redaktion festlegt (sonst alphabetisch). */
+const KEEP_ORDER = new Set(["Kommando"]);
+
 /**
  * Nach Gruppe gliedern, Reihenfolge der Gruppen wie sie zuerst vorkommen.
- * So bestimmt die Redaktion über sort_order auch die Reihenfolge der Gruppen.
+ * So bestimmt die Redaktion über sort_order die Reihenfolge der Gruppen.
+ * Innerhalb einer Gruppe alphabetisch nach Nachname - außer im Kommando,
+ * dort bleibt die Reihung (Kommandant vor Stellvertreter).
  */
 export const groupMembers = (members: IMember[]): [string, IMember[]][] => {
     const groups = new Map<string, IMember[]>();
@@ -57,5 +76,5 @@ export const groupMembers = (members: IMember[]): [string, IMember[]][] => {
         if (!groups.has(team)) groups.set(team, []);
         groups.get(team)!.push(entry);
     }
-    return [...groups.entries()];
+    return [...groups.entries()].map(([team, list]) => [team, KEEP_ORDER.has(team) ? list : [...list].sort(byLastName)]);
 };

@@ -6,11 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#b32b2b" />
 
-    <title>Freiwillige Feuerwehr Hausmannstätten</title>
-    <meta
-      name="description"
-      content="Freiwillige Feuerwehr Hausmannstätten: aktuelle Einsätze und Tätigkeiten, unsere Mannschaft, unser Fuhrpark sowie Kontakt- und Impressumsangaben."
-    />
+    <!-- Titel, Beschreibung, Canonical, Open Graph und strukturierte Daten
+         je Seite: werden beim Build/Dev-Server aus src/seo/pages.ts eingesetzt
+         (scripts/seo-build.ts) und im Browser vom SeoManager aktualisiert. -->
+    <!--seo:head--><title>Freiwillige Feuerwehr Hausmannstätten</title><!--/seo:head-->
 
     <!-- Schriften: Barlow Condensed traegt die Ueberschriften (technisch,
          signaletisch - passt zur Beschriftung von Einsatzfahrzeugen),
@@ -25,43 +24,21 @@
     <link rel="apple-touch-icon" href="/LogoLaptop.png" />
     <link rel="manifest" href="/manifest.json" />
 
-    <!-- Vorschau beim Teilen in WhatsApp, Facebook & Co. -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Freiwillige Feuerwehr Hausmannstätten" />
-    <meta property="og:locale" content="de_AT" />
-    <meta property="og:title" content="Freiwillige Feuerwehr Hausmannstätten" />
-    <meta
-      property="og:description"
-      content="Aktuelle Einsätze und Tätigkeiten, unsere Mannschaft und unser Fuhrpark."
-    />
-    <meta property="og:image" content="/images/FFHausMitAutos.jpg" />
-    <meta property="og:image:alt" content="Das Rüsthaus der FF Hausmannstätten mit ausgerückten Fahrzeugen" />
-    <meta name="twitter:card" content="summary_large_image" />
-
-    <!-- Strukturierte Daten fuer die lokale Suche -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "FireStation",
-        "name": "Freiwillige Feuerwehr Hausmannstätten",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Dorfstraße 15",
-          "postalCode": "8071",
-          "addressLocality": "Hausmannstätten",
-          "addressCountry": "AT"
-        },
-        "email": "kdo.020@bfvgu.steiermark.at",
-        "telephone": "+43 664 5403041"
-      }
-    </script>
+    <!-- Schlichte Darstellung fuer Besucher ohne JavaScript. -->
+    <noscript>
+      <style>
+        .nojs { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; font-family: Barlow, Arial, sans-serif; color: #1a1614; line-height: 1.55; }
+        .nojs header a { font-weight: 700; color: #b32b2b; text-decoration: none; font-size: 1.2rem; }
+        .nojs h1 { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 2.2rem; line-height: 1.1; margin: 1rem 0 .5rem; }
+        .nojs ul { padding-left: 1.2rem; }
+        .nojs ol { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; list-style: none; padding: 0; margin: .75rem 0 0; font-size: .9rem; }
+        .nojs footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #ddd; font-size: .9rem; }
+        .nojs-hint { font-size: .85rem; color: #6b5f5a; }
+      </style>
+    </noscript>
   </head>
   <body>
-    <noscript>
-      Für die Darstellung dieser Seite wird JavaScript benötigt. Sie erreichen uns auch
-      direkt: Freiwillige Feuerwehr Hausmannstätten, Dorfstraße 15, 8071 Hausmannstätten,
-      kdo.020@bfvgu.steiermark.at
-    </noscript>
+    <!--seo:body--><!--/seo:body-->
     <div id="root"></div>
     <script type="module" src="/src/index.tsx"></script>
   </body>

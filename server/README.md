@@ -326,6 +326,10 @@ Dazu kommen zwei weitere Ebenen:
 
 ## Betrieb
 
+Produktivbetrieb mit Docker und Caddy (HTTPS, Sicherungen, Updates):
+siehe [DEPLOY.md](../DEPLOY.md). Die Hinweise unten gelten für einen Betrieb
+ohne diese Vorlage.
+
 Die Anwendung ist zustandslos bis auf `data/`. Ein Backup ist eine Kopie dieses
 Ordners (Server dafür kurz stoppen oder `sqlite3 … ".backup"` verwenden).
 

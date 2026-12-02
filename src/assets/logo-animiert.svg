@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2520.888 1054.474"><defs><style>.ffl-c1{fill:none;}.ffl-c1,.ffl-c2,.ffl-c3,.ffl-c4,.ffl-c5,.ffl-c8{stroke:#fff;stroke-miterlimit:10;}.ffl-c1,.ffl-c8{stroke-width:13px;}.ffl-c2{fill:#333;stroke-width:10px;}.ffl-c3{fill:#c6c6c6;}.ffl-c3,.ffl-c4,.ffl-c5{stroke-width:6px;}.ffl-c4{fill:#b2b2b2;}.ffl-c5{fill:#9d9d9c;}.ffl-c6{font-size:291.676px;}.ffl-c6,.ffl-c7,.ffl-c8{fill:#fff;}.ffl-c6,.ffl-c7{font-family:CourierNewPSMT, Courier New;}.ffl-c7{font-size:86.384px;letter-spacing:0.75em;}
+/* ---- Animation (nur Feuer und Rauch; alles andere ist das unveränderte Original) ----
+   Einheiten: viewBox (Logo 74 px hoch: ca. 14 Einheiten = 1 px).
+   Jede Bewegung endet im Ausgangszustand: Endlosschleife ohne Sprung.
+   Unterschiedliche, nicht ganzzahlige Laufzeiten: kein sichtbares Muster. */
+.ffl-anim{transform-box:view-box}
+
+/* Feuer: Flammenkörper bleibt stehen, die drei Zungen flackern einzeln. Drehpunkt
+   jeweils auf der Trennlinie y=528 - dort bewegt sich nichts, daher keine Nähte. */
+.ffl-tongue-l{transform-origin:294px 528px;animation:ffl-flick-l 1.37s ease-in-out infinite}
+.ffl-tongue-m{transform-origin:362px 528px;animation:ffl-flick-m 1.73s ease-in-out infinite -.4s}
+.ffl-tongue-r{transform-origin:425px 528px;animation:ffl-flick-r 1.19s ease-in-out infinite -.8s}
+@keyframes ffl-flick-l{
+  0%,100%{transform:skewX(0) scaleY(1)}
+  17%{transform:skewX(-6deg) scaleY(1.12)}
+  41%{transform:skewX(3deg) scaleY(.9)}
+  63%{transform:skewX(-2deg) scaleY(1.07)}
+  82%{transform:skewX(5deg) scaleY(.95)}
+}
+@keyframes ffl-flick-m{
+  0%,100%{transform:skewX(0) scaleY(1)}
+  13%{transform:skewX(4deg) scaleY(1.08)}
+  34%{transform:skewX(-3deg) scaleY(.93)}
+  52%{transform:skewX(5deg) scaleY(1.12)}
+  71%{transform:skewX(-5deg) scaleY(.96)}
+  88%{transform:skewX(2deg) scaleY(1.04)}
+}
+@keyframes ffl-flick-r{
+  0%,100%{transform:skewX(0) scaleY(1)}
+  22%{transform:skewX(7deg) scaleY(1.15)}
+  47%{transform:skewX(-4deg) scaleY(.88)}
+  74%{transform:skewX(3deg) scaleY(1.06)}
+}
+
+/* Rauch: die drei Wolken steigen/schwingen unterschiedlich schnell und verformen sich. */
+.ffl-smoke-small{transform-origin:402px 348px;animation:ffl-small 4.8s ease-in-out infinite}
+.ffl-smoke-mid{transform-origin:497px 245px;animation:ffl-mid 6.6s ease-in-out infinite -1.1s}
+/* Große Wolke liegt am oberen Bildrand an: quillt seitlich/abwärts statt abgeschnitten zu werden. */
+.ffl-smoke-big{transform-origin:539px 3px;animation:ffl-big 8.2s ease-in-out infinite -2.3s}
+@keyframes ffl-small{
+  0%,100%{transform:translate(0,0) scale(1,1)}
+  35%{transform:translate(10px,-30px) scale(1.12,1.05)}
+  68%{transform:translate(-8px,-14px) scale(1.04,1.13)}
+}
+@keyframes ffl-mid{
+  0%,100%{transform:translate(0,0) rotate(0) scale(1,1)}
+  32%{transform:translate(16px,-30px) rotate(3deg) scale(1.06,1.02)}
+  66%{transform:translate(-12px,-14px) rotate(-2.5deg) scale(1.02,1.08)}
+}
+@keyframes ffl-big{
+  0%,100%{transform:translate(0,0) rotate(0) scale(1,1)}
+  30%{transform:translate(-18px,14px) rotate(-2deg) scale(1.04,.98)}
+  64%{transform:translate(16px,22px) rotate(1.8deg) scale(.98,1.03)}
+}
+
+/* Aufsteigende Rauchschwaden: aus dem Feuer entlang der Rauchsäule, wachsen und verblassen. */
+.ffl-wisp{fill:#e9e9e8;opacity:0;transform-origin:390px 410px;animation:ffl-rise 6.6s cubic-bezier(.35,.1,.45,1) infinite}
+.ffl-wisp-2{animation-delay:-2.2s}
+.ffl-wisp-3{animation-delay:-4.4s}
+@keyframes ffl-rise{
+  0%{transform:translate(0,0) scale(.25);opacity:0}
+  12%{opacity:.6}
+  28%{transform:translate(34px,-100px) scale(.6)}
+  55%{transform:translate(92px,-200px) scale(.95);opacity:.5}
+  80%{transform:translate(140px,-285px) scale(1.25);opacity:.3}
+  100%{transform:translate(176px,-345px) scale(1.5);opacity:0}
+}
+
+/* Bewegung reduzieren: statisch, sieht aus wie das Original-Logo. */
+@media (prefers-reduced-motion:reduce){
+  .ffl-anim{animation:none!important}
+  .ffl-wisps{display:none}
+}
+</style>
+  <clipPath id="ffl-clip-body"><rect x="0" y="528" width="2521" height="527"/></clipPath>
+  <clipPath id="ffl-clip-l"><rect x="0" y="0" width="312.5" height="528"/></clipPath>
+  <clipPath id="ffl-clip-m"><rect x="312.5" y="0" width="96.75" height="528"/></clipPath>
+  <clipPath id="ffl-clip-r"><rect x="409.25" y="0" width="2112" height="528"/></clipPath>
+</defs><path class="ffl-c1" d="M508.02,644.8H254.885c-11.153,0-16.628-13.584-5.795-20.463l268.6-258.452L773.509,623.649a12.39,12.39,0,0,1-8.761,21.151H676.38l1.781-13.75-36.9,19.765L633.43,622.86,577.2,558.4l-1.37,21.94-26.06,27.43" transform="translate(-236.722 -106.78)"/><g class="ffl-fire">
+    <g clip-path="url(#ffl-clip-body)"><path class="ffl-c2" d="M564.86,670.86l45.25,65.83,10.98-26.06,16.45,16.46L654,692.8l11.911,6.5c.488-.99.963-1.989,1.413-3l4.216-9.522,2.119-12.34-16.7,12.647a131.572,131.572,0,0,0,18.928-85.024c-.439,3.122-2.586,15.754-14.021,24.684a38.443,38.443,0,0,1-17.526,7.543,127,127,0,0,0-12.618-93.253c-.006,4.415-.653,18.146-7.01,28-3.944,6.111-8.649,6.045-11.918,8.342a311.725,311.725,0,0,1-13.32-92.567,159.441,159.441,0,0,0-16.824,39.77,157.459,157.459,0,0,0-4.908,28.113l-9.814-28.113c-3.587,14.92-6.91,30.7-9.814,47.312-3.791,21.677-6.446,42.338-8.241,61.794a.889.889,0,0,1-1.766,0,265.937,265.937,0,0,0-15.231-64.541,162.291,162.291,0,0,1-22.433,70.625,94.194,94.194,0,0,0,2.342,42.013L540.17,712Z" transform="translate(-236.722 -106.78)"/></g>
+    <g clip-path="url(#ffl-clip-l)"><g class="ffl-anim ffl-tongue-l"><path class="ffl-c2" d="M564.86,670.86l45.25,65.83,10.98-26.06,16.45,16.46L654,692.8l11.911,6.5c.488-.99.963-1.989,1.413-3l4.216-9.522,2.119-12.34-16.7,12.647a131.572,131.572,0,0,0,18.928-85.024c-.439,3.122-2.586,15.754-14.021,24.684a38.443,38.443,0,0,1-17.526,7.543,127,127,0,0,0-12.618-93.253c-.006,4.415-.653,18.146-7.01,28-3.944,6.111-8.649,6.045-11.918,8.342a311.725,311.725,0,0,1-13.32-92.567,159.441,159.441,0,0,0-16.824,39.77,157.459,157.459,0,0,0-4.908,28.113l-9.814-28.113c-3.587,14.92-6.91,30.7-9.814,47.312-3.791,21.677-6.446,42.338-8.241,61.794a.889.889,0,0,1-1.766,0,265.937,265.937,0,0,0-15.231-64.541,162.291,162.291,0,0,1-22.433,70.625,94.194,94.194,0,0,0,2.342,42.013L540.17,712Z" transform="translate(-236.722 -106.78)"/></g></g>
+    <g clip-path="url(#ffl-clip-m)"><g class="ffl-anim ffl-tongue-m"><path class="ffl-c2" d="M564.86,670.86l45.25,65.83,10.98-26.06,16.45,16.46L654,692.8l11.911,6.5c.488-.99.963-1.989,1.413-3l4.216-9.522,2.119-12.34-16.7,12.647a131.572,131.572,0,0,0,18.928-85.024c-.439,3.122-2.586,15.754-14.021,24.684a38.443,38.443,0,0,1-17.526,7.543,127,127,0,0,0-12.618-93.253c-.006,4.415-.653,18.146-7.01,28-3.944,6.111-8.649,6.045-11.918,8.342a311.725,311.725,0,0,1-13.32-92.567,159.441,159.441,0,0,0-16.824,39.77,157.459,157.459,0,0,0-4.908,28.113l-9.814-28.113c-3.587,14.92-6.91,30.7-9.814,47.312-3.791,21.677-6.446,42.338-8.241,61.794a.889.889,0,0,1-1.766,0,265.937,265.937,0,0,0-15.231-64.541,162.291,162.291,0,0,1-22.433,70.625,94.194,94.194,0,0,0,2.342,42.013L540.17,712Z" transform="translate(-236.722 -106.78)"/></g></g>
+    <g clip-path="url(#ffl-clip-r)"><g class="ffl-anim ffl-tongue-r"><path class="ffl-c2" d="M564.86,670.86l45.25,65.83,10.98-26.06,16.45,16.46L654,692.8l11.911,6.5c.488-.99.963-1.989,1.413-3l4.216-9.522,2.119-12.34-16.7,12.647a131.572,131.572,0,0,0,18.928-85.024c-.439,3.122-2.586,15.754-14.021,24.684a38.443,38.443,0,0,1-17.526,7.543,127,127,0,0,0-12.618-93.253c-.006,4.415-.653,18.146-7.01,28-3.944,6.111-8.649,6.045-11.918,8.342a311.725,311.725,0,0,1-13.32-92.567,159.441,159.441,0,0,0-16.824,39.77,157.459,157.459,0,0,0-4.908,28.113l-9.814-28.113c-3.587,14.92-6.91,30.7-9.814,47.312-3.791,21.677-6.446,42.338-8.241,61.794a.889.889,0,0,1-1.766,0,265.937,265.937,0,0,0-15.231-64.541,162.291,162.291,0,0,1-22.433,70.625,94.194,94.194,0,0,0,2.342,42.013L540.17,712Z" transform="translate(-236.722 -106.78)"/></g></g>
+  </g><path class="ffl-c1" d="M676.336,645.139,669.09,701.03,654,692.8l-16.46,34.29-16.45-16.46-10.98,26.06-45.25-65.83L540.17,712,500.4,668.11l7.583-23.2-211.926-.284V957.442c0,25.571,16.476,46.3,36.8,46.3H508.63V824.5c0-12.866,7.7-23.273,17.17-23.205l84.47.611c9.4.068,16.99,10.435,16.99,23.192v178.65h94.854V645.2Z" transform="translate(-236.722 -106.78)"/><rect class="ffl-c1" x="130.167" y="694.331" width="100.444" height="110.444" rx="19.333"/><g class="ffl-anim ffl-smoke-small"><circle class="ffl-c3" cx="402.168" cy="347.887" r="37.333"/></g><g class="ffl-anim ffl-smoke-mid"><path class="ffl-c4" d="M829.01,323.88a85.377,85.377,0,0,1-65.8,83.09,62.22,62.22,0,1,1-99.59-53.51,85.34,85.34,0,1,1,165.39-29.58Z" transform="translate(-236.722 -106.78)"/></g><g class="ffl-anim ffl-smoke-big"><path class="ffl-c5" d="M918,227.11A117.358,117.358,0,0,1,740.47,327.84a69.344,69.344,0,1,1-54.54-125.39A117.347,117.347,0,0,1,918,227.11Z" transform="translate(-236.722 -106.78)"/></g><g class="ffl-wisps"><circle class="ffl-anim ffl-wisp ffl-wisp-1" cx="390" cy="410" r="40"/><circle class="ffl-anim ffl-wisp ffl-wisp-2" cx="390" cy="410" r="40"/><circle class="ffl-anim ffl-wisp ffl-wisp-3" cx="390" cy="410" r="40"/></g><text class="ffl-c6" transform="translate(537.733 854.479)">mannstätten</text><text class="ffl-c7" transform="translate(71.72 995.76)">FREIWILLIGE FEUERWEHR</text><line class="ffl-c8" x1="390.538" y1="896.963" x2="2446.159" y2="896.963"/></svg>

@@ -11,6 +11,7 @@ const Presence = AnimatePresenceRaw as unknown as React.FC<{
     children?: React.ReactNode;
     mode?: "sync" | "wait" | "popLayout";
     initial?: boolean;
+    onExitComplete?: () => void;
 }>;
 
 export default Presence;

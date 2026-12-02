@@ -136,8 +136,10 @@ const Taetigkeiten: React.FC = () => {
 
     return (
         <>
+            {/* Verkehrsunfall im Tunnel; Ausschnitt auf Unfallfahrzeug und Einsatzkräfte */}
             <ParallaxSection
-                image="sam_3937.jpg"
+                image="einsatz-tunnel.jpg"
+                position="center 60%"
                 headerText="Einsätze & Tätigkeiten"
                 headerSize="h1"
                 heightInRem={26}

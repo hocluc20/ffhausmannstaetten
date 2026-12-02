@@ -29,3 +29,7 @@ yarn-error.log*
 /server/node_modules
 /server/data
 /server/.env
+
+# Server-Konfiguration mit Zugangsdaten - liegt nur auf dem Server bzw. lokal
+/deploy/.env
+/deploy/deploy.local

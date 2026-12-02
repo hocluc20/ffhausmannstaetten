@@ -1,0 +1,7 @@
+# Nur Quelltext ins Image - Daten, Zugangsdaten und lokale Module bleiben draussen.
+node_modules
+data
+test
+.env
+.env.*
+*.log

@@ -105,17 +105,18 @@ Fehlermeldung mit Datei und Zeilennummer im Quiz und in der Browser-Konsole;
 |---|---|---|---|
 | `GAB1.txt` | GAB1 | 197 | 9 Kapitel; Lösung im Original: X bzw. Reihenfolge-Zahl |
 | `BDLP_Bronze/Silber/Gold.txt` | Branddienstleistungsprüfung | 20 / 30 / 40 | eigene Kataloge je Stufe; Lösung im Original unterstrichen |
-| `FULA_Bronze.txt` | Funkleistungsabzeichen Bronze | 58 | nur Disziplin „Fragen“; 2 ungeklärt |
-| `FULA_Silber.txt` | Funkleistungsabzeichen Silber | 0 | Richtlinie enthält keinen Fragenkatalog |
-| `FULA_Gold.txt` | Funkleistungsabzeichen Gold | 35 | allgemeiner Fragenkatalog; 13 Symbole als Lösungsbild; 30 planbezogene Fragen ungeklärt |
+| `FULA_Bronze.txt` | Funkleistungsabzeichen Bronze | 59 | Station 6 „Fragen“; Nr. 10 ungeklärt (Wort wird bei der Prüfung vorgegeben) |
+| `FULA_Silber.txt` | Funkleistungsabzeichen Silber | 40 | Station 2, Aufgabe 3 „Fragen“; Kartenzeichen 21–40 als Lösungsbild |
+| `FULA_Gold.txt` | Funkleistungsabzeichen Gold | 37 | allgemeiner Fragenkatalog; 14 Symbole als Lösungsbild; 35 planbezogene Fragen ungeklärt |
 | `ASLP_Bronze/Silber/Gold.txt` | Atemschutzleistungsprüfung | 30 / 60 / 100 | Fragen 1–30 / 1–60 / 1–100; Lösung im Original unterstrichen |
 | `SANLP_Bronze/Silber/Gold.txt` | Sanitätsleistungsprüfung | 40 / 50 / 60 | Lösung im Original fett |
 | `THLP_Bronze.txt` | THLP Bronze | 0 | laut Richtlinie keine Fragen (Gerätekunde) |
 | `THLP_Silber/Gold.txt` | Technische Hilfeleistungsprüfung | 60 / 90 | Lösung im Original unterstrichen |
-| `Strahlenschutz.txt` | Strahlenschutz | 0 | keine Fragenunterlagen verfügbar (siehe Kommentar in der Datei) |
+| `FLA_Gold.txt` | Feuerwehrleistungsabzeichen Gold | 292 | Station 5 „Fragen aus dem Feuerwehrwesen“ (1–245 allgemein, 246–300 Steiermark); 8 Tafel-Aufgaben (Dienstgrade zeigen) ungeklärt; Gefahrzettel/Brandklassen als Bild |
 | `WWLB_Gold.txt` | Wasserwehrleistungsbewerb Gold | 146 | je 50 Organisation/Taktik/Technik; 4 ungeklärt |
 | `Wissenstestspiel_Bronze/Silber.txt` | Wissenstestspiel | 41 / 49 | 9 ungeklärt in Bronze |
 | `Wissenstest_Bronze/Silber/Gold.txt` | Wissenstest | 53 / 70 / 63 | inkl. Dienstgrade und Gerätekunde mit Bildern; 5 / 9 / 6 ungeklärt |
+| `FJLA_Gold.txt` | Feuerwehrjugend-Leistungsabzeichen Gold | 107 | Erste Hilfe 20 (Lösung unterstrichen, Mehrfachauswahl), Planspiel 6 Beispiele × 7 (Bild als Lösungsbild), Theorie 45; 2 Lückentexte ohne Lösung ungeklärt |
 
 ## Interne Hinweise zur Übernahme (nicht im Quiz sichtbar)
 
@@ -154,7 +155,7 @@ Fehlermeldung mit Datei und Zeilennummer im Quiz und in der Browser-Konsole;
 |---|---|
 | GAB1 | Fragenkatalog mit Antworten, LFV Stmk, Rev. 4 (26.02.2015) |
 | BDLP | Richtlinie BDLP, Stand 17.09.2020 |
-| FULA | Richtlinien FULA Bronze, Silber, Gold (2007) |
+| FULA | Richtlinien FULA Bronze (RL-5.3/61-2023, Stand 25.01.2024), Silber (RL-5.3/14-2023, Stand 13.08.2026), Gold (Stand 24.09.2026) |
 | ASLP | Richtlinie ASLP 2019 |
 | SANLP | Richtlinie SAN-LP, Stand 01.07.2024, Kap. 7 |
 | THLP | Richtlinie THLP 2024, Anhang 1 |

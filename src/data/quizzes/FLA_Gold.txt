@@ -1,0 +1,2130 @@
+# Feuerwehrleistungsabzeichen (FLA) – Gold
+# Station 5 „Fragen aus dem Feuerwehrwesen“ der Bestimmungen FLA Gold (ÖBFV, Version Landesfeuerwehrverband Steiermark, Version 5, September 2026).
+# Fragen, bei denen Dienstgrade auf einer vorgelegten Tafel gezeigt werden, sind als „ungeklärt“ vermerkt (Lösung nur mit der Tafel möglich).
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+## Abschnitt: Fragen aus dem Feuerwehrwesen
+
+ID: fla-g-001
+Typ: Freitext
+Frage: Welche Gebietskörperschaft ist nach der österreichischen Bundesverfassung zur gesetzlichen Regelung der (allgemeinen) Feuerpolizei zuständig?
+Antwort: Das Land oder die Länder
+Quelle: S. 51, Nr. 1
+
+ID: fla-g-002
+Typ: Freitext
+Frage: Wer befasst sich außer der Gemeinde noch mit dem vorbeugenden Brandschutz?
+Antwort: Die Feuerwehr, der Landesfeuerwehrverband, die Landesstelle für Brandverhütung, die Gewerbebehörde, das Arbeitsinspektorat usw.
+Quelle: S. 51, Nr. 2
+
+ID: fla-g-003
+Typ: Freitext
+Frage: Wer ist bei Unfällen, bei denen eine Gefährdung des Grundwassers besteht, unverzüglich zu verständigen?
+Antwort: Die Wasserrechtsbehörde (Bezirkshauptmannschaft oder Magistrat), bei Gefahr im Verzug der Bürgermeister (Gemeindeamt) oder die nächste Dienststelle der Polizei, gegebenenfalls auch die Straßenverwaltung.
+Quelle: S. 51, Nr. 3
+
+ID: fla-g-004
+Typ: Freitext
+Frage: Was ist der Österreichische Bundesfeuerwehrverband und was ist seine wichtigste Aufgabe?
+Antwort: Der Österreichische Bundesfeuerwehrverband ist der Dachverband der Landesfeuerwehrverbände und der Gemeinden mit Berufsfeuerwehren. Er vertritt und koordiniert gemeinsame Interessen der österreichischen Feuerwehren auf Bundesebene.
+Quelle: S. 51, Nr. 4
+
+ID: fla-g-005
+Typ: Freitext
+Frage: Was ist das CTIF?
+Antwort: Eine internationale Vereinigung von Feuerwehrverbänden und Brandschutzorganisationen mit der Aufgabe, die Entwicklung des Vorbeugenden Brandschutzes und des Feuerwehrwesens zu fördern.
+Quelle: S. 51, Nr. 5
+
+ID: fla-g-006
+Typ: Freitext
+Frage: Was obliegt dem Gerätewart einer Feuerwehr?
+Antwort: Die Instandhaltung aller Geräte und Ausrüstungen sowie die Führung eines geeigneten Überprüfungsnachweises (z.B. Prüfkarteiblätter).
+Quelle: S. 51, Nr. 6
+
+ID: fla-g-007
+Typ: Freitext
+Frage: Sind die Mitglieder von Freiwilligen Feuerwehren und Betriebsfeuerwehren im Einsatz-Übungsdienst und bei der Ausbildung unfallversichert?
+Antwort: Ja, nach dem allgemeinen Sozialversicherungsgesetz (ASVG).
+Quelle: S. 52, Nr. 7
+
+ID: fla-g-008
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe: Die Dienstgrade/Abzeichen werden auf der bei der Prüfung vorgelegten Tafel gezeigt – das Dokument enthält keine Abbildung der Lösung.
+Frage: Zeigen Sie mir auf der Ihnen vorgelegten Dienstgradtafel folgende Dienstgrade:
+Antwort: Feuerwehrmann, Feuerwehrarzt, Oberbrandinspektor, Abschnittsbrandinspektor
+Quelle: S. 52, Nr. 8
+
+ID: fla-g-009
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe: Die Dienstgrade/Abzeichen werden auf der bei der Prüfung vorgelegten Tafel gezeigt – das Dokument enthält keine Abbildung der Lösung.
+Frage: Zeigen Sie auf der vorgelegten Dienstgradtafel folgende Dienstgrade:
+Antwort: Oberfeuerwehrmann, Brandrat, Feuerwehrkurat, Hauptlöschmeister.
+Quelle: S. 52, Nr. 9
+
+ID: fla-g-010
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe: Die Dienstgrade/Abzeichen werden auf der bei der Prüfung vorgelegten Tafel gezeigt – das Dokument enthält keine Abbildung der Lösung.
+Frage: Zeigen Sie mir auf der Ihnen vorgelegten Dienstgradtafel folgende Dienstgrade:
+Antwort: Löschmeister, Brandrat des Fachdienstes, Landesbranddirektor, Brandmeister
+Quelle: S. 52, Nr. 10
+
+ID: fla-g-011
+Typ: Freitext
+Frage: Wer kann einem Feuerwehrmitglied Auszeichnungen oder Anerkennungen verleihen?
+Antwort: Republik Österreich, Bundesländer, Gemeinden, andere Staaten, in- und ausländische Feuerwehrverbände, Rettungsorganisationen und andere Organisationen.
+Quelle: S. 52, Nr. 11
+
+ID: fla-g-012
+Typ: Freitext
+Frage: Wann darf nach einem Brandeinsatz mit den Aufräumungsarbeiten begonnen werden?
+Antwort:
+  Nach Herstellung des Einvernehmens mit der Exekutive bzw. Brandursachenermittler; Nach Sicherung der Brandstelle gegen Einsturzgefahr;
+  Nach Bereitstellung einer Löschleitung mit absperrbarem Strahlrohr (wenn erforderlich).
+Quelle: S. 52, Nr. 12
+
+ID: fla-g-013
+Typ: Freitext
+Frage: Was ist eine Brandwache?
+Antwort: Vom Einsatzleiter bestimmte Einsatzkräfte der Feuerwehr, die an einer Brandstelle verbleiben, um wiederaufflammende Brandnester löschen zu können.
+Quelle: S. 52, Nr. 13
+
+ID: fla-g-014
+Typ: Freitext
+Frage: Was bedeuten die Buchstaben der 4A-C-4E-Regel?
+Antwort:
+  Ausbreitung, Atemgifte, atomare Strahlung, Angstreaktion
+  Chemikalien
+  Explosion, Einsturz, Elektrizität und Erkrankung
+Quelle: S. 52, Nr. 14
+
+ID: fla-g-015
+Typ: Freitext
+Frage: Worin bestehen die Sofortmaßnahmen bei Ölunfällen auf Verkehrsflächen?
+Antwort:
+  Absichern der Einsatzstelle
+  Retten von Personen
+  Brandbekämpfung bzw. Verhinderung eines Brandausbruches
+  Sichern der Umgebung der Unfallstelle
+  Verhindern des Einsickerns in Kanäle, Gewässer, Erdreich usw.
+Quelle: S. 53, Nr. 15
+
+ID: fla-g-016
+Typ: Freitext
+Frage: Wie groß ist die Sicherheitszone beim Ausfließen von brennbaren Flüssigkeiten der Gefahrenklasse I?
+Antwort: Mindestens 30 bis 60 Meter, Windrichtung, Windgeschwindigkeit und Gelände sind zu berücksichtigen.
+Quelle: S. 53, Nr. 16
+
+ID: fla-g-017
+Typ: Freitext
+Frage: In welchem Umkreis von ausgeflossenen brennbaren Flüssigkeiten ist jede Zündquelle zu vermeiden?
+Antwort: In der Gefahrenzone; Windverhältnisse und Temperatur sind zu berücksichtigen.
+Quelle: S. 53, Nr. 17
+
+ID: fla-g-018
+Typ: Freitext
+Frage: Wodurch kann die Ausbreitung von Mineralölen auf Gewässern verhindert werden?
+Antwort: Durch die Errichtung von Ölsperren.
+Quelle: S. 53, Nr. 18
+
+ID: fla-g-019
+Typ: Freitext
+Frage: Wann müssen umluftunabhängige Atemschutzgeräte verwendet werden?
+Antwort:
+  - bei Sauerstoffmangel
+  - bei Vorhandensein von Atemgiften
+  - beim Innenangriff
+  - bei Nachlöscharbeiten
+  - bei Verwendung von Schutzanzügen.
+Quelle: S. 53, Nr. 19
+
+ID: fla-g-020
+Typ: Freitext
+Frage: Wie muss mit umluftunabhängigen Atemschutzgeräten vorgegangen werden?
+Antwort: Es ist truppweise vorzugehen. Der Atemschutztrupp hat grundsätzlich aus 3 Feuerwehrmitgliedern zu bestehen. Ein Rettungstrupp muss bereitstehen oder auf bestätigter Anfahrt sein.
+Quelle: S. 53, Nr. 20
+
+ID: fla-g-021
+Typ: Freitext
+Frage: Wie geht der Atemschutztrupp in Gebäuden und bei schlechten Sichtverhältnissen vor?
+Antwort: Mit Beleuchtungsgerät, in gebückter Haltung (Seitenkriechgang), gesichert durch eine unter Druck stehende Löschleitung oder gesichert durch Leinen, wenn vorhanden mit Wärmebildkamera.
+Quelle: S. 54, Nr. 21
+
+ID: fla-g-022
+Typ: Freitext
+Frage: Wann sind Schutzanzüge der Schutzstufe 3 einzusetzen?
+Antwort: Wenn der Verdacht auf Vorhandensein von Hautgiften, ätzenden oder radioaktiven Stoffen besteht.
+Quelle: S. 54, Nr. 22
+
+ID: fla-g-023
+Typ: Freitext
+Frage: Was ist vor dem Anlegen der Atemschutzgeräte zu beachten?
+Antwort: Eine Funktionskontrolle ist durchzuführen. Die Atemschutzgeräte sind außerhalb des Gefahrenbereiches anzulegen.
+Quelle: S. 54, Nr. 23
+
+ID: fla-g-024
+Typ: Freitext
+Frage: Welche Aufgabe hat ein Atemschutzsammelplatz?
+Antwort: Die Registrierung der Atemschutztrupps, die Bevorratung und gegebenenfalls Wiederbefüllung der Reserveflaschen, Bereitstellung von As-Trupps für den Einsatz.
+Quelle: S. 54, Nr. 24
+
+ID: fla-g-025
+Typ: Freitext
+Frage: Wie sind Transporte radioaktiver Stoffe gekennzeichnet?
+Antwort: Beim Transport radioaktiver Stoffe muss das Fahrzeug mit dem Strahlenwarnzeichen an drei Seiten (links, rechts und hinten) und zusätzlich vorne und rückwärts mit der orangen Warntafel versehen sein.
+Quelle: S. 54, Nr. 25
+
+ID: fla-g-026
+Typ: Freitext
+Frage: Welche Bedeutung hat die im unteren Teil der orangefarbenen Warntafel angegebene Nummer?
+Antwort: Die vierstellige Nummer dient zur Kennzeichnung des Stoffes (Stoff- oder UN - Nummer).
+Quelle: S. 54, Nr. 26
+
+ID: fla-g-027
+Typ: Freitext
+Frage: Was enthält die „schriftliche Weisung für den Fahrzeuglenker“ (Unfallmerkblatt) beim Transport gefährlicher Güter?
+Antwort:
+  - Name des Stoffes
+  - die Gefahr- und Stoff – Nummer
+  - ADR-Klasse und ADR Ziffer
+  - Gefahren
+  - Schutzausrüstung
+  - Notmaßnahmen für Erste Hilfe, Feuer, Leck
+  - zusätzliche Hinweise des Herstellers oder Absenders
+Quelle: S. 55, Nr. 27
+
+ID: fla-g-028
+Typ: Freitext
+Frage: Wie werden Versandstücke gefährlicher Güter beim Transport gekennzeichnet?
+Antwort: Durch Gefahrzettel in der Form eines auf die Spitze gestellten Quadrates.
+Quelle: S. 55, Nr. 28
+
+ID: fla-g-029
+Typ: Freitext
+Frage: Wie werden brennbare Flüssigkeiten nach der ADR unterteilt?
+Antwort:
+  - Stoffe mit einem Flammpunkt unter 23°C
+  - Stoffe mit einem Flammpunkt zwischen 23°C und 61°C
+  - Stoffe mit einem Flammpunkt über 61°C
+Quelle: S. 55, Nr. 29
+
+ID: fla-g-030
+Typ: Freitext
+Frage: Wie sieht das Warnzeichen für radioaktive Stoffe oder ionisierende Strahlung aus?
+Antwort: Ein schwarzes Windrad mit 3 Flügeln auf gelben Grund.
+Quelle: S. 55, Nr. 30
+
+ID: fla-g-031
+Typ: Freitext
+Frage: Welche drei prinzipiellen Maßnahmen zum Schutz vor Strahlenbelastung von außen gibt es?
+Antwort:
+  - Kurze Aufenthaltsdauer im verstrahlten Bereich
+  - großer Abstand
+  - gute Abschirmung
+  = 3-A-REGEL
+Quelle: S. 55, Nr. 31
+
+ID: fla-g-032
+Typ: Freitext
+Frage: Wie kann die Aufnahme radioaktiver Stoffe in den Körper verhindert werden?
+Antwort: Die Aufnahme radioaktiver Stoffe in den Körper kann durch geeignete Schutzbekleidung und umluftunabhängigen Atemschutz verhindert werden.
+Quelle: S. 56, Nr. 32
+
+ID: fla-g-033
+Typ: Freitext
+Frage: Zeigen Sie auf der Ihnen vorgelegten Tafel die Gefahrenzettel für:
+Antwort:
+  Entzündbare, flüssige Stoffe – rot
+  Giftige Stoffe – weiß
+  Entzündend (oxidierend) wirkende Stoffe – gelb
+Lösungsbild: /quiz/fla-gold/gefahrzettel-33.webp 900x530
+Quelle: S. 56, Nr. 33
+
+ID: fla-g-034
+Typ: Freitext
+Frage: Zeigen Sie auf der Ihnen vorgelegten Tafel die Gefahrenzettel für:
+Antwort:
+  Explosionsgefährliche Stoffe – orange
+  Stoffe die bei Berührung mit Wasser entzündbare Gase bilden – blau
+  Ätzende Stoffe – schwarz
+Lösungsbild: /quiz/fla-gold/gefahrzettel-34.webp 900x528
+Quelle: S. 56, Nr. 34
+
+ID: fla-g-035
+Typ: Freitext
+Frage: Aus welchen Bestandteilen setzt sich atmosphärische Luft zusammen?
+Antwort: 21 % Sauerstoff, 78 % Stickstoff, 0,96 % Edelgase, 0,04 % CO2
+Quelle: S. 57, Nr. 35
+
+ID: fla-g-036
+Typ: Freitext
+Frage: Was ist Kohlenmonoxid?
+Antwort: Ein farb-, geruch- und geschmackloses Gas, das bei unvollständiger Verbrennung entsteht, ein gefährliches Atemgift ist und brennbar ist.
+Quelle: S. 57, Nr. 36
+
+ID: fla-g-037
+Typ: Freitext
+Frage: Was ist Kohlendioxid?
+Antwort: Ein farbloses Gas, schwerer als Luft. Wirkt bei höherer Konzentration erstickend, entsteht bei vollkommener Verbrennung und bei Gärung
+Quelle: S. 57, Nr. 37
+
+ID: fla-g-038
+Typ: Freitext
+Frage: Welche Arten von Atemschutzgeräten stehen für den Feuerwehreinsatz zur Verfügung?
+Antwort:
+  - Umluftabhängige Atemschutzgeräte – Atemmasken mit Atemfilter
+  - Umluftunabhängige Atemschutzgeräte – Behältergeräte (Pressluftatmer)
+  - Sauerstoff-Kreislaufgeräte (Regenerationsgeräte)
+  - Schlauchgeräte
+Quelle: S. 57, Nr. 38
+
+ID: fla-g-039
+Typ: Freitext
+Frage: Warum dürfen Pressluftflaschen nicht vollständig entleert werden?
+Antwort: Damit gewährleistet ist, dass keine Feuchtigkeit in die Pressluftflaschen gelangen kann.
+Quelle: S. 57, Nr. 39
+
+ID: fla-g-040
+Typ: Freitext
+Frage: Wie werden Fahrzeuge, die zum Transport von gefährlichen Gütern verwendet werden, gekennzeichnet?
+Antwort: Durch orangefarbene Warntafeln und Gefahrzettel.
+Quelle: S. 57, Nr. 40
+
+ID: fla-g-041
+Typ: Freitext
+Frage: Wie sind Warntafeln, die zur Kennzeichnung von Fahrzeugen zum Transport gefährlicher Güter verwendet werden, beschaffen?
+Antwort:
+  Es handelt sich um rechteckige, orangefarbene Tafeln mit schwarzem Rand.
+  Bei Warntafeln mit Gefahr- und Stoffnummer ist das Feld der Tafel durch eine waagrechte Mittellinie geteilt.
+  Im oberen Feld befindet sich die Nummer zur Kennzeichnung der Gefahr, im unteren Feld befindet sich die Nummer zur Kennzeichnung des Stoffes.
+Quelle: S. 57, Nr. 41
+
+ID: fla-g-042
+Typ: Freitext
+Frage: Was sagen Warntafeln ohne Zahl an Fahrzeugen zum Transport gefährlicher Güter über die Art der Versandstücke aus?
+Antwort: Sie stellen eine allgemeine Kennzeichnung dar. Sie sagen aus, dass verschiedene gefährliche Stoffe gemeinsam transportiert werden, sagen aber nichts über die Gefährlichkeit und die Art der transportierten Stoffe aus.
+Quelle: S. 58, Nr. 42
+
+ID: fla-g-043
+Typ: Freitext
+Frage: Was sagen Warntafeln mit Zahl an Fahrzeugen zum Transport gefährlicher Güter über die Art der Versandstücke aus?
+Antwort: Sie stellen eine spezielle Kennzeichnung dar und geben durch die Nummern eine Information über die Art, Gefährlichkeit und den Namen des transportierten Stoffes.
+Quelle: S. 58, Nr. 43
+
+ID: fla-g-044
+Typ: Freitext
+Frage: Aus wie vielen Ziffern kann die Nummer zur Kennzeichnung der Gefahr auf den Warntafeln, die zur Kennzeichnung von Fahrzeugen zum Transport gefährlicher Güter verwendet werden, bestehen?
+Antwort: Die Nummer zur Kennzeichnung der Gefahr in der oberen Hälfte der Warntafel setzt sich aus mind. 2 höchstens 3 Ziffern zusammen.
+Quelle: S. 58, Nr. 44
+
+ID: fla-g-045
+Typ: Freitext
+Frage: Was bedeutet die vorgelegte Ziffer bei der Nummer zur Kennzeichnung der Gefahr auf Warntafeln, die an Fahrzeugen zum Transport von gefährlichen Gütern verwendet werden? (3 Nummern werden gezogen)
+Antwort:
+  2 = Entweichen von Gas durch Druck oder chemische Reaktion
+  3 = Entzündbarkeit von flüssigen Stoffen (Dämpfen) und Gasen oder selbsterhitzungsfähiger flüssiger Stoff
+  4 = Entzündbarkeit von festen Stoffen oder selbsterhitzungsfähiger fester Stoff
+  5 = Oxidierende (Brand fördernde) Wirkung
+  6 = Giftigkeit oder Ansteckungsgefahr
+  7 = Radioaktivität
+  8 = Ätzwirkung
+  9 = an 1. Stelle: umweltgefährdender Stoff / verschiedene gefährliche Stoffe
+  an 2. oder 3. Stelle: Gefahr einer spontanen, heftigen Reaktion
+Quelle: S. 58, Nr. 45
+
+ID: fla-g-046
+Typ: Freitext
+Frage: Was bedeutet es, wenn die beiden ersten Ziffern der Nummer zur Kennzeichnung der Gefahr auf Warntafeln an Fahrzeugen zum Transport gefährlicher Güter gleich sind? (Nenne 2 Beispiele)
+Antwort:
+  Dies weist auf die Zunahme der entsprechenden Gefahr hin.
+  33 = leicht entzündbarer flüssiger Stoff (Flammpunkt unter 23˚C)
+  55 = stark oxidierender (brandfördernder) Stoff
+  66 = sehr giftiger Stoff
+  88 = stark ätzender Stoff
+Quelle: S. 59, Nr. 46
+
+ID: fla-g-047
+Typ: Freitext
+Frage: Was bedeutet es, wenn der Nummer zur Kennzeichnung der Gefahr auf Warntafeln an Fahrzeugen zum Transport gefährlicher Güter der Buchstabe "X" vorausgesetzt wird?
+Antwort: Der Stoff darf nicht mit Wasser oder wasserhältigen Löschmitteln in Berührung gebracht werden, da dieser Stoff mit Wasser in gefährlicher Weise reagiert.
+Quelle: S. 59, Nr. 47
+
+ID: fla-g-048
+Typ: Freitext
+Frage: Was versteht man unter Einsatztaktik?
+Antwort: Den planvollen und zweckmäßigen Einsatz von Mannschaft und Gerät an der Einsatzstelle.
+Quelle: S. 59, Nr. 48
+
+ID: fla-g-049
+Typ: Freitext
+Frage: Welche Hauptaufgaben hat die Feuerwehr beim Brandeinsatz?
+Antwort: Zuerst Menschen und Tiere retten, sodann das Weitergreifen des Brandes verhindern und den Brand löschen.
+Quelle: S. 59, Nr. 49
+
+ID: fla-g-050
+Typ: Freitext
+Frage: Was ist eine taktische Einheit?
+Antwort: Eine Einheit, die aufgrund ihrer Mannschaftsstärke, Ausbildung und Ausrüstung in der Lage ist, bestimmte, den Feuerwehren auf Grund einschlägiger Rechtsvorschriften zukommende Aufgaben selbständig zu erfüllen.
+Quelle: S. 59, Nr. 50
+
+ID: fla-g-051
+Typ: Freitext
+Frage: Welche taktischen Einheiten gibt es bei der Feuerwehr?
+Antwort: Den Trupp, die Gruppe, den Zug.
+Quelle: S. 59, Nr. 51
+
+ID: fla-g-052
+Typ: Freitext
+Frage: Wie heißt die kleinste taktische, selbständige einsetzbare Feuerwehreinheit im Brandeinsatz und wie ist sie gegliedert?
+Antwort:
+  Die Gruppe.
+  Bestehend aus dem Gruppenkommandanten, Melder, Maschinisten, Angriffstrupp, Wassertrupp und Schlauchtrupp.
+Quelle: S. 60, Nr. 52
+
+ID: fla-g-053
+Typ: Freitext
+Frage: Was ist ein Löschtrupp?
+Antwort: Teil einer Löschgruppe, bestehend aus Truppführer und Truppmann, der mit den erforderlichen Geräten eingesetzt wird.
+Quelle: S. 60, Nr. 53
+
+ID: fla-g-054
+Typ: Freitext
+Frage: Ab wann erlischt die Funktionsperiode eines gewählten Kommandanten?
+Antwort: Die gewählte Funktion eines Kommandanten erlischt vorzeitig mit dem Ausscheiden aus dem aktiven Feuerwehrdienst, spätestens aber mit dem Ablauf des 65. Lebensjahres des Gewählten.
+Quelle: S. 60, Nr. 54
+
+ID: fla-g-055
+Typ: Freitext
+Frage: Wie wird man Zugskommandant (ZKDT) einer Feuerwehr?
+Antwort: Ernennung durch den Feuerwehrkommandanten
+Quelle: S. 60, Nr. 55
+
+ID: fla-g-056
+Typ: Freitext
+Frage: Was versteht man unter einem Einsatzabschnitt?
+Antwort: Die einsatzmäßige Zusammenfassung von mehreren Einheiten unter ein Kommando (Einsatzabschnittskommandant), das dem Einsatzleiter unterstellt ist.
+Quelle: S. 60, Nr. 56
+
+ID: fla-g-057
+Typ: Freitext
+Frage: Was ist ein Innenangriff?
+Antwort: Ein Löschangriff, bei dem die Löschkräfte in das Gebäude oder in den Raum eindringen und das Löschmittel aus nächster Nähe gezielt einsetzen.
+Quelle: S. 60, Nr. 57
+
+ID: fla-g-058
+Typ: Freitext
+Frage: Was ist ein Außenangriff?
+Antwort: Ein Löschangriff, bei dem sich die Löschkräfte außerhalb des Gebäudes befinden und von außen in das Innere des Gebäudes oder Raumes Löschmittel einbringen.
+Quelle: S. 60, Nr. 58
+
+ID: fla-g-059
+Typ: Freitext
+Frage: Was ist ein Frontalangriff?
+Antwort: Ein Löschangriff, bei dem die Löschkräfte einen Brand von einer Seite in breiter Front bekämpfen.
+Quelle: S. 60, Nr. 59
+
+ID: fla-g-060
+Typ: Freitext
+Frage: Was ist ein umfassender Angriff?
+Antwort: Ein Löschangriff, bei dem Löschkräfte den Brand von mehreren Seiten bekämpfen.
+Quelle: S. 61, Nr. 60
+
+ID: fla-g-061
+Typ: Freitext
+Frage: Welche Einsatzformen sind für den Einsatz eines Löschzuges möglich?
+Antwort:
+  a. Einsatz getrennt
+  b. Einsatz nebeneinander (gemeinsam)
+  c. Einsatz hintereinander (gestaffelt)
+  d. Einsatz der Löschgruppen mit verschiedenen Aufgaben (gemischt)
+Quelle: S. 61, Nr. 61
+
+ID: fla-g-062
+Typ: Freitext
+Frage: Welche Punkte umfasst das Führungsverfahren?
+Antwort: Das Führungsverfahren umfasst den Auftrag, die Lagefeststellung, Beurteilung, Planung der Durchführung, Befehlsgebung und Kontrolle.
+Quelle: S. 61, Nr. 62
+
+ID: fla-g-063
+Typ: Freitext
+Frage: Welche Möglichkeiten gibt es um die Lage zu erkunden?
+Antwort: Das Sammeln von Informationen über die Lage durch eigene Feststellung, Meldung vom Erkundungstrupp, vorbereitete Einsatzunterlagen, Berichte von Beteiligten, Rückmeldung von Lageberichten.
+Quelle: S. 61, Nr. 63
+
+ID: fla-g-064
+Typ: Freitext
+Frage: Was hat der Einsatzleiter an der Brandstelle zu erkunden?
+Antwort:
+  - Sind Menschen oder Tiere in Gefahr?
+  - Wo brennt es und was brennt?
+  - Sind besondere Gefahren vorhanden oder zu erwarten?
+  - Besteht Ausbreitungsgefahr?
+  - Wo ist der beste Angriffsweg?
+  - Welche Wasserentnahmestellen stehen zur Verfügung?
+Quelle: S. 61, Nr. 64
+
+ID: fla-g-065
+Typ: Freitext
+Frage: Wodurch wird die Gesamtlage an der Einsatzstelle bestimmt?
+Antwort:
+  - Schadenslage
+  - Eigene Lage
+  - Allgemeine Lage
+Quelle: S. 61, Nr. 65
+
+ID: fla-g-066
+Typ: Freitext
+Frage: Welche Möglichkeiten der Befehlsgebung hat die Führungskraft an die Einheit?
+Antwort: Bei unklarer Lage erfolgt die Befehlsgebung gestaffelt in Befehl 1 und Befehl 2. Die Zeit zum Befehl 2 wird zur weiteren Erkundung durch die Führungskraft genutzt. Ist die Lage klar, kann die Befehlsgebung in einem Befehl erfolgen.
+Quelle: S. 62, Nr. 66
+
+ID: fla-g-067
+Typ: Freitext
+Frage: Was muss der Befehl einer Führungskraft an die Einheit enthalten?
+Antwort:
+  - Lage (Schadenslage
+  - Entschluss
+  - Durchführung
+  - Versorgung/Einsatzuntersützung
+  - Verbindung/Führungsunterstützung
+  - Gibt es Fragen? – Durchführen!
+Quelle: S. 62, Nr. 67
+
+ID: fla-g-068
+Typ: Freitext
+Frage: Welche Unterpunkte der Befehlsgebung sind von der Führungskraft optional anzuführen?
+Antwort:
+  - Versorgung/Einsatzunterstützung (z.B. Betriebsmittel, Wasserversorgung, Verpflegung, etc.)
+  - Verbindung/Führungsunterstützung (Führungsmittel, Sprechgruppe, etc.)
+Quelle: S. 62, Nr. 68
+
+ID: fla-g-069
+Typ: Freitext
+Frage: Was sind die Grundsätze der Befehlsgebung?
+Antwort:
+  - Der Befehl soll möglichst kurz gehalten werden.
+  - Der Befehl soll durchführbar sein.
+  - Nicht zu weit in die Zukunft befehlen.
+  - Befehl soll in “eigenen Worten erteilt” werden.
+  - Nichstsagenden Redewendungen (vielleicht, unter Umständen, etc.) sind zu unterlassen.
+Quelle: S. 62, Nr. 69
+
+ID: fla-g-070
+Typ: Freitext
+Frage: Was ist eine Einsatzleitstelle (Einsatzleitung)?
+Antwort: Eine am Ort des Einsatzes eingerichtete und besonders gekennzeichnete Stelle, an der sich Personen befinden, die für die taktische Leitung des Einsatzes verantwortlich sind.
+Quelle: S. 62, Nr. 70
+
+ID: fla-g-071
+Typ: Freitext
+Frage: Was versteht man unter Einsatzbereitschaft?
+Antwort: Zustand einer taktischen Einheit, in dem sie für den Einsatz zur Verfügung steht und jederzeit alarmiert werden kann.
+Quelle: S. 62, Nr. 71
+
+ID: fla-g-072
+Typ: Freitext
+Frage: Was heißt Bereitstellen einer taktischen Einheit?
+Antwort: Die taktische Einheit in einem Bereitstellungsraum vorsorglich für einen Einsatz alarmbereit zu halten.
+Quelle: S. 63, Nr. 72
+
+ID: fla-g-073
+Typ: Freitext
+Frage: Was ist ein Bereitstellungsraum?
+Antwort: Jener Raum, aus welchem der eigentliche Einsatz einer taktischen Einheit erfolgt.
+Quelle: S. 63, Nr. 73
+
+ID: fla-g-074
+Typ: Freitext
+Frage: Was ist ein Auftrag?
+Antwort:
+  Ist eine Anordnung über das zu erreichende Ziel, aber ohne konkreter Handlungsvorgabe.
+  Wie das Ziel erreicht wird, liegt im Entschluss der nachfolgenden Führungskraft. Dadurch ergibt sich bei der Durchführung ein gewisser Ermessensspielraum. Eine Auftragserteilung erfolgt z.B. durch Alarmstichwörter.
+Quelle: S. 63, Nr. 74
+
+ID: fla-g-075
+Typ: Freitext
+Frage: Was ist ein Befehl?
+Antwort: Ist eine Anordnung mit nicht feststehendem Wortlaut, der an bestimmte Personen geht und die Durchführung bestimmter Tätigkeiten zum Ziel hat. Dabei gibt es nur einen begrenzten Ermessensspielraum. Eine Befehlsgebung erfolgt z.B. durch Einsatzleiter, Zugskommandanten oder Gruppenkommandanten.
+Quelle: S. 63, Nr. 75
+
+ID: fla-g-076
+Typ: Freitext
+Frage: Was ist ein Kommando?
+Antwort: Ist eine Anordnung mit feststehendem Wortlaut, der unverzüglich in der vorgeschriebenen Form nachzukommen ist (z.B. „Habt – acht“).
+Quelle: S. 63, Nr. 76
+
+ID: fla-g-077
+Typ: Freitext
+Frage: Wozu dienen taktische Zeichen?
+Antwort: Zur Darstellung der Lage in Skizzen und Plänen
+Quelle: S. 63, Nr. 77
+
+ID: fla-g-078
+Typ: Freitext
+Frage: Wie wirkt sich der Wind bei einem Brand aus?
+Antwort: Er fördert die Verbrennung, erschwert die Löscharbeiten und bewirkt Funkenflug.
+Quelle: S. 63, Nr. 78
+
+ID: fla-g-079
+Typ: Freitext
+Frage: Welche Vorkehrungen müssen für das Eintreffen weiterer Einsatzkräfte getroffen werden?
+Antwort: Lotsen zur Einweisung und Übermittlung weiterer Aufträge aufstellen.
+Quelle: S. 63, Nr. 79
+
+ID: fla-g-080
+Typ: Freitext
+Frage: Worauf ist bei der Aufstellung der Feuerwehrfahrzeuge am Einsatzort zu achten?
+Antwort: Fahrzeuge sind außerhalb des Gefahrenbereiches in Fluchtrichtung aufzustellen, Zufahrtswege dürfen nicht verstellt werden.
+Quelle: S. 64, Nr. 80
+
+ID: fla-g-081
+Typ: Freitext
+Frage: Welche baulichen und betrieblichen Einrichtungen stellen eine besondere Gefahr für die Ausbreitung eines Brandes dar?
+Antwort: Durchbrochene Brandwände, Aufzugschächte, Kabelschächte, Stiegenhäuser, Lüftungsschächte, Lichthöfe, Transportbänder u. ä.
+Quelle: S. 64, Nr. 81
+
+ID: fla-g-082
+Typ: Freitext
+Frage: Welche Vorkehrungen sind bei einem Rauchfangbrand zu treffen?
+Antwort:
+  - Untersuchung der Decken- und Dachkonstruktion in Rauchfangnähe
+  - geeignetes Löschmittel bereitstellen, Abbrand kontrollieren
+  - Funkenflug beobachten und Nachbarschaft sichern
+  - Brennbare Stoffe aus Rauchfangnähe entfernen
+  - Rauchfangkehrermeister verständigen
+Quelle: S. 64, Nr. 82
+
+ID: fla-g-083
+Typ: Freitext
+Frage: Welche Gefahren entstehen bei einem Rauchfangbrand?
+Antwort:
+  - Beschädigung des Rauchfangmauerwerkes und der Reinigungsöffnungen
+  - Entzündung von brennbaren Stoffen und Bauteilen in Rauchfangnähe
+  - Funkenflug
+Quelle: S. 64, Nr. 83
+
+ID: fla-g-084
+Typ: Freitext
+Frage: Mit welchen Gefahren ist beim Innenangriff zu rechnen?
+Antwort: Stichflammen, Verpuffungen, Explosionen, Sauerstoffmangel, Atemgifte, Verätzungen, Einsturzgefahr, Flash Over und Backdraft.
+Quelle: S. 64, Nr. 84
+
+ID: fla-g-085
+Typ: Freitext
+Frage: In welchen Entfernungen werden Unfallstellen auf Verkehrsstraßen abgesichert?
+Antwort:
+  - Ortsgebiet: 50 bis 150m
+  - Freiland: 150 bis 250m
+  - Autobahnen und Schnellstraßen: 250 bis 400m +
+Quelle: S. 64, Nr. 85
+
+ID: fla-g-086
+Typ: Freitext
+Frage: Wie hat der Abbau von Schlauchleitungen bei Temperaturen unter 0° C zu erfolgen?
+Antwort: Unter Fortdauer der Wasserförderung bei geringem Druck werden die Schläuche vom Strahlrohr aus beginnend einzeln abgekuppelt, jeder Schlauch wird sofort entleert und gerollt.
+Quelle: S. 65, Nr. 86
+
+ID: fla-g-087
+Typ: Freitext
+Frage: Welchen Wasserdurchfluss haben Mehrzweckstrahlrohre bei verschiedenen Mundstückweiten?
+Antwort:
+  - C-Strahlrohr 9 mm ca. 100 l/min bei 4 bar
+  - C-Strahlrohr 12 mm ca. 200 l/min bei 5 bar
+  - B-Strahlrohr 16 mm ca. 400 l/min bei 6 bar
+  - B-Strahlrohr 22 mm ca. 800 l/min bei 7 bar
+Quelle: S. 65, Nr. 87
+
+ID: fla-g-088
+Typ: Freitext
+Frage: Welche Möglichkeiten, Gegenstände im Feuerwehreinsatz zu heben, gibt es?
+Antwort: Hebekissen, Büffelwinde, Kräne, Zahnstangenwinde
+Quelle: S. 65, Nr. 88
+
+ID: fla-g-089
+Typ: Freitext
+Frage: Wie können Greifzug oder Seilrollen im freien Gelände verankert werden?
+Antwort: An einer Freilandverankerung, Bäumen oder an geeigneten Fahrzeugen.
+Quelle: S. 65, Nr. 89
+
+ID: fla-g-090
+Typ: Freitext
+Frage: Welche Länge und welchen Durchmesser müssen Rettungsleinen haben und wie sind sie zu behandeln?
+Antwort:
+  20 oder 30 m Länge, 12 mm Durchmesser.
+  Nicht ruckartig beanspruchen, nicht über scharfe Kanten führen, trocken und vor Sonnenbestrahlung geschützt aufbewahren.
+Quelle: S. 65, Nr. 90
+
+ID: fla-g-091
+Typ: Freitext
+Frage: Wann und wie sind Rettungsleinen zu überprüfen?
+Antwort: Rettungsleinen sind nach jeder Verwendung, aber mindestens einmal jährlich zu überprüfen. Hierbei ist die ausgespannte Leine eingehend auf Abnutzung, Flecken, mürbe Stellen usw. zu untersuchen. Nach 6 Jahren ist die Leine als Rettungsleine auszuscheiden.
+Quelle: S. 65, Nr. 91
+
+ID: fla-g-092
+Typ: Freitext
+Frage: Welche tragbaren Leitern werden im Feuerwehrdienst verwendet?
+Antwort: Alle der Norm entsprechenden Steckleitern, Schiebleitern, Hakenleitern und Mehrzweckleitern.
+Quelle: S. 65, Nr. 92
+
+ID: fla-g-093
+Typ: Freitext
+Frage: Aus welchen Teilen besteht eine genormte Steckleiter?
+Antwort: Sie besteht aus vier gleichen Leiterteilen mit je 2,70 m Länge. Ihre Gesamtlänge beträgt max. 8,40 Meter.
+Quelle: S. 66, Nr. 93
+
+ID: fla-g-094
+Typ: Freitext
+Frage: Nenne die Hauptbestandteile einer Tragkraftspritze
+Antwort: Aus Motor, Kreiselpumpe, Entlüftungseinrichtung, Traggestell und Kontrollinstrumenten.
+Quelle: S. 66, Nr. 94
+
+ID: fla-g-095
+Typ: Freitext
+Frage: Welchen Einfluss hat eine große Saughöhe auf den Förderstrom einer Feuerlöschpumpe?
+Antwort: Der Förderstrom verringert sich, bei gleichbleibender Motorleistung
+Quelle: S. 66, Nr. 95
+
+ID: fla-g-096
+Typ: Freitext
+Frage: Wovon hängt die maximal erreichbare Saughöhe ab?
+Antwort: Von der Seehöhe des Standortes, vom spezifischen Gewicht des Wassers, vom Luftdruck, von der Wassertemperatur und von allfälligen Undichtheiten. Theoretisch ca. 10 m, praktisch ca. 8 m.
+Quelle: S. 66, Nr. 96
+
+ID: fla-g-097
+Typ: Freitext
+Frage: Welche Maßnahmen sind nach dem Betrieb einer Feuerlöschpumpe zu treffen?
+Antwort:
+  - Pumpe und Entlüftungseinrichtung vollkommen entleeren und Trockensaugen
+  - Vakuumdichtprobe durchführen
+  - Entleerungshähne schließen
+Quelle: S. 66, Nr. 97
+
+ID: fla-g-098
+Typ: Freitext
+Frage: Welche Druck- und Saugschlauchgrößen werden vorwiegend verwendet?
+Antwort:
+  A-Schläuche 125 mm Ø
+  A-Schläuche 110 mm Ø
+  B-Schläuche 75 mm Ø
+  C-Schläuche 52 mm Ø und 42 mm Ø
+  H-Druckschlauch, faltbar 38 mm Ø
+  H-Druckschlauch, formstabil 28 mm Ø
+  D-Schläuche 25 mm Ø
+Quelle: S. 66, Nr. 98
+
+ID: fla-g-099
+Typ: Freitext
+Frage: Welche genormten Druckschlauchlängen werden verwendet?
+Antwort:
+  15 oder 20 m für C- und H-(faltbar)Druckschläuche
+  5, 15 oder 20 m für A-, B- und D-Druckschläuche
+Quelle: S. 66, Nr. 99
+
+ID: fla-g-100
+Typ: Freitext
+Frage: Nennen Sie mindestens vier wasserführende Armaturen:
+Antwort: Kupplungen, Verteiler, Sammelstück, Übergangsstück, Saugkorb, Strahlrohr, Standrohr, usw.
+Quelle: S. 67, Nr. 100
+
+ID: fla-g-101
+Typ: Freitext
+Frage: Wovon hängt der Druckverlust in Schlauchleitungen ab?
+Antwort: Vom Höhenunterschied zwischen Anfang und Ende einer Schlauchleitung, von der Art des Schlauchmaterials, von der Schlauchlänge, vom Schlauchquerschnitt, von der Durchflussmenge und von den eingebauten wasserführenden Armaturen.
+Quelle: S. 67, Nr. 101
+
+ID: fla-g-102
+Typ: Freitext
+Frage: Welche Wasserfahrzeuge verwendet die Feuerwehr?
+Antwort: Feuerwehrzillen, Schlauchboote mit und ohne Motor, Motorzillen, Arbeitsboote, Feuerwehrrettungsboote.
+Quelle: S. 67, Nr. 102
+
+ID: fla-g-103
+Typ: Freitext
+Frage: Welche Vorteile bringt der Einsatz von hydraulischen Rettungsgeräten?
+Antwort: Schnelle, erschütterungs- und funkenarme Arbeit vor allem beim Retten von eingeklemmten Personen.
+Quelle: S. 67, Nr. 103
+
+ID: fla-g-104
+Typ: Freitext
+Frage: Beschreiben sie die Eigenschaften von Hebekissen?
+Antwort: Sie sind leicht und schnell in jedem Gelände einzusetzen und heben große Lasten.
+Quelle: S. 67, Nr. 104
+
+ID: fla-g-105
+Typ: Freitext
+Frage: Woran erkennt man ein Greifzugseil und was ist beim Arbeiten damit zu beachten?
+Antwort: An der angeschmiedeten Spitze und einem Haken am anderen Seilende. Es darf nicht als Anschlagmittel verwendet werden.
+Quelle: S. 67, Nr. 105
+
+ID: fla-g-106
+Typ: Freitext
+Frage: Was ist ein Einsatzfahrzeug?
+Antwort: Ein Fahrzeug, das auf Grund kraftfahrrechtlicher Vorschriften als Warnzeichen Blaulicht und Folgetonhorn führt, für die Dauer der Verwendung eines dieser Signale.
+Quelle: S. 67, Nr. 106
+
+ID: fla-g-107
+Typ: Freitext
+Frage: Wann dürfen die Lenker von Einsatzfahrzeugen Blaulicht und Folgetonhorn verwenden?
+Antwort: Nur bei Gefahr in Verzug, z.B. auf Fahrten zum Ort des dringenden Einsatzes. Blaulicht darf aus Gründen der Verkehrssicherheit auch an der Einsatzstelle verwendet werden.
+Quelle: S. 67, Nr. 107
+
+ID: fla-g-108
+Typ: Freitext
+Frage: Was haben Lenker von Einsatzfahrzeugen hinsichtlich der Straßenverkehrsordnung zu berücksichtigen?
+Antwort: Die Lenker von Einsatzfahrzeugen sind bei ihrer Fahrt an Verkehrsverbote oder an Verkehrsbeschränkungen nicht gebunden, sie dürfen aber dabei keine Personen gefährden oder Sachen beschädigen.
+Quelle: S. 68, Nr. 108
+
+ID: fla-g-109
+Typ: Freitext
+Frage: Wann darf ein Einsatzfahrzeug eine "Einbahn" in der Gegenrichtung befahren?
+Antwort: Nur wenn die Einsatzstelle anders nicht oder nicht in der gebotenen Zeit erreicht werden kann oder wo Ausnahmen für Kraftfahrzeuge oder Fuhrwerke gelten.
+Quelle: S. 68, Nr. 109
+
+ID: fla-g-110
+Typ: Freitext
+Frage: Darf der Lenker eines Einsatzfahrzeuges in eine Kreuzung einfahren, wenn ihm ein rotes Licht Halt gebietet?
+Antwort: Ja, er muss jedoch vorher anhalten und sich überzeugen, dass die Kreuzung gefahrlos überquert werden kann. Blaulicht und Folgetonhorn sind dabei zu verwenden.
+Quelle: S. 68, Nr. 110
+
+ID: fla-g-111
+Typ: Freitext
+Frage: Wann darf mit einem Einsatzfahrzeug die höchstzulässige Geschwindigkeit überschritten werden?
+Antwort: Bei Gefahr im Verzug, z.B. auf Fahrten zu einem dringenden Einsatz. Dabei dürfen aber keine Personen gefährdet oder Sachen beschädigt werden.
+Quelle: S. 68, Nr. 111
+
+ID: fla-g-112
+Typ: Freitext
+Frage: Welche Pflichten hat jeder an einem Verkehrsunfall beteiligte Kraftfahrer?
+Antwort: Anhalten des Fahrzeuges, Absichern der Unfallstelle, wenn möglich Versorgung Verletzter, Verständigung der Rettung, Verständigung der Polizei, Mitwirkung an der Feststellung des Sachverhaltes.
+Quelle: S. 68, Nr. 112
+
+ID: fla-g-113
+Typ: Freitext
+Frage: Was ist eine Brandsicherheitswache?
+Antwort: Eine Wache, gestellt durch eine Feuerwehr oder geschultes Personal, die z.B. aufgrund von Rechtsvorschriften bei besonderen Risiken zur Brandverhütung und Brandbekämpfung vorgesehen ist. Veranstaltungen mit erhöhtem Risiko brandgefährlicher Tätigkeiten.
+Quelle: S. 68, Nr. 113
+
+ID: fla-g-114
+Typ: Freitext
+Frage: Was bewirkt das Einscheren mit einer losen Rolle?
+Antwort: Es ermöglicht das Ziehen einer doppelt so schweren Last als die Nennleistung der Zugeinrichtung.
+Quelle: S. 68, Nr. 114
+
+ID: fla-g-115
+Typ: Freitext
+Frage: Welche Wassermenge befindet sich in gefüllten, genormten Druckschläuchen?
+Antwort: B-Druckschläuche (20 m) – ca. 100 l C-Druckschläuche (15 m) – ca. 35 l
+Quelle: S. 69, Nr. 115
+
+ID: fla-g-116
+Typ: Freitext
+Frage: Wie soll man sich gegen Stichflammen oder Wärmestrahlung schützen?
+Antwort: Durch Deckung (z.B. hinter Türen, Mauervorsprüngen), Hitzeschutz und Vorgehen in Bodennähe.
+Quelle: S. 69, Nr. 116
+
+ID: fla-g-117
+Typ: Freitext
+Frage: Wie können Unfälle im Feuerwehrdienst verhindert werden?
+Antwort: Durch Ausbildung der Feuerwehrmitglieder, Erkennen der Gefahren und Verwendung von persönlicher Schutzausrüstung.
+Quelle: S. 69, Nr. 117
+
+ID: fla-g-118
+Typ: Freitext
+Frage: Welche Unfallverhütungsmaßnahmen sind beim Einsatz von hydraulischen Rettungsgeräten zu beachten?
+Antwort: Zum Schutz des Gesichtes ist ein Helm mit Visier zu tragen; Schutzhandschuhe sind zu verwenden. Besondere Vorsicht ist bei gleichzeitiger Verwendung mehrerer Geräte geboten.
+Quelle: S. 69, Nr. 118
+
+ID: fla-g-119
+Typ: Freitext
+Frage: Welche Anforderungen werden an Löschwasserentnahmestellen gestellt?
+Antwort: Ganzjährig benutzbar, ausreichend Wasser, gesicherte Zufahrtswege, günstige Lage zu den Objekten, gute Kennzeichnung.
+Quelle: S. 69, Nr. 119
+
+ID: fla-g-120
+Typ: Freitext
+Frage: Wie werden Bauprodukte (Bauteile) hinsichtlich ihres Feuerwiderstandes eingeteilt? Nenne die drei wesentlichen Leistungsmerkmale und welche zeitlichen Unterteilungen in Österreich zur Anwendung kommen. Führe eine beispielhafte Bezeichnung an.
+Antwort:
+  R -> Tragfähigkeit, E -> Raumabschluss, I -> Wärmedämmung – zeitliche Unterteilung 30, 60, 90, Minuten
+  Beispiel: EI 30, REI 60, …
+Quelle: S. 69, Nr. 120
+
+ID: fla-g-121
+Typ: Freitext
+Frage: Welche Gefahren treten bei ungeschützten Stahlkonstruktionen im Brandfall auf?
+Antwort: Einsturzgefahr durch Verminderung der Tragfähigkeit.
+Quelle: S. 69, Nr. 121
+
+ID: fla-g-122
+Typ: Freitext
+Frage: Welche Dachdeckungen unterscheidet man?
+Antwort: Weich (z.B. Dachpappe, Holzschindeln, Stroh) und hart (z.B. Ziegel, Eternit und Blech)
+Quelle: S. 70, Nr. 122
+
+ID: fla-g-123
+Typ: Freitext
+Frage: Was sind Brandwände und Trennwände?
+Antwort: Brandmauern, Brandwände und Trennwände sind brandbeständige Bauteile, die Gebäude in Brandabschnitte unterteilen.
+Quelle: S. 70, Nr. 123
+
+ID: fla-g-124
+Typ: Freitext
+Frage: Wie müssen Öffnungen in Brandwänden und Trennwänden ausgeführt sein?
+Antwort: Durch brandbeständige Bauteile, Brandschutztüren, Brandschutzklappen oder Abschottungen.
+Quelle: S. 70, Nr. 124
+
+ID: fla-g-125
+Typ: Freitext
+Frage: Was versteht man unter dem Begriff „Erste Löschhilfe“?
+Antwort: Löschmaßnahmen, die vor Eintreffen der Feuerwehr mit in der Nähe des Gefahrenbereiches vorhandenen Kleinlöschgeräten (Tragbaren Feuerlöschern, Löschdecken, Wandhydranten) durchgeführt werden.
+Quelle: S. 70, Nr. 125
+
+ID: fla-g-126
+Typ: Freitext
+Frage: Was versteht man unter dem Begriff „Erweiterte Löschhilfe“?
+Antwort: organisierte Löschmaßnahmen, die vor Eintreffen der Feuerwehr in der Nähe des Gefahrenbereiches bereitgestellten Löschgeräten durchgeführt werden.
+Quelle: S. 70, Nr. 126
+
+ID: fla-g-127
+Typ: Freitext
+Frage: Was ist ein „Tragbarer Feuerlöscher (TFL)“?
+Antwort: Ein Tragbarer Feuerlöscher ist ein Feuerlöscher, der getragen und von Hand bedient werden kann und im betriebsbereiten Zustand eine Masse von nicht mehr als 20 kg aufweist.
+Quelle: S. 70, Nr. 127
+
+ID: fla-g-128
+Typ: Freitext
+Frage: Was versteht man unter dem Löschvermögen eines tragbaren Feuerlöschers?
+Antwort: Das Löschvermögen (Rating) ist die Fähigkeit eines Löschgerätes, genormte Brandobjekte mit einer maximal zulässigen Löschmittelmenge zu löschen.
+Quelle: S. 70, Nr. 128
+
+ID: fla-g-129
+Typ: Freitext
+Frage: Was versteht man unter Kleinbrand?
+Antwort: Brand zu dessen erfolgreicher Bekämpfung ein C-Strahlrohr oder gleichwertiges Löschgerät ausreicht.
+Quelle: S. 70, Nr. 129
+
+ID: fla-g-130
+Typ: Freitext
+Frage: Was versteht man unter Mittelbrand?
+Antwort: Brand zu dessen erfolgreicher Bekämpfung gleichzeitig 2-3 C-Strahlrohre oder gleichwertige Löschgeräte eingesetzt werden müssen.
+Quelle: S. 71, Nr. 130
+
+ID: fla-g-131
+Typ: Freitext
+Frage: Was versteht man unter Großbrand?
+Antwort: Brand zu dessen erfolgreicher Bekämpfung gleichzeitig mehr als 3 C-Strahlrohre oder gleichwertige Löschgeräte eingesetzt werden müssen.
+Quelle: S. 71, Nr. 131
+
+ID: fla-g-132
+Typ: Freitext
+Frage: Welche Arten von Waldbränden unterscheidet man?
+Antwort: Erdfeuer, Bodenfeuer, Kronen/Wipfelfeuer, Flugfeuer
+Quelle: S. 71, Nr. 132
+
+ID: fla-g-133
+Typ: Freitext
+Frage: Welche Arten der Löschwasserversorgung sind bekannt?
+Antwort:
+  a) natürliche Löschwasserversorgung
+  z.B.: stehende Gewässer (Seen, Teiche, Biotope)
+  offene Gerinne (Flüsse, Bäche)
+  b) künstliche Löschwasserversorgung
+  - Unabhängige Löschwasserversorgung
+  z.B.: Löschwasserteiche, offene und gedeckte Löschwasserbehälter, Flachspiegellöschwasserbrunnen
+  - Abhängige Löschwasserversorgung
+  Trink-, Nutz- und Löschwasserrohrleitungsnetz (Hydranten), offene Kanäle, Tiefspiegellöschwasserbrunnen
+Quelle: S. 71, Nr. 133
+
+ID: fla-g-134
+Typ: Freitext
+Frage: Welche Löschmittel können bei Metallbränden verwendet werden?
+Antwort: Metallbrandpulver, trockener Sand, Zement
+Quelle: S. 71, Nr. 134
+
+ID: fla-g-135
+Typ: Freitext
+Frage: Bei welchen Einsätzen ist Wasser als Löschmittel ungeeignet?
+Antwort: Rauchfangbrand, Metallbrand, Mineralölbrand, Gefahrengut mit der Kennzeichnung „X“ in der Warntafel.
+Quelle: S. 71, Nr. 135
+
+ID: fla-g-136
+Typ: Freitext
+Frage: Was ist ein „Flash Over“?
+Antwort: schlagartiges Übergreifen (Durchzünden) eines Brandes auf die Oberfläche aller brennbaren Stoffe eines Brandraumes.
+Quelle: S. 71, Nr. 136
+
+ID: fla-g-137
+Typ: Freitext
+Frage: Was ist ein „Backdraft“ (Rauchgasexplosion)?
+Antwort: Eine Rauchgasexplosion oder auch ein Backdraft ist ein explosionsartiges Entzünden von Rauchgasen. Bei einer Rauchgasexplosion entwickelt sich nach der Sauerstoffzufuhr eine Flammenwalze mit einer Geschindigkeit von bis zu 20 m/s und einer Temperatur von 2000-2500°C.
+Quelle: S. 72, Nr. 137
+
+ID: fla-g-138
+Typ: Freitext
+Frage: Was ist eine Verbrennung?
+Antwort: Eine selbständig ablaufende chemische Reaktion, bei der sich ein brennbarer Stoff mit Sauerstoff, unter Entwicklung von Wärme, Rauch und Lichterscheinungen, verbindet.
+Quelle: S. 72, Nr. 138
+
+ID: fla-g-139
+Typ: Freitext
+Frage: Welche Arten von brennbaren Stoffen nach dem Aggregatzustand (Erscheinungsform) unterscheiden wir und nenne je ein Beispiel dazu.
+Antwort:
+  - Feste Stoffe z.B. Holz, Papier, Textilien
+  - Flüssige Stoffe z.B. Öle, Harze, Wachse, schmelzende Kunststoffe
+  - Gasförmige Stoffe z.B. Methan, Propan, Azetylen
+Quelle: S. 72, Nr. 139
+
+ID: fla-g-140
+Typ: Freitext
+Frage: Welche Voraussetzungen müssen für eine Verbrennung vorhanden sein?
+Antwort: Brennbarer Stoff, Sauerstoff im richtigen Mischungsverhältnis und die entsprechende Zündtemperatur.
+Quelle: S. 72, Nr. 140
+
+ID: fla-g-141
+Typ: Freitext
+Frage: Was ist der Flammpunkt?
+Antwort: Niedrigste Temperatur, bei der eine brennbare Flüssigkeit oberhalb des Flüssigkeitsspiegels mit Luft eine zündbare Dampfkonzentration bildet, die bei kurzeitiger Einwirkung einer Zündquelle zur Entflammung kommt.
+Quelle: S. 72, Nr. 141
+
+ID: fla-g-142
+Typ: Freitext
+Frage: Was ist die Zündtemperatur?
+Antwort: Niedrigste unter festgelegten Bedingungen ermittelte Temperatur, bei der sich ein brennbarer Stoff in Luft entzündet.
+Quelle: S. 72, Nr. 142
+
+ID: fla-g-143
+Typ: Freitext
+Frage: Was ist der Explosions-(Zünd-)bereich?
+Antwort: Konzentrationsbereich zwischen der unteren und der oberen Explosionsgrenze in dem sich ein Brennen selbständig fortpflanzt.
+Quelle: S. 72, Nr. 143
+
+ID: fla-g-144
+Typ: Freitext
+Frage: Was ist eine Verpuffung?
+Antwort: Eine Verbrennung mit erhöhter Geschwindigkeit, mäßiger Druckentwicklung und dumpfen Knall.
+Quelle: S. 73, Nr. 144
+
+ID: fla-g-145
+Typ: Freitext
+Frage: Was ist eine Explosion?
+Antwort: Exotherme Reaktion (chemische Reaktion unter Freiwerden von Wärme) in explosionsfähigen Gemischen.
+Quelle: S. 73, Nr. 145
+
+ID: fla-g-146
+Typ: Freitext
+Frage: Was ist eine Detonation?
+Antwort: Explosion, die sich durch Koppelung von Stoßwelle und Flammenreaktion mit Überschallgeschwindigkeit ausbreitet.
+Quelle: S. 73, Nr. 146
+
+ID: fla-g-147
+Typ: Freitext
+Frage: Was heißt "Löschen"?
+Antwort: Das Beseitigen mindestens einer Voraussetzung für eine Verbrennung.
+Quelle: S. 73, Nr. 147
+
+ID: fla-g-148
+Typ: Freitext
+Frage: Welche Hauptlöscheffekte gibt es und wie werden sie wirksam?
+Antwort:
+  Kühleffekt – Entzug der Wärme
+  Stickeffekt – Entzug der Luft (des Sauerstoffes)
+  Trenneffekt – Entzug des brennbaren Stoffes
+  Antikatalytischer Löscheffekt – Eingriff in die Verbrennungsreaktion
+Quelle: S. 73, Nr. 148
+
+ID: fla-g-149
+Typ: Freitext
+Frage: Bei welchen Bränden wird der Kühleffekt und bei welchen der Stickeffekt wirksam?
+Antwort:
+  Kühleffekt - hauptsächlich bei Glutbränden
+  Stickeffekt - hauptsächlich bei Flüssigkeitsbränden
+Quelle: S. 73, Nr. 149
+
+ID: fla-g-150
+Typ: Freitext
+Frage: Worauf beruht die Löschwirkung beim Hochdrucknebelstrahl?
+Antwort: Das fein versprühte Wasser des Hochdrucknebelstrahles wird sehr rasch in Wasserdampf umgewandelt, dadurch werden große Wärmemengen entzogen (Kühleffekt) und außerdem wird die für die Verbrennung erforderliche Luft (Sauerstoff) verdrängt (Stickeffekt).
+Quelle: S. 73, Nr. 150
+
+ID: fla-g-151
+Typ: Freitext
+Frage: Wie wird Löschschaum erzeugt?
+Antwort: Durch beimengen von Schaummittel zum Löschwasser unter anschließender Zuführung von Luft.
+Quelle: S. 73, Nr. 151
+
+ID: fla-g-152
+Typ: Freitext
+Frage: Welche Arten von Löschschaum gibt es und wo finden sie Verwendung?
+Antwort:
+  Schwerschaum – zur Bekämpfung von Flüssigkeitsbränden
+  Mittelschaum – zur Bekämpfung von Flüssigkeitsbränden
+  Leichtschaum – zum Fluten von Räumen
+Quelle: S. 74, Nr. 152
+
+ID: fla-g-153
+Typ: Freitext
+Frage: Mit welchen Geräten werden die verschiedenen Schaumarten aufgebracht?
+Antwort:
+  Schwer- und Mittelschaum mit Schaumrohren
+  Leichtschaum aus Leichtstromgeneratoren mit Lutten
+Quelle: S. 74, Nr. 153
+
+ID: fla-g-154
+Typ: Freitext
+Frage: Welche Löschpulverarten verwendet man in Pulverlöschern?
+Antwort: Flammbrandpulver, Glutbrandpulver, Metallbrandpulver.
+Quelle: S. 74, Nr. 154
+
+ID: fla-g-155
+Typ: Freitext
+Frage: Soll man brennendes, unter Druck ausströmendes Gas löschen?
+Antwort: Die Flammen nicht löschen, sondern nur so überwachen, das andere Stoffe nicht in Brand geraten, bis das Gas abgesperrt ist. Brennendes Gas ist kontrolliertes Gas.
+Quelle: S. 74, Nr. 155
+
+ID: fla-g-156
+Typ: Freitext
+Frage: Wie heißen die Brandklassen (ÖNORM EN 2)?
+Antwort:
+  Brandklasse A - Brände fester Stoffe
+  Brandklasse B - Brände von flüssigen oder flüssig werdenden Stoffen
+  Brandklasse C - Brände von Gasen
+  Brandklasse D - Brände von Metallen
+  Brandklasse F - Brände von Speiseölen/-fetten in Frittier- und Fettbackgeräten sowie anderen Kücheneinrichtungen und -geräten.
+Quelle: S. 74, Nr. 156
+
+ID: fla-g-157
+Typ: Freitext
+Frage: Wie werden tragbare Feuerlöscher im Hinblick auf ihren Löschmittelinhalt benannt?
+Antwort: Wasserlöscher, Schaumlöscher, Pulverlöscher, Kohlendioxidlöscher (CO2-Löscher).
+Quelle: S. 74, Nr. 157
+
+ID: fla-g-158
+Typ: Freitext
+Frage: Welche tragbaren Feuerlöscher sind für welche Brandklassen geeignet?
+Antwort:
+  Wasserlöscher für Brandklasse A.
+  Schaumlöscher für Brandklassen A und B.
+  Pulverlöscher mit Flammbrandpulver für Brandklassen B und C.
+  Pulverlöscher mit Glutbrandpulver für Brandklassen A, B und C.
+  Kohlendioxidlöscher für Brandklassen B und C (mit Gasdüse).
+Quelle: S. 74, Nr. 158
+
+ID: fla-g-159
+Typ: Freitext
+Frage: Welche Mindestabstände sind in elektrischen Hochspannungsanlagen (über 1.000 Volt) von unter Spannung stehenden Teilen beim Einsatz von Wasser als Löschmittel einzuhalten?
+Antwort:
+  C-Strahlrohr Sprühstrahl 5 m, Vollstrahl 10 m
+  Wasserwerfer Sprühstrahl 10 m, Vollstrahl 30 m
+Quelle: S. 75, Nr. 159
+
+ID: fla-g-160
+Typ: Freitext
+Frage: Welche Mindestabstände sind in elektrischen Niederspannungsanlagen (unter 1.000 Volt) von unter Spannung stehenden Teilen beim Einsatz von Wasser als Löschmittel einzuhalten?
+Antwort: C-Strahlrohr Sprühstrahl 1 m, Vollstrahl 5 m
+Quelle: S. 75, Nr. 160
+
+ID: fla-g-161
+Typ: Freitext
+Frage: Welche Mindestabstände sind in elektrischen Niederspannungsanlagen von unter Spannung stehenden Teilen beim Einsatz von Kohlendioxidlöschern einzuhalten?
+Antwort: In Niederspannungsanlagen (bis 1.000 Volt) 1 m
+Quelle: S. 75, Nr. 161
+
+ID: fla-g-162
+Typ: Freitext
+Frage: Warum ist es wichtig, Einsatzberichte und Statistik genau zu führen?
+Antwort: Um der Gemeinde und der Öffentlichkeit Rechenschaft über die Tätigkeit der Feuerwehr geben zu können
+Quelle: S. 75, Nr. 162
+
+ID: fla-g-163
+Typ: Freitext
+Frage: Welche taktischen Einheiten gibt es im Katastrophenhilfsdienst?
+Antwort: KHD-Zug und KHD-Bereitschaft.
+Quelle: S. 75, Nr. 163
+
+ID: fla-g-164
+Typ: Freitext
+Frage: Welche Aufgaben hat die Dammwache?
+Antwort: Den Damm bei Hochwasser zu beobachten und Schäden sofort der Einsatzleitung zu melden.
+Quelle: S. 75, Nr. 164
+
+ID: fla-g-165
+Typ: Freitext
+Frage: Wann besteht für einen Damm akute Gefahr?
+Antwort: Wenn sich Risse auf der Wasserseite der Dammkrone zeigen oder wenn das durchdringende Sickerwasser trübe am Dammfuß austritt.
+Quelle: S. 75, Nr. 165
+
+ID: fla-g-166
+Typ: Freitext
+Frage: Wie kann man einen Dammbruch verhindern?
+Antwort: Wenn die Einrissstelle rechtzeitig erkannt und mit Sandsäcken, großen Steinen und Dichtungsmaterial unter Wasser verdämmt wird.
+Quelle: S. 75, Nr. 166
+
+ID: fla-g-167
+Typ: Freitext
+Frage: Was ist bei einer Dammerhöhung zu beachten?
+Antwort: Der Dammfuß muss mit Steinen oder Sandsäcken beschwert werden.
+Quelle: S. 76, Nr. 167
+
+ID: fla-g-168
+Typ: Freitext
+Frage: Wie ist ein Dammbruch zu schließen?
+Antwort:
+  1.Abdrängen der Strömung (durch Rauhbäume, Hilfsdamm u.ä.)
+  2.Befestigung der noch stehenden Dammköpfe (Strauchwerk oder Pfahlschutz mit Sandpackung)
+  3.Schließen der Dammlücke mit Behelfsdamm (Pilotierung, Pfostenwand, Sandsackverbauung).
+Quelle: S. 76, Nr. 168
+
+ID: fla-g-169
+Typ: Freitext
+Frage: Nach welchen didaktischen Grundsätzen ist die Ausbildung zu gestalten?
+Antwort:
+  Die Ausbildung soll anschaulich, zeitgemäß und wirklichkeitsnahe sein. Die Teilnehmer sollen mitarbeiten können.
+  Eine Erfolgskontrolle zur Sicherung des Lernstoffes ist durchzuführen.
+Quelle: S. 76, Nr. 169
+
+ID: fla-g-170
+Typ: Freitext
+Frage: In welcher Reihenfolge geht der Ausbilder in der „Anlernstufe“ vor?
+Antwort:
+  1. Der Ausbilder zeigt Tätigkeiten oder Geräte selbst vor und erklärt sie.
+  2. Der Ausbilder lässt die Teilnehmer die Tätigkeit machen und erklären.
+  3. Der Teilnehmer übt unter Anleitung.
+Quelle: S. 76, Nr. 170
+
+ID: fla-g-171
+Typ: Freitext
+Frage: Welche Ziele sind bei der Ausbildung in der „Festigungsstufe“ zu erreichen?
+Antwort: Die Teilnehmer sollen durch oftmaliges Üben Sicherheit und Automatisches Handeln erreichen.
+Quelle: S. 76, Nr. 171
+
+ID: fla-g-172
+Typ: Freitext
+Frage: Welche Ziele sind bei der Ausbildung in der „Anwendungsstufe“ zu erreichen?
+Antwort: Die Teilnehmer sollen die erworbene Ausbildung unter einsatzmäßigen Bedingungen richtig anwenden können.
+Quelle: S. 76, Nr. 172
+
+ID: fla-g-173
+Typ: Freitext
+Frage: Nach welchen Kriterien sind Übungsziele festzulegen?
+Antwort:
+  Nach den Einsatzanforderungen
+  Nach dem Ausbildungsstand
+  Nach den vorhandenen Geräten
+Quelle: S. 76, Nr. 173
+
+ID: fla-g-174
+Typ: Freitext
+Frage: Welche Schwerpunkte hat eine Übungsbesprechung zu enthalten?
+Antwort: Der gesamte Ablauf soll allen Teilnehmern erklärt werden. Alle positiven und negativen Punkte sollen aufgezeigt werden. Alle aufgezeigten Fehler müssen richtiggestellt werden.
+Quelle: S. 77, Nr. 174
+
+ID: fla-g-175
+Typ: Freitext
+Frage: Welche Vorraussetzungen müssen Teilnehmer bei der Leistungsprüfung Technische Hilfeleistung haben?
+Antwort:
+  - Aktives Feuerwehrmitglied
+  - Grundausbildung
+  - 16-stündige Erste Hilfe Ausbildung
+Quelle: S. 77, Nr. 175
+
+ID: fla-g-176
+Typ: Freitext
+Frage: Warum muss bei Einsätzen und Übungen Einsatzbekleidung getragen werden?
+Antwort: Zum persönlichen Schutz vor allgemeinen Gefahren bei Einsätzen und Übungen.
+Quelle: S. 77, Nr. 176
+
+ID: fla-g-177
+Typ: Freitext
+Frage: Was zählt zur Einsatzbekleidung?
+Antwort: Feuerwehrhelm, Feuerwehrschutzhandschuhe, Feuerwehrsicherheits- stiefel, Schutzjacke, Schutzhose.
+Quelle: S. 77, Nr. 177
+
+ID: fla-g-178
+Typ: Freitext
+Frage: Warum ist die Einsatzbekleidung nach jedem Einsatz sofort zu reinigen?
+Antwort: Um Schadstoffe, die sich während des Einsatzes in der Einsatzbekleidung festgesetzt haben, zu entfernen.
+Quelle: S. 77, Nr. 178
+
+ID: fla-g-179
+Typ: Freitext
+Frage: Welche Ausbildungsmittel außer dem Handbuch für die Grundausbildung stehen für die Grundausbildung noch zur Verfügung?
+Antwort:
+  - Foliensätze
+  - Fachschriftenhefte
+  - Videofilme
+  - Lehrbehelfe der Landes-Feuerwehrschule
+  - Sonstige einschlägige Fachliteratur
+Quelle: S. 77, Nr. 179
+
+ID: fla-g-180
+Typ: Freitext
+Frage: Wie hoch ist der Luftverbrauch eines durchschnittlich gebauten gesunden Menschen?
+Antwort:
+  Bei
+  a) leichter körperlicher Arbeit – ca. 30 Liter/Minute
+  b) mittelschwerer Arbeit – ca. 50 Liter/Minute
+  c) Schwerstarbeit – ca. 100 Liter/Minute
+Quelle: S. 78, Nr. 180
+
+ID: fla-g-181
+Typ: Freitext
+Frage: Welche Atemgifte sind schwerer als Luft?
+Antwort: Kohlendioxyd, Propan, Butan.
+Quelle: S. 78, Nr. 181
+
+ID: fla-g-182
+Typ: Freitext
+Frage: Welche Luftmenge muss dem Atemschutzgeräteträger für den gesicherten Rückzug zur Verfügung stehen?
+Antwort: Mindestens die doppelte Luftmenge, als jene die beim Einmarschwege verbraucht wurde.
+Quelle: S. 78, Nr. 182
+
+ID: fla-g-183
+Typ: Freitext
+Frage: Wann spricht die akustische Warneinrichtung beim Pressluftatmer an?
+Antwort: Bei 55 bar +/- 5 bar Flaschendruck
+Quelle: S. 78, Nr. 183
+
+ID: fla-g-184
+Typ: Freitext
+Frage: Wo liegt der hauptsächliche Unterschied zwischen Erd- und Flüssiggas?
+Antwort:
+  Erdgas ist leichter als Luft (z.B. Methan)
+  Flüssiggas ist schwerer als Luft (z.B. Propan, Butan)
+Quelle: S. 78, Nr. 184
+
+ID: fla-g-185
+Typ: Freitext
+Frage: Was ist ein Brandschutzplan?
+Antwort: Brandschutzpläne sind vereinfachte Symbolpläne, die alle Informationen enthalten, die zur effizienten Durchführung von Feuerwehreinsätzen notwendig sind. Sie sind grundsätzlich farbig zu gestalten und einvernehmlich mit dem örtlich zuständigen Feuerwehrkommando zu erstellen.
+Quelle: S. 78, Nr. 185
+
+ID: fla-g-186
+Typ: Freitext
+Frage: Woraus besteht ein Brandschutzplan?
+Antwort: Der Brandschutzplan besteht aus dem Lageplan und je Objekt aus den erforderlichen Geschossplänen.
+Quelle: S. 78, Nr. 186
+
+ID: fla-g-187
+Typ: Freitext
+Frage: Was ist der vorbeugende Brandschutz?
+Antwort: Der vorbeugende Brandschutz ist die Gesamtheit aller Maßnahmen zur Verhinderung eines Brandausbruches, einer Brandausbreitung sowie zur Sicherung der Rettungswege. Der vorbeugende Brandschutz schafft Voraussetzungen für einen wirkungsvollen abwehrenden Brandschutz.
+Quelle: S. 79, Nr. 187
+
+ID: fla-g-188
+Typ: Freitext
+Frage: Was ist der abwehrende Brandschutz?
+Antwort: Der abwehrende Brandschutz ist die Gesamtheit aller Maßnahmen zur Bekämpfung von Gefahren für Leben, Gesundheit und Sachen, die bei Bränden entstehen.
+Quelle: S. 79, Nr. 188
+
+ID: fla-g-189
+Typ: Freitext
+Frage: Was muss aus den Brandschutzplänen ersichtlich sein?
+Antwort: Aus den Brandschutzplänen müssen in übersichtlicher Weise Raumeinteilungen, Brandabschnitte, Fluchtwege, Flächen für die Feuerwehr, Vorkehrungen für den Brandfall oder andere Schadensfälle sowie Hinweise auf besondere Gefahren ersichtlich sein.
+Quelle: S. 79, Nr. 189
+
+ID: fla-g-190
+Typ: Freitext
+Frage: Welche Maßnahmen beachten sie im Feuerwehreinsatz bei einem Verkehrsunfall?
+Antwort:
+  - Absichern der Einsatzstelle
+  - Verletzte Personen betreuen
+  - Mindestens zweifachen Brandschutz aufbauen
+  - Unfallfahrzeug sichern
+  - Kontakt mit weiteren Einsatzkräften herstellen
+  - AIRBAG-Regel beachten
+  - Rettungsmaßnahmen treffen
+Quelle: S. 79, Nr. 190
+
+ID: fla-g-191
+Typ: Freitext
+Frage: Welche Behelfe und Hilfsmittel sollen der Einsatzleitung zur Verfügung gestellt werden?
+Antwort:
+  - Löschwasserentnahmestellenplan
+  - Einsatzpläne
+  - Brandschutzpläne
+  - Einsatztagebuch
+  - Kartenmaterial
+  - Nachschlagwerke und Einsatzliteratur
+  - u.ä.
+Quelle: S. 79, Nr. 191
+
+ID: fla-g-192
+Typ: Freitext
+Frage: Nach welchen lernpsychologischen Grundsätzen ist die Ausbildung zu gestalten?
+Antwort:
+  - aktiviere die Teilnehmer (durch Fragen, praktisches Tun, eigene Erfahrung)
+  - gliedere und wiederhole zwischendurch
+  - sprich immer mehrere Sinne an (verwende Medien, Skizzen, Bilder, Modelle, Geräte)
+Quelle: S. 80, Nr. 192
+
+ID: fla-g-193
+Typ: Freitext
+Frage: Welcher Sicherheitsabstand ist zu unter Spannung stehenden Hochspannungs-Freileitungen (bis max. 110.000 Volt) einzuhalten?
+Antwort: Im Bereich von Hochspannungs-Freileitungen muss ein Sicherheitsabstand von mindestens 3 m eingehalten werden. Dieser Abstand darf mit keinem Körperteil oder Geräteteil (z.B. Leiter oder Einreißhaken) unterschritten werden.
+Quelle: S. 80, Nr. 193
+
+ID: fla-g-194
+Typ: Freitext
+Frage: Welcher Sicherheitsabstand ist zu einer gerissenen und den Boden berührenden Hochspannungsfreileitung oder zu Gegenständen (Fahrzeug, Bauwerk, Baum, etc.), die mit der Leitung in unmittelbarer Verbindung stehen, einzuhalten?
+Antwort: Es ist ein Sicherheitsabstand von mindestens 20 m, bei Eisenbahnanlagen von mindestens 15 m, rund um die Schadensstelle einzuhalten. In diesem Bereich bildet sich, aufgrund der Stromableitung gegen Erde, ein sogenannter Spannungstrichter, der zu einer lebensgefährlichen Schrittspannung führt.
+Quelle: S. 80, Nr. 194
+
+ID: fla-g-195
+Typ: Freitext
+Frage: Wann darf der Sicherheitsabstand zu einer Hochspannungsfreileitung oder zu einem Gegenstand (Fahrzeug, Baum etc.), der mit dieser Leitung in unmittelbarer Verbindung steht, unterschritten werden bzw. Teile der Hochspannungsfreileitung durch Einsatzkräfte berührt werden?
+Antwort: An Teile einer Hochspannungsfreileitung dürfen sich Einsatzkräfte erst annähern bzw. diese Teile berühren, wenn eindeutig feststeht, dass die Leitungsanlage freigeschaltet, geerdet und gegen Wiedereinschalten gesichert ist.
+Quelle: S. 80, Nr. 195
+
+ID: fla-g-196
+Typ: Freitext
+Frage: Wie weit von der Einsatzstelle muss auf einer Freilandstraße mit den Absicherungsmaßnahmen begonnen werden?
+Antwort: Die Absicherungsmaßnahmen (Aufstellen von Triopan-Faltsignalen) auf Freilandstraße müssen ca. 150m – 250m vor der Einsatzstelle beginnen
+Quelle: S. 80, Nr. 196
+
+ID: fla-g-197
+Typ: Freitext
+Frage: Wie weit in Fahrtrichtung vor der Einsatzstelle muss auf einer Autobahn mit den Absicherungsmaßnahmen begonnen werden?
+Antwort: Die Absicherungsmaßnahmen (Aufstellen von Triopan-Faltsignalen) auf Autobahnen müssen in Fahrtrichtung ca. 400m vor der Einsatzstelle beginnen. Ein weiteres Triopan-Faltsignal ist ca. 250m vor der Einsatzstelle aufzustellen.
+Quelle: S. 81, Nr. 197
+
+ID: fla-g-198
+Typ: Freitext
+Frage: Was versteht man unter Saughöhe?
+Antwort: Die Saughöhe ist der Höhenunterschied zwischen Ansaugwasserspiegel und Pumpenachse der Feuerlöschpumpe.
+Quelle: S. 81, Nr. 198
+
+ID: fla-g-199
+Typ: Freitext
+Frage: Wer darf einen öffentlichen Verkehrsweg für Einsatzzwecke sperren?
+Antwort:
+  Organe der Straßenaufsicht (Polizei)
+  Organe des Straßenerhalters
+  Mitglieder der Feuerwehr
+Quelle: S. 81, Nr. 199
+
+ID: fla-g-200
+Typ: Freitext
+Frage: Wie müssen bewusstlose Personen gelagert werden?
+Antwort: Bewusstlose Personen müssen in stabiler Seitenlage gelagert werden, eine Person zur Betreuung ist abzustellen.
+Quelle: S. 81, Nr. 200
+
+ID: fla-g-201
+Typ: Freitext
+Frage: Was bedeutet die GAMS-Regel?
+Antwort:
+  Gefahr erkennen
+  Absperren
+  Menschen retten
+  Spezialkräfte anfordern
+Quelle: S. 81, Nr. 201
+
+ID: fla-g-202
+Typ: Freitext
+Frage: Wie ist die Löschwirkung von Glutbrandpulver bei Glutbränden?
+Antwort: Die Löschwirkung erfolgt durch den Stickeffekt unter Bildung einer Glasurschicht. Dadurch wird die Sauerstoffzufuhr zur Glutzone verhindert.
+Quelle: S. 81, Nr. 202
+
+ID: fla-g-203
+Typ: Freitext
+Frage: Welche Löschwirkung hat D-Löschpulver?
+Antwort: D-Löschpulver trennt die Sauerstoffzufuhr zum Metall durch Bildung einer Kruste. Diese entsteht durch Aufschmelzen des Löschpulvers auf die Oberfläche des brennenden Metalls.
+Quelle: S. 81, Nr. 203
+
+ID: fla-g-204
+Typ: Freitext
+Frage: In welchen Bereichen ist CO2 ein ideales Löschmittel?
+Antwort:
+  - Apotheken
+  - Laboratorien
+  - Elektrische Anlagen und EDV
+Quelle: S. 82, Nr. 204
+
+ID: fla-g-205
+Typ: Freitext
+Frage: Welche allgemeinen Verhaltensregeln beim Einsatz mittels Löschpulver sind Ihnen bekannt?
+Antwort:
+  - Brand in Windrichtung angreifen
+  - Flächenbrände vorne beginnend ablöschen
+  - Tropf- und Fließbrände von oben nach unten löschen
+  - Genügend Löschmittel auf einmal einsetzen, nicht hintereinander
+  - Vorsicht vor Wiederentzündung
+Quelle: S. 82, Nr. 205
+
+ID: fla-g-206
+Typ: Freitext
+Frage: Welche Vorteile bietet das Löschmittel Wasser?
+Antwort:
+  - chemisch neutral
+  - ungiftig
+  - größtes Wärmebindungsvermögen
+  - gute Förderung mittels Schläuche und Pumpen
+  - fast überall vorhanden
+  - große Wurfweite und Wurfhöhe
+  - mechanische Wirkung, Auftreffwucht usw.
+  - bestes Löschmittel in der Brandklasse A
+  - keine Herstellung erforderlich
+  - preiswert
+Quelle: S. 82, Nr. 206
+
+ID: fla-g-207
+Typ: Freitext
+Frage: Was sind die Nachteile des Leichtschaums?
+Antwort:
+  - Einsatz nur in geschlossenen Räumen möglich
+  - Leichtschaumgeneratoren sind teuer
+  - schwierige Förderung des Schaums
+  - Schaumerzeugung im Winter problematisch
+Quelle: S. 82, Nr. 207
+
+ID: fla-g-208
+Typ: Freitext
+Frage: Nennen Sie einige Maßnahmen des baulichen Brandschutzes?
+Antwort: Brandabschnittsbildung, Rauchabschnittsbildung, ordnungsgemäße Installationen in brandsicherer Ausführung, Schaffung der Voraussetzungen für einen reibungslosen Feuerwehreinsatz.
+Quelle: S. 83, Nr. 208
+
+ID: fla-g-209
+Typ: Freitext
+Frage: Welche Maßnahmen beinhaltet der betriebliche Brandschutz?
+Antwort: Der betriebliche Brandschutz beinhaltet die Brandverhütung, die Erste und Erweiterte Löschhilfe und die Brandbekämpfung.
+Quelle: S. 83, Nr. 209
+
+ID: fla-g-210
+Typ: Freitext
+Frage: Benennen sie aus den vorgelegten Abbildungen die Brandklassen:
+Hinweis: Bilder von oben nach unten
+Bild: /quiz/fla-gold/brandklassen.webp 276x990
+Antwort:
+  Brandklasse A – Brände fester Stoffe
+  Brandklasse B – Brände von flüssigen oder flüssig werdenden Stoffen
+  Brandklasse C - Brände von Gasen
+  Brandklasse D - Brände von Metallen
+  Brandklasse F – Brände von Speiseölen/-fetten in Frittier- und Fettbackgeräten und anderen Kücheneinrichtungen und -geräte.
+Quelle: S. 83, Nr. 210
+
+ID: fla-g-211
+Typ: Freitext
+Frage: Wie gliedert sich die Gruppe im Technischen Einsatz?
+Antwort:
+  - Gruppenkommandant
+  - Melder
+  - Maschinist
+  - Rettungstrupp
+  - Sicherungstrupp
+  - Gerätetrupp
+Quelle: S. 84, Nr. 211
+
+ID: fla-g-212
+Typ: Freitext
+Frage: Welche Aufgaben hat der Sicherungstrupp?
+Antwort:
+  - sichert die Einsatzstelle (Verkehrsabsicherung, mehrfacher Brandschutz)
+  - sichert die Einsatzkräfte (z.B. bei der Menschenrettung)
+Quelle: S. 84, Nr. 212
+
+ID: fla-g-213
+Typ: Freitext
+Frage: Welche Aufgaben hat der Rettungstrupp?
+Antwort:
+  - führt alle Maßnahmen zur Rettung aus dem Gefahrenbereich durch
+  - leistet Erste Hilfe
+  - bedient die technischen Geräte zur Rettung von Menschen und Tieren
+Quelle: S. 84, Nr. 213
+
+ID: fla-g-214
+Typ: Freitext
+Frage: Welche Aufgaben hat der Gerätetrupp?
+Antwort:
+  - bereitet die befohlenen Geräte für den Einsatz vor
+  - betreibt und überwacht sie zusammen mit dem Maschinisten
+  - sorgt für die Beleuchtung der Einsatzstelle
+  - unterstützt bei Bedarf den Rettungstrupp
+Quelle: S. 84, Nr. 214
+
+ID: fla-g-215
+Typ: Freitext
+Frage: Was bedeutet bei einem Einsatz ein Dauerton mit der Autohupe, und welche Verhalten hat dies zur Folge?
+Antwort:
+  Es bedeutet Gefahr in Verzug.
+  - Rückzug
+  - Sammeln beim Fahrzeug
+  - Feststellen der Vollzähligkeit durch den Gruppenkommandanten
+Quelle: S. 84, Nr. 215
+
+ID: fla-g-216
+Typ: Freitext
+Frage: Welche Einsatzbekleidungen gibt es?
+Antwort:
+  E1: Bei Atemschutzeinsätzen, Brandeinsätzen bzw. technischen Einsätzen mit Brandgefahr bzw. aggressiven Medien
+  E2: Brandbekämpfung im Freien und bei technischen Einsätzen auf Anordnung des Einsatzleiters/Gruppenkommandanten
+Quelle: S. 85, Nr. 216
+
+ID: fla-g-217
+Typ: Freitext
+Frage: Welche Schutzstufen gibt es bei Einsätzen mit Gefahrengut?
+Antwort:
+  - Schutzstufe 1 – Schutzkleidung für die Brandbekämpfung [EN 469], zusätzlich mit säurefesten Sicherheitsstiefeln und Schutzhandschuhen
+  - Schutzstufe 2 – Chemikalienschutzkleidung bzw. Schutzkleidung gegen radioaktive Kontamination (nicht gasdicht)
+  - Schutzstufe 3 – Chemikalienschutzkleidung bzw. Schutzkleidung gegen radioaktive Kontamination (gasdicht)
+  - Schutzstufe 4 – Kombination aus Chemikalienschutzanzug bzw. Schutzkleidung gegen radioaktive Kontamination und reflektierender Schutzkleidung für die spezielle Brandbekämpfung
+Quelle: S. 85, Nr. 217
+
+ID: fla-g-218
+Typ: Freitext
+Frage: Was versteht man unter Deckungsbereich?
+Antwort: Bereich, der von einem Strahlrohr in Abhängigkeit von Durchflussmenge und Druckverhältnissen beherrscht werden kann.
+Quelle: S. 85, Nr. 218
+
+ID: fla-g-219
+Typ: Freitext
+Frage: Was ist die Verschäumungszahl?
+Antwort: Das Verhältnis des Rauminhaltes (der Menge) des erzeugten Schaumes zum Rauminhalt (der Menge) des dazu benötigten Wasser-Schaummittel-Gemisches.
+Quelle: S. 85, Nr. 219
+
+ID: fla-g-220
+Typ: Freitext
+Frage: Was ist die Zumischrate?
+Antwort: Unter Zumischrate versteht man den prozentuellen Anteil von Schaummittel im Wasser-Schaummittelgemisch.
+Quelle: S. 85, Nr. 220
+
+ID: fla-g-221
+Typ: Freitext
+Frage: Welche Deckungsbreiten werden mit unterschiedlichen Strahlrohren erreicht?
+Antwort:
+  H-Pistolenstrahlrohr 10 m (ca. 100 l/min bei 20 bar)
+  C-Strahlrohr 9 mm 10 m (ca. 100 l/min bei 4 bar)
+  C-Strahlrohr 12 mm 15 m (ca. 200 l/min bei 5 bar)
+  B-Strahlrohr 16 mm 20 m (ca. 400 l/min bei 6 bar)
+  B-Strahlrohr 22 mm 30 m (ca. 800 l/min bei 7 bar)
+Quelle: S. 85, Nr. 221
+
+ID: fla-g-222
+Typ: Freitext
+Frage: Wozu dienen Brandmeldeanlagen?
+Antwort: Zur Früherkennung von Bränden und zur raschen Anzeige an eine Alarmierungsstelle.
+Quelle: S. 86, Nr. 222
+
+ID: fla-g-223
+Typ: Freitext
+Frage: Welche zwei prinzipiell unterschiedlichen Arten von Brandmeldern gibt es?
+Antwort: Automatische Brandmelder und nichtautomatische Brandmelder.
+Quelle: S. 86, Nr. 223
+
+ID: fla-g-224
+Typ: Freitext
+Frage: Wie werden das Auffinden der Brandmeldezentrale und das Eindringen in das Objekt nach einem Brandmeldealarm erleichtert?
+Antwort: Durch eine orange Blitzleuchte und einen Schlüsselsafe.
+Quelle: S. 86, Nr. 224
+
+ID: fla-g-225
+Typ: Freitext
+Frage: Wie kann die Entrauchung von verrauchten Räumen beschleunigt werden?
+Antwort: Öffnen von Zu- und Abluftöffnungen unter Beachtung des vorherrschenden Windes, Einsetzen von Unter- bzw. Überdruckventilatoren.
+Quelle: S. 86, Nr. 225
+
+ID: fla-g-226
+Typ: Freitext
+Frage: Womit kann an Einsatzstellen eine eventuell bestehende Explosionsgefahr nach Austritt von Gas oder brennbaren Flüssigkeiten festgestellt werden?
+Antwort: Mit einem Explosionsgrenzenmessgerät (Explosimeter).
+Quelle: S. 86, Nr. 226
+
+ID: fla-g-227
+Typ: Freitext
+Frage: Wie ist die Ablöse des Feuerwehr-Einsatzleiters vorzubereiten?
+Antwort: Durch eine Besprechung der bisher getroffenen Maßnahmen anhand der Aufzeichnungen der Einsatzleitstelle und eine gemeinsame Begehung der Einsatzstelle.
+Quelle: S. 86, Nr. 227
+
+ID: fla-g-228
+Typ: Freitext
+Frage: Was sind die Hauptaufgaben einer Einsatzleitstelle?
+Antwort: Aufbereiten von Entscheidungshilfen für den Einsatzleiter, Weiterleitung von Entscheidungen des Einsatzleiters, Dokumentation der Schadenslage, der Eigenen Lage und des Einsatzablaufes.
+Quelle: S. 86, Nr. 228
+
+ID: fla-g-229
+Typ: Freitext
+Frage: Mit wem hat der Einsatzleiter bei einem Waldbrand Kontakt aufzunehmen?
+Antwort: Mit dem zuständigen Forstorgan.
+Quelle: S. 86, Nr. 229
+
+ID: fla-g-230
+Typ: Freitext
+Frage: Wer bestimmt das Aufstellen einer Brandwache?
+Antwort: Der Einsatzleiter.
+Quelle: S. 86, Nr. 230
+
+ID: fla-g-231
+Typ: Freitext
+Frage: Woraus setzt sich jedes Funkgespräch zusammen?
+Antwort:
+  - Anruf
+  - Anrufantwort (kann auch entfallen)
+  - Nachricht (Frage, Meldung, Befehl)
+  - Empfangsbestätigung
+  - Gesprächsabschluss (Ende)
+Quelle: S. 87, Nr. 231
+
+ID: fla-g-232
+Typ: Freitext
+Frage: Welche Rolle spielt der Sauerstoff (O2) beim Verbrennungsvorgang?
+Antwort: Sauerstoff ist eine der drei wesentlichen Voraussetzungen für eine Verbrennung.
+Quelle: S. 87, Nr. 232
+
+ID: fla-g-233
+Typ: Freitext
+Frage: Wie groß muss der Förderstrom einer Feuerlöschpumpe bei 7,5 m Saughöhe und dem Nennförderdruck sein?
+Antwort: Mindestens 50 % des Nennförderstromes.
+Quelle: S. 87, Nr. 233
+
+ID: fla-g-234
+Typ: Freitext
+Frage: Was versteht man unter Druckverlust in Schlauchleitungen?
+Antwort: Den Druckunterschied zwischen Anfang und Ende einer Schlauchleitung.
+Quelle: S. 87, Nr. 234
+
+ID: fla-g-235
+Typ: Freitext
+Frage: Wie groß ist der Druckverlust bei 10m Höhenunterschied (Steigung)?
+Antwort: 1 bar
+Quelle: S. 87, Nr. 235
+
+ID: fla-g-236
+Typ: Freitext
+Frage: Wie wirkt sich ein Gefalle von 20 m auf die Löschwasserförderung aus?
+Antwort: Es entsteht eine Druckzunahme von 2 bar.
+Quelle: S. 87, Nr. 236
+
+ID: fla-g-237
+Typ: Freitext
+Frage: Was bedeutet es, wenn die zweite und dritte Ziffer der Gefahrnummer auf Warntafeln an Fahrzeugen zum Transport gefährlicher Güter gleich sind?
+Antwort: Dies weist auf die Zunahme der zusätzlichen Gefahr hin, z.B. bedeutet 266: Gas (2), das sehr giftig ist (66).
+Quelle: S. 87, Nr. 237
+
+ID: fla-g-238
+Typ: Freitext
+Frage: Welche zusätzliche Ziffer wird verwendet, wenn die Gefahr bei der Gefahrnummer auf der orangefarbenen Warntafel ausreichend von einer einzigen Ziffer angegeben werden kann?
+Antwort: Die Ziffer „0".
+Quelle: S. 87, Nr. 238
+
+ID: fla-g-239
+Typ: Freitext
+Frage: Wie kann die Feuerwehr bei der Ermittlung von Brandursachen mitwirken?
+Antwort: Durch unverzügliche Mitteilung aller im Zuge der Brandbekämpfung gemachten Beobachtungen und Feststellungen, die auf die Brandursache hinweisen können, an die Erhebungsorgane.
+Quelle: S. 88, Nr. 239
+
+ID: fla-g-240
+Typ: Freitext
+Frage: Welche Behörden sind in erster Linie mit dem Genehmigungsverfahren und mit der Überwachung der Sicherheitsvorschriften in gewerblichen Betrieben befasst?
+Antwort: Die Gewerbebehörden, das sind die Bezirkshauptmannschaften bzw. die Magistrate.
+Quelle: S. 88, Nr. 240
+
+ID: fla-g-241
+Typ: Freitext
+Frage: Wer ist nach den Bestimmungen des Forstgesetzes zur gesetzlichen Regelung des Waldbrandschutzes bzw. der Waldbrandbekämpfung zuständig?
+Antwort: Die Länder.
+Quelle: S. 88, Nr. 241
+
+ID: fla-g-242
+Typ: Freitext
+Frage: Wo ist die Organisation der österreichischen Feuerwehren geregelt?
+Antwort: In den Feuerpolizeiordnungen oder Feuerwehrgesetzen der Bundesländer.
+Quelle: S. 88, Nr. 242
+
+ID: fla-g-243
+Typ: Freitext
+Frage: Wer vertritt die Feuerwehr nach außen?
+Antwort: Der Feuerwehrkommandant.
+Quelle: S. 88, Nr. 243
+
+ID: fla-g-244
+Typ: Freitext
+Frage: Wie lauten die Mannschaftsdienstgrade der Freiwilligen Feuerwehr?
+Antwort: Probefeuerwehrmann/-frau, Feuerwehrmann/-frau, Oberfeuerwehrmann/-frau, Hauptfeuerwehrmann/-frau.
+Quelle: S. 88, Nr. 244
+
+ID: fla-g-245
+Typ: Freitext
+Frage: Wie lauten die Chargendienstgrade der Freiwilligen Feuerwehr?
+Antwort: Löschmeister, Oberlöschmeister, Hauptlöschmeister, Brandmeister, Oberbrandmeister, Hauptbrandmeister.
+Quelle: S. 88, Nr. 245
+
+## Abschnitt: Länderspezifische Fragen – Steiermark
+
+ID: fla-g-246
+Typ: Freitext
+Frage: Welcher Voraussetzung bedarf es zur Aufnahme in eine Freiwillige Feuerwehr?
+Antwort:
+  - Landesgesetzlich bestimmtes Mindest- und Höchstalter
+  - Feuerwehrdiensttauglichkeit
+  - Unbescholtenheit
+Quelle: S. 89, Nr. 246
+
+ID: fla-g-247
+Typ: Freitext
+Frage: Welche öffentlichen Aufgaben hat die Feuerwehr?
+Antwort: Den Feuerwehren obliegen die Bekämpfung und Mitwirkung bei der Verhütung von Bränden und der Abwehr sonstiger Gefahren örtlicher und überörtlicher Natur, die der Allgemeinheit, der einzelnen Person, der Umwelt, Sachen oder Tieren droht.
+Quelle: S. 89, Nr. 247
+
+ID: fla-g-248
+Typ: Freitext
+Frage: Welche rechtliche Stellung haben die Feuerwehren in der Steiermark?
+Antwort: Die Freiwilligen Feuerwehren sind Körperschaften öffentlichen Rechtes, die Berufsfeuerwehren sind Einrichtungen der Gemeinden und die Betriebsfeuerwehren Einrichtungen der Betriebe.
+Quelle: S. 89, Nr. 248
+
+ID: fla-g-249
+Typ: Freitext
+Frage: Wozu dient eine Einsatzsofortmeldung?
+Antwort: Eine Einsatzsofortmeldung wird im Zuge des Einsatzverlaufes an die Florianstation abgesetzt, um genaue Einsatzadresse, Einsatzgrund und eingesetzte Kräfte zu melden. Weiters kann über die Einsatzsofortmeldung eine Nachalarmierung durchgeführt werden.
+Quelle: S. 89, Nr. 249
+
+ID: fla-g-250
+Typ: Freitext
+Frage: Wem ist der Feuerwehrkommandant für die Schlagkraft seiner Feuerwehr verantwortlich?
+Antwort: Dem Bürgermeister.
+Quelle: S. 89, Nr. 250
+
+ID: fla-g-251
+Typ: Freitext
+Frage: Wann ist der Voranschlag einer Feuerwehr zu erstellen?
+Antwort: Der Voranschlag muss bis spätestens zwei Monate vor Beginn des Haushaltsjahres der Gemeinde übergeben werden.
+Quelle: S. 89, Nr. 251
+
+ID: fla-g-252
+Typ: Freitext
+Frage: Wem obliegt die Besorgung der örtlichen Feuer- und Katastrophenpolizei?
+Antwort: Die Besorgung der Aufgaben der örtlichen Feuer- und Katastrophenpolizei obliegt der Gemeinde. Zur Besorgung dieser Aufgaben hat sich die Gemeinde einer Feuerwehr zu bedienen.
+Quelle: S. 90, Nr. 252
+
+ID: fla-g-253
+Typ: Freitext
+Frage: Kann ein örtlich zuständiger Abschnitts- oder Bereichskommandant die Einsatzleitung übernehmen?
+Antwort: Ja. Bei Ereignissen von überörtlicher Bedeutung oder bei Einsätzen, bei denen mehrere Feuerwehren beteiligt sind – soweit ein zwingender Handlungsbedarf besteht.
+Quelle: S. 90, Nr. 253
+
+ID: fla-g-254
+Typ: Freitext
+Frage: Wie lange dauert eine Funktionsperiode des Feuerwehrkommandanten?
+Antwort: Die Funktionsperiode des gewählten Feuerwehrkommandanten dauert 5 Jahre.
+Quelle: S. 90, Nr. 254
+
+ID: fla-g-255
+Typ: Freitext
+Frage: Wie oft und wann ist die Wehrversammlung abzuhalten?
+Antwort: Mindestens einmal im Jahr, in den ersten drei Monaten.
+Quelle: S. 90, Nr. 255
+
+ID: fla-g-256
+Typ: Freitext
+Frage: Wie viele Mitglieder einer Feuerwehr müssen bei der Wehrversammlung anwesend sein, damit die Beschlussfähigkeit gegeben ist?
+Antwort: Mindestens die Hälfte der Stimmberechtigten muss anwesend sein.
+Quelle: S. 90, Nr. 256
+
+ID: fla-g-257
+Typ: Freitext
+Frage: Von wem wird der Feuerwehrkommandant gewählt?
+Antwort: Von den stimmberechtigten Mitgliedern mit Ausnahme der Feuerwehrjugend.
+Quelle: S. 90, Nr. 257
+
+ID: fla-g-258
+Typ: Freitext
+Frage: Wer führt bei der Wahl des Feuerwehrkommandanten den Vorsitz?
+Antwort: Der Bereichsfeuerwehrkommandant, der Bereichsfeuerwehrkommandant-Stellvertreter oder ein vom Bereichsfeuerwehrkommandanten beauftragter Abschnittsfeuerwehrkommandant.
+Quelle: S. 90, Nr. 258
+
+ID: fla-g-259
+Typ: Freitext
+Frage: Welcher Bestätigung bedarf die Wahl des Ortsfeuerwehrkommandanten?
+Antwort: Die Wahl des Ortsfeuerwehrkommandanten bedarf der Bestätigung des Bürgermeisters.
+Quelle: S. 90, Nr. 259
+
+ID: fla-g-260
+Typ: Freitext
+Frage: Kann die Bestätigung einer Wahl versagt werden?
+Antwort: Die Bestätigung darf nur versagt werden, wenn die Wahl nicht ordnungsgemäß durchgeführt wurde oder die geforderten Voraussetzungen nicht gegeben sind.
+Quelle: S. 91, Nr. 260
+
+ID: fla-g-261
+Typ: Freitext
+Frage: Ist die Wiederwahl eines Feuerwehrkommandanten zulässig?
+Antwort: Ja. Eine Wiederwahl ist zulässig, wenn die erforderlichen gesetzlichen Voraussetzungen erfüllt sind.
+Quelle: S. 91, Nr. 261
+
+ID: fla-g-262
+Typ: Freitext
+Frage: Welche Aufgabe hat der Feuerwehrausschuss?
+Antwort: Der Feuerwehrausschuss unterstützt den Feuerwehrkommandanten bei der Durchführung seiner Aufgaben.
+Quelle: S. 91, Nr. 262
+
+ID: fla-g-263
+Typ: Freitext
+Frage: Wer ernennt die Mitglieder des Feuerwehrausschusses?
+Antwort: Funktionäre und Dienstgrade mit Ausnahme des OBI werden vom Feuerwehrkommandanten ernannt und abberufen. Mit dem Erlöschen der Funktionsperiode des Kommandanten scheiden sie in jedem Fall aus dem Feuerwehrausschuss aus.
+Quelle: S. 91, Nr. 263
+
+ID: fla-g-264
+Typ: Freitext
+Frage: Wer sind die Organe einer Freiwilligen Feuerwehr?
+Antwort: Der Feuerwehrkommandant, der Stellvertreter, der Feuerwehrausschuss, die Wehrversammlung, Wahlversammlung.
+Quelle: S. 91, Nr. 264
+
+ID: fla-g-265
+Typ: Freitext
+Frage: Wer gehört dem Feuerwehrausschuss an?
+Antwort: Der Feuerwehrkommandant, der Stellvertreter, der Kassier, der Schriftführer und die bestellten Zugs- und Gruppenkommandanten.
+Quelle: S. 91, Nr. 265
+
+ID: fla-g-266
+Typ: Freitext
+Frage: Wie oft hat der Feuerwehrausschuss zu einer Sitzung zusammenzutreten?
+Antwort: Mindestens einmal vierteljährlich sowie bei Bedarf.
+Quelle: S. 91, Nr. 266
+
+ID: fla-g-267
+Typ: Freitext
+Frage: Können beratende Mitglieder dem Feuerwehrausschuss beigezogen werden?
+Antwort: Ja. Sonderbeauftragte (z.B. Jugendbeauftragter, Funkbeauftragter,…)
+Quelle: S. 91, Nr. 267
+
+ID: fla-g-268
+Typ: Freitext
+Frage: Welche Dienstgrade können nur nach erfolgreicher Absolvierung von Lehrgängen an der Feuerwehr- und Zivilschutzschule Steiermark erlangt werden?
+Antwort: Alle Dienstgrade vom Hauptfeuerwehrmann aufwärts.
+Quelle: S. 92, Nr. 268
+
+ID: fla-g-269
+Typ: Freitext
+Frage: Wovon ist die Ernennung von Dienstgraden abhängig?
+Antwort:
+  a) von der aktiven Dienstzeit
+  b) vom erfolgreichen Besuch des vorgeschriebenen Lehrganges
+  c) vom Vorhandensein eines entsprechenden Planpostens
+Quelle: S. 92, Nr. 269
+
+ID: fla-g-270
+Typ: Freitext
+Frage: Von wem ist die Feuerwehrmitgliedskarte zu beantragen?
+Antwort:
+  Die Feuerwehrmitgliedskarte ist von der jeweiligen Feuerwehr zu beantragen.
+  Diese ist der Mitgliederausweis des Feuerwehrmitgliedes.
+Quelle: S. 92, Nr. 270
+
+ID: fla-g-271
+Typ: Freitext
+Frage: Wer ist zur Wahl des Bereichsfeuerwehrkommandanten wahlberechtigt?
+Antwort:
+  - der Bereichsfeuerwehrkommandant
+  - der Bereichsfeuerwehrkommandant-Stellvertreter
+  - die Abschnittsfeuerwehrkommandanten
+  - die Feuerwehrkommandanten und Feuerwehrkommandanten-Stellvertreter
+  - sowie die Betriebsfeuerwehrkommandanten und die Betriebsfeuerwehrkommandanten-Stellvertreter
+Quelle: S. 92, Nr. 271
+
+ID: fla-g-272
+Typ: Freitext
+Frage: Wer gehört dem Bereichsfeuerwehrausschuss an?
+Antwort:
+  - der Bereichsfeuerwehrkommandant
+  - der Bereichsfeuerwehrkommandant-Stellv.
+  - die Abschnittskommandanten
+  - der Kassier
+  - der Schriftführer
+  - und je ein Kommandant der Berufs- und Betriebsfeuerwehren, die von den Kommandanten namhaft zu machen sind.
+Quelle: S. 92, Nr. 272
+
+ID: fla-g-273
+Typ: Freitext
+Frage: Wer ist zur Wahl des Abschnittsfeuerwehrkommandanten wahlberechtigt?
+Antwort:
+  - der Abschnittsfeuerwehrkommandant
+  - die Feuerwehrkommandanten und Feuerwehrkommandanten-Stellvertreter
+  - die Betriebsfeuerwehrkommandanten und Betriebsfeuerwehrkommandanten-Stellvertreter
+Quelle: S. 93, Nr. 273
+
+ID: fla-g-274
+Typ: Freitext
+Frage: Wie lange dauert die Funktionsperiode des Bereichsfeuerwehrkommandanten?
+Antwort: Die Funktionsperiode des Bereichsfeuerwehrkommandanten dauert von der Bestätigung seiner Wahl bis zur Bestätigung des bei der darauffolgenden Wahl neu gewählten Bereichsfeuerwehrkommandanten. Die gewählte Funktion erlischt jedoch vorzeitig mit dem Ausscheiden aus dem aktiven Feuerwehrdienst, spätestens aber mit dem Ablauf des 65. Lebensjahres des Gewählten. Die Funktionsperiode endet auch vorzeitig bei Zurücklegung der Funktion durch den Gewählten.
+Quelle: S. 93, Nr. 274
+
+ID: fla-g-275
+Typ: Freitext
+Frage: Wie lange dauert die Funktionsperiode des Abschnittskommandanten?
+Antwort: Die Funktionsperiode des Abschnittsfeuerwehrkommandanten dauert von der Bestätigung seiner Wahl bis zur Bestätigung des bei der darauffolgenden Wahl neu gewählten Abschnittsfeuerwehrkommandanten. Die gewählte Funktion erlischt jedoch vorzeitig mit dem Ausscheiden aus dem aktiven Feuerwehrdienst, spätestens aber mit dem Ablauf des 65. Lebensjahres des Gewählten. Die Funktionsperiode endet auch vorzeitig bei Zurücklegung der Funktion durch den Gewählten.
+Quelle: S. 93, Nr. 275
+
+ID: fla-g-276
+Typ: Freitext
+Frage: Welcher Bestätigung bedarf der Bereichsfeuerwehrkommandant?
+Antwort: Die Wahl des Bereichsfeuerwehrkommandanten bedarf der Bestätigung der Bezirksverwaltungsbehörde.
+Quelle: S. 93, Nr. 276
+
+ID: fla-g-277
+Typ: Freitext
+Frage: Wer ist zu Wahl des Landesfeuerwehrkommandanten wahlberechtigt?
+Antwort:
+  - der Landesfeuerwehrkommandant
+  - der Landesfeuerwehrkommandant-Stellvertreter
+  - die Bereichsfeuerwehrkommandanten
+  - die Bereichsfeuerwehrkommandanten-Stellvertreter
+  - die Abschnittsfeuerwehrkommandanten
+  - ein Vertreter der Berufsfeuerwehr
+  - ein Vertreter der Betriebsfeuerwehren
+Quelle: S. 93, Nr. 277
+
+ID: fla-g-278
+Typ: Freitext
+Frage: Mit welchem Alter kann man der Feuerwehr beitreten?
+Antwort: In die Feuerwehrjugend kann man frühestens nach Vollendung des 10. Lebensjahres eintreten, in den Aktivstand nach Vollendung des 15. Lebensjahres.
+Quelle: S. 94, Nr. 278
+
+ID: fla-g-279
+Typ: Freitext
+Frage: Welche Frist ist bei der Meldung eines Unfalles einzuhalten?
+Antwort: Es ist eine Frist von fünf Tagen einzuhalten.
+Quelle: S. 94, Nr. 279
+
+ID: fla-g-280
+Typ: Freitext
+Frage: Wann ist der Neueintritt einer Feuerwehr in die Kollektiv-Unfallversicherung möglich?
+Antwort: Jederzeit, die Berechnung der Prämie erfolgt anteilig nach gewählter Variante für den entsprechenden Zeitraum.
+Quelle: S. 94, Nr. 280
+
+ID: fla-g-281
+Typ: Freitext
+Frage: Für welchen Zeitraum ist der Erhalt eines Taggeldes aus dem Hilfsschatz oder aus der Kollektiv-Unfallversicherung höchstens möglich?
+Antwort: Der Erhalt des Taggeldes ist für einen Zeitraum von höchstens 120 Tagen möglich.
+Quelle: S. 94, Nr. 281
+
+ID: fla-g-282
+Typ: Freitext
+Frage: Welchen Zweck hat die 34. Novelle zum Allgemeinen Sozialversicherungsgesetz?
+Antwort: Durch eine von der Landesregierung abgeschlossene Zusatzversicherung ist eine Erhöhung der Bemessungsgrundlage gegeben.
+Quelle: S. 94, Nr. 282
+
+ID: fla-g-283
+Typ: Freitext
+Frage: Was ist bei einem Unfall mit tödlichem Ausgang zu veranlassen?
+Antwort: Bei einem Unfall mit tödlichem Ausgang ist der Landesfeuerwehrverband Sofort telefonisch oder per Fax zu verständigen.
+Quelle: S. 94, Nr. 283
+
+ID: fla-g-284
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe: Die Dienstgrade/Abzeichen werden auf der bei der Prüfung vorgelegten Tafel gezeigt – das Dokument enthält keine Abbildung der Lösung.
+Frage: Zeigen Sie auf der vorgelegten Dienstgradtafel des Fachdienstes:
+Antwort: Löschmeister – Brandmeister – Hauptbrandinspektor
+Quelle: S. 94, Nr. 284
+
+ID: fla-g-285
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe: Die Dienstgrade/Abzeichen werden auf der bei der Prüfung vorgelegten Tafel gezeigt – das Dokument enthält keine Abbildung der Lösung.
+Frage: Zeigen Sie auf der vorgelegten Dienstgradtafel folgende Dienstgrade:
+Antwort: Feuerwehrarzt – Feuerwehrkurat – Landesbranddirektor
+Quelle: S. 94, Nr. 285
+
+ID: fla-g-286
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe: Die Dienstgrade/Abzeichen werden auf der bei der Prüfung vorgelegten Tafel gezeigt – das Dokument enthält keine Abbildung der Lösung.
+Frage: Zeigen Sie auf der vorgelegten Tafel:
+Antwort: Kassier – Atemschutz und Körperschutz – Sanität
+Quelle: S. 94, Nr. 286
+
+ID: fla-g-287
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe: Die Dienstgrade/Abzeichen werden auf der bei der Prüfung vorgelegten Tafel gezeigt – das Dokument enthält keine Abbildung der Lösung.
+Frage: Zeigen Sie auf der vorgelegten Tafel:
+Antwort: Apotheker – Ausbildung – EDV
+Quelle: S. 95, Nr. 287
+
+ID: fla-g-288
+Typ: Freitext
+Status: ungeklärt
+Grund: Praktische Aufgabe: Die Dienstgrade/Abzeichen werden auf der bei der Prüfung vorgelegten Tafel gezeigt – das Dokument enthält keine Abbildung der Lösung.
+Frage: Zeigen Sie auf der vorgelegten Tafel:
+Antwort: Presse – Strahlenschutz – Psychologe
+Quelle: S. 95, Nr. 288
+
+ID: fla-g-289
+Typ: Freitext
+Frage: Wie endet die Mitgliedschaft bei der Freiwilligen Feuerwehr?
+Antwort: Durch Tod, Austritt oder Ausschluss.
+Quelle: S. 95, Nr. 289
+
+ID: fla-g-290
+Typ: Freitext
+Frage: Innerhalb welcher Zeit hat ein neu gewählter Feuerwehrkommandant bzw. Feuerwehrkommandant-Stellvertreter die erforderlichen Lehrgänge an der Feuerwehr- und Zivilschutzschule Steiermark zu absolvieren?
+Antwort: Innerhalb von zwei Jahren muss der Gewählte den Kommandantenlehrgang mit Erfolg absolviert haben.
+Quelle: S. 95, Nr. 290
+
+ID: fla-g-291
+Typ: Freitext
+Frage: Welche wichtige Aufgabe hat der Verwaltungsdienst der Feuerwehr?
+Antwort: Ausführung aller schriftlichen Arbeiten wie Mitgliederverzeichnis, Statistik, Protokollführung, Einsatzberichte, Kassenführung usw.
+Quelle: S. 95, Nr. 291
+
+ID: fla-g-292
+Typ: Freitext
+Frage: Wem obliegt die Anordnung der Hilfeleistung?
+Antwort:
+  Die Anordnung der Hilfeleistung zur Abwehr von Gefahren im Rahmen der örtlichen Feuer- und Katastrophenpolizei obliegt dem Bürgermeister.
+  Solange Anordnungen des Bürgermeisters nicht getroffen werden, sind unaufschiebbare Maßnahmen von den beauftragten Organen der Feuerwehr zu treffen.
+Quelle: S. 95, Nr. 292
+
+ID: fla-g-293
+Typ: Freitext
+Frage: Was besagt das Tragen eines Funktions- bzw. Verwendungsabzeichens auf der Feuerwehruniform?
+Antwort: Es besagt, dass der Träger die spezielle Ausbildung, die damit verbunden ist, mit Erfolg absolviert hat.
+Quelle: S. 95, Nr. 293
+
+ID: fla-g-294
+Typ: Freitext
+Frage: Wie lautet die Gelöbnisformel?
+Antwort: Ich gelobe, meine freiwillig übernommenen Pflichten als Feuerwehrmann pünktlich und gewissenhaft zu erfüllen, meinen Vorgesetzten gehorsam und allen ein treuer Kamerad zu sein.
+Quelle: S. 96, Nr. 294
+
+ID: fla-g-295
+Typ: Freitext
+Frage: Welche Maßnahmen sind nach dem Einrücken in das Feuerwehrhaus bei Einsatzende zu veranlassen?
+Antwort: Einrückemeldung absetzen, Einsatzbereitschaft herstellen, Hygienemaßnahmen.
+Quelle: S. 96, Nr. 295
+
+ID: fla-g-296
+Typ: Freitext
+Frage: Für welche Brandflächen sind die verschiedenen Gerätegrößen von Trockenlöschgeräten zu bemessen?
+Antwort:
+  6 kg Trockenlöscher ca. 2-3 m2
+  12 kg Trockenlöscher ca. 3-5 m2
+  50 kg fahrbares Trockenlöschgerät ca. 10-15 m2
+Quelle: S. 96, Nr. 296
+
+ID: fla-g-297
+Typ: Freitext
+Frage: Was ist eine KHD-Bereitschaft?
+Antwort: Die KHD-Bereitschaft ist die führungs- und versorgungsmäßige Zusammenfassung mehrerer KHD-Züge im Bereich eines Bereichsfeuerwehrkommandos.
+Quelle: S. 96, Nr. 297
+
+ID: fla-g-298
+Typ: Freitext
+Frage: Was bedeutet die AIRBAG Regel?
+Antwort:
+  A: Abstand 90-60-30
+  I: Innenraum erkunden
+  R: Rettungskräfte warnen
+  B: Batteriemanagement
+  A: Abnehmen der Innenverkleidung
+  G: Gefahren an Komponenten
+Quelle: S. 96, Nr. 298
+
+ID: fla-g-299
+Typ: Freitext
+Frage: Welche Löschmittel werden beim 3-fachen Brandschutz eingesetzt?
+Antwort: Der 3-fache Brandschutz besteht aus Wasser, Löschschaum und Löschpulver.
+Quelle: S. 96, Nr. 299
+
+ID: fla-g-300
+Typ: Freitext
+Frage: Müssen der Betriebsfeuerwehrkommandant oder der Betriebsfeuerwehrkommandant-Stellvertreter gewählt werden?
+Antwort: Nein, der Betriebsfeuerwehrkommandant und der Betriebsfeuerwehrkommandant-Stellvertreter können auch vom Betriebsinhaber ernannt werden.
+Quelle: S. 96, Nr. 300

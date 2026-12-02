@@ -3,6 +3,7 @@ import { Box, useMediaQuery, useTheme } from "@mui/material";
 import { NavLink, Link as RouterLink, useLocation } from "react-router";
 import { motion, useReducedMotion } from "motion/react";
 import { useAPI } from "../../common/context/DataContext";
+import AnimatedLogo from "./AnimatedLogo";
 import { HEADER_HEIGHT, NAV_CORNER, NAV_ITEMS } from "../../config/navigation";
 import { brand, NAV_BACKGROUND } from "../../theme";
 import Presence from "../motion/Presence";
@@ -212,15 +213,13 @@ const Header: React.FC = () => {
                             "&:focus-visible": { outline: `3px solid ${brand.gold}`, outlineOffset: 4 },
                         }}
                     >
-                        <Box
-                            component="img"
-                            src="/01_logo_white.svg"
-                            alt=""
-                            sx={{ height: { xs: 54, sm: 58, md: 74 }, width: "auto", display: "block" }}
-                        />
+                        {/* Logo mit aufsteigendem Rauch - gleiche Größe wie vorher das <img>. */}
+                        <AnimatedLogo sx={{ height: { xs: 54, sm: 58, md: 74 }, width: "auto" }} />
                     </Box>
 
-                    {/* Hauptpunkte - nur geschlossen sichtbar. */}
+                    {/* Hauptpunkte - nur geschlossen sichtbar; entfällt, solange
+                        kein Punkt für die Leiste markiert ist (navigation.ts). */}
+                    {barItems.length > 0 && (
                     <Box
                         component={motion.nav}
                         aria-label="Hauptnavigation"
@@ -295,6 +294,7 @@ const Header: React.FC = () => {
                             ))}
                         </Box>
                     </Box>
+                    )}
 
                     {/* Events: immer sichtbar, unabhängig vom Menü. */}
                     <EventsTab />

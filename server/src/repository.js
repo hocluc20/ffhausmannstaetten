@@ -464,7 +464,7 @@ const SETTING_DEFAULTS = {
   // "1" = Seite ist oeffentlich sichtbar, "0" = ausgeblendet.
   "pages.membersVisible": "1",
   "stats.members": "104",
-  "stats.vehicles": "5",
+  "stats.vehicles": "4",
   "stats.foundedYear": "1889",
 };
 

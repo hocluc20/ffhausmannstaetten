@@ -107,6 +107,18 @@ const Impressum: React.FC = () => {
                                 </Typography>
 
                                 <Typography variant="body1" sx={{ mb: 2 }}>
+                                    <strong>Hosting:</strong> Die Website läuft auf einem Server der
+                                    netcup GmbH (Karlsruhe, Deutschland) in einem Rechenzentrum in
+                                    der Europäischen Union. Mit netcup besteht ein
+                                    Auftragsverarbeitungsvertrag nach Art. 28 DSGVO. Beim Aufruf
+                                    verarbeitet der Server Ihre IP-Adresse, um die Seite
+                                    auszuliefern und vor Überlastung und Angriffen zu schützen
+                                    (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO). Sie wird
+                                    nur kurzzeitig im Arbeitsspeicher gehalten (höchstens 15
+                                    Minuten) und nicht in Protokolldateien gespeichert.
+                                </Typography>
+
+                                <Typography variant="body1" sx={{ mb: 2 }}>
                                     <strong>Keine Weitergabe:</strong> Es werden keine
                                     personenbezogenen Daten erhoben, gespeichert oder an Dritte
                                     weitergegeben. Es findet keine Analyse des Nutzungsverhaltens

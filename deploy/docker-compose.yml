@@ -1,0 +1,65 @@
+# Produktion: Website (Caddy) + Backend (Node/SQLite) auf einem Server.
+# Variablen (DOMAIN, ACME_EMAIL, ...) stehen in deploy/.env - Vorlage: .env.example.
+# Anleitung: DEPLOY.md
+
+name: ff-website
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  api:
+    build: ../server
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      # Caddy ist der einzige Proxy davor - liefert echte Client-IPs und HTTPS-Status.
+      FF_TRUST_PROXY: "1"
+      FF_PUBLIC_URL: https://${DOMAIN:?DOMAIN fehlt in deploy/.env}
+      # Website und API liegen auf derselben Adresse.
+      FF_CORS_ORIGIN: https://${DOMAIN}
+      FF_DATA_DIR: /app/data
+    volumes:
+      # Datenbank, Uploads, Original-Bilder, DB-Sicherungen - ausserhalb des
+      # Programmordners, damit ein Update sie nie beruehrt.
+      - ${FF_HOST_DATA:-/var/lib/ff-website/data}:/app/data
+    networks: [web]
+    logging: *logging
+
+  web:
+    build:
+      context: ..
+      dockerfile: deploy/web.Dockerfile
+      args:
+        SITE_URL: https://${DOMAIN}
+        API_BASE: https://${DOMAIN}/wp-json/wp/v2
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp" # HTTP/3
+    environment:
+      DOMAIN: ${DOMAIN}
+      ACME_EMAIL: ${ACME_EMAIL:?ACME_EMAIL fehlt in deploy/.env}
+    volumes:
+      # Zertifikate - bleiben bei Updates erhalten (sonst Let's-Encrypt-Limits).
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [web]
+    logging: *logging
+
+volumes:
+  caddy_data:
+  caddy_config:
+
+networks:
+  # Fester Name, damit sich spaeter das Planspiel anschliessen kann.
+  web:
+    name: ff-web

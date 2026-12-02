@@ -1,0 +1,978 @@
+# Feuerwehrjugend-Leistungsabzeichen (FJLA) – Gold
+# Durchführungsbestimmung FJLA Gold des LFV Steiermark (DB-5.9/197-2026 vom 25.03.2024, Stand 09/26):
+# 12.5 Erste Hilfe – 20 Fragen (Mehrfachauswahl: alle unterstrichenen Antworten sind richtig),
+# 12.6 Planspiele „Die Gruppe im Einsatz“ – Teil 1, sechs Beispiele mit je 7 Fragen (Lösungsbild: Darstellung des Beispiels),
+# 12.7 Theoretische Prüfung – Fragenkatalog mit 45 Fragen.
+# Die Lückentexte zum Technischen Einsatz (Teil 2) sind als „ungeklärt“ vermerkt (keine Lösung im Dokument).
+# Format und Regeln: siehe README.md in diesem Ordner.
+
+## Abschnitt: Erste Hilfe
+
+ID: fjla-eh-01
+Typ: Mehrfachauswahl
+Frage: Welche Erste-Hilfe-Ausrüstung schützt den Helfer vor Infektionen?
+A: Beatmungstuch
+B: Einmalhandschuhe
+C: Taschentuch
+D: Warnblinkanlage
+Richtig: A, B
+Quelle: S. 33, Nr. 1
+
+ID: fjla-eh-02
+Typ: Mehrfachauswahl
+Frage: Nennen Sie Möglichkeiten einer raschen Rettung aus der Gefahrenzone (Crash-Rettung)?
+A: Rautegriff
+B: Wegziehen
+C: Ast-Trage
+D: Tragegurt
+Richtig: A, B
+Quelle: S. 33, Nr. 2
+
+ID: fjla-eh-03
+Typ: Mehrfachauswahl
+Frage: Welche Beschwerden erhärten den Verdacht auf Herzinfarkt?
+A: Kopfschmerzen und Ohrensausen
+B: Atemnot und Engegefühl im Brustbereich
+C: Stechende und brennende Schmerzen in der Herzgegend
+D: Vernichtungsgefühl und Todesangst
+Richtig: B, C, D
+Quelle: S. 33, Nr. 3
+
+ID: fjla-eh-04
+Typ: Mehrfachauswahl
+Frage: Welche Beschwerden erhärten den Verdacht auf Schlaganfall?
+A: Halbseitslähmung, Gesichtslähmung
+B: Querschnittslähmung
+C: Akute Bauchschmerzen
+D: Hängender Mundwinkel, Sprachstörung, Bewusstseinsstörung
+Richtig: A, D
+Quelle: S. 33, Nr. 4
+
+ID: fjla-eh-05
+Typ: Mehrfachauswahl
+Frage: Welche Erste-Hilfe-Maßnahmen sind bei einem Sonnenstich oder Hitzschlag durchzuführen?
+A: Betroffenen an einen kühlen/schattigen Ort bringen, mit kalten, feuchten Tüchern kühlen
+B: Lagerung mit erhöhtem Oberkörper, beengende Kleidungsstücke öffnen bzw. entfernen.
+C: Notruf
+D: Den Betroffenen nicht bewegen
+Richtig: A, B, C
+Quelle: S. 33, Nr. 5
+
+ID: fjla-eh-06
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die Erste-Hilfe-Maßnahmen zur Schockbekämpfung:
+A: Rasche, exakte Blutstillung, Wundversorgung, schmerzfreie Lagerung
+B: Zudecken des Verletzten, Frischluftzufuhr in geschlossenen Räumen, guten Zuspruch und Beruhigen, für Ruhe sorgen
+C: Öffnen beengender Kleidungsstücke
+D: Anhalten des Verletzten zu ruhiger, langsamer Atmung
+Richtig: A, B, C, D
+Quelle: S. 33, Nr. 6
+
+ID: fjla-eh-07
+Typ: Mehrfachauswahl
+Frage: Nenne die allgemeinen Erste-Hilfe-Maßnahmen bei Knochen- und Gelenksverletzungen:
+A: Bei offenen Verletzungen keimfreien Verband anlegen und bei Schwellungen kalte Umschläge
+B: Beengende Kleidungsstücke über der Verletzung lockern
+C: Ruhigstellung
+D: Schockbekämpfung und Notruf
+Richtig: A, B, C, D
+Quelle: S. 34, Nr. 7
+
+ID: fjla-eh-08
+Typ: Mehrfachauswahl
+Frage: Nennen Sie mögliche Kennzeichen bei Verdacht auf eine Wirbelsäulenverletzung
+A: Kribbeln oder Gefühllosigkeit in Armen und Beinen
+B: Krampfanfälle
+C: Schmerzen im Rückenbereich, gegebenenfalls Unvermögen, sich aufzurichten bzw. die Beine zu bewegen
+D: Lähmungserscheinungen, Atemnot
+Richtig: A, C, D
+Quelle: S. 34, Nr. 8
+
+ID: fjla-eh-09
+Typ: Mehrfachauswahl
+Frage: Woran erkennst du eine Knochen- und Gelenksverletzung?
+A: Schmerzen, Schwellung, Schonhaltung
+B: abnorme Stellung
+C: vermehrte Beweglichkeit
+D: Bewegungsunfähigkeit oder Bewegungseinschränkung
+Richtig: A, B, D
+Quelle: S. 34, Nr. 9
+
+ID: fjla-eh-10
+Typ: Mehrfachauswahl
+Frage: Nenne die lebensbedrohlichen Folgen eines Schocks:
+A: Kreislaufversagen
+B: Sehstörungen
+C: Bewusstlosigkeit
+D: Tod
+Richtig: A, C, D
+Quelle: S. 34, Nr. 10
+
+ID: fjla-eh-11
+Typ: Mehrfachauswahl
+Frage: Nenne die Zeichen eines im Schockzustand befindlichen Person:
+A: Blasse, kalte, schweißige Haut
+B: Fieber im septischen Schock möglich
+C: Teilnahmslosigkeit oder im Gegenteil eine auffallende Unruhe
+D: Kann nur vom Rettungssanitäter oder Notfallsanitäter festgestellt werden
+Richtig: A, B, C
+Quelle: S. 34, Nr. 11
+
+ID: fjla-eh-12
+Typ: Mehrfachauswahl
+Frage: Warum ist eine schwere Verbrennung abhängig von der Ausdehnung lebensbedrohlich?
+A: Blutverlust
+B: Sauerstoffmangel durch Ausfall der Hautatmung
+C: Auflösung der roten Blutkörperchen (Erythrozyten)
+D: Verbrennungsschock, Infektionsgefahr
+Richtig: D
+Quelle: S. 34, Nr. 12
+
+ID: fjla-eh-13
+Typ: Mehrfachauswahl
+Frage: In welche Lage ist eine bewusstlose Person zu bringen?
+A: Stabile Seitenlage zum Freihalten der Atemwege
+B: Auf den Rücken mit überstrecktem Kopf zur Erleichterung der Atmung
+C: Flache Rückenlagerung und Beine hoch lagern
+D: Erhöhter Oberkörper - ist die optimale Lagerung
+Richtig: A
+Quelle: S. 34, Nr. 13
+
+ID: fjla-eh-14
+Typ: Mehrfachauswahl
+Frage: Nennen Sie die wichtigsten Lebensfunktionen:
+A: Bewusstsein, Atmung und Kreislauf
+B: Essen und Trinken
+C: Wärmehaushalt, Säure-Basen-Haushalt und Stoffwechsel
+D: Sauerstoff und Wasser
+Richtig: A
+Quelle: S. 35, Nr. 14
+
+ID: fjla-eh-15
+Typ: Mehrfachauswahl
+Frage: Nenne die Erste-Hilfe-Maßnahmen (=lebensrettende Sofortmaßnahmen) bei einem Atem-Kreislauf-Stillstand:
+A: Zweimalige Beatmung und danach den Notfallpatienten in die stabile Seitenlage bringen
+B: Notruf - um rasch einen Defibrillator am Notfallort zur Verfügung zu haben, fehlende Atmung und Kreislauf durch Herzdruckmassage und Beatmung ersetzen.
+C: Zeigt die Person während der Durchführung der Maßnahmen eine normale Atmung, so ist er in die stabile Seitenlage zu bringen.
+D: Diese Maßnahmen werden, bis zur Übernahme der Reanimation durch eine Ablösemannschaft oder einem Rettungsdienst durchgeführt.
+Richtig: B, C, D
+Quelle: S. 35, Nr. 15
+
+ID: fjla-eh-16
+Typ: Mehrfachauswahl
+Frage: Welche Symptome zeigt eine "bewusstlose Person"?
+A: Atemzeichen fehlen, Bewusstsein fehlt
+B: Atem- und Kreislaufzeichen feststellbar, reagiert auf Ansprechen
+C: Bewusstsein fehlt, normale Atemzeichen eindeutig feststellbar
+D: Atemzeichen feststellbar, Bewusstseinslage kann durch den Ersthelfer nicht überprüft werden
+Richtig: C
+Quelle: S. 35, Nr. 16
+
+ID: fjla-eh-17
+Typ: Mehrfachauswahl
+Frage: Wie ist die Kontrolle des Bewusstseins durchzuführen?
+A: Person massieren, Schmerzreiz setzen
+B: Person laut ansprechen, berühren, sanftes schütteln an der Schulter
+C: Pupillenreflexe der Person mit einer Taschenlampe überprüfen
+D: Bewusstsein kann nicht festgestellt werden.
+Richtig: B
+Quelle: S. 35, Nr. 17
+
+ID: fjla-eh-18
+Typ: Mehrfachauswahl
+Frage: Wie oft atmet ein Erwachsener (=Atemzüge) pro Minute im Ruhezustand?
+A: ca. 25 mal pro Minute
+B: ca. 12 mal pro Minute
+C: ca. 40 mal pro Minute
+D: ca. 5 mal pro Minute
+Richtig: B
+Quelle: S. 35, Nr. 18
+
+ID: fjla-eh-19
+Typ: Mehrfachauswahl
+Frage: Wie oft muss die Herzdruckmassage (Frequenz) pro Minute bei einer Erwachsenen Person durchgeführt werden?
+A: 100–120 mal pro Minute
+B: etwa 70-mal pro Minute bis max. 90-mal pro Minute
+C: 60-mal pro Minute
+D: 50-mal pro Minute
+Richtig: A
+Quelle: S. 35, Nr. 19
+
+ID: fjla-eh-20
+Typ: Mehrfachauswahl
+Frage: Nenne die Erste Hilfe Maßnahmen, die nach einem Biss einer heimischen Giftschlange durchzuführen sind:
+A: Verletzten Körperteil ruhigstellen, warme Umschläge auf die Bissstelle, Schockbekämpfung Basismaßnahmen
+B: Verletzten Körperteil ruhigstellen, kalte Umschläge auf die Bissstelle, Schockbekämpfung Notruf
+C: Verletzten Körperteil heftig bewegen lassen, kalte Umschläge auf die Bissstelle, Schockbekämpfung, Transport durchführen
+D: Bisswunde aussaugen, Gliedmaßen abbinden, kalte Umschläge auf die Bissstelle, Schockbekämpfung, Transport ins Krankenhaus veranlassen
+Richtig: B
+Quelle: S. 36, Nr. 20
+
+## Abschnitt: Planspiel Löscheinsatz – 1. Beispiel
+
+ID: fjla-ps-1-1
+Typ: Freitext
+Frage: Wie ist eine Löschgruppe aufgebaut und welche taktischen Zeichen tragen sie?
+Antwort: 1:8, GK, ME, MA, Angriffstrupp rote Zeichen, Wassertrupp blaue Zeichen, Schlauchtrupp gelbe Zeichen
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-1.webp 900x678
+Quelle: S. 41, 1. Beispiel, Nr. 1
+
+ID: fjla-ps-1-2
+Typ: Freitext
+Frage: Welche Aufgaben hat der Gruppenkommandant?
+Antwort:
+  führt die Gruppe,
+  führt die Erkundung durch,
+  gibt die erforderlichen Befehle und Kommandos,
+  weist seine Gruppe an der Einsatzstelle ein,
+  überwacht fortlaufend die Lage;
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-1.webp 900x678
+Quelle: S. 41, 1. Beispiel, Nr. 2
+
+ID: fjla-ps-1-3
+Typ: Freitext
+Frage: Welche Aufgaben hat der Maschinist?
+Antwort:
+  Ist der Fahrzeuglenker und verantwortlich für Mannschaft und Gerät
+  bedient sämtliche Pumpen, Hydraulikaggregate und Aggregate mit Verbrennungsmotor.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-1.webp 900x678
+Quelle: S. 41, 1. Beispiel, Nr. 3
+
+ID: fjla-ps-1-4
+Typ: Freitext
+Frage: Welche Aufgaben hat der Melder?
+Antwort:
+  hält sich in der Nähe des Gruppenkommandant auf,
+  führt die Nachrichtenübermittlung und Dokumentation durch,
+  steht dem Gruppenkommandant für besondere Aufgaben zur Verfügung;
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-1.webp 900x678
+Quelle: S. 41, 1. Beispiel, Nr. 4
+
+ID: fjla-ps-1-5
+Typ: Freitext
+Frage: Welche Aufgaben haben die Trupps in der Löschgruppe?
+Antwort: Sie führen die vom Gruppenkommandant befohlenen Tätigkeiten durch und melden sich nach Beendigung der Arbeit bzw. melden, wenn die befohlene Tätigkeit nicht möglich ist.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-1.webp 900x678
+Quelle: S. 42, 1. Beispiel, Nr. 5
+
+ID: fjla-ps-1-6
+Typ: Freitext
+Frage: Welches sind die grundsätzlichen Aufgaben der Trupps im Brandeinsatz?
+Antwort:
+  Angriffstrupp: Rettung und Löschangriff
+  Wassertrupp: Wasserversorgung und zweiter Löschangriff
+  Schlauchtrupp: Herstellen und Beaufsichtigen von Schlauchleitungen, wenn nötig dritter Löschangriff
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-1.webp 900x678
+Quelle: S. 42, 1. Beispiel, Nr. 6
+
+ID: fjla-ps-1-7
+Typ: Freitext
+Frage: Was ist bei jedem Einsatz zu beachten?
+Antwort: Sich nicht selbst überschätzen, Umfeld mit beobachten und bei Gefahr alle alarmieren.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-1.webp 900x678
+Quelle: S. 42, 1. Beispiel, Nr. 7
+
+## Abschnitt: Planspiel Löscheinsatz – 2. Beispiel
+
+ID: fjla-ps-2-1
+Typ: Freitext
+Frage: Was ist die Aufgabe des Maschinisten?
+Antwort: Er bedient die Pumpe und schaut das genügend Druck vorhanden ist.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-2.webp 900x508
+Quelle: S. 43, 2. Beispiel, Nr. 1
+
+ID: fjla-ps-2-2
+Typ: Freitext
+Frage: Welche Aufgaben übernehmen der STRF und der STRM?
+Antwort:
+  Der STRF übernimmt den Verteiler.
+  Der STRM beaufsichtigt die Schlauchleitungen.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-2.webp 900x508
+Quelle: S. 43, 2. Beispiel, Nr. 2
+
+ID: fjla-ps-2-3
+Typ: Freitext
+Frage: Wo stellt sich der ATRM auf und welches Gerät hat er dabei?
+Antwort: Der ATRM steht links neben dem Verteilerausgang und hat 2 C-Druckschläuche mit.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-2.webp 900x508
+Quelle: S. 43, 2. Beispiel, Nr. 3
+
+ID: fjla-ps-2-4
+Typ: Freitext
+Frage: Wo stellt sich der ATRF auf und welches Gerät hat er dabei?
+Antwort: Der ATRF steht links neben dem ATRM und hat 1 C-Druckschlauch, 1 C-Strahlrohr und einen Schlauchhalter mit.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-2.webp 900x508
+Quelle: S. 43, 2. Beispiel, Nr. 4
+
+ID: fjla-ps-2-5
+Typ: Freitext
+Frage: Wo stellt sich der WTRM auf und welches Gerät hat er dabei?
+Antwort: Der WTRM steht beim rechten Verteilerausgang und hat 2 C-Druckschläuche mit.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-2.webp 900x508
+Quelle: S. 43, 2. Beispiel, Nr. 5
+
+ID: fjla-ps-2-6
+Typ: Freitext
+Frage: Wo stellt sich der WTRF auf und welches Gerät hat er dabei?
+Antwort: Der WTRF steht rechts neben dem WTRM und hat 1 C-Druckschlauch, 1 C-Strahlrohr und einen Schlauchhalter mit.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-2.webp 900x508
+Quelle: S. 43, 2. Beispiel, Nr. 6
+
+ID: fjla-ps-2-7
+Typ: Freitext
+Frage: Welche Aufgaben hat der Gruppenkommandant in dieser Phase?
+Antwort: Der GK überwacht die Tätigkeit der Gruppe und erteilt gegebenenfalls Einzelaufträge an die Trupps für den Löschangriff.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-2.webp 900x508
+Quelle: S. 43, 2. Beispiel, Nr. 7
+
+## Abschnitt: Planspiel Löscheinsatz – 3. Beispiel
+
+ID: fjla-ps-3-1
+Typ: Freitext
+Frage: Welcher Trupp stellt im Regelfall die Wasserversorgung vom Hydranten zum TLF/HLF her?
+Antwort: Der Wassertrupp
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-3.webp 900x522
+Quelle: S. 44, 3. Beispiel, Nr. 1
+
+ID: fjla-ps-3-2
+Typ: Freitext
+Frage: Wer bedient den Hydranten?
+Antwort:
+  Der Wassertruppführer.
+  Der Hydrant muss vor dem Anschließen an den Pumpeneingang gründlich gespült werden.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-3.webp 900x522
+Quelle: S. 44, 3. Beispiel, Nr. 2
+
+ID: fjla-ps-3-3
+Typ: Freitext
+Frage: Wer stellt die Verbindung zwischen Hydranten und TLF/HLF her und worauf muss geachtet werden?
+Antwort:
+  Der Wassertruppmann.
+  Der Schlauch muss bei einem Pumpeneingang angeschlossen werden. Bei Unsicherheit den MA fragen.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-3.webp 900x522
+Quelle: S. 44, 3. Beispiel, Nr. 3
+
+ID: fjla-ps-3-4
+Typ: Freitext
+Frage: Welches Kommando gibt der ATRF nachdem das Auslegen der HD-Leitung beendet ist.
+Antwort: Er hebt die Hand, nimmt Blickkontakt mit dem MA auf und gibt „1. HD-Rohr Wasser Marsch“. Der ATRF hält so lange den Blickkontakt bis der Befehl vom MA bestätigt wird.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-3.webp 900x522
+Quelle: S. 44, 3. Beispiel, Nr. 4
+
+ID: fjla-ps-3-5
+Typ: Freitext
+Frage: Welche Aufgaben hat der WTR vor dem Aufbau der 2. Angriffsleitung?
+Antwort: Mithilfe beim Ausziehen der HD-Leitung des ATR, anschließend Wasserversorgung sichern.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-3.webp 900x522
+Quelle: S. 44, 3. Beispiel, Nr. 5
+
+ID: fjla-ps-3-6
+Typ: Freitext
+Frage: Welche Aufgaben hat der Maschinist?
+Antwort:
+  Der MA hat Sorge zu tragen, dass die Wasserversorgung vom Hydranten aufrecht bleibt.
+  Bei seinem Fahrzeug hat er den Druck und die zwei Angriffsleitungen zu überwachen.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-3.webp 900x522
+Quelle: S. 44, 3. Beispiel, Nr. 6
+
+ID: fjla-ps-3-7
+Typ: Freitext
+Frage: Welche Aufgaben hat der Schlauchtrupp?
+Antwort: Bei dieser Aufgabe ist ein Schlauchtrupp nicht notwendig.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-3.webp 900x522
+Quelle: S. 44, 3. Beispiel, Nr. 7
+
+## Abschnitt: Planspiel Löscheinsatz – 4. Beispiel
+
+ID: fjla-ps-4-1
+Typ: Freitext
+Frage: Erkläre die Endaufstellung der Löschleitung bei einem Löschangriff mit 3 C-Rohren.
+Antwort:
+  Angriffstrupp links vom Verteilerausgang. ATRF steht links vom C-Strahlrohr, ATRM steht rechts hinter dem ATRF.
+  Wassertrupp rechts vom Verteilerausgang. WTRF steht links vom C-Strahlrohr, WTRM steht rechts hinter dem WTRF.
+  Schlauchtrupp übernimmt mit einem B/C Ubergangsstück den mittleren Ausgang des Verteilers. STRF steht links vom C-Strahlrohr, STRM steht rechts hinter dem STRF.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-4.webp 900x495
+Quelle: S. 45, 4. Beispiel, Nr. 1
+
+ID: fjla-ps-4-2
+Typ: Freitext
+Frage: Welche Ausrüstungsgegenstände nimmt in der Regel der ATR für den Aufbau einer Angriffsleitung mit?
+Antwort:
+  ATRF: C-Strahlrohr, 1 C-Druckschlauch, 1 Schlauchhalter und Verteiler.
+  ATRM: 2 C-Druckschläuche.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-4.webp 900x495
+Quelle: S. 45, 4. Beispiel, Nr. 2
+
+ID: fjla-ps-4-3
+Typ: Freitext
+Frage: Welche Ausrüstungsgegenstände nimmt in der Regel der WTR für den Aufbau einer Angriffsleitung mit?
+Antwort:
+  WTRF: 1 C-Strahlrohr, 1 C-Druckschlauch und 1 Schlauchhalter.
+  WTRM: 2 C-Druckschläuche.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-4.webp 900x495
+Quelle: S. 45, 4. Beispiel, Nr. 3
+
+ID: fjla-ps-4-4
+Typ: Freitext
+Frage: Wer besetzt den Verteiler und Warum?
+Antwort: Der Melder, da sonst kein zweiter „Mann“ frei zur Verfügung steht und der Verteiler besetzt sein muss.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-4.webp 900x495
+Quelle: S. 45, 4. Beispiel, Nr. 4
+
+ID: fjla-ps-4-5
+Typ: Freitext
+Frage: Welcher Trupp stellt im Regelfall die Schlauchleitung zwischen TS und Hydrant her?
+Antwort:
+  Der WTRF bedient den Hydranten; den muss er vor dem Anschließen an den Pumpeneingang gründlich spülen.
+  Der WTRM stellt die Schlauchleitung zwischen Hydranten und TS her.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-4.webp 900x495
+Quelle: S. 45, 4. Beispiel, Nr. 5
+
+ID: fjla-ps-4-6
+Typ: Freitext
+Frage: Welche Ausrüstungsgegenstände nimmt in der Regel der STR für den Aufbau einer Angriffsleitung mit?
+Antwort:
+  Der STRF: 1 C-Strahlrohr, C-Druckschlauch, 1 Schlauchhalter und Ubergangsstück B/C.
+  Der STRM: 2 C-Druckschläuche.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-4.webp 900x495
+Quelle: S. 46, 4. Beispiel, Nr. 6
+
+ID: fjla-ps-4-7
+Typ: Freitext
+Frage: Welche Trupps legen in welcher Reihenfolge die Zubringerleitung aus, wenn 10 B-Schläuche benötigt werden?
+Antwort: ATR legen 1 und 2 aus, STR 3 bis 6, WTR 7 und 8, STR 9 und 10.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-4.webp 900x495
+Quelle: S. 46, 4. Beispiel, Nr. 7
+
+## Abschnitt: Planspiel Löscheinsatz – 5. Beispiel
+
+ID: fjla-ps-5-1
+Typ: Freitext
+Frage: Wie viele „Mann“ müssen bei einem B-Strahlrohr zur Strahlrohrführung eingesetzt werden?
+Antwort: Wenn das B-Strahlrohr ohne Stützkrümmer eingesetzt wird, sind 4 „Mann“ zur Strahlrohrführung notwendig.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-5.webp 900x336
+Quelle: S. 46, 5. Beispiel, Nr. 1
+
+ID: fjla-ps-5-2
+Typ: Freitext
+Frage: Wo wird die Angriffsleitung beim Verteiler angeschlossen?
+Antwort: Die Leitung wird in der Mitte beim B-Ausgang des Verteilers angeschlossen.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-5.webp 900x336
+Quelle: S. 46, 5. Beispiel, Nr. 2
+
+ID: fjla-ps-5-3
+Typ: Freitext
+Frage: Welcher Trupp begibt sich zur Unterstützung des ATR zum B-Strahlrohr?
+Antwort: Der Wassertrupp, sofern kein Stützkrümmer verwendet wird.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-5.webp 900x336
+Quelle: S. 46, 5. Beispiel, Nr. 3
+
+ID: fjla-ps-5-4
+Typ: Freitext
+Frage: Welches Armaturenstück reduziert die „Mann“ Anzahl für eine B-Strahlrohrführung?
+Antwort: Mit einem Stützkrümmer kann man ein B-Strahlrohr auch mit 2 „Mann“ führen.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-5.webp 900x336
+Quelle: S. 46, 5. Beispiel, Nr. 4
+
+ID: fjla-ps-5-5
+Typ: Freitext
+Frage: Welche Trupps werden für die Strahlrohrführung eingesetzt?
+Antwort: Der ATR und dieser wird vom WTR unterstützt.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-5.webp 900x336
+Quelle: S. 46, 5. Beispiel, Nr. 5
+
+ID: fjla-ps-5-6
+Typ: Freitext
+Frage: Welche Aufgaben hat der STRF?
+Antwort: Der STRF besetzt den Verteiler und bedient diesen.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-5.webp 900x336
+Quelle: S. 46, 5. Beispiel, Nr. 6
+
+ID: fjla-ps-5-7
+Typ: Freitext
+Frage: Welche Aufgaben hat der STRM?
+Antwort: Der STRM überwacht die gesamte Schlauchleitung (Zubringerleitung).
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-5.webp 900x336
+Quelle: S. 46, 5. Beispiel, Nr. 7
+
+## Abschnitt: Planspiel Löscheinsatz – 6. Beispiel
+
+ID: fjla-ps-6-1
+Typ: Freitext
+Frage: Welcher Trupp bedient das Schaumrohr und worauf hat dieser zu achten?
+Antwort:
+  Der ATR bedient das Schaumrohr.
+  Der ATRF muss auch den richtigen Druck lt. Typenschild am Schaumrohr und dem Manometer achten.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-6.webp 900x547
+Quelle: S. 47, 6. Beispiel, Nr. 1
+
+ID: fjla-ps-6-2
+Typ: Freitext
+Frage: Welcher Trupp bedient den Zumischer und worauf hat dieser zu achten?
+Antwort:
+  Der WTR bedient in der Regel den Zumischer.
+  Der WTRF ist für den richtigen Einbau des Zumischers und die richtige Zumischung verantwortlich.
+  Der WTRM sorgt für ausreichend Schaummittel-Reserve.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-6.webp 900x547
+Quelle: S. 47, 6. Beispiel, Nr. 2
+
+ID: fjla-ps-6-3
+Typ: Freitext
+Frage: Wer nimmt den D-Saugschlauch für das Schaummittel mit?
+Antwort: Der WTRM nimmt den D-Saugschlauch mit.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-6.webp 900x547
+Quelle: S. 47, 6. Beispiel, Nr. 3
+
+ID: fjla-ps-6-4
+Typ: Freitext
+Frage: Welche Geräte sind für einen Schaumangriff nötig?
+Antwort:
+  Schaumrohr (Schwer- oder Mittelschaum), Zumischer, D-Saugschlauch,
+  Schaummittelkanister,
+  Eimer mit Wasser zum Spülen der Armaturen nach dem Einsatz.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-6.webp 900x547
+Quelle: S. 47, 6. Beispiel, Nr. 4
+
+ID: fjla-ps-6-5
+Typ: Freitext
+Frage: Welche Aufgaben kommt dem STRF zu?
+Antwort: Der STRF besetzt und bedient den Verteiler.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-6.webp 900x547
+Quelle: S. 47, 6. Beispiel, Nr. 5
+
+ID: fjla-ps-6-6
+Typ: Freitext
+Frage: Auf was muss der Maschinist besonders achten?
+Antwort: Der MA muss auf den richtigen Ausgangsdruck der Pumpe achten und passt den Druck nach Anweisung des ATRF an.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-6.webp 900x547
+Quelle: S. 47, 6. Beispiel, Nr. 6
+
+ID: fjla-ps-6-7
+Typ: Freitext
+Frage: Auf was muss der ATR nach Beendigung des Schaumangriffes achten?
+Antwort: Nach dem Schaumeinsatz müssen die verwendeten Armaturen ausreichend mit Wasser durchgespült werden.
+Lösungsbild: /quiz/fjla-gold/planspiel-beispiel-6.webp 900x547
+Quelle: S. 47, 6. Beispiel, Nr. 7
+
+## Abschnitt: Planspiel Technischer Einsatz
+
+ID: fjla-te-a
+Typ: Freitext
+Status: ungeklärt
+Grund: Lückentext (Einsatzablauf mit sechs Lücken, Maßnahmen (1)–(6) in der richtigen Reihenfolge einzusetzen). Die Durchführungsbestimmung enthält keine Lösung/Reihenfolge – nicht übernommen.
+Frage: Technischer Einsatz (Beispiel A): Verkehrsunfall PKW auf LKW aufgefahren – fehlende Maßnahmen in der richtigen Reihenfolge einsetzen.
+Quelle: S. 48, Teil 2 Beispiel A
+
+ID: fjla-te-b
+Typ: Freitext
+Status: ungeklärt
+Grund: Lückentext (Einsatzablauf mit sechs Lücken, Maßnahmen (1)–(6) in der richtigen Reihenfolge einzusetzen). Die Durchführungsbestimmung enthält keine Lösung/Reihenfolge – nicht übernommen.
+Frage: Technischer Einsatz (Beispiel B): Verkehrsunfall Kreuzung Bachgasse – fehlende Maßnahmen in der richtigen Reihenfolge einsetzen.
+Quelle: S. 49, Teil 2 Beispiel B
+
+## Abschnitt: Theoretische Prüfung
+
+ID: fjla-th-01
+Typ: Einfachauswahl
+Frage: Was darfst du nicht mit Wasser löschen?
+A: Holz
+B: Papier
+C: Brennendes Öl, Metall, Rauchfangbrände
+Richtig: C
+Quelle: S. 53, Nr. 1
+
+ID: fjla-th-02
+Typ: Einfachauswahl
+Frage: Welche Hauptlöschwirkung nützt man bei Glutbränden?
+A: Ersticken
+B: Kühlen
+C: Entzug des brennbaren Stoffes
+Richtig: B
+Quelle: S. 53, Nr. 2
+
+ID: fjla-th-03
+Typ: Einfachauswahl
+Frage: Was heißt Löschen?
+A: Die Voraussetzung für die Verbrennung ändern
+B: Sauerstoff zuführen
+C: Mehr brennbaren Stoff zuführen
+Richtig: A
+Quelle: S. 53, Nr. 3
+
+ID: fjla-th-04
+Typ: Einfachauswahl
+Frage: Ab welcher Temperatur entwickeln brennbare Flüssigkeiten brennbare Dämpfe?
+A: Ab 1000°C
+B: Wenn die Temperatur erhöht wird
+C: Ab dem Flammpunkt
+Richtig: C
+Quelle: S. 53, Nr. 4
+
+ID: fjla-th-05
+Typ: Einfachauswahl
+Frage: Bei welchem Ausgang am Verteiler wird die erste Löschleitung angeschlossen?
+A: Bei dem Ausgang, der dem Brandherd näher ist
+B: Beim linken Ausgang des Verteilers
+C: Beim mittleren Ausgang des Verteilers
+Richtig: B
+Quelle: S. 53, Nr. 5
+
+ID: fjla-th-06
+Typ: Einfachauswahl
+Frage: Was ist am Einsatzende nach dem Einrücken ins Feuerwehrhaus zu tun?
+A: Einsatzbereitschaft herstellen
+B: Beim Feuerwehrkommandanten melden
+C: Die Verpflegungsvorräte auffüllen
+Richtig: A
+Quelle: S. 53, Nr. 6
+
+ID: fjla-th-07
+Typ: Einfachauswahl
+Frage: Nenne die Aufgaben des Sicherungstrupps!
+A: Sichert die Einsatzstelle (Verkehrsabsicherung, mehrfacher Brandschutz) und sichert die Einsatzkräfte
+B: Führt alle Maßnahmen zur Rettung aus dem Gefahrenbereich durch, bedient die technischen Geräte zur Rettung von Menschen und Tieren
+C: Bereitet die befohlenen Geräte für den Einsatz vor, betreibt und überwacht sie zusammen mit dem Maschinisten.
+Richtig: A
+Quelle: S. 53, Nr. 7
+
+ID: fjla-th-08
+Typ: Einfachauswahl
+Frage: Wer ist bei der Anfahrt für die Mannschaft verantwortlich?
+A: Der Gruppenkommandant
+B: Der Einsatzleiter
+C: Der Fahrer
+Richtig: C
+Quelle: S. 53, Nr. 8
+
+ID: fjla-th-09
+Typ: Einfachauswahl
+Frage: Welche Aufgaben hat der Melder in einer Löschgruppe?
+A: Fahrzeuglenker
+B: Zuständig für die Befehls- und Nachrichtenübermittlung
+C: Versorgt die Pumpe mit Wasser
+Richtig: B
+Quelle: S. 53, Nr. 9
+
+ID: fjla-th-10
+Typ: Einfachauswahl
+Frage: Was ist beim Retten von Personen aus einem Stromkreis zu tun?
+A: Isolierten Standort wählen, Strom ausschalten (lassen), Erste Hilfe leisten
+B: Energieversorger verständigen und warten, bis er eintrifft
+C: Ohne Rücksicht auf die Gefahren Menschenrettung durchführen
+Richtig: A
+Quelle: S. 54, Nr. 10
+
+ID: fjla-th-11
+Typ: Einfachauswahl
+Frage: Wofür werden C-Druckschläuche vorwiegend verwendet?
+A: Wasserförderung über lange Strecken
+B: Löschangriff/Angriffsleitung
+C: Bei der Kübelspritze
+Richtig: B
+Quelle: S. 54, Nr. 11
+
+ID: fjla-th-12
+Typ: Einfachauswahl
+Frage: Wie werden die Schläuche bei der Feuerwehr grundsätzlich eingeteilt?
+A: Kurze und lange Schläuche
+B: Druck- und Saugschläuche
+C: Angriffs- und Verteidigungsschläuche
+Richtig: B
+Quelle: S. 54, Nr. 12
+
+ID: fjla-th-13
+Typ: Einfachauswahl
+Frage: Wie nennt man das gebräuchliche Kupplungssystem?
+A: Storz-Kupplung
+B: Festkupplung
+C: Knauss-Kupplung
+Richtig: A
+Quelle: S. 54, Nr. 13
+
+ID: fjla-th-14
+Typ: Einfachauswahl
+Frage: In welchen drei Gruppen werden Kupplungen eingeteilt?
+A: Runde, ovale und eckige Kupplungen
+B: Kunststoff-, Eisen- und Messingkupplungen
+C: In Schlauch-, Fest- und Blindkupplungen
+Richtig: C
+Quelle: S. 54, Nr. 14
+
+ID: fjla-th-15
+Typ: Einfachauswahl
+Frage: Wofür wird die Kübelspritze verwendet?
+A: Löschen von Kleinbränden und Entstehungsbränden
+B: Sichern des Atemschutztrupps
+C: Löschen von brennbaren Gasen
+Richtig: A
+Quelle: S. 54, Nr. 15
+
+ID: fjla-th-16
+Typ: Einfachauswahl
+Frage: Warum muss man bei Einsätzen und Übungen eine Einsatzbekleidung tragen?
+A: Um als Feuerwehrmitglied von jedermann erkannt zu werden
+B: Zum persönlichen Schutz vor allgemeinen Gefahren an der Einsatzstelle
+C: Um sich von anderen Einsatzorganisationen zu unterscheiden
+Richtig: B
+Quelle: S. 54, Nr. 16
+
+ID: fjla-th-17
+Typ: Einfachauswahl
+Frage: Für welchen Zweck werden B-Druckschläuche vornehmlich verwendet?
+A: Wasserförderung
+B: Schnellangriffseinrichtung
+C: Kübelspritze
+Richtig: A
+Quelle: S. 54, Nr. 17
+
+ID: fjla-th-18
+Typ: Einfachauswahl
+Frage: Was ist zur Inbetriebnahme eines Überflurhydranten erforderlich?
+A: Standrohr
+B: Überflurhydrantenschlüssel
+C: Verteiler
+Richtig: B
+Quelle: S. 54, Nr. 18
+
+ID: fjla-th-19
+Typ: Einfachauswahl
+Frage: Welche Übergangsstücke werden bei der Feuerwehr verwendet?
+A: A/B, C/D
+B: A125/A, A/B, B/C, C/D
+C: A125/B, B/D, A/C
+Richtig: B
+Quelle: S. 54, Nr. 19
+
+ID: fjla-th-20
+Typ: Einfachauswahl
+Frage: Wozu dient ein Schlauchhalter?
+A: Zum Tragen von gerollten Druckschläuchen
+B: Zur Halterung der Schläuche im Fahrzeug
+C: Zum Befestigen von gefüllten Druckschläuchen, zur Zugentlastung von Schlauchleitungen
+Richtig: C
+Quelle: S. 55, Nr. 20
+
+ID: fjla-th-21
+Typ: Einfachauswahl
+Frage: Warum sollen absperrbare Strahlrohre verwendet werden?
+A: Um den Löschvorgang kurzzeitig unterbrechen zu können
+B: Um nicht zu viel Löschwasser zu brauchen
+C: Um bei geducktem Vorgehen nicht nass zu werden
+Richtig: A
+Quelle: S. 55, Nr. 21
+
+ID: fjla-th-22
+Typ: Einfachauswahl
+Frage: Wann musst du eine zusätzliche Schutzausrüstung tragen?
+A: Bei großer Hitze, gefährlichen Stoffen oder Strahlenschutzeinsätzen
+B: Wenn der Maschinist es anordnet
+C: Wenn der Bürgermeister an der Einsatzstelle ist
+Richtig: A
+Quelle: S. 55, Nr. 22
+
+ID: fjla-th-23
+Typ: Einfachauswahl
+Frage: Wie kann man die Voraussetzung Sauerstoff beim Löschen beeinflussen?
+A: Durch Wegblasen
+B: Durch Verdrängen und Abdecken
+C: Durch Zuführung von Wasser
+Richtig: B
+Quelle: S. 55, Nr. 23
+
+ID: fjla-th-24
+Typ: Einfachauswahl
+Frage: Wann soll der Sprühstrahl eingesetzt werden?
+A: Möglichst immer beim Innenangriff
+B: Wenn der nächste Trupp sehr nahesteht
+C: Wenn der eingesetzte Trupp Abkühlung benötigt
+Richtig: A
+Quelle: S. 55, Nr. 24
+
+ID: fjla-th-25
+Typ: Einfachauswahl
+Frage: Mit wie vielen Personen wird ein B-Strahlrohr ohne Stützkrümmer eingesetzt?
+A: Eine
+B: Zwei
+C: Vier
+Richtig: C
+Quelle: S. 55, Nr. 25
+
+ID: fjla-th-26
+Typ: Einfachauswahl
+Frage: Wie lautet der Merksatz zum „Technischen Einsatz“?
+A: Zuerst die Menschenrettung durchführen, dann Sachwerte sichern und danach das Öl auffangen
+B: Sichere grundsätzlich immer zuerst die Einsatzstelle ab und kümmere dich anschließend um Personen
+C: Erste Hilfe leisten, Abtransport in das nächste Krankenhaus durchführen, Batterie abklemmen, Unfallstelle absichern.
+Richtig: B
+Quelle: S. 55, Nr. 26
+
+ID: fjla-th-27
+Typ: Einfachauswahl
+Frage: Womit sind kleinere Mengen von ausgelaufenem Treibstoff abzudecken?
+A: Mit Ölbindemittel, Erde oder Karton
+B: Mit Ölbindemittel, Sägespäne oder Blech
+C: Mit Ölbindemittel, Sägespäne oder Erde
+Richtig: C
+Quelle: S. 55, Nr. 27
+
+ID: fjla-th-28
+Typ: Einfachauswahl
+Frage: Wer errichtet eine Saugleitung?
+A: der Maschinist, Melder, Angriffstrupp
+B: der Maschinist, Wassertrupp, Schlauchtrupp
+C: der Gruppenkommandant, Angriffstrupp, Wassertrupp
+Richtig: B
+Quelle: S. 55, Nr. 28
+
+ID: fjla-th-29
+Typ: Einfachauswahl
+Frage: Wer leitet bei einem Feuerwehreinsatz sämtliche Einsatzkräfte?
+A: Feuerwehreinsatzleiter
+B: Zugskommandant
+C: Hauptfeuerwehrmann
+Richtig: A
+Quelle: S. 56, Nr. 29
+
+ID: fjla-th-30
+Typ: Einfachauswahl
+Frage: Wie kannst du Menschen mit Angstreaktionen helfen?
+A: In dem Du die Eltern verständigst
+B: Durch Abfrage seiner Personalien
+C: Durch Information und Betreuung
+Richtig: C
+Quelle: S. 56, Nr. 30
+
+ID: fjla-th-31
+Typ: Einfachauswahl
+Frage: Mit welchen Gegenständen rüstet sich der Angriffstruppführer für einen Löschangriff aus?
+A: Mit zwei C-Druckschläuchen
+B: Mit dem Verteiler und einem Schlauchhalter
+C: Mit Verteiler, C-Strahlrohr, C-Druckschlauch, Schlauchhalter, im Bedarfsfall mit Rettungsleine
+Richtig: C
+Quelle: S. 56, Nr. 31
+
+ID: fjla-th-32
+Typ: Einfachauswahl
+Frage: Mit welchen Gegenständen rüstet sich der Angriffstruppmann für einen Löschangriff aus?
+A: Einem Verteiler, C-Strahlrohr
+B: Mit zwei C-Druckschläuchen
+C: Mit einem Standrohr und einem Überflurhydrantenschlüssel
+Richtig: B
+Quelle: S. 56, Nr. 32
+
+ID: fjla-th-33
+Typ: Einfachauswahl
+Frage: Wie gliedert sich die Gruppe im technischen Einsatz?
+A: Gruppenkdt, Melder, Maschinist, Rettungs-, Sicherungs- und Gerätetrupp
+B: Gruppenkdt, Melder, Maschinist, Angriffs-, Wasser- und Schlauchtrupp
+C: Atemschutz- und Leitertrupp
+Richtig: A
+Quelle: S. 56, Nr. 33
+
+ID: fjla-th-34
+Typ: Einfachauswahl
+Frage: Nenne die Aufgaben des Wassertrupps bei der Tanklöschgruppe?
+A: Versorgt die Pumpe mit Wasser, nimmt die zweite Löschleitung vor
+B: Gibt die Befehle des Gruppenkommandanten an den Maschinisten weiter
+C: Schließt am linken Ausgang des Verteilers an
+Richtig: A
+Quelle: S. 56, Nr. 34
+
+ID: fjla-th-35
+Typ: Einfachauswahl
+Frage: Welche Wirkung können Atemgifte haben?
+A: Behinderung der Sicht, erstickend, reizend, ätzend, giftig
+B: Hungergefühl auslösen
+C: Blauen Rauch verbreiten
+Richtig: A
+Quelle: S. 56, Nr. 35
+
+ID: fjla-th-36
+Typ: Einfachauswahl
+Frage: Wie werden bewusstlose Personen gelagert?
+A: Sitzende Haltung
+B: Stabile Seitenlage
+C: Auf dem Rücken liegend
+Richtig: B
+Quelle: S. 56, Nr. 36
+
+ID: fjla-th-37
+Typ: Einfachauswahl
+Frage: Wozu dient die Winkerkelle?
+A: Dem Autofahrer zum Zuwinken
+B: Dient zur Verkehrsregelung
+C: Damit das Feuerwehrmitglied besser gesehen wird
+Richtig: B
+Quelle: S. 56, Nr. 37
+
+ID: fjla-th-38
+Typ: Einfachauswahl
+Frage: Wie weit muss man auf Freilandstraßen absichern?
+A: 150 m – 250 m
+B: 50 m – 150 m
+C: 250 m – 400 m
+Richtig: A
+Quelle: S. 57, Nr. 38
+
+ID: fjla-th-39
+Typ: Einfachauswahl
+Frage: Wo muss man – außer bei Verkehrsunfällen – noch absichern?
+A: Bei Bränden
+B: Bei Brandsicherheitswachen
+C: Wenn Gefahr für die Einsatzkräfte, Menschen und Tiere oder Umwelt besteht
+Richtig: C
+Quelle: S. 57, Nr. 39
+
+ID: fjla-th-40
+Typ: Einfachauswahl
+Frage: Wodurch kann man Unfälle mit Einsatzgeräten vermeiden?
+A: In dem man allen Gefahren aus dem Wege geht
+B: Durch richtige Bedienung, Handhabung und durch Einschulung
+C: Keine Handhabung von Geräten bei Einsatztätigkeiten
+Richtig: B
+Quelle: S. 57, Nr. 40
+
+ID: fjla-th-41
+Typ: Einfachauswahl
+Frage: Darf die Sprechtaste gedrückt werden, ohne dass ein Gespräch geführt wird?
+A: Ja
+B: Nein
+C: Nur wenn mir langweilig ist
+Richtig: B
+Quelle: S. 57, Nr. 41
+
+ID: fjla-th-42
+Typ: Einfachauswahl
+Frage: Wie lautet die Regel des Funkers vor dem Gespräch?
+A: Essen, trinken, schlucken, wenn niemand spricht: sprechen
+B: Denken, drücken und sprechen
+C: Denken, drücken, schlucken – Pieps Ton abwarten, sprechen
+Richtig: C
+Quelle: S. 57, Nr. 42
+
+ID: fjla-th-43
+Typ: Einfachauswahl
+Frage: Auf welcher Sprechgruppe ist mit der Florianstation IMMER Verbindung zu halten?
+A: Die jeweilige Hauptsprechgruppe des Bereiches
+B: Die jeweilige Abschnittssprechgruppe in der die Feuerwehr ist
+C: Die jeweilige BOS – Sprechgruppe des Bereiches
+Richtig: A
+Quelle: S. 57, Nr. 43
+
+ID: fjla-th-44
+Typ: Einfachauswahl
+Frage: Wen hat die Florianstation nach Entgegennahme der Alarmierung zu verständigen?
+A: Den zuständigen Abschnittskommandant
+B: Die örtlich zuständige Feuerwehr
+C: Den zuständigen Bereichskommandant
+Richtig: B
+Quelle: S. 57, Nr. 44
+
+ID: fjla-th-45
+Typ: Einfachauswahl
+Frage: Mit welcher Stelle ist am Einsatzort Kontakt/Verbindung aufzunehmen?
+A: Mit dem Gruppenkommandant
+B: Mit der Sanitätssammelstelle
+C: Mit der Einsatzleitung
+Richtig: C
+Quelle: S. 57, Nr. 45

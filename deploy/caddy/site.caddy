@@ -1,0 +1,79 @@
+# Auslieferung der Website - entspricht public/.htaccess (Apache).
+#
+# Beim Build entsteht je Seite eine vorgerenderte HTML-Datei (z. B.
+# quiz/fula/bronze.html). Sie wird unter der sauberen Adresse
+# /quiz/fula/bronze ausgeliefert. Unbekannte Adressen bekommen einen echten
+# 404-Status mit 404.html statt der Startseite.
+
+encode zstd gzip
+
+# Backend: API, Redaktion, hochgeladene Bilder. Sicherheitsheader setzt das
+# Backend selbst (Helmet), deshalb hier keine zusaetzlichen.
+@backend path /wp-json /wp-json/* /api/* /admin /admin/* /uploads/* /health
+handle @backend {
+	reverse_proxy {$API_UPSTREAM:api:4000}
+}
+
+handle {
+	root * {$SITE_ROOT:/srv}
+
+	header {
+		Strict-Transport-Security "max-age=63072000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "SAMEORIGIN"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+		# HTML immer neu pruefen, damit Updates sofort ankommen ...
+		Cache-Control "no-cache"
+	}
+	# Eigene Zeile: Loeschungen werden erst beim Senden ausgefuehrt und wuerden
+	# sonst den ganzen Block verzoegern (dann gewaenne "no-cache" unten).
+	header -Server
+	# ... gehashte Build-Dateien duerfen dagegen ein Jahr im Cache bleiben,
+	@hashed path /assets/*
+	header @hashed Cache-Control "public, max-age=31536000, immutable"
+	# Bilder ohne Hash im Namen eine Woche (sie koennen sich aendern).
+	@media path *.webp *.png *.jpg *.jpeg *.svg *.ico *.woff2
+	header @media Cache-Control "public, max-age=604800"
+
+	# /index.html -> /  und  /seite.html -> /seite (keine doppelten Inhalte)
+	@indexhtml path /index.html
+	redir @indexhtml /{?query} permanent
+	@dothtml {
+		path_regexp dothtml ^/(.+)\.html$
+		not path /404.html
+	}
+	redir @dothtml /{re.dothtml.1}{?query} permanent
+
+	# Schraegstrich am Ende entfernen: /quiz/ -> /quiz
+	@trailing path_regexp trailing ^(/.+)/$
+	redir @trailing {re.trailing.1}{?query} permanent
+
+	# Seiten, die nur die App kennt (persoenliche Quiz-Durchgaenge, neue
+	# Fahrzeuge/Berichte aus der Datenbank, Bewerbe mit nur einer Stufe) -
+	# sofern es keine vorgerenderte Datei dafuer gibt.
+	@app {
+		path_regexp ^/(quiz/[^/]+/[^/]+/(durchgang|ergebnis)|(fahrzeuge|taetigkeit)/[^/]+|quiz/[^/]+)$
+		not file {path} {path}.html
+	}
+	rewrite @app /index.html
+
+	# Echte Datei, sonst vorgerenderte Seite: /quiz/fula/bronze -> quiz/fula/bronze.html
+	try_files {path} {path}.html
+
+	file_server {
+		# Verzeichnisse nicht auf "/" umleiten (wie DirectorySlash Off).
+		disable_canonical_uris
+	}
+}
+
+# Alles andere: 404 mit der Fehlerseite der App
+handle_errors {
+	@notfound expression {err.status_code} == 404
+	handle @notfound {
+		root * {$SITE_ROOT:/srv}
+		header Cache-Control "no-cache"
+		rewrite * /404.html
+		file_server
+	}
+}

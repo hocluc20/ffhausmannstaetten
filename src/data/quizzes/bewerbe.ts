@@ -16,7 +16,7 @@ const FREE = "Für die Simulation ist die Anzahl frei wählbar.";
 
 export const BEWERBE: Competition[] = [
     {
-        id: "ga1",
+        id: "gab1",
         name: "GAB1",
         short: "GAB1",
         description: "Ein gemeinsamer Fragenkatalog ohne Leistungsstufen.",
@@ -45,7 +45,7 @@ export const BEWERBE: Competition[] = [
         description: "Fragen zum Funkleistungsabzeichen in Bronze, Silber und Gold.",
         subCompetitions: [
             { id: "bronze", name: "Bronze", level: "bronze", file: "FULA_Bronze.txt", exam: { questionCount: 10, note: FREE } },
-            { id: "silber", name: "Silber", level: "silber", file: "FULA_Silber.txt", emptyNote: "Für Silber enthält die Richtlinie keinen Fragenkatalog – alle Disziplinen sind praktische Aufgaben." },
+            { id: "silber", name: "Silber", level: "silber", file: "FULA_Silber.txt", exam: { questionCount: 10, note: FREE } },
             { id: "gold", name: "Gold", level: "gold", file: "FULA_Gold.txt", description: "Allgemeiner Fragenkatalog", exam: { questionCount: 10, note: FREE } },
         ],
     },
@@ -115,12 +115,15 @@ export const BEWERBE: Competition[] = [
         ],
     },
     {
-        id: "strahlenschutz",
-        name: "Strahlenschutz",
-        short: "Strahlenschutz",
-        description: "Fragen zum Strahlenschutz-Leistungsbewerb.",
+        id: "fla",
+        name: "Feuerwehrleistungsabzeichen Gold",
+        short: "FLA Gold",
+        description: "Station 5 „Fragen aus dem Feuerwehrwesen“: bundeseinheitliche und länderspezifische Fragen (Steiermark).",
         subCompetitions: [
-            { id: "bronze", name: "Bronze", level: "bronze", file: "Strahlenschutz.txt", emptyNote: "Die Fragen werden ergänzt, sobald die Unterlagen dazu vorliegen." },
+            {
+                id: "gold", name: "Gold", level: "gold", file: "FLA_Gold.txt",
+                exam: { questionCount: 15, minutes: 10, note: "Laut Bestimmungen: ein Fragenpaket mit 15 Fragen, beantwortet innerhalb von 10 Minuten (max. 30 Punkte)." },
+            },
         ],
     },
     {
@@ -156,4 +159,19 @@ export const BEWERBE: Competition[] = [
             { id: "gold", name: "Gold", level: "gold", file: "Wissenstest_Gold.txt", exam: { questionCount: 10, note: FREE } },
         ],
     },
+    {
+        id: "fjla",
+        name: "Feuerwehrjugend-Leistungsabzeichen Gold",
+        short: "FJLA Gold",
+        description: "Erste-Hilfe-Fragen, Planspiel „Die Gruppe im Einsatz“ und theoretische Prüfung der Feuerwehrjugend.",
+        subCompetitions: [
+            {
+                id: "gold", name: "Gold", level: "gold", file: "FJLA_Gold.txt",
+                exam: { questionCount: 10, note: "Theoretische Prüfung laut Durchführungsbestimmung: 10 Fragen, mindestens 6 richtig, Sollzeit 3 Minuten. Die Simulation zieht die Fragen aus allen Teilen (Erste Hilfe, Planspiel, Theorie)." },
+            },
+        ],
+    },
 ];
+
+/** Anzeige-Reihenfolge: alphabetisch nach Name (Quiz-Übersicht, Seite ohne JavaScript). */
+export const byName = (a: Competition, b: Competition) => a.name.localeCompare(b.name, "de", { sensitivity: "base", numeric: true });

@@ -14,6 +14,16 @@ interface ParallaxSectionProps {
     pageTitle?: boolean;
     polygon?: string;
     heightInRem?: number;
+    /** Bildausschnitt (CSS background-position), z. B. "center 55%". Standard: Mitte. */
+    position?: string;
+    /**
+     * false: Bild ohne Parallax-Vergrößerung zeigen, Oberkante genau unter der
+     * Kopfleiste. Für sehr breite Fotos (z. B. Gruppenfotos), die sonst stark
+     * hineingezoomt würden.
+     */
+    parallax?: boolean;
+    /** Eigener Hintergrund statt des Bildes (z. B. eine Bildergalerie). */
+    backdrop?: React.ReactNode;
     children?: React.ReactNode;
 }
 
@@ -34,6 +44,9 @@ const ParallaxSection: React.FC<ParallaxSectionProps> = ({
     pageTitle = false,
     polygon,
     heightInRem = 20,
+    position = "center",
+    parallax = true,
+    backdrop,
     children,
 }) => {
     const ref = useRef<HTMLDivElement | null>(null);
@@ -52,9 +65,7 @@ const ParallaxSection: React.FC<ParallaxSectionProps> = ({
     const src = absoluteUrl ? image : `/images/${image}`;
     const webp = absoluteUrl ? null : `/images/${image.replace(/\.(png|jpe?g)$/i, ".webp")}`;
 
-    const backgroundImage = webp
-        ? `image-set(url("${webp}") type("image/webp"), url("${src}") type("image/jpeg"))`
-        : `url("${src}")`;
+    const backgroundImage = webp ? `image-set(url("${webp}") type("image/webp"), url("${src}") type("image/jpeg"))` : `url("${src}")`;
 
     return (
         <Box
@@ -85,24 +96,32 @@ const ParallaxSection: React.FC<ParallaxSectionProps> = ({
                 clipPath: { xs: "none", md: polygon ?? "none" },
             }}
         >
-            <Box
-                component={motion.div}
-                aria-hidden="true"
-                style={reduced ? undefined : { y, scale }}
-                sx={{
-                    position: "absolute",
-                    top: "-20%",
-                    left: 0,
-                    width: "100%",
-                    height: "140%",
-                    backgroundImage,
-                    backgroundSize: "cover",
-                    backgroundPosition: "center",
-                    backgroundRepeat: "no-repeat",
-                    zIndex: -2,
-                    willChange: "transform",
-                }}
-            />
+            {backdrop ? (
+                <Box aria-hidden="true" sx={{ position: "absolute", inset: 0, top: `${NAV_CORNER}px`, zIndex: -2, overflow: "hidden" }}>
+                    {backdrop}
+                </Box>
+            ) : (
+                <Box
+                    component={motion.div}
+                    aria-hidden="true"
+                    style={reduced || !parallax ? undefined : { y, scale }}
+                    sx={{
+                        position: "absolute",
+                        // Ohne Parallax beginnt das Bild genau an der Unterkante der
+                        // Kopfleiste (nicht unter deren abgerundeter Ecke).
+                        top: parallax ? "-20%" : `${NAV_CORNER}px`,
+                        left: 0,
+                        width: "100%",
+                        height: parallax ? "140%" : `calc(100% - ${NAV_CORNER}px)`,
+                        backgroundImage,
+                        backgroundSize: "cover",
+                        backgroundPosition: position,
+                        backgroundRepeat: "no-repeat",
+                        zIndex: -2,
+                        willChange: "transform",
+                    }}
+                />
+            )}
 
             {/* Verlauf, damit heller Text auf jedem Foto lesbar bleibt. */}
             <Box
@@ -111,8 +130,7 @@ const ParallaxSection: React.FC<ParallaxSectionProps> = ({
                     position: "absolute",
                     inset: 0,
                     zIndex: -1,
-                    background:
-                        "linear-gradient(180deg, rgba(26,22,20,.62) 0%, rgba(26,22,20,.38) 45%, rgba(115,28,28,.62) 100%)",
+                    background: "linear-gradient(180deg, rgba(26,22,20,.62) 0%, rgba(26,22,20,.38) 45%, rgba(115,28,28,.62) 100%)",
                 }}
             />
 

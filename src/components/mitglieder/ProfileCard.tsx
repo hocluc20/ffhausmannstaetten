@@ -87,12 +87,14 @@ const ProfileCard: React.FC<ProfileCardProps> = ({
                 >
                     {name}
                 </Typography>
-                <Typography
-                    variant="body2"
-                    sx={{ color: 'primary.main', fontWeight: 600, mt: 0.25 }}
-                >
-                    {rank}
-                </Typography>
+                {rank && (
+                    <Typography
+                        variant="body2"
+                        sx={{ color: 'primary.main', fontWeight: 600, mt: 0.25 }}
+                    >
+                        {rank}
+                    </Typography>
+                )}
                 {/* Die Funktion war vorher nur beim Hover sichtbar und damit
                     auf Touchgeraeten und per Tastatur gar nicht erreichbar. */}
                 {userFunction && (

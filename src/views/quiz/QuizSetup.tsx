@@ -27,8 +27,9 @@ const ModeCard: React.FC<{
     onStart: () => void;
     children?: React.ReactNode;
     accent?: boolean;
-}> = ({ icon, title, text, action, disabled, onStart, children, accent }) => (
-    <Card component="article" sx={{ display: "flex", flexDirection: "column", gap: 1.5, ...(accent ? { borderColor: brand.red, borderWidth: 2 } : {}) }}>
+    sx?: object;
+}> = ({ icon, title, text, action, disabled, onStart, children, accent, sx }) => (
+    <Card component="article" sx={{ display: "flex", flexDirection: "column", gap: 1.5, ...(accent ? { borderColor: brand.red, borderWidth: 2 } : {}), ...sx }}>
         <Box sx={{ display: "flex", alignItems: "flex-start", gap: 1.25, color: brand.red, minWidth: 0 }}>
             {icon}
             <Typography component="h2" sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: { xs: "clamp(1.4rem, 6vw, 1.6rem)", md: "1.6rem" }, lineHeight: 1.08, color: brand.ink, ...FIT_TEXT }}>
@@ -38,7 +39,7 @@ const ModeCard: React.FC<{
         <Typography sx={{ color: "text.secondary" }}>{text}</Typography>
         {children}
         <Box sx={{ flexGrow: 1 }} />
-        <Button variant={accent ? "contained" : "outlined"} startIcon={<PlayArrowIcon />} onClick={onStart} disabled={disabled} sx={{ alignSelf: "flex-start", minHeight: 48 }}>
+        <Button variant={accent ? "contained" : "outlined"} startIcon={<PlayArrowIcon />} onClick={onStart} disabled={disabled} sx={{ alignSelf: { xs: "stretch", sm: "flex-start" }, minHeight: 48 }}>
             {action}
         </Button>
     </Card>
@@ -51,7 +52,7 @@ const CountPicker: React.FC<{ value: number; max: number; onChange: (n: number) 
         <Box sx={{ display: "flex", flexWrap: "wrap", gap: 1, alignItems: "center" }}>
             <ToggleButtonGroup exclusive size="small" value={presets.includes(value) ? value : null} onChange={(_, n) => n && onChange(n)} aria-label={label}>
                 {presets.map((n) => (
-                    <ToggleButton key={n} value={n} sx={{ minWidth: 48, minHeight: 44, fontWeight: 700 }}>
+                    <ToggleButton key={n} value={n} sx={{ minWidth: 48, minHeight: 44, fontWeight: 700, fontSize: "0.875rem" }}>
                         {n === max ? `Alle (${n})` : n}
                     </ToggleButton>
                 ))}
@@ -138,9 +139,16 @@ const QuizSetup: React.FC = () => {
                         {otherActive && <Alert severity="warning">Ein neuer Start beendet deinen laufenden Durchgang in einem anderen Bewerb.</Alert>}
 
                         {chapters.length > 1 && (
-                            <Card sx={{ display: "flex", flexWrap: "wrap", gap: 2, alignItems: "center" }}>
+                            <Card sx={{ display: "flex", flexWrap: "wrap", gap: { xs: 1.5, sm: 2 }, alignItems: "center" }}>
                                 <Typography sx={{ fontWeight: 700 }}>Gezielt üben:</Typography>
-                                <TextField select size="small" label="Abschnitt" value={chapter} onChange={(e) => setChapter(e.target.value)} sx={{ minWidth: 220, maxWidth: "100%", "& .MuiInputBase-root": { minHeight: 44 } }}>
+                                <TextField
+                                    select
+                                    size="small"
+                                    label="Abschnitt"
+                                    value={chapter}
+                                    onChange={(e) => setChapter(e.target.value)}
+                                    sx={{ width: { xs: "100%", sm: "auto" }, minWidth: { sm: 260 }, maxWidth: "100%", "& .MuiInputBase-root": { minHeight: 44 }, "& .MuiSelect-select": { whiteSpace: "normal" } }}
+                                >
                                     <MenuItem value="alle">Alle Abschnitte ({all.length} Fragen)</MenuItem>
                                     {chapters.map((c) => (
                                         <MenuItem key={c} value={c} sx={{ whiteSpace: "normal" }}>
@@ -151,7 +159,7 @@ const QuizSetup: React.FC = () => {
                             </Card>
                         )}
 
-                        <Box sx={{ display: "grid", gridTemplateColumns: { xs: "1fr", md: "repeat(3, minmax(0, 1fr))" }, gap: { xs: 2, md: 3 } }}>
+                        <Box sx={{ display: "grid", gridTemplateColumns: { xs: "minmax(0, 1fr)", sm: "repeat(2, minmax(0, 1fr))", lg: "repeat(3, minmax(0, 1fr))" }, gap: { xs: 2, md: 3 } }}>
                             <ModeCard
                                 icon={<MenuBookIcon />}
                                 title="Gesamten Fragenkatalog üben"
@@ -164,6 +172,7 @@ const QuizSetup: React.FC = () => {
                             </ModeCard>
                             <ModeCard
                                 accent
+                                sx={{ gridColumn: { sm: "1 / -1", lg: "auto" } }}
                                 icon={<TimerOutlinedIcon />}
                                 title="Prüfungssimulation"
                                 text={

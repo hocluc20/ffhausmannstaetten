@@ -1,31 +1,73 @@
-# Single-Page-App: alle Pfade, die keine echte Datei sind, an index.html
-# weiterreichen. Ohne diese Regel liefert der Server bei /fahrzeuge oder
-# /taetigkeit/5 einen 404 - auch beim Neuladen oder ueber geteilte Links.
+# Auslieferung der Website (Apache)
+#
+# Beim Build entsteht je Seite eine vorgerenderte HTML-Datei mit eigenem
+# Titel, Beschreibung und Canonical (z. B. quiz/fula/bronze.html). Diese
+# Regeln liefern sie unter der sauberen Adresse /quiz/fula/bronze aus.
+# Unbekannte Adressen bekommen einen echten 404-Status statt der Startseite.
+
+Options -Indexes
+DirectorySlash Off
+ErrorDocument 404 /404.html
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
-  RewriteRule ^index\.html$ - [L]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.html [L]
+
+  # Bevorzugte Adresse: HTTPS ohne www. ERST AKTIVIEREN, wenn das
+  # Zertifikat eingerichtet ist und https://ff-hausmannstaetten.at erreichbar
+  # ist (siehe SEO.md) - sonst ist die Seite nicht mehr aufrufbar.
+  # RewriteCond %{HTTPS} off [OR]
+  # RewriteCond %{HTTP_HOST} ^www\. [NC]
+  # RewriteRule ^ https://ff-hausmannstaetten.at%{REQUEST_URI} [R=301,L,NE]
+
+  # /index.html und /seite.html -> saubere Adresse (keine doppelten Inhalte)
+  RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
+  RewriteRule ^ / [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/([^\s?]+)\.html[\s?] [NC]
+  RewriteCond %1 !^404$
+  RewriteRule ^ /%1 [R=301,L,NE]
+
+  # Schrägstrich am Ende entfernen: /quiz/ -> /quiz
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # Echte Dateien (Bilder, Skripte, Fragen-Bilder) direkt ausliefern
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^ - [END]
+
+  # Persönliche Quiz-Durchgänge/Auswertungen: die App übernimmt
+  RewriteRule ^quiz/[^/]+/[^/]+/(durchgang|ergebnis)$ index.html [END]
+
+  # Vorgerenderte Seite: /quiz/fula/bronze -> quiz/fula/bronze.html
+  # (setzt voraus, dass die Website im Wurzelverzeichnis der Domain liegt)
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^(.+)$ $1.html [END]
+
+  # Seiten mit Inhalten aus der Datenbank (z. B. neu angelegte Fahrzeuge,
+  # Einsatzberichte) und Bewerbe mit nur einer Stufe: die App übernimmt
+  RewriteRule ^(fahrzeuge|taetigkeit)/[^/]+$ index.html [END]
+  RewriteRule ^quiz/[^/]+$ index.html [END]
+
+  # Alles andere: 404 (ErrorDocument oben, die App zeigt „Seite nicht gefunden“)
 </IfModule>
 
 # Komprimierung
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml application/xml text/plain
 </IfModule>
 
-# Gehashte Build-Assets duerfen lange gecacht werden, index.html nicht.
+# Gehashte Build-Assets duerfen lange gecacht werden, HTML nicht.
 <IfModule mod_expires.c>
   ExpiresActive On
   ExpiresByType text/css "access plus 1 year"
   ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
   ExpiresByType image/webp "access plus 6 months"
   ExpiresByType image/png "access plus 6 months"
   ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
 </IfModule>
 <IfModule mod_headers.c>
-  <FilesMatch "index\.html$">
+  <FilesMatch "\.html$">
     Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
 </IfModule>

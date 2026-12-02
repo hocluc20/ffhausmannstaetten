@@ -28,7 +28,7 @@ export interface ISettings {
 
 export const DEFAULT_SETTINGS: ISettings = {
     members: 104,
-    vehicles: 5,
+    vehicles: 4,
     foundedYear: 1889,
     membersVisible: true,
     // Bisher fest auf der Kontaktseite hinterlegt - gilt, solange das

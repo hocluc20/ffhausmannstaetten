@@ -444,7 +444,7 @@ const Events: React.FC = () => {
                         Events
                     </Typography>
                     <Typography sx={{ mt: 2.5, maxWidth: "46ch", fontSize: { xs: "1.05rem", md: "1.2rem" }, color: "rgba(255,255,255,.8)" }}>
-                        Feste, Bälle und Veranstaltungen der Feuerwehr - zum Vormerken und direkt in den Kalender.
+                        Veranstaltungen der Feuerwehr - zum Vormerken und direkt in den Kalender.
                         {data && events.length > 0 && (
                             <Box component="span" sx={{ display: "block", mt: 1, color: "#ffffff", fontWeight: 600 }}>
                                 {events.length === 1 ? "1 kommender Termin" : `${events.length} kommende Termine`}

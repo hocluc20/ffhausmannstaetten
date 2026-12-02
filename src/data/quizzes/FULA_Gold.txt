@@ -1,5 +1,5 @@
 # Funkleistungsabzeichen (FULA) – Gold
-# Bewerbsdisziplin „Funkeinweisung anhand von Brandschutzplänen“: allgemeiner Fragenkatalog.
+# Station 4 „Funkeinweisung anhand von Brandschutzplänen“: allgemeiner Fragenkatalog der Richtlinie FULA Gold (Stand 24.09.2026).
 # Der planbezogene Fragenkatalog ist unten als „ungeklärt“ vermerkt (Antworten nur mit Prüfungsplan möglich).
 # Format und Regeln: siehe README.md in diesem Ordner.
 
@@ -8,247 +8,270 @@
 ID: fula-g-01
 Typ: Freitext
 Frage: Definition eines Brandschutzplanes?
-Antwort: Brandschutzpläne sind vereinfachte Symbolpläne und sollen alle Informationen enthalten, die zur effizienten Durchführung von Feuerwehreinsätzen notwendig sind. Sie sind grundsätzlich farbig und einvernehmlich mit dem örtlichen Feuerwehrkommando zu erstellen.
-Quelle: S. 18, Nr. 1
+Antwort:
+  Brandschutzpläne sind vereinfachte Symbolpläne und müssen alle Informationen enthalten, die zur effizienten Durchführung von Feuerwehreinsätzen notwendig sind. Sie sind grundsätzlich farbig und einvernehmlich mit dem örtlichen Feuerwehrkommando oder mit der für den Brandschutz zuständigen Stelle zu erstellen. Sie sind jedenfalls von der zuständigen Feuerwehr hinsichtlich formaler Richtigkeit zu unterschreiben, dafür ist das Deckblatt zu verwenden.
+  Brandschutzpläne müssen auf dem aktuellen Stand gehalten werden.
+Quelle: S. 20, Nr. 1
 
 ID: fula-g-02
 Typ: Freitext
-Frage: Wie sieht das Symbol für einen Rauchmelder in der Zwischendecke aus?
-Lösungsbild: /quiz/fula-gold/symbol-02.webp 89x68
-Quelle: S. 18, Nr. 2
+Frage: Wie sieht das Symbol für einen Rauchmelder in der Zwischendecke (Angabe der Meldergruppe und Meldernummer) aus?
+Lösungsbild: /quiz/fula-gold/symbol-02.webp 198x92
+Quelle: S. 20, Nr. 2
 
 ID: fula-g-03
 Typ: Freitext
-Frage: Wie sieht das Symbol für einen automatischen Rauchmelder aus?
-Lösungsbild: /quiz/fula-gold/symbol-03.webp 85x78
-Quelle: S. 18, Nr. 3
+Frage: Wie sieht das Symbol für einen automatischen Rauchmelder (Angabe der Meldergruppe und Meldernummer) aus?
+Lösungsbild: /quiz/fula-gold/symbol-03.webp 189x94
+Quelle: S. 20, Nr. 3
 
 ID: fula-g-04
 Typ: Freitext
 Frage: Wie sieht das Symbol für Brandbrücke aus?
-Lösungsbild: /quiz/fula-gold/symbol-04.webp 146x67
-Quelle: S. 18, Nr. 4
+Lösungsbild: /quiz/fula-gold/symbol-04.webp 151x94
+Quelle: S. 21, Nr. 4
 
 ID: fula-g-05
 Typ: Freitext
-Frage: Wie sieht das Symbol für einen automatischen Flammenmelder aus?
-Lösungsbild: /quiz/fula-gold/symbol-05.webp 75x76
-Quelle: S. 18, Nr. 5
+Frage: Wie sieht das Symbol für einen automatischen Flammenmelder (Angabe der Meldergruppe und Meldernummer) aus?
+Lösungsbild: /quiz/fula-gold/symbol-05.webp 214x104
+Quelle: S. 21, Nr. 5
 
 ID: fula-g-06
 Typ: Freitext
 Frage: Was bedeutet die Farbe „GRÜN“ auf einem Plan?
-Antwort: Diese Farbe steht für Fluchtwegsymbole, Notausgänge, Notausstiege etc. ….
-Quelle: S. 18, Nr. 6
+Antwort: Diese Farbe steht für Fluchtwegsymbole, Notausgänge, Notausstiege, Entrauchungsvariante, Druckbelüftung, etc..
+Quelle: S. 21, Nr. 6
 
 ID: fula-g-07
 Typ: Freitext
 Frage: Wo dürfen auf Brandschutzplänen Schraffuren verwendet werden?
-Antwort: Diese kennzeichnen Verkehrswege wie Gangflächen, Eingangshallen etc. und dürfen ausschließlich nur für diesen Zweck verwendet werden.
-Quelle: S. 18, Nr. 7
+Antwort: Diese kennzeichnen Verkehrswege wie Gangflächen, Eingangshallen, Straßen, Plätze etc. und dürfen ausschließlich nur für diesen Zweck verwendet werden.
+Quelle: S. 21, Nr. 7
 
 ID: fula-g-08
 Typ: Freitext
-Frage: Wie sieht das Symbol für einen Rauchmelder im Zwischenboden aus?
-Lösungsbild: /quiz/fula-gold/symbol-08.webp 97x81
-Quelle: S. 19, Nr. 8
+Frage: Wie sieht das Symbol für einen Rauchmelder im Zwischenboden (Angabe der Meldergruppe und Meldernummer) aus?
+Lösungsbild: /quiz/fula-gold/symbol-08.webp 241x125
+Quelle: S. 21, Nr. 8
 
 ID: fula-g-09
 Typ: Freitext
 Frage: Wo sind die Aufbewahrungsorte für Brandschutzpläne?
-Antwort:
-  1x Hauptzugang für die Feuerwehr, 1x beim örtlichen Feuerwehrkommando, 1x
-  Brandschutzbeauftragten
-Quelle: S. 19, Nr. 9
+Antwort: 1x Hauptzugang für die Feuerwehr BMA Feuerwehrplankasten oder Portier, 1x beim örtlichen Feuerwehrkommando, 1x Brandschutzbeauftragten
+Quelle: S. 21, Nr. 9
 
 ID: fula-g-10
 Typ: Freitext
-Frage: Wie sieht das Symbol für einen automatischen Temperaturmelder aus?
-Lösungsbild: /quiz/fula-gold/symbol-10.webp 83x79
-Quelle: S. 19, Nr. 10
+Frage: Wie sieht das Symbol für einen automatischen Temperaturmelder (Angabe der Meldergruppe und Meldernummer) aus?
+Lösungsbild: /quiz/fula-gold/symbol-10.webp 231x114
+Quelle: S. 21, Nr. 10
 
 ID: fula-g-11
 Typ: Freitext
 Frage: Wie erkenne ich den Unterschied zwischen einem Stiegenhaus und einem Sicherheitsstiegenhaus?
 Antwort: Durch eine schwarze Umrandung im Symbol drinnen
-Quelle: S. 19, Nr. 11
+Quelle: S. 21, Nr. 11
 
 ID: fula-g-12
 Typ: Freitext
 Frage: In welchen Maßstäben sind Brandschutzpläne zu zeichnen?
-Antwort:
-  Lagepläne 1:500 bis 1:1000
-  Geschosspläne 1:100 bis 1:200
-Quelle: S. 19, Nr. 12
+Antwort: Es ist ein Maßstab zu wählen, dass Symbole und Informationen klar ersichtlich sind und das Blatt möglichst ausgefüllt ist. Daher ist kein bestimmter Maßstab vorgesehen.
+Quelle: S. 21, Nr. 12
 
 ID: fula-g-13
 Typ: Freitext
 Frage: Welches Format eignet sich besonders für Brandschutzpläne?
-Antwort: Die Brandschutzpläne sind auf geeignetem haltbarem Papier im Format A3 oder A4 darzustellen
-Quelle: S. 19, Nr. 13
+Antwort:
+  Die Brandschutzpläne sind auf geeignetem Papier auszudrucken (Reinweiß o.ä., mindestens 90g/m2 – maximal 100g/ m2).
+  Die Pläne sind so zu falten und so in die Mappen bzw. Ordner einzulegen, dass sie zum Auffalten nicht herausgenommen werden müssen.
+  Generell ist maximal A3 Querformat anzustreben, falls erforderlich, kann auf A3+A4 oder A3 Hochformat abgewichen werden.
+Quelle: S. 21, Nr. 13
 
 ID: fula-g-14
 Typ: Freitext
-Frage: Warum muss am Lageplan ein Meter-Raster (Maßstab) vorhanden sein?
-Antwort: Um Entfernungen (Abstände) auf dem Plan abschätzen zu können
-Quelle: S. 19, Nr. 14
+Frage: Warum muss am Lageplan eine Maßleiste – Raster (Maßstab) vorhanden sein?
+Antwort: Um Entfernungen (Abstände) auf dem Plan abschätzen zu können. Diese müssen 20 Meter oder ein mehrfaches davon darstellen. Unterteilungen sind zulässig.
+Quelle: S. 22, Nr. 14
 
 ID: fula-g-15
 Typ: Freitext
-Frage: Welche Farbe besitzen die Brandabschnittsgrenzen?
+Frage: Welche Farbe besitzen die Brandabschnitts- und Rauchabschnittsgrenzen?
 Antwort: Farbe „ORANGE“
-Quelle: S. 19, Nr. 15
+Quelle: S. 22, Nr. 15
 
 ID: fula-g-16
 Typ: Freitext
 Frage: Warum sind in einzelnen Fällen sogenannte Regelgeschoßpläne anzulegen?
-Antwort: Wenn mehrer Geschosse gleichartige Grundrisse und Raumnutzungen aufweisen
-Quelle: S. 19, Nr. 16
+Antwort: Wenn mehrere Geschosse gleichartige Grundrisse und Raumnutzungen aufweisen und auch aus brandschutztechnischer Sicht gleichartig sind.
+Quelle: S. 22, Nr. 16
 
 ID: fula-g-17
 Typ: Freitext
 Frage: Was bedeutet die Farbe „ROT“ auf einem Plan?
-Antwort: Für Räume und Flächen mit erhöhter Brand- und Explosionsgefahr, zur Kennzeichnung von Verboten sowie zum Herausheben von wichtigen Informationen für die Feuerwehr
-Quelle: S. 19, Nr. 17
+Antwort: Für Räume und Flächen mit erhöhter Brand– und Explosionsgefahr, zur Kennzeichnung von Verboten sowie zum Herausheben von wichtigen Informationen für die Feuerwehr
+Quelle: S. 22, Nr. 17
 
 ID: fula-g-18
 Typ: Freitext
 Frage: Welche Angaben sind auf Brandschutzplänen wegzulassen?
 Antwort: Jene, die für die Feuerwehr von untergeordneter Bedeutung sind
-Quelle: S. 19, Nr. 18
+Quelle: S. 22, Nr. 18
 
 ID: fula-g-19
 Typ: Freitext
 Frage: Nennen Sie mindestens 4 Angaben, welche der Lageplan enthalten soll?
 Antwort:
-  Abgrenzende oder benachbarte Grundstücke
+  Abgrenzende oder benachbarte Grundstücke, Gebäude und Verkehrswege
   Feuerwehrzufahrten und –zugänge
-  Flächen für die Feuerwehr nach TRVB F134
-  Nicht befahrbare Flächen
+  Befahrbare Flächen für die Feuerwehr gemäß TRVBF 134
   Brandschutzstreifen und –zonen im Freien
-  Standort(e) der Brandmeldezentrale(n) und Feuerwehrschlüsseltresor(e)
-  Stiegehäuser und Aufzüge
-  Geschoßzahl
+  Standort(e) der Brandmelderzentrale(n) und Feuerwehrschlüsseltresor(e)
+  Stiegenhäuser und Aufzüge inkl. Allfällig vorhandener Entrauchungsvarianten
+  Geschoßanzahl
   Löschwasserversorgung
-  Einspeisstelle(n) für Steigleitungen
-  Angaben von Brandschutzeinrichtungen, wie Rauch- und Wärmeabzugsanlagen (RWA), Stiegenhausentlüftungen (RA), Lösch- und Brandmeldeanlagen
+  Einspeisstelle(n) von Steigleitungen
+  Angaben von Brandschutzeinrichtungen, wie Rauch –und Wärmeabzugsanlagen (RWA), Stiegenhausentlüftungen (RA), Lösch – und Brandmeldeanlagen
   Angaben über besondere Gefahren
   Gebäudebezeichnung mit der Art der Nutzung
   Lagerung brennbarer Stoffe im Freien
-  Hauptabsperreinrichtungen, mit Angabe der Geschosse
+  Hauptabsperreinrichtungen, mit Angabe der Geschoße
   Kennzeichnung der Brandwiderstandsklassen der Decken
-  Brandwände, die vertikal durch alle Geschosse – ausgenommen Garagengeschosse – reichen
+  Brandwände, die vertikal durch alle Geschoße – ausgenommen Garagengeschoße – reichen
+  Bereiche die durch Sprinkler- oder Gaslöschanlagen geschützt werden, mit der Angabe des Löschmittels oder Löschgases
+  Sprinklerzentrale(n)
+  Objektfunkbedienfeld
+  Druckbelüftungsanlagen
+  Photovoltaik- bzw. Solaranlagen
   Sammelplätze
-Quelle: S. 19, Nr. 19
+Quelle: S. 22, Nr. 19
 
 ID: fula-g-20
 Typ: Freitext
-Frage: Wie sieht das Symbol für eine trockene Steigleitung – Einspeisstelle aus?
-Lösungsbild: /quiz/fula-gold/symbol-20.webp 182x69
-Quelle: S. 20, Nr. 20
+Frage: Wie sieht das Symbol für eine Einspeisstelle einer trockenen Löschwasseranalge mit 2 B- Anschlüssen aus?
+Lösungsbild: /quiz/fula-gold/symbol-20.webp 280x91
+Quelle: S. 23, Nr. 20
 
 ID: fula-g-21
 Typ: Freitext
 Frage: Was bedeutet die Abkürzung „BMZ“ auf einem Plan?
-Antwort: Brandmelderzentrale oder Unterzentrale mit Nummerangabe
-Quelle: S. 20, Nr. 21
+Antwort: Brandmelderzentrale
+Quelle: S. 23, Nr. 21
 
 ID: fula-g-22
 Typ: Freitext
-Frage: Wie sieht das Symbol für einen Absperrschieber einer Hydrantenleitung aus?
-Lösungsbild: /quiz/fula-gold/symbol-22.webp 168x40
-Quelle: S. 20, Nr. 22
+Frage: Wie sieht das Symbol für einen Absperrschieber in einer Hydrantenleitung aus?
+Lösungsbild: /quiz/fula-gold/symbol-22.webp 166x56
+Quelle: S. 23, Nr. 22
 
 ID: fula-g-23
 Typ: Freitext
-Frage: Nennen Sie mindestens 5 Angaben, welche der Geschossplan enthalten soll?
+Frage: Nennen Sie mindestens 5 Angaben, welche der Geschoßplan enthalten soll?
 Antwort:
-  Wände, die Brandabschnitte begrenzen (Brandmauern usw. ….)
-  Brand- und Rauchschürzen
+  Wände, die Brandabschnitte begrenzen (Brandmauern usw.….)
+  Rauchabschnitte bzw. Rauchschürzen
   Wände
   Öffnungen in Wänden und Decken mit und ohne Brandschutzabschlüssen
-  Stiegenhäuser
+  Stiegenhäuser inkl. Allfällig vorhandener Entrauchungsvarianten
   Angriffswege der Feuerwehr
-  Rettungswege
-  Aufzüge
+  Fluchtwege ins Freie
+  Aufzüge inkl. Allfällig vorhandener Entrauchungsvarianten
   Hinweise auf besondere Gefahren in einzelnen Räumen oder Raumnutzungen
-  Hineise auf Löschmittel, die nicht eingesetzt werden dürfen
-  Absperr- und Abschalteeinrichtungen
-  Brandschutzeinrichtungen wie Rauch- und Wärmeabzugsanlagen (RWA),
-  Stiegenhausentlüftungen (RA), Lösch- und Brandmeldeanlagen
-Quelle: S. 20, Nr. 23
+  Hinweise auf Löschmittel, die nicht eingesetzt werden dürfen
+  Absperr– und Abschalteeinrichtungen
+  Brandschutzeinrichtungen wie Entrauchungsanlagen (DBA/RWA/BRE/BRA/BRV/RAA), Stiegenhausentlüftungen (RA), Lösch- und Brandmeldeanlagen
+  Raumbezeichnungen
+  Bereiche die durch Sprinkler- oder Gaslöschanlagen geschützt werden, mit der Angabe des Löschmittels oder Löschgases
+  Sprinklerzentrale(n)
+  Objektfunkbedienfeld
+  Druckbelüftungsanlagen
+  Photovoltaik- bzw. Solaranlagen
+  Raum- bzw. Raumgruppenbezeichnungen
+Quelle: S. 23, Nr. 23
 
 ID: fula-g-24
 Typ: Freitext
 Frage: Was bedeutet die Farbe „GELB“ auf einem Plan?
-Antwort: Kennzeichnung von anderen besonderen Gefahren (Gifte, Chemikalien, etc…), Gefahr durch Elektrizität
-Quelle: S. 20, Nr. 24
+Antwort: Kennzeichnung von anderen besonderen Gefahren (Gifte, Chemikalien, radioaktive Stoffe, Säuren, Laugen, etc. Gefahren durch Elektrizität und Räume und Flächen mit erhöhter Brandgefahr.
+Quelle: S. 23, Nr. 24
 
 ID: fula-g-25
 Typ: Freitext
 Frage: Wie sieht das Symbol für einen weiteren wichtigen Zugang für die Feuerwehr aus?
-Lösungsbild: /quiz/fula-gold/symbol-25.webp 145x57
-Quelle: S. 20, Nr. 25
+Lösungsbild: /quiz/fula-gold/symbol-25.webp 196x101
+Quelle: S. 23, Nr. 25
 
 ID: fula-g-26
 Typ: Freitext
 Frage: Was bedeutet die Abkürzung „FBF“ auf einem Plan?
 Antwort: Feuerwehrbedienfeld
-Quelle: S. 20, Nr. 26
+Quelle: S. 23, Nr. 26
 
 ID: fula-g-27
 Typ: Freitext
 Frage: Welchen Unterschied gibt es zwischen dem Überflur- und dem Unterflurhydrant?
 Antwort: Beim Unterflurhydrant ist der Kopf (Kreis) nur zur Hälfte ausgefüllt
-Quelle: S. 20, Nr. 27
+Quelle: S. 23, Nr. 27
 
 ID: fula-g-28
 Typ: Freitext
 Frage: Wie sieht das Symbol aus, wo nicht mit Wasser gelöscht werden darf (Gefahr eines Wasserschadens)?
-Lösungsbild: /quiz/fula-gold/symbol-28.webp 118x90
-Quelle: S. 20, Nr. 28
+Lösungsbild: /quiz/fula-gold/symbol-28.webp 129x126
+Quelle: S. 23, Nr. 28
 
 ID: fula-g-29
 Typ: Freitext
-Frage: Wie sieht das Symbol für einen Wandhydrant aus?
-Lösungsbild: /quiz/fula-gold/symbol-29.webp 104x71
-Quelle: S. 20, Nr. 29
+Frage: Wie sieht das Symbol für einen Wandhydrant mit C- Druckschläuchen aus?
+Lösungsbild: /quiz/fula-gold/symbol-29.webp 243x108
+Quelle: S. 24, Nr. 29
 
 ID: fula-g-30
 Typ: Freitext
-Frage: Wie werden verschiedene Hinweise oder Texte im Plan vermerkt?
-Antwort: Der Hinweis oder Text wird in einem rot gefassten Rechteck als Zusatztext vermerkt
-Quelle: S. 20, Nr. 30
+Frage: Wo soll der Haupteingang am Brandschutzplan befinden?
+Antwort: Am unteren Rand (für eine bessere Darstellung auch am rechten Rand)
+Quelle: S. 24, Nr. 30
 
 ID: fula-g-31
 Typ: Freitext
-Frage: Wozu dient eigentlich die TRVB O121 „Brandschutzpläne“?
-Antwort: … dient zur einheitlichen Gestaltung von Brandschutzplänen
-Quelle: S. 20, Nr. 31
+Frage: Wozu dient eigentlich die TRVBO 121 „Brandschutzpläne“?
+Antwort: …dient zur einheitlichen Gestaltung von Brandschutzplänen
+Quelle: S. 24, Nr. 31
 
 ID: fula-g-32
 Typ: Freitext
 Frage: Welche Strichstärke müssen Brandmauern in Brandschutzplänen aufweisen?
 Antwort: 1,00mm
-Quelle: S. 21, Nr. 32
+Quelle: S. 24, Nr. 32
 
 ID: fula-g-33
 Typ: Freitext
-Frage: Wie sieht das Symbol für einen Druckknopfmelder aus?
-Lösungsbild: /quiz/fula-gold/symbol-33.webp 79x77
-Quelle: S. 21, Nr. 33
+Frage: Wie sieht das Symbol für einen Druckknopfmelder (Angabe der Meldergruppe und Meldernummer) aus?
+Lösungsbild: /quiz/fula-gold/symbol-33.webp 222x111
+Quelle: S. 24, Nr. 33
 
 ID: fula-g-34
 Typ: Freitext
 Frage: Wie sieht das Symbol für einen Fluchtweg aus?
-Lösungsbild: /quiz/fula-gold/symbol-34.webp 160x63
-Quelle: S. 21, Nr. 34
+Lösungsbild: /quiz/fula-gold/symbol-34.webp 242x111
+Quelle: S. 24, Nr. 34
 
 ID: fula-g-35
 Typ: Freitext
-Frage: Was bedeutet die Abkürzung „BMST-T“ auf einem Plan?
-Antwort: Brandmeldestelle mit Zusatz Telefon
-Quelle: S. 21, Nr. 35
+Frage: Was bedeutet die Abkürzung FPK auf einem Plan?
+Antwort: Feuerwehr Plankasten
+Quelle: S. 24, Nr. 35
+
+ID: fula-g-36
+Typ: Freitext
+Frage: Wie sieht das Symbol für eine Ortsfeste Saugleitung aus?
+Lösungsbild: /quiz/fula-gold/symbol-36.webp 189x109
+Quelle: S. 24, Nr. 36
+
+ID: fula-g-37
+Typ: Freitext
+Frage: Wo befindet sich der Nordpfeil zur Ausrichtung?
+Antwort: Im rechten oberen Planeck
+Quelle: S. 24, Nr. 37
 
 ## Abschnitt: Planbezogener Fragenkatalog
 
@@ -256,208 +279,243 @@ ID: fula-g-plan-01
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
-Frage: Aus wievielen Geschoßen besteht das Gebäude?
-Quelle: S. 21–22, planbezogen Nr. 1
+Frage: Aus wie vielen Geschoßen besteht das Gebäude?
+Quelle: S. 25, planbezogen Nr. 1
 
 ID: fula-g-plan-02
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Aus welcher Dachdeckung besteht das Gebäude?
-Quelle: S. 21–22, planbezogen Nr. 2
+Quelle: S. 25, planbezogen Nr. 2
 
 ID: fula-g-plan-03
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
-Frage: Welche Löschwasserbezugststellen befinden sich in der näheren Umgebung?
-Quelle: S. 21–22, planbezogen Nr. 3
+Frage: Welche Löschwasserbezugsstellen befinden sich in der näheren Umgebung?
+Quelle: S. 25, planbezogen Nr. 3
 
 ID: fula-g-plan-04
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
-Frage: In welcher Richtung zum Hauptangriffsweg der Feuerwehr befindet sich die nächste Wasserbezugstelle?
-Quelle: S. 21–22, planbezogen Nr. 4
+Frage: In welcher Richtung zum Hauptangriffsweg der Feuerwehr befindet sich die nächste Wasserbezugsstelle?
+Quelle: S. 25, planbezogen Nr. 4
 
 ID: fula-g-plan-05
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Wo befindet sich die Hauptabsperrung für die Gasleitung?
-Quelle: S. 21–22, planbezogen Nr. 5
+Quelle: S. 25, planbezogen Nr. 5
 
 ID: fula-g-plan-06
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Wo besteht erhöhte Brandgefahr?
-Quelle: S. 21–22, planbezogen Nr. 6
+Quelle: S. 25, planbezogen Nr. 6
 
 ID: fula-g-plan-07
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Befinden sich noch weitere Löschwasserbezugsstellen außer Hydranten am Plan, wenn ja, welche?
-Quelle: S. 21–22, planbezogen Nr. 7
+Quelle: S. 25, planbezogen Nr. 7
 
 ID: fula-g-plan-08
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Gibt es weitere Angriffswege der Feuerwehr, wenn ja, wo?
-Quelle: S. 21–22, planbezogen Nr. 8
+Quelle: S. 25, planbezogen Nr. 8
 
 ID: fula-g-plan-09
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Welche Leistung sowie Nennweite hat der Überflurhydrant?
-Quelle: S. 21–22, planbezogen Nr. 9
+Quelle: S. 25, planbezogen Nr. 9
 
 ID: fula-g-plan-10
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Wo befindet sich der Sicherungskasten (Elektroverteiler)?
-Quelle: S. 21–22, planbezogen Nr. 10
+Quelle: S. 25, planbezogen Nr. 10
 
 ID: fula-g-plan-11
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
-Frage: Welchen Maßstab besitzt der Lageplan?
-Quelle: S. 21–22, planbezogen Nr. 11
+Frage: Gibt es Rauch- und Wärmeabzugsanlagen?
+Quelle: S. 25, planbezogen Nr. 11
 
 ID: fula-g-plan-12
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Wo befinden sich die einzelnen Brandabschnitte?
-Quelle: S. 21–22, planbezogen Nr. 12
+Quelle: S. 25, planbezogen Nr. 12
 
 ID: fula-g-plan-13
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Von welchem Geschoß führt das Stiegenhaus?
-Quelle: S. 21–22, planbezogen Nr. 13
+Quelle: S. 25, planbezogen Nr. 13
 
 ID: fula-g-plan-14
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Sind etwaige Brandmeldeeinrichtungen vorhanden, wenn ja welche?
-Quelle: S. 21–22, planbezogen Nr. 14
+Quelle: S. 25, planbezogen Nr. 14
 
 ID: fula-g-plan-15
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
-Frage: Sind Brandschutzeinrichtungen vorhanden, wenn ja, welche?
-Quelle: S. 21–22, planbezogen Nr. 15
+Frage: Sind Brandschutzeinrichtungenvorhanden, wenn ja, welche?
+Quelle: S. 25, planbezogen Nr. 15
 
 ID: fula-g-plan-16
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Wo befindet sich die Hauptabsperrung für die Wasserleitung?
-Quelle: S. 21–22, planbezogen Nr. 16
+Quelle: S. 25, planbezogen Nr. 16
 
 ID: fula-g-plan-17
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Wo befindet sich die Hauptabsperrung für die Heizung?
-Quelle: S. 21–22, planbezogen Nr. 17
+Quelle: S. 25, planbezogen Nr. 17
 
 ID: fula-g-plan-18
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
-Frage: Wieviele Notausgänge sind am Brandschutzplan ersichtlich?
-Quelle: S. 21–22, planbezogen Nr. 18
+Frage: Wie viele Fluchtwege sind am Brandschutzplan ersichtlich?
+Quelle: S. 25, planbezogen Nr. 18
 
 ID: fula-g-plan-19
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
-Frage: Welche Bedeutung hat die Bezeichnung „N10“ auf Ihrem Brandschutzplan?
-Quelle: S. 21–22, planbezogen Nr. 19
+Frage: Welche Bedeutung hat der „Schlüssel“ auf Ihrem Plan?
+Quelle: S. 25, planbezogen Nr. 19
 
 ID: fula-g-plan-20
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
-Frage: Welchen Maßstab besitzt der Geschoßplan?
-Quelle: S. 21–22, planbezogen Nr. 20
+Frage: Wie viele Zwischendeckenmelder sind ersichtlich?
+Quelle: S. 25, planbezogen Nr. 20
 
 ID: fula-g-plan-21
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Wie viele Rauchmelder sind ersichtlich?
-Quelle: S. 21–22, planbezogen Nr. 21
+Quelle: S. 25, planbezogen Nr. 21
 
 ID: fula-g-plan-22
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
-Frage: Wo befindet sich die trockene Einspeistelle für Steigleitung?
-Quelle: S. 21–22, planbezogen Nr. 22
+Frage: Wo befindet sich die trockene Einspeisstelle für die Steigleitung?
+Quelle: S. 25, planbezogen Nr. 22
 
 ID: fula-g-plan-23
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Wie weit ist der nächste Überflurhydrant vom Objekt entfernt?
-Quelle: S. 21–22, planbezogen Nr. 23
+Quelle: S. 25, planbezogen Nr. 23
 
 ID: fula-g-plan-24
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Wie viele Handfeuerlöscher sind ersichtlich?
-Quelle: S. 21–22, planbezogen Nr. 24
+Quelle: S. 25, planbezogen Nr. 24
 
 ID: fula-g-plan-25
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Ist eine Explosionsgefahr ersichtlich?
-Quelle: S. 21–22, planbezogen Nr. 25
+Quelle: S. 25, planbezogen Nr. 25
 
 ID: fula-g-plan-26
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Wo befindet sich der Schlüsseltresor?
-Quelle: S. 21–22, planbezogen Nr. 26
+Quelle: S. 25, planbezogen Nr. 26
 
 ID: fula-g-plan-27
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Besteht eine Gefahr durch Löschen mit Wasser?
-Quelle: S. 21–22, planbezogen Nr. 27
+Quelle: S. 25, planbezogen Nr. 27
 
 ID: fula-g-plan-28
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
 Frage: Ist eine Gefahr durch Elektrizität gegeben?
-Quelle: S. 21–22, planbezogen Nr. 28
+Quelle: S. 25, planbezogen Nr. 28
 
 ID: fula-g-plan-29
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
-Frage: Was besagt der Maststab am Lageplan?
-Quelle: S. 21–22, planbezogen Nr. 29
+Frage: Was besagt die Maßleiste am Lageplan?
+Quelle: S. 25, planbezogen Nr. 29
 
 ID: fula-g-plan-30
 Typ: Freitext
 Status: ungeklärt
 Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
-Frage: Wo befindet sich die Brandmeldezentrale (BMZ)? Richtlinie FULA Gold Landesfeuerwehrverband Steiermark Seite 22 von 38 14.05.2007
-Quelle: S. 21–22, planbezogen Nr. 30
+Frage: Wo befindet sich die Brandmeldezentrale (BMZ)?
+Quelle: S. 25, planbezogen Nr. 30
+
+ID: fula-g-plan-31
+Typ: Freitext
+Status: ungeklärt
+Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
+Frage: Wo gibt es eine Solarthermieanlage oder Photovoltaikanlage?
+Quelle: S. 25, planbezogen Nr. 31
+
+ID: fula-g-plan-32
+Typ: Freitext
+Status: ungeklärt
+Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
+Frage: Wo ist der Bereitstellungsraum der Feuerwehr?
+Quelle: S. 25, planbezogen Nr. 32
+
+ID: fula-g-plan-33
+Typ: Freitext
+Status: ungeklärt
+Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
+Frage: Wo befindet sich der Auslöstaster der Stiegenhausentlüftung?
+Quelle: S. 25, planbezogen Nr. 33
+
+ID: fula-g-plan-34
+Typ: Freitext
+Status: ungeklärt
+Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
+Frage: Wo befindet sich die Objektfunk-Bedienstelle?
+Quelle: S. 25, planbezogen Nr. 34
+
+ID: fula-g-plan-35
+Typ: Freitext
+Status: ungeklärt
+Grund: Planbezogene Frage – die Antwort ergibt sich nur aus dem bei der Prüfung gezogenen Brandschutzplan; keine Antwort im Dokument.
+Frage: Gibt es einen Feuerwehrplankasten? Richtlinie FULA Gold Landesfeuerwehrverband Steiermark Seite 26 von 45 24.09.2026
+Quelle: S. 25, planbezogen Nr. 35

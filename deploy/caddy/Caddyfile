@@ -1,0 +1,28 @@
+# Caddy: HTTPS (Let's Encrypt, automatisch), Website und Weiterleitung zur API.
+# DOMAIN und ACME_EMAIL kommen aus deploy/.env (siehe docker-compose.yml).
+
+{
+	email {$ACME_EMAIL}
+	# Datenschutz: keine Zugriffsprotokolle (sind ohnehin aus) und keine
+	# Fehlerprotokolle mit Anfragedetails - die enthielten die IP-Adresse.
+	# Die Datenschutzerklaerung (Impressum) sagt genau das zu.
+	log default {
+		exclude http.log.error
+	}
+}
+
+# Bevorzugte Adresse ist ohne www (wie Canonical-Links und sitemap.xml).
+www.{$DOMAIN} {
+	redir https://{$DOMAIN}{uri} permanent
+}
+
+{$DOMAIN} {
+	import /etc/caddy/site.caddy
+}
+
+# Planspiel-Plattform (eigenes Projekt). Erst aktivieren, wenn ihr Container
+# im Netzwerk "ff-web" laeuft und der DNS-Eintrag gesetzt ist - siehe DEPLOY.md.
+# planspiel.{$DOMAIN} {
+# 	encode zstd gzip
+# 	reverse_proxy planspiel:3000
+# }

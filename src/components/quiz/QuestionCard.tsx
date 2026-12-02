@@ -7,9 +7,18 @@ import ArrowDownwardIcon from "@mui/icons-material/ArrowDownward";
 import VisibilityIcon from "@mui/icons-material/Visibility";
 import { brand } from "../../theme";
 import { MatchQuestion, OpenQuestion, OrderQuestion, Question, QuizImage, RunItem, UserAnswer } from "../../quiz/types";
-import { COLORS, DISPLAY, SHAPE } from "./QuizUi";
+import { COLORS, DISPLAY, SHAPE, SMALL_TEXT } from "./QuizUi";
 
 const LETTERS = "ABCDEFGHIJ";
+
+/**
+ * Umbruch langer Wörter: deutsche Silbentrennung (lang="de-AT"), nur wenn ein
+ * Wort gar nicht passt notfalls im Wort - nie „durchsuche-n“ auf schmalen Handys.
+ */
+const WRAP = { overflowWrap: "break-word", hyphens: "auto", hyphenateLimitChars: "12 5 5", minWidth: 0 } as const;
+
+/** Zwei gleich breite Knöpfe nebeneinander (Handy), sonst nebeneinander in natürlicher Breite. */
+const RATING_ROW = { display: "grid", gridTemplateColumns: { xs: "repeat(2, minmax(0, 1fr))", sm: "repeat(2, max-content)" }, gap: 1.5 } as const;
 
 export const TYPE_HINT: Record<Question["type"], string> = {
     single: "Eine Antwort ist richtig",
@@ -68,7 +77,7 @@ const ChoiceInput: React.FC<{ item: RunItem; revealed: boolean; onAnswer: (a: Us
         <Box
             role={multi ? "group" : "radiogroup"}
             aria-label="Antwortmöglichkeiten"
-            sx={{ display: "grid", gap: 1.25, gridTemplateColumns: hasImages ? { xs: "1fr", sm: `repeat(${Math.min(order.length, 3)}, minmax(0, 1fr))` } : "1fr" }}
+            sx={{ display: "grid", gap: 1.25, gridTemplateColumns: hasImages ? { xs: "repeat(2, minmax(0, 1fr))", sm: `repeat(${Math.min(order.length, 3)}, minmax(0, 1fr))` } : "1fr" }}
         >
             {order.map((id, index) => {
                 const a = byId.get(id)!;
@@ -101,7 +110,7 @@ const ChoiceInput: React.FC<{ item: RunItem; revealed: boolean; onAnswer: (a: Us
                             "@media (hover: hover)": !revealed ? { "&:hover": { borderColor: isSel ? brand.red : "#cfc3bd" } } : {},
                         }}
                     >
-                        {a.image && <Img image={a.image} alt={a.text} maxHeight={220} />}
+                        {a.image && <Img image={a.image} alt={a.text} maxHeight={200} />}
                         <Box sx={{ display: "flex", gap: 1.5, alignItems: "flex-start", width: "100%" }}>
                             <Box
                                 aria-hidden="true"
@@ -125,9 +134,9 @@ const ChoiceInput: React.FC<{ item: RunItem; revealed: boolean; onAnswer: (a: Us
                                 {isSel ? <CheckIcon sx={{ fontSize: 18 }} /> : LETTERS[index]}
                             </Box>
                             <Box sx={{ flex: 1, minWidth: 0 }}>
-                                <Typography sx={{ lineHeight: 1.5, fontSize: { xs: "1rem", md: "1.05rem" }, overflowWrap: "anywhere" }}>{a.text}</Typography>
+                                <Typography sx={{ lineHeight: 1.5, fontSize: { xs: "1rem", md: "1.05rem" }, ...WRAP }}>{a.text}</Typography>
                                 {verdict !== "neutral" && (
-                                    <Box sx={{ mt: 0.5, display: "inline-flex", alignItems: "center", gap: 0.5, fontSize: "0.82rem", fontWeight: 700, color: verdict === "wrong-picked" ? COLORS.bad : COLORS.ok }}>
+                                    <Box sx={{ mt: 0.5, display: "inline-flex", alignItems: "center", gap: 0.5, fontSize: SMALL_TEXT, fontWeight: 700, color: verdict === "wrong-picked" ? COLORS.bad : COLORS.ok }}>
                                         {verdict === "wrong-picked" ? <CloseIcon sx={{ fontSize: 16 }} /> : <CheckIcon sx={{ fontSize: 16 }} />}
                                         {VERDICT_TEXT[verdict]}
                                     </Box>
@@ -165,21 +174,21 @@ const OrderInput: React.FC<{ item: RunItem; revealed: boolean; onAnswer: (a: Use
                         sx={{
                             display: "flex",
                             alignItems: "center",
-                            gap: 1.25,
-                            p: 1,
-                            pl: 1.5,
+                            gap: { xs: 1, sm: 1.25 },
+                            p: { xs: 0.5, sm: 1 },
+                            pl: { xs: 1, sm: 1.5 },
                             border: "2px solid",
                             borderRadius: "14px 14px 14px 4px",
                             ...(revealed ? (ok ? { borderColor: COLORS.ok, backgroundColor: COLORS.okBg } : { borderColor: COLORS.bad, backgroundColor: COLORS.badBg }) : { borderColor: brand.line, backgroundColor: "#fff" }),
                         }}
                     >
-                        <Box sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "1.4rem", width: 28, textAlign: "center", color: brand.red }}>{i + 1}</Box>
+                        <Box sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "1.4rem", width: 24, flexShrink: 0, textAlign: "center", color: brand.red }}>{i + 1}</Box>
                         <Box sx={{ flex: 1, minWidth: 0 }}>
-                            <Typography sx={{ lineHeight: 1.45, overflowWrap: "anywhere" }}>{byId.get(id)?.text}</Typography>
-                            {revealed && !ok && <Box sx={{ fontSize: "0.82rem", fontWeight: 700, color: COLORS.bad }}>Richtig wäre Position {correctPos}</Box>}
+                            <Typography sx={{ lineHeight: 1.45, ...WRAP }}>{byId.get(id)?.text}</Typography>
+                            {revealed && !ok && <Box sx={{ fontSize: SMALL_TEXT, fontWeight: 700, color: COLORS.bad }}>Richtig wäre Position {correctPos}</Box>}
                         </Box>
                         {!revealed && (
-                            <Box sx={{ display: "flex", gap: 0.5 }}>
+                            <Box sx={{ display: "flex", flexDirection: { xs: "column", sm: "row" }, gap: { xs: 0, sm: 0.5 }, flexShrink: 0 }}>
                                 <IconButton aria-label={`„${byId.get(id)?.text}“ nach oben`} onClick={() => move(i, i - 1)} disabled={i === 0} sx={{ width: 44, height: 44 }}>
                                     <ArrowUpwardIcon />
                                 </IconButton>
@@ -220,7 +229,7 @@ const MatchInput: React.FC<{ item: RunItem; revealed: boolean; onAnswer: (a: Use
                             ...(revealed ? (ok ? { borderColor: COLORS.ok, backgroundColor: COLORS.okBg } : { borderColor: COLORS.bad, backgroundColor: COLORS.badBg }) : { borderColor: brand.line, backgroundColor: "#fff" }),
                         }}
                     >
-                        <Typography sx={{ fontWeight: 700, overflowWrap: "anywhere" }}>{l.text}</Typography>
+                        <Typography sx={{ fontWeight: 700, ...WRAP }}>{l.text}</Typography>
                         <Box>
                             <TextField
                                 select
@@ -241,7 +250,7 @@ const MatchInput: React.FC<{ item: RunItem; revealed: boolean; onAnswer: (a: Use
                                     </MenuItem>
                                 ))}
                             </TextField>
-                            {revealed && !ok && <Box sx={{ mt: 0.5, fontSize: "0.82rem", fontWeight: 700, color: COLORS.ok }}>Richtig: {rightText.get(q.correctPairs[l.id])}</Box>}
+                            {revealed && !ok && <Box sx={{ mt: 0.5, fontSize: SMALL_TEXT, fontWeight: 700, color: COLORS.ok }}>Richtig: {rightText.get(q.correctPairs[l.id])}</Box>}
                         </Box>
                     </Box>
                 );
@@ -257,7 +266,7 @@ const RevealInput: React.FC<{ item: RunItem; revealed: boolean; onAnswer: (a: Us
     const [open, setOpen] = React.useState(revealed);
     if (!open) {
         return (
-            <Button variant="outlined" size="large" startIcon={<VisibilityIcon />} onClick={() => setOpen(true)} sx={{ minHeight: 48 }}>
+            <Button variant="outlined" size="large" startIcon={<VisibilityIcon />} onClick={() => setOpen(true)} sx={{ minHeight: 48, width: { xs: "100%", sm: "auto" } }}>
                 Lösung anzeigen
             </Button>
         );
@@ -269,8 +278,8 @@ const RevealInput: React.FC<{ item: RunItem; revealed: boolean; onAnswer: (a: Us
                 <Img image={q.solutionImage} alt="Lösung aus dem Fragenkatalog" maxHeight={520} />
             </Box>
             {!revealed ? (
-                <Box sx={{ mt: 2, display: "flex", flexWrap: "wrap", gap: 1.5 }}>
-                    <Typography sx={{ width: "100%", fontWeight: 600 }}>Hast du es gewusst?</Typography>
+                <Box sx={{ mt: 2, ...RATING_ROW }}>
+                    <Typography sx={{ gridColumn: "1 / -1", fontWeight: 600 }}>Hast du es gewusst?</Typography>
                     <Button variant="contained" color="success" startIcon={<CheckIcon />} onClick={() => onAnswer({ kind: "reveal", knewIt: true })} sx={{ minHeight: 48 }}>
                         Gewusst
                     </Button>
@@ -288,8 +297,8 @@ const RevealInput: React.FC<{ item: RunItem; revealed: boolean; onAnswer: (a: Us
 /* ------------------------------------------------------------ Freitext */
 
 const SelfRating: React.FC<{ onRate: (knewIt: boolean) => void }> = ({ onRate }) => (
-    <Box sx={{ mt: 2, display: "flex", flexWrap: "wrap", gap: 1.5 }}>
-        <Typography sx={{ width: "100%", fontWeight: 600 }}>Hast du es gewusst?</Typography>
+    <Box sx={{ mt: 2, ...RATING_ROW }}>
+        <Typography sx={{ gridColumn: "1 / -1", fontWeight: 600 }}>Hast du es gewusst?</Typography>
         <Button variant="contained" color="success" startIcon={<CheckIcon />} onClick={() => onRate(true)} sx={{ minHeight: 48 }}>
             Gewusst
         </Button>
@@ -315,6 +324,7 @@ const OpenInput: React.FC<{ item: RunItem; revealed: boolean; canReveal: boolean
                     minRows={3}
                     label="Deine Antwort (optional)"
                     helperText="Nur zum Vergleichen – wird nirgends gespeichert."
+                    slotProps={{ formHelperText: { sx: { fontSize: SMALL_TEXT, mx: 0.5 } } }}
                     value={text}
                     disabled={showSolution}
                     onChange={(e) => onAnswer({ kind: "open", text: e.target.value })}
@@ -324,19 +334,19 @@ const OpenInput: React.FC<{ item: RunItem; revealed: boolean; canReveal: boolean
                 text.trim() && (
                     <Box sx={{ mb: 2, p: 2, borderRadius: 2, border: `1px solid ${brand.line}` }}>
                         <Typography sx={{ fontWeight: 700, mb: 0.5, fontSize: "0.9rem" }}>Deine Antwort</Typography>
-                        <Typography sx={{ whiteSpace: "pre-line", overflowWrap: "anywhere" }}>{text}</Typography>
+                        <Typography sx={{ whiteSpace: "pre-line", ...WRAP }}>{text}</Typography>
                     </Box>
                 )
             )}
             {canReveal && !showSolution && (
-                <Button variant="outlined" size="large" startIcon={<VisibilityIcon />} onClick={() => setOpen(true)} sx={{ mt: 2, minHeight: 48 }}>
+                <Button variant="outlined" size="large" startIcon={<VisibilityIcon />} onClick={() => setOpen(true)} sx={{ mt: 2, minHeight: 48, width: { xs: "100%", sm: "auto" } }}>
                     Lösung anzeigen
                 </Button>
             )}
             {showSolution && (
                 <Box sx={{ mt: revealed ? 0 : 2, p: { xs: 1.5, sm: 2 }, borderRadius: "14px 14px 14px 4px", border: `2px solid ${COLORS.ok}`, backgroundColor: COLORS.okBg }}>
                     <Typography sx={{ fontWeight: 700, mb: 0.75, color: COLORS.ok }}>Lösung</Typography>
-                    {q.answer && <Typography sx={{ whiteSpace: "pre-line", lineHeight: 1.55, overflowWrap: "anywhere" }}>{q.answer}</Typography>}
+                    {q.answer && <Typography sx={{ whiteSpace: "pre-line", lineHeight: 1.55, ...WRAP }}>{q.answer}</Typography>}
                     {q.answerImages?.map((image) => (
                         <Box key={image.src} sx={{ mt: q.answer ? 1.5 : 0, p: 1, borderRadius: 2, backgroundColor: "#fff" }}>
                             <Img image={image} alt="Lösung aus der Unterlage" maxHeight={480} />
@@ -370,14 +380,14 @@ const QuestionCard: React.FC<QuestionCardProps> = ({ item, index, total, reveale
         <Box component="article" aria-labelledby={headingId} sx={{ backgroundColor: "#fff", border: `1px solid ${brand.line}`, borderRadius: SHAPE, p: { xs: 2, sm: 3, md: 4 }, boxShadow: "0 18px 40px rgba(26,22,20,.07)" }}>
             <Box sx={{ display: "flex", alignItems: "flex-start", gap: 1, mb: 1 }}>
                 <Box sx={{ flex: 1, minWidth: 0 }}>
-                    <Typography variant="overline" component="p" sx={{ color: brand.red, letterSpacing: "0.14em", lineHeight: 1.6 }}>
+                    <Typography variant="overline" component="p" sx={{ color: brand.red, letterSpacing: "0.14em", lineHeight: 1.6, fontSize: "0.85rem" }}>
                         Frage {index + 1} von {total}
                     </Typography>
-                    <Typography sx={{ fontSize: "0.85rem", color: "text.secondary", fontWeight: 600 }}>{TYPE_HINT[q.type]}</Typography>
+                    <Typography sx={{ fontSize: "0.875rem", color: "text.secondary", fontWeight: 600 }}>{TYPE_HINT[q.type]}</Typography>
                 </Box>
             </Box>
 
-            <Typography id={headingId} component="h2" sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: { xs: "1.55rem", md: "1.95rem" }, lineHeight: 1.15, mb: q.instruction || q.image ? 1.5 : 2.5, overflowWrap: "anywhere" }}>
+            <Typography id={headingId} component="h2" sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: { xs: "clamp(1.4rem, 6.6vw, 1.6rem)", md: "1.95rem" }, lineHeight: 1.15, mb: q.instruction || q.image ? 1.5 : 2.5, ...WRAP }}>
                 {q.question}
             </Typography>
             {q.instruction && <Typography sx={{ mb: 2, color: "text.secondary", fontSize: "0.95rem" }}>{q.instruction}</Typography>}
@@ -396,7 +406,7 @@ const QuestionCard: React.FC<QuestionCardProps> = ({ item, index, total, reveale
             {revealed && q.explanation && (
                 <Box sx={{ mt: 2.5, p: 2, borderRadius: 2, backgroundColor: brand.ground }}>
                     <Typography sx={{ fontWeight: 700, mb: 0.5 }}>Erklärung</Typography>
-                    <Typography>{q.explanation}</Typography>
+                    <Typography sx={WRAP}>{q.explanation}</Typography>
                 </Box>
             )}
         </Box>

@@ -37,11 +37,11 @@ const ReviewItem: React.FC<{ item: RunItem; index: number; total: number; exam: 
     const state = pending ? "selbst bewerten" : item.correct ? "richtig" : answered ? "falsch" : "nicht beantwortet";
     return (
         <Accordion disableGutters defaultExpanded={initiallyOpen} sx={{ borderRadius: "14px 14px 14px 4px !important", border: `1px solid ${brand.line}`, boxShadow: "none", "&::before": { display: "none" } }}>
-            <AccordionSummary expandIcon={<ExpandMoreIcon />} sx={{ minHeight: 56 }}>
+            <AccordionSummary expandIcon={<ExpandMoreIcon />} sx={{ minHeight: 56, px: { xs: 1.5, sm: 2 } }}>
                 <Box sx={{ display: "flex", gap: 1.5, alignItems: "flex-start", minWidth: 0 }}>
                     {icon}
                     <Box sx={{ minWidth: 0 }}>
-                        <Typography sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "1.05rem" }}>
+                        <Typography sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "1.1rem" }}>
                             Frage {index + 1} · {state}
                         </Typography>
                         <Typography sx={{ fontSize: "0.95rem", color: "text.secondary", overflowWrap: "anywhere" }}>{item.question.question}</Typography>
@@ -92,7 +92,7 @@ const QuizResult: React.FC = () => {
             <QuizBody>
                 <Card sx={{ display: "grid", gridTemplateColumns: { xs: "1fr", md: "auto minmax(0, 1fr)" }, gap: { xs: 2.5, md: 4 }, alignItems: "center" }}>
                     <Box sx={{ display: "flex", justifyContent: "center" }}>
-                        <Donut correct={result.correctAnswers} wrong={result.wrongAnswers + result.unanswered} size={170} label="richtig" />
+                        <Donut correct={result.correctAnswers} wrong={result.wrongAnswers + result.unanswered} size={170} label="richtig" sx={{ width: { xs: 140, sm: 170 }, height: { xs: 140, sm: 170 } }} />
                     </Box>
                     <Box sx={{ minWidth: 0 }}>
                         <Box role="status" sx={{ display: "inline-block", px: 1.5, py: 0.5, borderRadius: 999, fontWeight: 700, color: "#fff", backgroundColor: TONE[verdict.tone] }}>
@@ -112,7 +112,7 @@ const QuizResult: React.FC = () => {
                                 Eine Bestanden-Wertung gibt es nur bei der offiziellen Fragenanzahl ({run.exam.questionCount} Fragen, mind. {run.exam.passCount} richtig).
                             </Typography>
                         )}
-                        <Box sx={{ mt: 2.5, display: "flex", flexWrap: "wrap", gap: 1.5 }}>
+                        <Box sx={{ mt: 2.5, display: "flex", flexDirection: { xs: "column", sm: "row" }, flexWrap: "wrap", gap: { xs: 1, sm: 1.5 } }}>
                             <Button variant="contained" startIcon={<RestartAltIcon />} onClick={restart} sx={{ minHeight: 48 }}>
                                 Erneut starten
                             </Button>

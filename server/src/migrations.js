@@ -116,11 +116,14 @@ const MIGRATIONS = [
         ["Fahrzeughalle",
           "In der Fahrzeughalle stehen die Einsatzfahrzeuge bereit, damit die Mannschaft im Alarmfall rasch ausrücken kann.",
           photo("FFHausMitAutos.jpg", "Rüsthaus mit geöffneten Toren und Fahrzeugen"), 0],
+        // Räume laut Kommando (Stand 12/2026)
+        ["Kommandoraum",
+          "Platzhalter: Beschreibung und Fotos folgen.", [], 1],
         ["Schulungs- und Aufenthaltsraum",
           "Platzhalter: Beschreibung und Fotos folgen.", [], 1],
-        ["Umkleiden",
+        ["Umkleiden Herren",
           "Platzhalter: Beschreibung und Fotos folgen.", [], 1],
-        ["Werkstatt und Lager",
+        ["Umkleiden Damen",
           "Platzhalter: Beschreibung und Fotos folgen.", [], 1],
       ];
       rows.forEach(([title, body, images, placeholder], index) =>

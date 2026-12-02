@@ -5,6 +5,8 @@ import { fetchHistory, IHistoryEvent } from "../../common/API/BASER_API";
 import { useResource } from "../../hooks/useResource";
 import { useRichMotion } from "../../hooks/useRichMotion";
 import ParallaxSection from "../../components/header/ParallaxSection";
+import HistoryGallery from "../../components/history/HistoryGallery";
+import { galleryImages } from "../../components/history/galleryImages";
 import ResponsiveImage from "../../components/media/ResponsiveImage";
 import ImagePlaceholder from "../../components/media/ImagePlaceholder";
 import PlaceholderBadge from "../../components/media/PlaceholderBadge";
@@ -722,8 +724,11 @@ const Geschichte: React.FC = () => {
 
     return (
         <>
+            {/* Hintergrund: Galerie echter Fotos aus der Chronik; bis die Daten
+                geladen sind (oder ohne genug Bilder) das Foto des Rüsthauses. */}
             <ParallaxSection
                 image="FFHausSeitlich.jpg"
+                backdrop={data && galleryImages(data).length >= 6 ? <HistoryGallery events={data} /> : undefined}
                 headerText="Unsere Geschichte"
                 headerSize="h1"
                 heightInRem={24}

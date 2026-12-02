@@ -2,7 +2,8 @@
  * Hauptnavigation - einzige Quelle für Kopfleiste, Menü und Footer.
  *
  * `bar`: erscheint ab Desktop zusätzlich direkt in der Leiste. Alle
- * Einträge stehen im ausklappbaren Menü.
+ * Einträge stehen im ausklappbaren Menü. Derzeit steht kein Punkt direkt in
+ * der Leiste: sie zeigt nur Logo, Events und Menü (Wunsch 12/2026).
  */
 export interface NavItem {
     text: string;
@@ -11,15 +12,15 @@ export interface NavItem {
 }
 
 export const NAV_ITEMS: NavItem[] = [
-    { text: "Home", link: "/", bar: true },
-    { text: "Mannschaft", link: "/mannschaft", bar: true },
-    { text: "Einsätze", link: "/einsaetzeUndTaetigkeiten", bar: true },
-    { text: "Fahrzeuge", link: "/fahrzeuge", bar: true },
+    { text: "Home", link: "/", bar: false },
+    { text: "Mannschaft", link: "/mannschaft", bar: false },
+    { text: "Einsätze", link: "/einsaetzeUndTaetigkeiten", bar: false },
+    { text: "Fahrzeuge", link: "/fahrzeuge", bar: false },
     { text: "Geschichte", link: "/geschichte", bar: false },
     { text: "Feuerwehrhaus", link: "/feuerwehrhaus", bar: false },
-    { text: "Kontakt", link: "/kontakt", bar: true },
-    { text: "Planspiel", link: "/planspiel", bar: true },
-    { text: "Quiz", link: "/quiz", bar: true },
+    { text: "Kontakt", link: "/kontakt", bar: false },
+    { text: "Planspiel", link: "/planspiel", bar: false },
+    { text: "Quiz", link: "/quiz", bar: false },
     { text: "Impressum", link: "/impressum", bar: false },
 ];
 

@@ -27,7 +27,7 @@ const QuizCompetition: React.FC = () => {
                 {error && <LoadError message={error} />}
                 <CatalogIssues issues={catalog?.issues} />
                 {catalog && (
-                    <Box sx={{ display: "grid", gridTemplateColumns: { xs: "1fr", md: "repeat(3, minmax(0, 1fr))" }, gap: { xs: 2, md: 3 } }}>
+                    <Box sx={{ display: "grid", gridTemplateColumns: { xs: "minmax(0, 1fr)", sm: "repeat(3, minmax(0, 1fr))" }, gap: { xs: 2, md: 3 } }}>
                         {competition.subCompetitions.map((sub) => {
                             const count = questionsFor(catalog, sub).length;
                             const blocked = count === 0 ? emptyNote(sub) : undefined;
@@ -35,7 +35,7 @@ const QuizCompetition: React.FC = () => {
                             return (
                                 <Card key={sub.id} component="article" sx={{ display: "flex", flexDirection: "column", gap: 1.5, borderTop: `6px solid ${color.ring}` }}>
                                     <LevelBadge sub={sub} />
-                                    <Typography component="h2" sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: { xs: "clamp(1.6rem, 7vw, 2rem)", md: "2rem" }, lineHeight: 1.05, ...FIT_TEXT }}>
+                                    <Typography component="h2" sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: { xs: "clamp(1.6rem, 7vw, 2rem)", sm: "clamp(1.5rem, 3.4vw, 2rem)" }, lineHeight: 1.05, ...FIT_TEXT }}>
                                         {competition.short} {sub.name}
                                     </Typography>
                                     {blocked ? (
@@ -55,7 +55,7 @@ const QuizCompetition: React.FC = () => {
                                                 </Typography>
                                             )}
                                             <Box sx={{ flexGrow: 1 }} />
-                                            <Button component={RouterLink} to={subLink(competition.id, sub.id)} variant="contained" endIcon={<ArrowForwardIcon />} sx={{ alignSelf: "flex-start", minHeight: 48 }}>
+                                            <Button component={RouterLink} to={subLink(competition.id, sub.id)} variant="contained" endIcon={<ArrowForwardIcon />} sx={{ alignSelf: { xs: "stretch", sm: "flex-start" }, minHeight: 48 }}>
                                                 Üben
                                             </Button>
                                         </>

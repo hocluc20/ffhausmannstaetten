@@ -1,7 +1,248 @@
 # Funkleistungsabzeichen (FULA) – Silber
-#
-# Die Richtlinie FULA Silber enthält keinen Fragenkatalog: alle Disziplinen
-# sind praktische Aufgaben (Einsatztagebuch, Presseinformation, Funkgespräche,
-# Lageskizze, taktische Zeichen, Übermitteln von Nachrichten).
-# Sobald Fragen vorliegen, können sie hier im gewohnten Format ergänzt werden.
+# Station 2, Aufgabe 3 „Fragen“ der Richtlinie FULA Silber (RL-5.3/14-2023, Stand 13.08.2026).
+# Kartenzeichen (Fragen 21–40): Lösung als Bild aus der Richtlinie.
 # Format und Regeln: siehe README.md in diesem Ordner.
+
+ID: fula-s-01
+Typ: Freitext
+Frage: Aus wie vielen Teilen besteht die Löschbereichskarte zu mindestens?
+Antwort: Aus mindestens zwei Teilen, Übersichtsblatt und Detailblatt
+Quelle: S. 9, Nr. 1
+
+ID: fula-s-02
+Typ: Freitext
+Frage: Auf welcher Ebene soll bereits mit den Grundsätzen der Lageführung begonnen werden?
+Antwort: Gruppenebene
+Quelle: S. 9, Nr. 2
+
+ID: fula-s-03
+Typ: Freitext
+Frage: Wie kann die Schadens- und eigene Lage auf einfache Weise dargestellt werden?
+Antwort: Durch eine Lageskizze
+Quelle: S. 9, Nr. 3
+
+ID: fula-s-04
+Typ: Freitext
+Frage: Wer ist für das Führen des Lagezettels verantwortlich?
+Antwort: Der Funker/Melder
+Quelle: S. 9, Nr. 4
+
+ID: fula-s-05
+Typ: Freitext
+Frage: Mit welcher Farbe wird in der Lageführung ein eingesetztes Stromaggregat dargestellt?
+Antwort: Blau
+Quelle: S. 9, Nr. 5
+
+ID: fula-s-06
+Typ: Freitext
+Frage: Welche Aufgaben hat ein Funker/Melder?
+Antwort:
+  Statusmeldungen absetzen, Einsatztagebuch führen, Lagezettel ausfüllen,
+  Inbetriebnahme und ständiges Besetzthalten des Funkgerätes
+Quelle: S. 9, Nr. 6
+
+ID: fula-s-07
+Typ: Freitext
+Frage: Welche Strecke entspricht auf der Karte mit dem Maßstab 1:50.000, eine Entfernung im Gelände von 2500m?
+Antwort: 5cm
+Quelle: S. 9, Nr. 7
+
+ID: fula-s-08
+Typ: Freitext
+Frage: Welche Angaben sind bei einem Lagezettel bereits bei der Anfahrt erforderlich?
+Antwort: Taktische Bezeichnung, Feuerwehr, Name (Gruppenkommandant), Zeitpunkt der Anforderung, Mannschaftsstärke
+Quelle: S. 9, Nr. 8
+
+ID: fula-s-09
+Typ: Freitext
+Frage: Bei besonders gefährdeten Objekten, Geschäftslokalen etc. erfolgt die Alarmierung durch?
+Antwort: Automatische Brandmeldeanlagen
+Quelle: S. 9, Nr. 9
+
+ID: fula-s-10
+Typ: Freitext
+Frage: Zähle 5 Formulare vom Ordner „Drucksorten“ auf
+Antwort: Lagezettel, Einsatzsofortmeldung, Meldeblock, Einsatztagebuch, Atemschutz-Sammelplatz, FW Presseinformation, Tätigkeitsnachweis GK,
+Quelle: S. 9, Nr. 10
+
+ID: fula-s-11
+Typ: Freitext
+Frage: Welche Ordner befinden sich im Einsatzleitkoffer?
+Antwort: Ordner „Einsatzunterlagen“ und Ordner „Drucksorten“
+Quelle: S. 9, Nr. 11
+
+ID: fula-s-12
+Typ: Freitext
+Frage: Welche Unterlagen befinden sich im Ordner „Einsatzunterlagen“?
+Antwort:
+  Heft Taktische Zeichen E-27 Auszug STMK, Brandschutzpläne,
+  Löschwasserversorgungsplan, Objekt-Einsatzpläne, Einsatzkontaktliste
+Quelle: S. 9, Nr. 12
+
+ID: fula-s-13
+Typ: Freitext
+Frage: Was bedeutet die Verbindungsart TMO?
+Antwort: Trunked Mode – Netzmodus, Das Funkgerät ist im Funknetz eingebucht
+Quelle: S. 10, Nr. 13
+
+ID: fula-s-14
+Typ: Freitext
+Frage: Was bedeutet die Verbindungsart DMO?
+Antwort: Direct Mode – Direkt Modus, Kein Netz erforderlich, eingeschränkte Reichweite
+Quelle: S. 10, Nr. 14
+
+ID: fula-s-15
+Typ: Freitext
+Frage: Welche Informationen sind notwendig für einen Direktruf zwischen BOS-Funkgeräten?
+Antwort: ISSI-Nummer des zu rufenden Funkgerätes
+Quelle: S. 10, Nr. 15
+
+ID: fula-s-16
+Typ: Freitext
+Frage: Wer ordnet im Einsatz den Wechsel auf die jeweilige Abschnittssprechgruppe an?
+Antwort: Der Einsatzleiter
+Quelle: S. 10, Nr. 16
+
+ID: fula-s-17
+Typ: Freitext
+Frage: Welche Himmelsrichtung befindet sich am oberen Kartenrad der Löschbereichskarte?
+Antwort: Norden
+Quelle: S. 10, Nr. 17
+
+ID: fula-s-18
+Typ: Freitext
+Frage: Mit welcher Farbe wird in der Lageführung die Gefahr durch Verrauchen dargestellt?
+Antwort: Rot
+Quelle: S. 10, Nr. 18
+
+ID: fula-s-19
+Typ: Freitext
+Frage: Auf welcher Sprechgruppe ist mit der Florianstation immer Verbindung zu halten?
+Antwort: Auf der jeweiligen Hauptsprechgruppe des Bereiches
+Quelle: S. 10, Nr. 19
+
+ID: fula-s-20
+Typ: Freitext
+Frage: Wie wird eine Einsatzleitung gekennzeichnet?
+Antwort: Rote Rundumkennleuchte und Tafel „Einsatzleitung Feuerwehr“
+Quelle: S. 10, Nr. 20
+
+ID: fula-s-21
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „eintürmige Kirche“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-21.webp 74x115
+Quelle: S. 10, Nr. 21
+
+ID: fula-s-22
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „mehrtürmige Kirche“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-22.webp 102x124
+Quelle: S. 10, Nr. 22
+
+ID: fula-s-23
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Kapelle“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-23.webp 63x101
+Quelle: S. 10, Nr. 23
+
+ID: fula-s-24
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Bildstock“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-24.webp 64x92
+Quelle: S. 10, Nr. 24
+
+ID: fula-s-25
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Kreuz, Marterl“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-25.webp 70x91
+Quelle: S. 11, Nr. 25
+
+ID: fula-s-26
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Sender“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-26.webp 72x79
+Quelle: S. 11, Nr. 26
+
+ID: fula-s-27
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Campingplatz“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-27.webp 95x95
+Quelle: S. 11, Nr. 27
+
+ID: fula-s-28
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Denkmal“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-28.webp 88x77
+Quelle: S. 11, Nr. 28
+
+ID: fula-s-29
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Höhle“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-29.webp 120x89
+Quelle: S. 11, Nr. 29
+
+ID: fula-s-30
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Autobahn mit Parkplatz“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-30.webp 495x178
+Quelle: S. 11, Nr. 30
+
+ID: fula-s-31
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Straße 1. Ordnung“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-31.webp 491x179
+Quelle: S. 11, Nr. 31
+
+ID: fula-s-32
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Straße 2. Ordnung“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-32.webp 487x169
+Quelle: S. 11, Nr. 32
+
+ID: fula-s-33
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Straße 3. Ordnung“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-33.webp 492x180
+Quelle: S. 11, Nr. 33
+
+ID: fula-s-34
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Fahrweg“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-34.webp 487x167
+Quelle: S. 12, Nr. 34
+
+ID: fula-s-35
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Traktorweg“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-35.webp 497x175
+Quelle: S. 12, Nr. 35
+
+ID: fula-s-36
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Fußweg“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-36.webp 495x175
+Quelle: S. 12, Nr. 36
+
+ID: fula-s-37
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Wanderweg“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-37.webp 490x198
+Quelle: S. 12, Nr. 37
+
+ID: fula-s-38
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Aufdämmung“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-38.webp 486x144
+Quelle: S. 12, Nr. 38
+
+ID: fula-s-39
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Eisenbahnbrücke“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-39.webp 486x143
+Quelle: S. 12, Nr. 39
+
+ID: fula-s-40
+Typ: Freitext
+Frage: Wie sieht das Kartenzeichen „Straßenbrücke“ aus?
+Lösungsbild: /quiz/fula-silber/symbol-40.webp 501x181
+Quelle: S. 12, Nr. 40

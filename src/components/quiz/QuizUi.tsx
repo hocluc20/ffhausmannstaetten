@@ -12,11 +12,20 @@ export const SHAPE = "22px 22px 22px 6px";
 /**
  * Lange Bewerbsnamen ("Sanitätsleistungsprüfung") sauber umbrechen:
  * deutsche Silbentrennung (lang="de-AT"), notfalls Umbruch im Wort - nie
- * über den Rand.
+ * über den Rand. Getrennt werden nur Wörter ab 12 Zeichen.
  */
-export const FIT_TEXT = { hyphens: "auto", overflowWrap: "break-word", wordBreak: "normal", minWidth: 0, maxWidth: "100%" } as const;
+export const FIT_TEXT = { hyphens: "auto", hyphenateLimitChars: "12 5 5", overflowWrap: "break-word", wordBreak: "normal", minWidth: 0, maxWidth: "100%" } as const;
 
 export const COLORS = { ok: "#2e7d32", okBg: "#e8f5e9", bad: "#c62828", badBg: "#fdecea", open: "#d9cfca" };
+
+/**
+ * Smartphone im Querformat: wenig Höhe, daher kompaktere Köpfe und keine
+ * zusätzlichen klebenden Leisten. Gilt unabhängig von der Breite.
+ */
+export const LANDSCAPE_PHONE = "@media (orientation: landscape) and (max-height: 500px)";
+
+/** Kleinste Schrift für Zusatzangaben (Hinweise, Einheiten) - gut lesbar auf dem Handy. */
+export const SMALL_TEXT = "0.8125rem";
 
 /** Dunkler Seitenkopf wie bei den Events, reicht unter die Ecke der Kopfleiste. */
 export const QuizHero: React.FC<{ overline: string; title: string; children?: React.ReactNode; crumbs?: { label: string; to: string }[] }> = ({
@@ -31,6 +40,7 @@ export const QuizHero: React.FC<{ overline: string; title: string; children?: Re
             mt: `-${NAV_CORNER}px`,
             pt: { xs: `${NAV_CORNER + 32}px`, md: `${NAV_CORNER + 56}px` },
             pb: { xs: 10, md: 14 },
+            [LANDSCAPE_PHONE]: { pt: `${NAV_CORNER + 16}px`, pb: 8 },
             color: "#fff",
             background: `radial-gradient(70% 120% at 85% 0%, rgba(179,43,43,.55) 0%, rgba(179,43,43,0) 60%), ${brand.ink}`,
             clipPath: "polygon(0 0, 100% 0, 100% 88%, 0 100%)",
@@ -38,10 +48,21 @@ export const QuizHero: React.FC<{ overline: string; title: string; children?: Re
     >
         <Box sx={{ maxWidth: 1200, mx: "auto", px: { xs: 2, sm: 3 } }}>
             {crumbs && crumbs.length > 0 && (
-                <Box component="nav" aria-label="Brotkrumen" sx={{ mb: 1.5, display: "flex", flexWrap: "wrap", gap: 1, fontSize: "0.9rem" }}>
+                <Box component="nav" aria-label="Brotkrumen" sx={{ mb: 1.5, display: "flex", flexWrap: "wrap", columnGap: 1, rowGap: 3, fontSize: "0.9rem" }}>
                     {crumbs.map((c) => (
                         <Box key={c.to} component="span" sx={{ display: "inline-flex", gap: 1, alignItems: "center" }}>
-                            <Box component={RouterLink} to={c.to} sx={{ color: "rgba(255,255,255,.75)", textUnderlineOffset: 3, "&:hover": { color: "#fff" } }}>
+                            <Box
+                                component={RouterLink}
+                                to={c.to}
+                                sx={{
+                                    position: "relative",
+                                    color: "rgba(255,255,255,.75)",
+                                    textUnderlineOffset: 3,
+                                    "&:hover": { color: "#fff" },
+                                    // Tippfläche mind. 44 px hoch, ohne das Layout zu verändern
+                                    "&::after": { content: '""', position: "absolute", inset: "-12px -8px" },
+                                }}
+                            >
                                 {c.label}
                             </Box>
                             <span aria-hidden="true" style={{ opacity: 0.5 }}>/</span>
@@ -49,7 +70,7 @@ export const QuizHero: React.FC<{ overline: string; title: string; children?: Re
                     ))}
                 </Box>
             )}
-            <Typography variant="overline" component="p" sx={{ color: brand.gold, letterSpacing: "0.18em" }}>
+            <Typography variant="overline" component="p" sx={{ color: brand.gold, letterSpacing: "0.18em", fontSize: "0.85rem" }}>
                 {overline}
             </Typography>
             <Typography
@@ -59,6 +80,7 @@ export const QuizHero: React.FC<{ overline: string; title: string; children?: Re
                     fontWeight: 700,
                     // Mit der Breite mitwachsen, in festen Grenzen.
                     fontSize: { xs: "clamp(2rem, 9.5vw, 2.8rem)", sm: "clamp(2.8rem, 6.5vw, 3.8rem)", md: "clamp(3.6rem, 5.2vw, 5rem)" },
+                [LANDSCAPE_PHONE]: { fontSize: "2.4rem" },
                     lineHeight: 1,
                     textWrap: "balance",
                     ...FIT_TEXT,
@@ -66,7 +88,7 @@ export const QuizHero: React.FC<{ overline: string; title: string; children?: Re
             >
                 {title}
             </Typography>
-            {children && <Box sx={{ mt: 2, maxWidth: "62ch", color: "rgba(255,255,255,.82)", fontSize: { xs: "1rem", md: "1.1rem" } }}>{children}</Box>}
+            {children && <Box sx={{ mt: { xs: 1.5, md: 2 }, maxWidth: "62ch", color: "rgba(255,255,255,.82)", fontSize: { xs: "1rem", md: "1.1rem" } }}>{children}</Box>}
         </Box>
     </Box>
 );
@@ -95,14 +117,15 @@ export const SectionTitle: React.FC<{ children: React.ReactNode; id?: string }> 
  * Ringdiagramm richtig/falsch (SVG, ohne Bibliothek). Ohne Daten ein
  * leerer, grauer Ring.
  */
-export const Donut: React.FC<{ correct: number; wrong: number; size?: number; label?: string; thickness?: number }> = ({ correct, wrong, size = 132, label, thickness = 14 }) => {
+/** `size` legt die Zeichnung fest; mit `sx` (Breite/Höhe) lässt sie sich je Bildschirm verkleinern. */
+export const Donut: React.FC<{ correct: number; wrong: number; size?: number; label?: string; thickness?: number; sx?: object }> = ({ correct, wrong, size = 132, label, thickness = 14, sx }) => {
     const total = correct + wrong;
     const r = (size - thickness) / 2;
     const c = 2 * Math.PI * r;
     const okLen = total ? (correct / total) * c : 0;
     const pct = total ? Math.round((correct / total) * 100) : null;
     return (
-        <Box sx={{ position: "relative", width: size, height: size, flexShrink: 0 }}>
+        <Box sx={{ position: "relative", width: size, height: size, flexShrink: 0, "& > svg": { width: "100%", height: "100%" }, ...sx }}>
             <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} role="img" aria-label={total ? `${correct} richtig, ${wrong} falsch` : "Noch keine Antworten"}>
                 <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke={total ? COLORS.bad : "#eee6e1"} strokeWidth={thickness} />
                 {/* Nur zeichnen, wenn es Richtige gibt - sonst bliebe ein grüner Punkt (Linienende). */}
@@ -123,7 +146,7 @@ export const Donut: React.FC<{ correct: number; wrong: number; size?: number; la
             <Box sx={{ position: "absolute", inset: 0, display: "grid", placeItems: "center", textAlign: "center" }}>
                 <Box>
                     <Box sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: size > 110 ? "2rem" : "1.4rem", lineHeight: 1 }}>{pct === null ? "–" : `${pct}%`}</Box>
-                    {label && <Box sx={{ fontSize: "0.72rem", color: "text.secondary", letterSpacing: "0.06em", textTransform: "uppercase" }}>{label}</Box>}
+                    {label && <Box sx={{ fontSize: SMALL_TEXT, color: "text.secondary", letterSpacing: "0.06em", textTransform: "uppercase" }}>{label}</Box>}
                 </Box>
             </Box>
         </Box>
@@ -131,10 +154,10 @@ export const Donut: React.FC<{ correct: number; wrong: number; size?: number; la
 };
 
 export const StatTile: React.FC<{ value: React.ReactNode; label: string; color?: string; hint?: string }> = ({ value, label, color, hint }) => (
-    <Box sx={{ p: 2, borderRadius: "14px 14px 14px 4px", backgroundColor: brand.ground, minWidth: 0 }}>
-        <Box sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: { xs: "2rem", md: "2.4rem" }, lineHeight: 1, color: color ?? brand.ink }}>{value}</Box>
-        <Box sx={{ mt: 0.5, fontSize: "0.85rem", color: "text.secondary", fontWeight: 600 }}>{label}</Box>
-        {hint && <Box sx={{ fontSize: "0.75rem", color: "text.secondary" }}>{hint}</Box>}
+    <Box sx={{ p: { xs: 1.5, sm: 2 }, borderRadius: "14px 14px 14px 4px", backgroundColor: brand.ground, minWidth: 0 }}>
+        <Box sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: { xs: "1.9rem", md: "2.4rem" }, lineHeight: 1, color: color ?? brand.ink, ...FIT_TEXT }}>{value}</Box>
+        <Box sx={{ mt: 0.5, fontSize: "0.875rem", color: "text.secondary", fontWeight: 600 }}>{label}</Box>
+        {hint && <Box sx={{ fontSize: SMALL_TEXT, color: "text.secondary" }}>{hint}</Box>}
     </Box>
 );
 
@@ -164,8 +187,9 @@ export const LevelBadge: React.FC<{ sub: Pick<SubCompetition, "level" | "name">;
                 backgroundColor: c.bg,
                 color: c.fg,
                 fontWeight: 700,
-                fontSize: size === "sm" ? "0.78rem" : "0.85rem",
+                fontSize: size === "sm" ? SMALL_TEXT : "0.875rem",
                 letterSpacing: "0.04em",
+                whiteSpace: "nowrap",
                 "&::before": { content: '""', width: 8, height: 8, borderRadius: "50%", backgroundColor: c.ring },
             }}
         >

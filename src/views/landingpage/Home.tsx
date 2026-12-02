@@ -11,6 +11,7 @@ import { useAPI } from "../../common/context/DataContext";
 import { CardSkeletons, EmptyState, LoadError } from "../../components/feedback/DataState";
 import SectionHeading from "../../components/layout/SectionHeading";
 import JoinSection from "../../components/home/JoinSection";
+import PortalTiles from "../../components/home/PortalTiles";
 import { Stagger, StaggerItem } from "../../components/motion/Reveal";
 
 /** Anzahl der Einsaetze auf der Startseite. */
@@ -73,6 +74,9 @@ const Home: React.FC = () => {
         <Box sx={{ width: "100%", maxWidth: "100%" }}>
 
             <SlideshowLandingPage footer={<HeroFacts facts={facts} />} />
+
+            {/* Einstieg in die Bereiche: Bildkacheln */}
+            <PortalTiles />
 
             <Container maxWidth="lg" sx={{ py: { xs: 5, md: 9 } }}>
                 <SectionHeading

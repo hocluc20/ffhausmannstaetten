@@ -32,8 +32,8 @@ const TYPES = [
   { slug: "brandeinsatz", name: "Brandeinsatz", kind: "einsatz", description: "Brandbekämpfung und Brandsicherheitswachen" },
   { slug: "technischer-einsatz", name: "Technischer Einsatz", kind: "einsatz", description: "Technische Hilfeleistung, Menschenrettung, Fahrzeugbergung" },
   { slug: "schadstoffeinsatz", name: "Schadstoffeinsatz", kind: "einsatz", description: "Austritt gefährlicher Stoffe, Ölspuren" },
-  { slug: "uebung", name: "Übung", kind: "taetigkeit", description: "Ausbildung und Übungsdienst" },
-  { slug: "taetigkeit", name: "Tätigkeit", kind: "taetigkeit", description: "Sonstige Tätigkeiten im Dienst der Gemeinde" },
+  // Übungen zählen als Tätigkeit (keine eigene Art).
+  { slug: "taetigkeit", name: "Tätigkeit", kind: "taetigkeit", description: "Übungen, Ausbildung und sonstige Tätigkeiten" },
 ];
 
 const VEHICLES = [
@@ -334,7 +334,7 @@ const run = () => {
       excerpt: "Gemeinsame Übung mit den Nachbarwehren am Übungsgelände.",
       date: "2026-05-17T18:00:00",
       featured: "IMG_9432.JPG",
-      categories: ["uebung", "krfs-t", "tlfa", "ff-fernitz", "ff-vasoldsberg", "notarzt"],
+      categories: ["taetigkeit", "krfs-t", "tlfa", "ff-fernitz", "ff-vasoldsberg", "notarzt"],
       paragraphs: [
         "Bei der diesjährigen Abschnittsübung stand die schonende Rettung einer eingeklemmten Person im Mittelpunkt.",
         "Geübt wurden Fahrzeugstabilisierung, Glasmanagement und das Öffnen der Fahrgastzelle mit hydraulischem Rettungsgerät. Der Notarzt begleitete die Übung und gab Rückmeldung zur medizinischen Betreuung.",

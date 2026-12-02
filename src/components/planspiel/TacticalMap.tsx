@@ -22,7 +22,15 @@ const ROUTE = "M 96 336 L 196 336 C 197 292, 232 238, 318 206 S 404 172, 420 166
  * Raster, Straßen, Gebäude, Einsatzstelle und Anfahrt - mehr nicht.
  * Beim ersten Erscheinen zeichnet sich die Route ein.
  */
-const TacticalMap: React.FC = () => {
+interface TacticalMapProps {
+    /**
+     * Dauerhaft belebt (Startseiten-Kachel): ein Fahrzeugpunkt fährt die
+     * Anfahrt in Schleife ab, an der Einsatzstelle pulsiert ein Ring.
+     */
+    live?: boolean;
+}
+
+const TacticalMap: React.FC<TacticalMapProps> = ({ live = false }) => {
     const reduced = useReducedMotion();
 
     return (
@@ -165,8 +173,23 @@ const TacticalMap: React.FC = () => {
                         viewport={{ once: true, amount: 0.5 }}
                         transition={{ duration: reduced ? 0 : 0.8, delay: 1.9, ease: EASE }}
                     />
+                    {live && !reduced && (
+                        <circle r={9} fill="none" stroke={brand.red} strokeWidth={3}>
+                            <animate attributeName="r" values="9;46" dur="2.2s" repeatCount="indefinite" />
+                            <animate attributeName="opacity" values="0.9;0" dur="2.2s" repeatCount="indefinite" />
+                        </circle>
+                    )}
                     <circle r={9} fill={brand.red} stroke="#ffffff" strokeWidth={2.5} />
                 </g>
+
+                {/* Ausrückendes Fahrzeug auf der Anfahrt (nur „live“) */}
+                {live && !reduced && (
+                    <g>
+                        <circle r={7} fill={brand.gold} stroke="#1a1614" strokeWidth={2}>
+                            <animateMotion path={ROUTE} dur="4.5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.8;1" calcMode="linear" />
+                        </circle>
+                    </g>
+                )}
             </Box>
         </Box>
     );

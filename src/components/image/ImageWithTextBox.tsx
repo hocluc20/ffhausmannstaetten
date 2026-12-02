@@ -116,7 +116,7 @@ const ImageWithTextBox: React.FC<ImageWithTextProps> = ({
 
                 <Typography
                     variant="h5"
-                    component="h3"
+                    component="h2"
                     sx={{ color: '#ffffff', lineHeight: 1.18, textWrap: 'balance' }}
                 >
                     {truncateText(title, 70)}

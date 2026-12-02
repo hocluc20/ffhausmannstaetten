@@ -8,13 +8,6 @@ import { useAPI } from "../../common/context/DataContext";
 import { telHref } from "../../common/models/ISettings";
 import { COMMANDER_LINK } from "../../config/navigation";
 import { brand } from "../../theme";
-import { Stagger, StaggerItem } from "../motion/Reveal";
-
-const STEPS = [
-    { title: "Unverbindlich melden", text: "Jede und jeder Interessierte kann sich bei uns melden." },
-    { title: "Kennenlernen", text: "Die Feuerwehr, die Mannschaft und unsere Tätigkeiten aus der Nähe erleben." },
-    { title: "Persönliches Gespräch", text: "Der erste Schritt ist ein Gespräch mit dem Kommandanten." },
-];
 
 /**
  * Einladung zur Mitgliedschaft - bewusst ohne Formular: der Weg führt
@@ -105,49 +98,6 @@ const JoinSection: React.FC = () => {
                         informieren und die Feuerwehr kennenlernen.
                     </Typography>
                 </Box>
-
-                <Stagger>
-                    <Box
-                        component="ol"
-                        sx={{
-                            listStyle: "none",
-                            p: 0,
-                            m: 0,
-                            mt: { xs: 4, md: 6 },
-                            display: "grid",
-                            gridTemplateColumns: { xs: "1fr", md: "repeat(3, minmax(0, 1fr))" },
-                            gap: { xs: 2, md: 3 },
-                            counterReset: "step",
-                        }}
-                    >
-                        {STEPS.map((step) => (
-                            <StaggerItem key={step.title}>
-                                <Box
-                                    component="li"
-                                    sx={{
-                                        height: "100%",
-                                        pl: 2.5,
-                                        borderLeft: `2px solid ${brand.red}`,
-                                        counterIncrement: "step",
-                                    }}
-                                >
-                                    <Typography
-                                        component="h3"
-                                        sx={{
-                                            fontFamily: '"Barlow Condensed", "Arial Narrow", sans-serif',
-                                            fontWeight: 700,
-                                            fontSize: "1.35rem",
-                                            "&::before": { content: "counter(step) '. '", color: brand.redPale },
-                                        }}
-                                    >
-                                        {step.title}
-                                    </Typography>
-                                    <Typography sx={{ mt: 0.5, color: "rgba(255,255,255,.8)" }}>{step.text}</Typography>
-                                </Box>
-                            </StaggerItem>
-                        ))}
-                    </Box>
-                </Stagger>
 
                 <Box sx={{ mt: { xs: 4, md: 6 }, display: "flex", flexWrap: "wrap", gap: 2, alignItems: "center" }}>
                     <Button

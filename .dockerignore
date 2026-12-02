@@ -1,0 +1,15 @@
+# Build-Kontext fuer das Website-Image (deploy/web.Dockerfile).
+# Das Backend hat ein eigenes Image (server/Dockerfile).
+.git
+node_modules
+build
+coverage
+server
+image-originals
+deploy/.env
+deploy/deploy.local
+.env.local
+.env.*.local
+.claude
+.DS_Store
+*.log

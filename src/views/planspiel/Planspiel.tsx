@@ -5,6 +5,7 @@ import HubOutlinedIcon from "@mui/icons-material/HubOutlined";
 import GroupsOutlinedIcon from "@mui/icons-material/GroupsOutlined";
 import HowToRegOutlinedIcon from "@mui/icons-material/HowToRegOutlined";
 import { motion, useReducedMotion } from "motion/react";
+import { Link as RouterLink } from "react-router";
 import { PLANSPIEL } from "../../config/planspiel";
 import TacticalMap from "../../components/planspiel/TacticalMap";
 import { brand } from "../../theme";
@@ -244,6 +245,12 @@ const Planspiel: React.FC = () => {
                         </Box>
                     ))}
                 </Box>
+                <Typography sx={{ mt: { xs: 4, md: 5 }, color: "rgba(255,255,255,.72)" }}>
+                    Wissen für Bewerbe und Leistungsprüfungen trainieren?{" "}
+                    <Box component={RouterLink} to="/quiz" sx={{ color: brand.gold, fontWeight: 600, textUnderlineOffset: 3, whiteSpace: "nowrap" }}>
+                        Zum Feuerwehr-Quiz
+                    </Box>
+                </Typography>
             </Container>
         </Box>
     );

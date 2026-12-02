@@ -6,12 +6,16 @@ import { Box } from "@mui/material";
 import { motion, useReducedMotion } from "motion/react";
 import Presence from "../motion/Presence";
 import { useEffect } from "react";
+import SeoManager from "../../seo/SeoManager";
 
-/** Bei jedem Routenwechsel nach oben springen. */
+/**
+ * Bei jedem Routenwechsel nach oben springen - „instant“, weil `html` sonst
+ * `scroll-behavior: smooth` erbt und die Animation beim Seitenwechsel abbricht.
+ */
 const ScrollToTop = () => {
     const { pathname } = useLocation();
     useEffect(() => {
-        window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+        window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     }, [pathname]);
     return null;
 };
@@ -23,6 +27,7 @@ const Layout = () => {
     return (
         <Box sx={{ display: "flex", flexDirection: "column", minHeight: "100vh" }}>
             <ScrollToTop />
+            <SeoManager />
             {/* Einmal pro Besuch, bleibt bei Seitenwechseln bestehen. */}
             <EventPopup />
 
@@ -56,7 +61,13 @@ const Layout = () => {
 
             <Box component="main" id="inhalt" sx={{ flex: 1 }}>
                 {/* Sanfter Uebergang zwischen den Seiten. */}
-                <Presence mode="wait" initial={false}>
+                {/*
+                  Nach dem Ausblenden der alten Seite nochmals nach oben: sonst
+                  verschiebt die abgehende (z. B. lange Quiz-)Seite die Position,
+                  und der Kopf der neuen Seite liegt halb unter der Kopfleiste.
+                  Sprungmarken (#…) scrollen selbst.
+                */}
+                <Presence mode="wait" initial={false} onExitComplete={() => !window.location.hash && window.scrollTo({ top: 0, left: 0, behavior: "instant" })}>
                     <motion.div
                         key={location.pathname}
                         initial={reduced ? { opacity: 1 } : { opacity: 0, y: 12 }}

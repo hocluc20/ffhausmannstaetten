@@ -19,7 +19,7 @@ const photo = (file: string, caption: string) => ({
 const CLOSED = "Fahrzeug von außen, Rollläden geschlossen";
 const OPEN = "Geöffnete Geräteräume mit der Beladung";
 
-export const FALLBACK_VEHICLES: IVehicleDetail[] = [
+const ALL_VEHICLES: IVehicleDetail[] = [
     {
         id: -1,
         slug: "tlfa",
@@ -147,6 +147,16 @@ export const FALLBACK_VEHICLES: IVehicleDetail[] = [
         sortOrder: 5,
     },
 ];
+
+/**
+ * Noch nicht öffentlich: Fahrzeuge, die schon eingetragen, aber noch nicht
+ * im Dienst sind. Zum Freischalten den Eintrag hier entfernen und im
+ * Adminbereich unter „Fuhrpark“ das Fahrzeug auf aktiv stellen.
+ */
+const HIDDEN = new Set(["mtfa-2"]);
+
+/** Fuhrpark, wie Besucher ihn sehen (auch Grundlage für vorgerenderte Seiten und sitemap.xml). */
+export const FALLBACK_VEHICLES: IVehicleDetail[] = ALL_VEHICLES.filter((vehicle) => !HIDDEN.has(vehicle.slug));
 
 /** Backend bevorzugt, mitgelieferte Liste als Rückfallebene. */
 export const resolveFleet = (fromApi: IVehicleDetail[]): IVehicleDetail[] =>
