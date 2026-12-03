@@ -20,9 +20,12 @@ www.{$DOMAIN} {
 	import /etc/caddy/site.caddy
 }
 
-# Planspiel-Plattform (eigenes Projekt). Erst aktivieren, wenn ihr Container
-# im Netzwerk "ff-web" laeuft und der DNS-Eintrag gesetzt ist - siehe DEPLOY.md.
-# planspiel.{$DOMAIN} {
-# 	encode zstd gzip
-# 	reverse_proxy planspiel:3000
-# }
+# Planspiel-Plattform: eigenes Projekt mit eigener Datenbank (/opt/planspiel,
+# deploy/docker-compose.server.yml dort). Die App hängt unter dem Namen
+# "planspiel" im gemeinsamen Netz "ff-web"; läuft sie nicht, antwortet nur
+# diese Adresse mit 502 - die Website ist davon unberührt.
+planspiel.{$DOMAIN} {
+	encode zstd gzip
+	header X-Robots-Tag "{$X_ROBOTS_TAG:all}"
+	reverse_proxy planspiel:3001
+}

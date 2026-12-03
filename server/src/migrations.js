@@ -148,6 +148,149 @@ const MIGRATIONS = [
       fill.run("social.facebook", "https://www.facebook.com/ffhausmannstaetten/");
     },
   },
+  {
+    id: "2026-12-03-mitglieder-in-datenbank",
+    /**
+     * Alle Mitglieder der Standesliste (Stand 02.12.2026, ohne Feuerwehrjugend)
+     * in die Datenbank - bisher standen sie fest im Website-Code und waren in
+     * der Redaktion nicht pflegbar. Datenschutz: ausschliesslich Dienstgrad,
+     * Vor- und Nachname. Wer schon als Funktionstraeger eingetragen ist
+     * (Kommando, Zugs-/Gruppenkommandanten, Beauftragte), wird nicht doppelt
+     * angelegt. Bereich "Mitglieder", Reihung ab 1000 (nach den Funktionen).
+     */
+    up: () => {
+      const MEMBERS = [
+      ["EHLM d.F.", "Johann", "Absenger"],
+      ["FM", "Andras", "Barabas"],
+      ["FF", "Lea Fiona", "Barrett"],
+      ["LM", "Lukas", "Barrett"],
+      ["PFM", "Fabian", "Beresch"],
+      ["FM", "Josef", "Blass"],
+      ["BM d.F.", "Peter", "Böhler"],
+      ["PFM", "Marc", "Bunderla"],
+      ["FM", "Daniel", "Dapunt"],
+      ["OLM d.F.", "Patrick", "Dorner"],
+      ["HFM", "Manfred", "Fruhmann"],
+      ["HLM d.F.", "Ernst", "Gangl"],
+      ["ELM", "Gottfried", "Geissler"],
+      ["LM d.S.", "Matthias", "Gfall"],
+      ["FM", "Markus", "Gößl"],
+      ["EHLM", "Josef", "Greiner"],
+      ["EHLM", "Peter", "Greiner"],
+      ["HBM", "Ewald", "Gross"],
+      ["HFM", "Rene", "Happich"],
+      ["FM", "Werner", "Haring"],
+      ["HLM", "Roland", "Helm"],
+      ["OFF", "Hanna", "Hochfellner"],
+      ["LM d.V.", "Lukas", "Hochfellner"],
+      ["HFM", "Franz", "Kefer"],
+      ["FM", "Florentina", "Kiesler"],
+      ["FM", "Valerie", "Kiesler"],
+      ["HFM", "Franz", "Klambauer"],
+      ["HFM", "Maximilian", "Konrad"],
+      ["EHLM d.V.", "August", "Krivec"],
+      ["OFM", "Clara", "Krois"],
+      ["OLM d.F.", "Harald", "Krois"],
+      ["OFM", "Raphael", "Krois"],
+      ["OFM", "Valentina", "Krois"],
+      ["HFM", "Heimo", "Kump"],
+      ["LM", "Christian", "Kurzmann"],
+      ["OFM", "Cornelia", "Kurzmann"],
+      ["OFM", "Florian", "Kurzmann"],
+      ["HFM", "Gerlinde", "Kurzmann"],
+      ["OFF", "Katharina", "Kurzmann"],
+      ["OLM d.F.", "Clemens", "Lafer"],
+      ["OBI", "Johannes", "Lafer"],
+      ["OLM d.F.", "Daniel", "Laipold"],
+      ["LM", "Thomas", "Lechner"],
+      ["FM", "Oliver", "Leiner"],
+      ["EHLM d.F.", "Johann", "Lendl"],
+      ["BM", "Gernot", "Lukas"],
+      ["BM", "Peter", "Lukas"],
+      ["OLM d.V.", "Gerhard", "Maier"],
+      ["OBI a.D.", "Thomas", "Maier-Pongratz"],
+      ["PFM", "Albert", "Malutan"],
+      ["PFM", "Robert", "Malutan"],
+      ["EHBM", "Franz", "Matzer"],
+      ["HFM", "Manfred", "Matzer"],
+      ["BM", "Robert", "Matzer"],
+      ["HBM", "Werner", "Matzer"],
+      ["EOBI", "Franz", "Molidor"],
+      ["HBI a.D.", "Robert", "Molidor"],
+      ["HBI", "Thomas", "Molidor"],
+      ["EHLM", "Herbert", "Muhry"],
+      ["HFM", "Alois", "Neuhold"],
+      ["PFM", "Clemens", "Neuhold"],
+      ["FM", "Georg", "Neuhold"],
+      ["HFM", "Rudolf", "Neuwirth"],
+      ["HFM", "Helmut", "Ovcak"],
+      ["OLM", "Martin", "Pechmann"],
+      ["EHLM", "Johann", "Pock"],
+      ["HLM", "Johann", "Posch"],
+      ["LM d.F.", "Fabian", "Pusswald"],
+      ["LM d.F.", "Jakob", "Pusswald"],
+      ["OFM", "Dominic", "Reinbacher"],
+      ["FM", "Helmut", "Reitbauer"],
+      ["PFM", "Jonas", "Reitbauer"],
+      ["EHBI", "Georg", "Reiter"],
+      ["FM", "Marcus", "Roth"],
+      ["HFM", "Franz", "Salmhofer"],
+      ["PFM", "Johann", "Schögler"],
+      ["EBM", "Karl", "Sebernegg"],
+      ["HFM", "Patrick", "Sebernegg"],
+      ["HFM", "Johann", "Senemann"],
+      ["FA", "Christian", "Sohnle"],
+      ["OFM", "David", "Sohnle"],
+      ["HLM d.F.", "Franz", "Sturm"],
+      ["LM", "Harald", "Suppan"],
+      ["FM", "Lukas", "Tantscher"],
+      ["LM d.F.", "Simon", "Tantscher"],
+      ["ELM", "Josef", "Wagner"],
+      ["PFF", "Lisa", "Werzer"],
+      ["FKUR", "Josef", "Wilfing"],
+      ["LM d.V.", "Christoph", "Winkler"],
+      ["BM d.S.", "Wolfgang", "Wruss"],
+      ["LM", "Johannes", "Zaunschirm"],
+      ["BI", "Robert", "Zaunschirm"],
+      ["PFF", "Sophie", "Zaunschirm"],
+      ["PFM", "Stefanie", "Zaunschirm"],
+      ["HFM", "Herbert", "Zeck"],
+      ["FM", "Franz", "Zehentner"]
+      ];
+      const norm = (s) => s.toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, " ").trim();
+      const existing = db.prepare("SELECT name FROM members").all().map((r) => norm(r.name));
+      const insert = db.prepare(`
+        INSERT INTO members (name, rank, function, team, sort_order, portrait_media, active)
+        VALUES (?, '', '', 'Mitglieder', ?, 0, 1)
+      `);
+      MEMBERS.forEach(([dienstgrad, vorname, nachname], i) => {
+        const full = norm(`${vorname} ${nachname}`);
+        if (existing.some((name) => name === full || name.endsWith(` ${full}`))) return;
+        insert.run(`${dienstgrad} ${vorname} ${nachname}`, 1000 + i);
+      });
+    },
+  },
+  {
+    id: "2026-12-03-kontaktpersonen",
+    /**
+     * Kontaktseite „Direkter Draht“: Stellvertreter und weiterer Ansprechpartner
+     * sowie die allgemeine E-Mail-Adresse - bisher fest im Code, jetzt in der
+     * Redaktion (Reiter „Kontakt“) pflegbar. Startwerte = bisherige Angaben;
+     * die Nummer des Stellvertreters war ein Platzhalter und bleibt leer.
+     */
+    up: () => {
+      const set = db.prepare("INSERT OR IGNORE INTO settings (key, value) VALUES (?, ?)");
+      set.run("contact.deputyName", "OBI Johannes Lafer");
+      set.run("contact.deputyRole", "Feuerwehrkommandant-Stellvertreter");
+      set.run("contact.deputyPhone", "");
+      set.run("contact.deputyEmail", "");
+      set.run("contact.extraName", "LM d.V. Lukas Hochfellner");
+      set.run("contact.extraRole", "EDV-Beauftragter");
+      set.run("contact.extraPhone", "+43 664 1822812");
+      set.run("contact.extraEmail", "");
+      set.run("contact.email", "ff.hausmannstaetten@bfvgu.at");
+    },
+  },
 ];
 
 const runMigrations = () => {

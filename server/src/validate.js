@@ -196,6 +196,16 @@ const SETTINGS = {
   "contact.commanderRole": str(80),
   "contact.commanderPhone": str(30, { pattern: /^\+?[0-9 ()/-]{0,30}$/ }),
   "contact.commanderEmail": str(120, { pattern: /^$|^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i }),
+  // Weitere Kontaktpersonen (Kontaktseite) und allgemeine E-Mail-Adresse
+  "contact.deputyName": str(120),
+  "contact.deputyRole": str(80),
+  "contact.deputyPhone": str(30, { pattern: /^\+?[0-9 ()/-]{0,30}$/ }),
+  "contact.deputyEmail": str(120, { pattern: /^$|^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i }),
+  "contact.extraName": str(120),
+  "contact.extraRole": str(80),
+  "contact.extraPhone": str(30, { pattern: /^\+?[0-9 ()/-]{0,30}$/ }),
+  "contact.extraEmail": str(120, { pattern: /^$|^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i }),
+  "contact.email": str(120, { pattern: /^$|^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i }),
   // Social Media - leer = nicht anzeigen
   "social.facebook": str(300, { pattern: /^$|^https:\/\/(www\.|m\.)?facebook\.com\/[^\s"<>]+$/i }),
   "social.instagram": str(300, { pattern: /^$|^https:\/\/(www\.)?instagram\.com\/[^\s"<>]+$/i }),

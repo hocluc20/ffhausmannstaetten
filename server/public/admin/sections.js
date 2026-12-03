@@ -481,6 +481,30 @@
       ],
     },
     {
+      container: "deputy-form",
+      fields: [
+        { key: "contact.deputyName", label: "Name", hint: "z. B. OBI Max Muster" },
+        { key: "contact.deputyRole", label: "Funktion", hint: "wie auf der Kontaktseite angezeigt" },
+        { key: "contact.deputyPhone", label: "Telefon", hint: "z. B. +43 664 1234567 - leer: kein Anruf-Knopf" },
+        { key: "contact.deputyEmail", label: "E-Mail", hint: "optional" },
+      ],
+    },
+    {
+      container: "extra-form",
+      fields: [
+        { key: "contact.extraName", label: "Name", hint: "z. B. LM d.V. Max Muster" },
+        { key: "contact.extraRole", label: "Funktion", hint: "wie auf der Kontaktseite angezeigt" },
+        { key: "contact.extraPhone", label: "Telefon", hint: "z. B. +43 664 1234567 - leer: kein Anruf-Knopf" },
+        { key: "contact.extraEmail", label: "E-Mail", hint: "optional" },
+      ],
+    },
+    {
+      container: "general-contact-form",
+      fields: [
+        { key: "contact.email", label: "E-Mail der Feuerwehr", hint: "z. B. ff.example@bfvgu.at" },
+      ],
+    },
+    {
       container: "social-form",
       fields: [
         { key: "social.instagram", label: "Instagram", hint: "https://www.instagram.com/… - leer: kein Link" },

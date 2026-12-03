@@ -37,6 +37,7 @@ services:
       args:
         SITE_URL: https://${DOMAIN}
         API_BASE: https://${DOMAIN}/wp-json/wp/v2
+        PLANSPIEL_URL: https://planspiel.${DOMAIN}
     restart: unless-stopped
     depends_on:
       api:
@@ -48,6 +49,7 @@ services:
     environment:
       DOMAIN: ${DOMAIN}
       ACME_EMAIL: ${ACME_EMAIL:?ACME_EMAIL fehlt in deploy/.env}
+      X_ROBOTS_TAG: ${X_ROBOTS_TAG:-all}
     volumes:
       # Zertifikate - bleiben bei Updates erhalten (sonst Let's-Encrypt-Limits).
       - caddy_data:/data

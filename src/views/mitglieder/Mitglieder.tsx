@@ -8,8 +8,7 @@ import SectionHeading from "../../components/layout/SectionHeading";
 import { Reveal, Stagger, StaggerItem } from "../../components/motion/Reveal";
 import CountUp from "../../components/motion/CountUp";
 import { useAPI } from "../../common/context/DataContext";
-import { groupMembers, resolveMembers } from "../../data/members";
-import { byNachname, MITGLIEDER, normalizeName, withoutFunctionHolders } from "../../data/mitglieder";
+import { groupMembers, MEMBERS_TEAM, normalizeName, resolveMembers } from "../../data/members";
 import NotFound from "../notfound/NotFound";
 
 /**
@@ -41,14 +40,14 @@ const Mitglieder: React.FC = () => {
 
     // Aus dem Adminbereich, sonst die mitgelieferte Liste.
     const groups = useMemo(() => groupMembers(resolveMembers(members)), [members]);
+    // Funktionsträger = alle Gruppen außer „Mitglieder“ (Ausschuss).
     const total = useMemo(
-        () => groups.reduce((sum, [, entries]) => sum + entries.length, 0),
+        () => groups.reduce((sum, [group, entries]) => sum + (group === MEMBERS_TEAM ? 0 : entries.length), 0),
         [groups]
     );
-    // Alle Gruppen als Karten; darunter die übrigen Mitglieder - wer schon in
-    // einer Gruppe oben steht, nicht doppelt.
+    // Alle Gruppen aus dem Adminbereich als Karten (auch „Mitglieder“).
     const sections = useMemo((): [string, PersonCard[]][] => {
-        const functionCards: [string, PersonCard[]][] = groups.map(([group, list]) => [
+        return groups.map(([group, list]) => [
             group,
             list.map((m) => ({
                 key: `f${m.id}`,
@@ -59,12 +58,6 @@ const Mitglieder: React.FC = () => {
                 search: normalizeName(`${m.name} ${m.rank} ${m.function} ${group}`),
             })),
         ]);
-        const others = withoutFunctionHolders(MITGLIEDER, groups.flatMap(([, list]) => list.map((m) => m.name))).sort(byNachname);
-        const memberCards: PersonCard[] = others.map((p) => {
-            const name = `${p.dienstgrad} ${p.vorname} ${p.nachname}`;
-            return { key: `m${name}`, name, rank: "", function: "", imageUrl: PLACEHOLDER_PORTRAIT, search: normalizeName(name) };
-        });
-        return memberCards.length ? [...functionCards, ["Mitglieder", memberCards]] : functionCards;
     }, [groups]);
     const people = useMemo(() => sections.reduce((sum, [, list]) => sum + list.length, 0), [sections]);
 
@@ -195,7 +188,7 @@ const Mitglieder: React.FC = () => {
                         // React-Warnung erzeugt.
                         <Box component="section" key={group} sx={{ mb: { xs: 5, md: 8 } }}>
                             {/* Bei „Mitglieder“ ohne Anzahl. */}
-                            <GroupHeading title={group} count={group === "Mitglieder" ? undefined : cards.length} />
+                            <GroupHeading title={group} count={group === MEMBERS_TEAM ? undefined : cards.length} />
                             <CardGrid cards={cards} />
                         </Box>
                     ))}

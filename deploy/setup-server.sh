@@ -96,6 +96,9 @@ systemctl restart fail2ban
 
 echo "==> Ordner"
 install -d -m 755 -o "$DEPLOY_USER" -g "$DEPLOY_USER" "$APP_DIR"
+# Zweites, völlig getrenntes Projekt (Planspiel) - eigener Ordner, eigene Daten
+install -d -m 755 -o "$DEPLOY_USER" -g "$DEPLOY_USER" /opt/planspiel
+install -d -m 750 /var/lib/planspiel
 install -d -m 750 -o "$NODE_UID" -g "$NODE_UID" "$DATA_DIR"
 # Lesbar fuer deploy, damit pull-backup.sh die Archive abholen kann.
 install -d -m 750 -o root -g "$DEPLOY_USER" "$BACKUP_DIR"

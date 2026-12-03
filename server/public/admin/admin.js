@@ -937,6 +937,9 @@ const newMemberRow = () => {
   ]);
 };
 
+/** Suchbegriff der Mannschaftsliste - bleibt beim Neuzeichnen erhalten. */
+let memberQuery = "";
+
 const renderMembers = () => {
   // Schalter fuer die ganze Seite - unabhaengig von den einzelnen Personen.
   const pageBar = $("members-page-toggle");
@@ -968,14 +971,37 @@ const renderMembers = () => {
 
   const form = $("members-form");
   form.textContent = "";
+
+  // Suche: bei ~100 Personen unverzichtbar. Filtert nur die Anzeige.
+  const norm = (t) => t.toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const search = el("input", { type: "search", placeholder: "Name, Dienstgrad, Funktion oder Bereich suchen", value: memberQuery });
+  const count = el("span", { className: "hint" });
+  const applyFilter = () => {
+    memberQuery = search.value;
+    const terms = norm(memberQuery).split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const row of form.querySelectorAll(".cat-row.member[data-search]")) {
+      const hit = terms.every((t) => row.dataset.search.includes(t));
+      row.hidden = !hit;
+      if (hit) shown += 1;
+    }
+    count.textContent = terms.length ? `${shown} von ${state.members.length} Personen` : `${state.members.length} Personen`;
+  };
+  search.addEventListener("input", applyFilter);
+  form.append(el("div", { className: "member-search" }, [search, count]));
   // Jede Beschriftung braucht ein eigenes Element: aufeinanderfolgende
   // Textknoten bilden im Grid zusammen nur EINE Zelle.
   form.append(el("div", { className: "cat-row member head" },
     ["Foto", "Name", "Dienstgrad", "Funktion", "Bereich", "Reihung", "Website", ""]
       .map((label) => el("span", { textContent: label }))
   ));
-  for (const member of state.members) form.append(memberRow(member));
+  for (const member of state.members) {
+    const row = memberRow(member);
+    row.dataset.search = norm([member.name, member.rank, member.function, member.team].join(" "));
+    form.append(row);
+  }
   form.append(newMemberRow());
+  applyFilter();
 };
 
 /* ----------------------------------------------------------------- Fuhrpark */

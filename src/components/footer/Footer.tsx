@@ -66,10 +66,12 @@ const Footer: React.FC = () => {
                                 <PlaceOutlinedIcon fontSize="small" sx={{ mt: "3px" }} aria-hidden="true" />
                                 <span>Dorfstraße 15<br />8071 Hausmannstätten</span>
                             </Box>
-                            <Link href="mailto:ff.hausmannstaetten@bfvgu.at" sx={linkSx}>
-                                <EmailOutlinedIcon fontSize="small" aria-hidden="true" />
-                                ff.hausmannstaetten@bfvgu.at
-                            </Link>
+                            {settings.email && (
+                                <Link href={`mailto:${settings.email}`} sx={linkSx}>
+                                    <EmailOutlinedIcon fontSize="small" aria-hidden="true" />
+                                    {settings.email}
+                                </Link>
+                            )}
                             <Link component={RouterLink} to={COMMANDER_LINK} sx={{ ...linkSx, color: "#ffffff", fontWeight: 600 }}>
                                 Kontakt zum Kommandanten →
                             </Link>

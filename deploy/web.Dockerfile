@@ -11,7 +11,9 @@ COPY . .
 # Vorrang vor .env.production - dort steht noch die alte bplaced-Adresse.
 ARG SITE_URL
 ARG API_BASE
+ARG PLANSPIEL_URL
 ENV VITE_SITE_URL=${SITE_URL} \
+    VITE_PLANSPIEL_URL=${PLANSPIEL_URL} \
     REACT_APP_API_BASE=${API_BASE} \
     GENERATE_SOURCEMAP=false
 RUN npm run build \

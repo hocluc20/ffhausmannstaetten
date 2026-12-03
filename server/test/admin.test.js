@@ -79,9 +79,11 @@ test.before(async () => {
   win.confirm = () => true;
   win.alert = () => {};
 
-  for (const file of ["content.js", "admin.js", "sections.js"]) {
-    win.eval(fs.readFileSync(path.join(ADMIN, file), "utf8"));
-  }
+  // In EINEM Durchgang auswerten: Im Browser teilen sich die <script>-Dateien
+  // den globalen Gültigkeitsbereich (sections.js nutzt Hilfen aus admin.js).
+  // Einzelne eval-Aufrufe hätten je einen eigenen - die Einstellungsformulare
+  // blieben dann im Test leer.
+  win.eval(["content.js", "admin.js", "sections.js"].map((file) => fs.readFileSync(path.join(ADMIN, file), "utf8")).join("\n;\n"));
   await settle();
 });
 
@@ -273,4 +275,51 @@ test("Ein Einsatz lässt sich löschen", async () => {
   assert.equal(after.length, before - 1);
   assert.ok(!after.some((p) => p.title.rendered === "Vorhandener Einsatz"));
   assert.equal($("post-editor").hidden, true, "Editor schliesst nach dem Loeschen");
+});
+
+test("Mannschaft: alle Mitglieder stehen in der Liste, die Suche filtert", async () => {
+  // Die Migration hat die Mitglieder der Standesliste angelegt (Bereich „Mitglieder“).
+  const rows = [...$("members-form").querySelectorAll(".cat-row.member[data-search]")];
+  assert.ok(rows.length >= 90, `erwartet ~96 Personen, gefunden ${rows.length}`);
+  assert.ok(rows.some((r) => r.dataset.search.includes("mitglieder")), "Bereich „Mitglieder“ vorhanden");
+
+  const search = $("members-form").querySelector(".member-search input");
+  search.value = "Pußwald";
+  search.dispatchEvent(new win.Event("input"));
+  const visible = rows.filter((r) => !r.hidden);
+  assert.equal(visible.length, 2, "ß/ss egal: Fabian und Jakob Pusswald");
+  search.value = "";
+  search.dispatchEvent(new win.Event("input"));
+});
+
+test("Mannschaft: ein Mitglied lässt sich bearbeiten und speichern", async () => {
+  const row = [...$("members-form").querySelectorAll(".cat-row.member[data-search]")].find((r) => r.dataset.search.includes("barabas"));
+  const [name, , func] = row.querySelectorAll("input[type=text]");
+  name.value = "OFM Andras Barabas";
+  name.dispatchEvent(new win.Event("input"));
+  func.value = "Testfunktion";
+  func.dispatchEvent(new win.Event("input"));
+  [...row.querySelectorAll("button")].find((b) => b.textContent === "Speichern").click();
+  await settle(12);
+
+  const members = await (await api("/members?include_inactive=1")).json();
+  const saved = members.find((m) => m.name === "OFM Andras Barabas");
+  assert.ok(saved, "Name geändert");
+  assert.equal(saved.function, "Testfunktion");
+  assert.equal(saved.team, "Mitglieder");
+});
+
+test("Kontakt: Stellvertreter lässt sich in der Redaktion pflegen", async () => {
+  for (const id of ["contact-form", "deputy-form", "extra-form", "general-contact-form"]) {
+    assert.ok($(id) && $(id).querySelector("input"), `Formular ${id} vorhanden`);
+  }
+  const inputs = $("deputy-form").querySelectorAll("input");
+  assert.equal(inputs[0].value, "OBI Johannes Lafer");
+  inputs[2].value = "+43 664 1234567";
+  $("deputy-form").querySelector("button").click();
+  await settle(12);
+
+  const settings = await (await api("/settings")).json();
+  assert.equal(settings["contact.deputyPhone"], "+43 664 1234567");
+  assert.equal(settings["contact.email"], "ff.hausmannstaetten@bfvgu.at");
 });

@@ -3,9 +3,9 @@ import { IMember } from "../common/models/IMember";
 /**
  * Mitgelieferte Mannschaftsliste.
  *
- * Gepflegt wird die Mannschaft im Adminbereich unter „Mannschaft“; diese
- * Liste greift nur, solange das Backend nichts liefert. So bleibt die Seite
- * nie leer.
+ * Gepflegt wird die Mannschaft im Adminbereich unter „Mannschaft“ - samt
+ * aller übrigen Mitglieder (Bereich „Mitglieder“). Diese Liste mit den
+ * Funktionsträgern greift nur, solange das Backend nichts liefert.
  *
  * TODO(Feuerwehr): Das Impressum nennt HBI Daniel Rothdeutsch als
  * Kommandanten, diese Liste HBI Thomas Molidor. Eine der beiden Angaben ist
@@ -51,6 +51,19 @@ export const FALLBACK_MEMBERS: IMember[] = [
 /** Backend bevorzugt, mitgelieferte Liste als Rückfallebene. */
 export const resolveMembers = (fromApi: IMember[]): IMember[] =>
     fromApi.length > 0 ? fromApi : FALLBACK_MEMBERS;
+
+/** Bereich der übrigen Mitglieder (ohne Funktion) - auf der Seite ohne Anzahl. */
+export const MEMBERS_TEAM = "Mitglieder";
+
+/** Für Suche/Vergleiche: Groß-/Kleinschreibung, Umlaute und ß egal. */
+export const normalizeName = (s: string) =>
+    s
+        .toLocaleLowerCase("de")
+        .replace(/ß/g, "ss")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
 
 const collator = new Intl.Collator("de", { sensitivity: "base" });
 

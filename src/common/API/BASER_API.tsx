@@ -6,7 +6,7 @@
  **/
 import {ICategory, OperationKind} from "../models/ICategory";
 import {IPost} from "../models/IPost";
-import {DEFAULT_SETTINGS, ISettings} from "../models/ISettings";
+import {ContactPerson, DEFAULT_SETTINGS, ISettings} from "../models/ISettings";
 import {IMember} from "../models/IMember";
 import {IVehicleDetail} from "../models/IVehicleDetail";
 import {IResponsiveImage} from "../models/IImage";
@@ -142,6 +142,14 @@ const toNumber = (value: unknown, fallback: number): number => {
  * Endpunkt nicht. Dann gelten die Standardwerte, statt dass die Startseite
  * mit einer Fehlermeldung stehen bleibt.
  */
+/** Kontaktperson aus den Einstellungen; fehlen die Schlüssel (altes Backend), die Standardwerte. */
+const contactPerson = (data: Record<string, string>, key: string, fallback: ContactPerson): ContactPerson => ({
+    name: data[`contact.${key}Name`] ?? fallback.name,
+    role: data[`contact.${key}Role`] ?? fallback.role,
+    phone: data[`contact.${key}Phone`] ?? fallback.phone,
+    email: data[`contact.${key}Email`] ?? fallback.email,
+});
+
 export const fetchSettings = async (): Promise<ISettings> => {
     try {
         const data = await request<Record<string, string>>("/settings");
@@ -157,6 +165,9 @@ export const fetchSettings = async (): Promise<ISettings> => {
                 phone: data["contact.commanderPhone"] ?? DEFAULT_SETTINGS.commander.phone,
                 email: data["contact.commanderEmail"] ?? "",
             },
+            deputy: contactPerson(data, "deputy", DEFAULT_SETTINGS.deputy),
+            extraContact: contactPerson(data, "extra", DEFAULT_SETTINGS.extraContact),
+            email: data["contact.email"] ?? DEFAULT_SETTINGS.email,
             social: {
                 // Nur echte https-Adressen übernehmen.
                 // Fehlt der Wert (z. B. ältere Backends), gelten die offiziellen

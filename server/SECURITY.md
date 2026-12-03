@@ -1,6 +1,6 @@
 # Sicherheit – Backend der FF Hausmannstätten
 
-Stand: November 2026. Dieses Dokument beschreibt die umgesetzten Maßnahmen,
+Stand: Dezember 2026. Dieses Dokument beschreibt die umgesetzten Maßnahmen,
 die gefundenen Schwachstellen und die verbleibenden Risiken. Kein System ist
 vollständig sicher – Ziel ist eine nachvollziehbar abgesicherte Architektur.
 
@@ -91,9 +91,35 @@ Metadaten (EXIF inkl. GPS) entfernt; zufällige Ordnernamen; das Original wird
 nie öffentlich gespeichert. Ausgelieferte Dateien tragen
 `Content-Security-Policy: sandbox` und `nosniff`.
 
-**Transport und Header**: Helmet mit strikter CSP (`script-src 'self'`,
-`frame-ancestors 'none'`), `nosniff`, Referrer-Policy. In Produktion
-(`NODE_ENV=production` oder `FF_FORCE_HTTPS=1`) Umleitung auf HTTPS und HSTS.
+**Transport und Header**: Die API und die Redaktion setzen ihre Header selbst:
+Helmet mit strikter CSP (`script-src 'self'`, `frame-ancestors 'none'`),
+`nosniff`, Referrer-Policy. In Produktion (`NODE_ENV=production` oder
+`FF_FORCE_HTTPS=1`) gibt es eine Umleitung auf HTTPS und HSTS.
+
+Die öffentlichen Seiten liefert Caddy aus. Dort setzt
+`deploy/caddy/site.caddy` HSTS, `nosniff`, `X-Frame-Options: SAMEORIGIN`,
+Referrer- und Permissions-Policy sowie diese Content-Security-Policy:
+
+```
+default-src 'self'; script-src 'self';
+style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com;
+connect-src 'self'; frame-src https://www.google.com; object-src 'none';
+base-uri 'self'; form-action 'self'; frame-ancestors 'self';
+upgrade-insecure-requests
+```
+
+Skripte kommen nur von der eigenen Domain: kein Inline-Skript, kein `eval`.
+Die JSON-LD-Blöcke sind Daten und werden nicht ausgeführt. Jede Ausnahme
+vom strengen Grundgerüst hat einen konkreten Grund:
+
+| Ausnahme | Grund |
+|---|---|
+| `style-src 'unsafe-inline'` | MUI/Emotion schreibt Styles zur Laufzeit in `<style>`-Elemente, dazu der `<noscript>`-Style in `index.html`. |
+| `fonts.googleapis.com` und `fonts.gstatic.com` | Schriften Barlow und Barlow Condensed. |
+| `font-src data:` | Icon-Schrift des Karussells, eingebettet ins CSS. |
+| `frame-src https://www.google.com` | Karte auf der Kontaktseite, erst nach Zustimmung. |
+| `img-src https:` | In der Redaktion sind auch externe `https`-Bildadressen erlaubt. |
 
 **Fehler**: Bekannte Fehler mit verständlicher Meldung, alles andere als
 generischer 500er. Stacktraces gibt es nur im Serverlog.
@@ -102,12 +128,13 @@ generischer 500er. Stacktraces gibt es nur im Serverlog.
 `data/` ist nicht im Repository. `npm run backup` legt konsistente Sicherungen
 an und behält die letzten 30.
 
-**Abhängigkeiten**: `npm audit` meldet für Frontend und Backend 0 bekannte
-Lücken (Stand der Aktualisierung).
+**Abhängigkeiten**: `npm audit` meldet am 3. Dezember 2026 für Frontend und
+Backend 0 bekannte Lücken. `cross-spawn` (nur über eslint, ein
+Entwicklungswerkzeug) wurde dafür auf 7.1.2 angehoben.
 
 ## Prüfung
 
-`npm test` im Ordner `server` führt 97 Tests aus. `test/security.test.js`,
+`npm test` im Ordner `server` führt 103 Tests aus. `test/security.test.js`,
 `test/second-factor.test.js` und `test/collections.test.js` greifen jede Maßnahme gezielt an:
 - Brute-Force und Sperre
 - CSRF ohne Token und von fremder Herkunft
@@ -128,24 +155,66 @@ Lücken (Stand der Aktualisierung).
   echte Zwei-Faktor-Authentifizierung. Empfohlen: TOTP je Konto ergänzen
   (vorbereitet) und den Admin-Zugang zusätzlich per VPN bzw. IP-Freigabe am
   Reverse Proxy beschränken.
+- **Die CSP der Seiten erlaubt Inline-Styles** (`style-src 'unsafe-inline'`,
+  wegen MUI/Emotion). Gelänge eine HTML-Einschleusung, wären damit
+  CSS-Tricks möglich, etwa Inhalte überdecken oder Werte über Bildadressen
+  ableiten. Skripte bleiben blockiert. Abhilfe wäre eine Nonce je Auslieferung.
+  Dafür müsste ein Server die Seiten ausliefern statt statischer Dateien.
+- **`img-src https:` erlaubt Bilder von jedem HTTPS-Server.** Ein externes
+  Bild in einem Beitrag verrät dem fremden Server die IP-Adresse der Besucher.
+  Nur Redakteure können solche Adressen eintragen.
+- **Google Fonts werden ohne Zustimmung von Google geladen.** Dabei geht die
+  IP-Adresse der Besucher an Google. Das ist datenschutzrechtlich heikel
+  (LG München I, 3 O 17493/20). Empfohlen: die Schriften selbst hosten.
+  Dann fallen auch `fonts.googleapis.com` und `fonts.gstatic.com` aus der CSP.
+  Die Google-Karte lädt dagegen erst nach Zustimmung.
+- **Die CSP gilt nur hinter Caddy.** `public/.htaccess` für Apache setzt
+  keine. Wird die Seite wieder über Apache betrieben, dort ergänzen.
 - **Rate-Limits liegen im Arbeitsspeicher.** Nach einem Neustart sind sie
   zurückgesetzt, bei mehreren Instanzen gelten sie je Instanz. Für eine
-  Instanz ausreichend.
-- **HTTPS muss vor dem Server terminiert werden** (Reverse Proxy). Dann
-  `FF_TRUST_PROXY=1` setzen, sonst greifen IP-Limits und der HTTPS-Zwang
-  falsch.
+  Instanz ausreichend. Die Kontosperre steht in der Datenbank und übersteht
+  Neustarts.
 - **SQLite bietet keine Datenbank-Benutzerrechte.** Der Schutz ergibt sich aus
   den Dateirechten und daraus, dass nur der Serverprozess zugreift.
-- **Die alte Datenquelle (bplaced, nur HTTP) ist unverschlüsselt.** Solange
-  das Frontend sie nutzt, sind die Inhalte unterwegs nicht geschützt.
-- **Sicherungen werden lokal abgelegt.** Sie gehören zusätzlich auf einen
-  zweiten Rechner (z. B. rsync/restic per Zeitplan).
+- **Die alte Datenquelle (bplaced, nur HTTP) steht noch als Rückfallwert im
+  Code** (`src/common/API/BASER_API.tsx`). Der Server-Build setzt die eigene
+  API-Adresse (`deploy/docker-compose.yml`). Ein Build ohne diese Einstellung
+  würde wieder unverschlüsselt laden, und die CSP würde das blockieren.
+- **Sicherungen liegen auf demselben Server.** Der systemd-Timer legt sie
+  täglich lokal ab. Sie gehören zusätzlich auf einen zweiten Rechner
+  (`deploy/pull-backup.sh`) bzw. in netcup-Snapshots.
 
-## Empfehlungen für den Betrieb
+## Einrichtung
 
-1. `NODE_ENV=production`, `FF_TRUST_PROXY=1`, `FF_CORS_ORIGIN=https://<domain>`.
-2. Sicherheitspasswort einrichten: `npm run 2fa:set`. Dann das Master-Konto
-   anlegen: `npm run user:add -- --master <name>`. Danach im
-   Admin unter „Konten“ ein starkes, eigenes Passwort setzen.
-3. `npm run backup` täglich per cron oder systemd-Timer.
-4. `npm audit` regelmäßig ausführen (z. B. monatlich oder per Dependabot).
+Die vollständige Anleitung für den Server steht in [DEPLOY.md](../DEPLOY.md).
+Sicherheitsrelevant sind diese Schritte:
+
+1. **Server härten:** `deploy/setup-server.sh` richtet den Benutzer `deploy`
+   ein. Er meldet sich nur per Schlüssel an, `root` hat keinen SSH-Zugang.
+   Das Skript richtet außerdem die Firewall ein (nur 22, 80, 443), dazu
+   fail2ban und automatische Sicherheitsupdates.
+2. **Konfiguration** in `deploy/.env` auf dem Server (Vorlage
+   `deploy/.env.example`): `DOMAIN`, `ACME_EMAIL`, solange die vorläufige
+   Domain gilt `X_ROBOTS_TAG=noindex, nofollow`. `NODE_ENV=production`,
+   `FF_TRUST_PROXY=1` und `FF_CORS_ORIGIN=https://<domain>` setzt
+   `deploy/docker-compose.yml` selbst. HTTPS übernimmt Caddy mit Let's
+   Encrypt.
+3. **Zugänge anlegen** (auf dem Server in `/opt/ff-website/deploy`):
+   ```bash
+   docker compose exec api npm run 2fa:set                    # Sicherheitspasswort
+   docker compose exec api npm run user:add -- --master <name>
+   ```
+   Danach in der Redaktion unter „Konten“ ein starkes, eigenes Passwort
+   setzen. Weitere Konten bekommen nur die Rolle, die sie brauchen.
+4. **Sicherungen:** Der Timer `ff-backup` läuft täglich um 03:30. Die
+   Sicherungen regelmäßig mit `deploy/pull-backup.sh` auf einen zweiten
+   Rechner holen.
+5. **Nach jeder Änderung an der CSP** (`deploy/caddy/site.caddy`): `npm run
+   build` ausführen. Dann alle Seiten mit geöffneter Browser-Konsole durchgehen.
+   Kontaktseite mit Karte und Events-Popup gehören dazu. Es darf keine
+   Meldung „Refused to …“ erscheinen. Den Header prüfen mit
+   `curl -sI https://<domain>/ | grep -i content-security`. Neue externe
+   Quellen (Schriften, Einbettungen, Analyse) nur gezielt freigeben.
+   `frame-ancestors` bleibt bei `'self'`.
+6. **`npm audit`** im Hauptordner und in `server/` regelmäßig ausführen
+   (z. B. monatlich oder per Dependabot). Major-Updates erst nach Test.

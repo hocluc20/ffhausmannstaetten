@@ -28,42 +28,22 @@ const MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${encodeURICo
     `${ADDRESS}, Österreich`
 )}`;
 
-/**
- * TODO(Feuerwehr): Die Namen der Ansprechpersonen bitte gegen den aktuellen
- * Stand prüfen - Impressum und Mannschaftsseite nennen unterschiedliche
- * Kommandanten.
- */
-/** Weitere Ansprechpersonen; der Kommandant kommt aus dem Adminbereich. */
-const OTHER_CONTACTS = [
-    {
-        role: "Feuerwehrkommandant-Stellvertreter",
-        name: "OBI Johannes Lafer",
-        phone: "+43 664 0000000",
-        tel: "+436640000000",
-    },
-    {
-        role: "EDV-Beauftragter",
-        name: "LM d.V. Lukas Hochfellner",
-        phone: "+43 664 1822812",
-        tel: "+436641822812",
-    },
-];
-
 const Kontakt: React.FC = () => {
     const { settings } = useAPI();
-    const { commander } = settings;
+    // Alle Ansprechpersonen pflegt die Redaktion (Reiter „Kontakt“); ohne Namen kein Eintrag.
     const contacts = [
-        ...(commander.name
-            ? [{
-                  id: "kommandant",
-                  role: commander.role || "Feuerwehrkommandant",
-                  name: commander.name,
-                  phone: commander.phone,
-                  tel: commander.phone ? telHref(commander.phone).slice(4) : "",
-              }]
-            : []),
-        ...OTHER_CONTACTS.map((person) => ({ ...person, id: undefined as string | undefined })),
-    ];
+        { id: "kommandant" as string | undefined, person: settings.commander, fallbackRole: "Feuerwehrkommandant" },
+        { id: undefined, person: settings.deputy, fallbackRole: "Feuerwehrkommandant-Stellvertreter" },
+        { id: undefined, person: settings.extraContact, fallbackRole: "" },
+    ]
+        .filter(({ person }) => person.name.trim())
+        .map(({ id, person, fallbackRole }) => ({
+            id,
+            role: person.role || fallbackRole,
+            name: person.name,
+            phone: person.phone,
+            tel: person.phone ? telHref(person.phone).slice(4) : "",
+        }));
 
     // Anker #kommandant (aus Menü und Startseite) nach dem Laden ansteuern.
     const { hash } = useLocation();
@@ -156,12 +136,14 @@ const Kontakt: React.FC = () => {
                                             </Typography>
                                         </Box>
 
-                                        <Box sx={{ display: "flex", gap: 1.5, alignItems: "center", mt: 2 }}>
-                                            <EmailIcon sx={{ color: "primary.main" }} />
-                                            <Link href="mailto:ff.hausmannstaetten@bfvgu.at" underline="hover">
-                                                ff.hausmannstaetten@bfvgu.at
-                                            </Link>
-                                        </Box>
+                                        {settings.email && (
+                                            <Box sx={{ display: "flex", gap: 1.5, alignItems: "center", mt: 2 }}>
+                                                <EmailIcon sx={{ color: "primary.main" }} />
+                                                <Link href={`mailto:${settings.email}`} underline="hover">
+                                                    {settings.email}
+                                                </Link>
+                                            </Box>
+                                        )}
 
                                         <Button
                                             variant="outlined"

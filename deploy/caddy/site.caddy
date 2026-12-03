@@ -7,6 +7,10 @@
 
 encode zstd gzip
 
+# Suchmaschinen: auf der vorläufigen Domain "noindex, nofollow" (X_ROBOTS_TAG in
+# deploy/.env), sonst "all" = keine Einschränkung. Gilt für Seiten und API.
+header X-Robots-Tag "{$X_ROBOTS_TAG:all}"
+
 # Backend: API, Redaktion, hochgeladene Bilder. Sicherheitsheader setzt das
 # Backend selbst (Helmet), deshalb hier keine zusaetzlichen.
 @backend path /wp-json /wp-json/* /api/* /admin /admin/* /uploads/* /health
@@ -23,6 +27,16 @@ handle {
 		X-Frame-Options "SAMEORIGIN"
 		Referrer-Policy "strict-origin-when-cross-origin"
 		Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+		# Content-Security-Policy der statischen Seiten (die API setzt ihre eigene
+		# per Helmet). Abweichungen vom strengen Grundgeruest, jeweils noetig:
+		#  - style-src 'unsafe-inline': MUI/Emotion schreibt Styles zur Laufzeit in
+		#    <style>-Elemente, dazu der <noscript>-Style in index.html.
+		#  - fonts.googleapis.com / fonts.gstatic.com: Schriften Barlow.
+		#  - font-src data:: Icon-Schrift des Karussells ist ins CSS eingebettet.
+		#  - frame-src www.google.com: Karte auf der Kontaktseite (Google Maps).
+		# Skripte nur von der eigenen Domain - kein 'unsafe-inline', kein eval.
+		# Gleicher Wert unten in handle_errors (404-Seite).
+		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
 		# HTML immer neu pruefen, damit Updates sofort ankommen ...
 		Cache-Control "no-cache"
 	}
@@ -73,6 +87,7 @@ handle_errors {
 	handle @notfound {
 		root * {$SITE_ROOT:/srv}
 		header Cache-Control "no-cache"
+		header Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
 		rewrite * /404.html
 		file_server
 	}
