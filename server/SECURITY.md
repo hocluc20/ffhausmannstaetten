@@ -102,21 +102,20 @@ Referrer- und Permissions-Policy sowie diese Content-Security-Policy:
 
 ```
 default-src 'self'; script-src 'self';
-style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
-img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com;
+style-src 'self' 'unsafe-inline';
+img-src 'self' data: https:; font-src 'self' data:;
 connect-src 'self'; frame-src https://www.google.com; object-src 'none';
 base-uri 'self'; form-action 'self'; frame-ancestors 'self';
 upgrade-insecure-requests
 ```
 
-Skripte kommen nur von der eigenen Domain: kein Inline-Skript, kein `eval`.
+Skripte und Schriften kommen nur von der eigenen Domain (Barlow über `@fontsource`): kein Inline-Skript, kein `eval`.
 Die JSON-LD-Blöcke sind Daten und werden nicht ausgeführt. Jede Ausnahme
 vom strengen Grundgerüst hat einen konkreten Grund:
 
 | Ausnahme | Grund |
 |---|---|
 | `style-src 'unsafe-inline'` | MUI/Emotion schreibt Styles zur Laufzeit in `<style>`-Elemente, dazu der `<noscript>`-Style in `index.html`. |
-| `fonts.googleapis.com` und `fonts.gstatic.com` | Schriften Barlow und Barlow Condensed. |
 | `font-src data:` | Icon-Schrift des Karussells, eingebettet ins CSS. |
 | `frame-src https://www.google.com` | Karte auf der Kontaktseite, erst nach Zustimmung. |
 | `img-src https:` | In der Redaktion sind auch externe `https`-Bildadressen erlaubt. |
@@ -163,11 +162,6 @@ Entwicklungswerkzeug) wurde dafür auf 7.1.2 angehoben.
 - **`img-src https:` erlaubt Bilder von jedem HTTPS-Server.** Ein externes
   Bild in einem Beitrag verrät dem fremden Server die IP-Adresse der Besucher.
   Nur Redakteure können solche Adressen eintragen.
-- **Google Fonts werden ohne Zustimmung von Google geladen.** Dabei geht die
-  IP-Adresse der Besucher an Google. Das ist datenschutzrechtlich heikel
-  (LG München I, 3 O 17493/20). Empfohlen: die Schriften selbst hosten.
-  Dann fallen auch `fonts.googleapis.com` und `fonts.gstatic.com` aus der CSP.
-  Die Google-Karte lädt dagegen erst nach Zustimmung.
 - **Die CSP gilt nur hinter Caddy.** `public/.htaccess` für Apache setzt
   keine. Wird die Seite wieder über Apache betrieben, dort ergänzen.
 - **Rate-Limits liegen im Arbeitsspeicher.** Nach einem Neustart sind sie
