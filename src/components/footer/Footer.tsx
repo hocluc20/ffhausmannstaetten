@@ -33,7 +33,15 @@ const linkSx = {
  * Seitenfuß im selben Verlauf wie die Kopfleiste: Kontakt, alle Seiten,
  * Social Media (nur hinterlegte Profile) und der Erstellerhinweis.
  */
-const Footer: React.FC = () => {
+interface FooterProps {
+    /**
+     * Die Seite endet mit einem vollflächigen Bildabschnitt: kein Abstand
+     * davor, und die abgerundete Ecke liegt über dem Bild statt über Weiß.
+     */
+    flush?: boolean;
+}
+
+const Footer: React.FC<FooterProps> = ({ flush = false }) => {
     const { settings } = useAPI();
     const items = NAV_ITEMS.filter((item) => item.link !== "/mannschaft" || settings.membersVisible);
     const hasSocial = Boolean(settings.social.facebook || settings.social.instagram);
@@ -46,7 +54,7 @@ const Footer: React.FC = () => {
                 color: "#ffffff",
                 pt: { xs: 6, md: 9 },
                 pb: { xs: 4, md: 5 },
-                mt: { xs: 6, md: 10 },
+                mt: flush ? { xs: "-28px", md: "-40px" } : { xs: 6, md: 10 },
                 // Spiegelbild der Kopfleiste: abgerundete Ecke oben links.
                 borderTopLeftRadius: { xs: 28, md: 40 },
             }}

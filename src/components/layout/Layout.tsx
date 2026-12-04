@@ -8,6 +8,9 @@ import Presence from "../motion/Presence";
 import { useEffect } from "react";
 import SeoManager from "../../seo/SeoManager";
 
+/** Seiten, die mit einem vollflächigen Bildabschnitt direkt über dem Fuß enden. */
+const FLUSH_FOOTER = new Set(["/", "/planspiel"]);
+
 /**
  * Bei jedem Routenwechsel nach oben springen - „instant“, weil `html` sonst
  * `scroll-behavior: smooth` erbt und die Animation beim Seitenwechsel abbricht.
@@ -81,7 +84,7 @@ const Layout = () => {
             </Box>
 
             <Box component="footer">
-                <Footer />
+                <Footer flush={FLUSH_FOOTER.has(location.pathname)} />
             </Box>
         </Box>
     );
