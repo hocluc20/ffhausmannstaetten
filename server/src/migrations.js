@@ -88,7 +88,7 @@ const MIGRATIONS = [
           "Das heutige Rüsthaus in der Dorfstraße 15", 1],
         ["Heute", "Ehrenamtlich im Einsatz für Hausmannstätten",
           "Heute stehen die Mitglieder der Freiwilligen Feuerwehr Hausmannstätten ehrenamtlich rund um die Uhr für die Sicherheit der Bevölkerung bereit.",
-          photo("FFHausMitAutos.jpg"), "Rüsthaus mit ausgerückten Fahrzeugen", 0],
+          photo("FFHausMitAutos.jpg"), "", 0],
       ];
       rows.forEach((row, index) => insert.run(...row, index));
     },
@@ -289,6 +289,18 @@ const MIGRATIONS = [
       set.run("contact.extraPhone", "+43 664 1822812");
       set.run("contact.extraEmail", "");
       set.run("contact.email", "ff.hausmannstaetten@bfvgu.at");
+    },
+  },
+  {
+    id: "2026-12-04-geschichte-bildunterschrift",
+    /**
+     * Unsere Geschichte: Bildunterschrift „Rüsthaus mit ausgerückten
+     * Fahrzeugen“ beim letzten Bild entfernen (auf Wunsch). Nur genau dieser
+     * Text wird geleert - das Bild und andere Unterschriften bleiben.
+     */
+    up: () => {
+      db.prepare("UPDATE history_events SET image_caption = '' WHERE image_caption = ?")
+        .run("Rüsthaus mit ausgerückten Fahrzeugen");
     },
   },
 ];
