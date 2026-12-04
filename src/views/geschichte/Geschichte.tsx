@@ -1,5 +1,5 @@
 import React, { useCallback, useLayoutEffect, useRef, useState } from "react";
-import { Box, ButtonBase, Container, Typography } from "@mui/material";
+import { Box, ButtonBase, Container, SxProps, Theme, Typography } from "@mui/material";
 import { motion, MotionValue, useMotionValueEvent, useScroll, useTransform } from "motion/react";
 import { fetchHistory, IHistoryEvent } from "../../common/API/BASER_API";
 import { useResource } from "../../hooks/useResource";
@@ -86,40 +86,34 @@ const EntryText: React.FC<{ entry: IHistoryEvent; large?: boolean }> = ({ entry,
 );
 
 /**
- * Hochformate (Urkunden, Tafeln, Porträts) vollständig zeigen statt sie
- * auf das Querformat der Karte zu beschneiden.
+ * Einheitlicher Bildrahmen der Chronik: immer 3:2 (Format der meisten
+ * Fotos), schwarzer Hintergrund. Jedes Foto wird vollständig und
+ * unverzerrt gezeigt (contain) - Hoch- und Sonderformate bekommen schwarze
+ * Balken, der Rahmen selbst ändert seine Größe nie.
  */
-const imageFit = (image: IHistoryEvent["image"]) =>
-    image?.width && image?.height && image.height > image.width
-        ? { objectFit: "contain" as const, backgroundColor: brand.ink }
-        : { objectFit: "cover" as const };
+const FRAME_RATIO = "3 / 2";
 
-/**
- * Seitenverhältnis für Einträge mit „Bild vollständig zeigen“ (im Admin
- * einstellbar): der Rahmen übernimmt das Format des Fotos, nichts wird
- * abgeschnitten.
- */
-const fullRatio = (entry: IHistoryEvent) =>
-    entry.imageFull && entry.image?.width && entry.image?.height ? entry.image.width / entry.image.height : null;
-
-/** Foto oder - bei ungeprüften Einträgen - ein erkennbarer Platzhalter. */
-const EntryVisual: React.FC<{ entry: IHistoryEvent; sizes: string; caption?: boolean }> = ({ entry, sizes, caption = true }) => {
-    if (entry.image) {
-        return (
-            <Box component="figure" sx={{ m: 0, height: "100%", display: "flex", flexDirection: "column" }}>
-                <Box sx={{ flex: 1, minHeight: 0, overflow: "hidden", borderRadius: SHAPE, boxShadow: "0 24px 50px rgba(26,22,20,.2)" }}>
-                    <ResponsiveImage image={entry.image} sizes={sizes} sx={{ width: "100%", height: "100%", ...imageFit(entry.image) }} />
-                </Box>
-                {caption && entry.imageCaption && (
-                    <Typography component="figcaption" variant="body2" sx={{ mt: 1, color: "text.secondary" }}>
-                        {entry.imageCaption}
-                    </Typography>
-                )}
-            </Box>
-        );
-    }
-    return <ImagePlaceholder label={entry.year || "Historisches Foto"} sx={{ borderRadius: SHAPE, height: "100%", aspectRatio: "auto" }} />;
-};
+const EntryFrame: React.FC<{ entry: IHistoryEvent; sizes: string; sx?: SxProps<Theme> }> = ({ entry, sizes, sx }) => (
+    <Box
+        sx={[
+            { position: "relative", aspectRatio: FRAME_RATIO, overflow: "hidden", backgroundColor: "#000" },
+            ...(Array.isArray(sx) ? sx : [sx]),
+        ]}
+    >
+        {entry.image ? (
+            <ResponsiveImage
+                image={entry.image}
+                sizes={sizes}
+                sx={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "contain" }}
+            />
+        ) : (
+            <ImagePlaceholder
+                label={entry.year || "Historisches Foto"}
+                sx={{ position: "absolute", inset: 0, height: "100%", aspectRatio: "auto", borderRadius: 0 }}
+            />
+        )}
+    </Box>
+);
 
 /* -------------------------------------------------------------- Desktop */
 
@@ -129,9 +123,9 @@ const Panel: React.FC<{ entry: IHistoryEvent; index: number; track: MotionValue<
     const opacity = useTransform(distance, [0, 0.8], [1, 0.35]);
     const scale = useTransform(distance, [0, 1], [1, 0.92]);
     // Bild und Jahreszahl wandern leicht gegeneinander (Parallax).
-    const imageX = useTransform(track, (t) => `${clamp((index - t) * 6, -8, 8)}%`);
+    // Der ganze Rahmen wandert (nicht das Bild darin) - so wird nichts abgeschnitten.
+    const imageX = useTransform(track, (t) => clamp((index - t) * 28, -36, 36));
     const yearX = useTransform(track, (t) => clamp((index - t) * -60, -90, 90));
-    const ratio = fullRatio(entry);
 
     return (
         <Box
@@ -149,31 +143,19 @@ const Panel: React.FC<{ entry: IHistoryEvent; index: number; track: MotionValue<
             }}
         >
             <Box sx={{ minWidth: 0 }}>
-                {ratio && entry.image ? (
-                    // Vollständiges Foto: Rahmen im Format des Fotos, ohne Zoom und
-                    // ohne Verschieben (beides würde Ränder abschneiden).
-                    <Box
+                <Box component={motion.div} style={{ x: imageX }}>
+                    <EntryFrame
+                        entry={entry}
+                        sizes="(min-width: 1500px) 640px, 42vw"
                         sx={{
-                            width: `min(100%, calc(min(56vh, 560px) * ${ratio}))`,
-                            aspectRatio: String(ratio),
-                            overflow: "hidden",
+                            // Gleiche Größe für jedes Foto: so breit wie die Spalte,
+                            // höchstens so hoch wie bisher (56 % der Fensterhöhe, max. 560 px).
+                            width: "min(100%, calc(min(56vh, 560px) * 3 / 2))",
                             borderRadius: SHAPE,
                             boxShadow: "0 24px 50px rgba(26,22,20,.2)",
                         }}
-                    >
-                        <ResponsiveImage
-                            image={entry.image}
-                            sizes="(min-width: 1500px) 640px, 42vw"
-                            sx={{ width: "100%", height: "100%", objectFit: "contain" }}
-                        />
-                    </Box>
-                ) : (
-                    <Box sx={{ height: "min(56vh, 560px)", overflow: "hidden", borderRadius: SHAPE }}>
-                        <Box component={motion.div} style={{ x: imageX, scale: 1.12 }} sx={{ height: "100%" }}>
-                            <EntryVisual entry={entry} sizes="(min-width: 1500px) 640px, 42vw" caption={false} />
-                        </Box>
-                    </Box>
-                )}
+                    />
+                </Box>
                 {/* Bildunterschrift außerhalb des bewegten Rahmens, damit sie nie beschnitten wird. */}
                 {entry.image && entry.imageCaption && (
                     <Typography variant="body2" sx={{ mt: 1.5, color: "text.secondary", lineHeight: 1.5 }}>
@@ -523,17 +505,7 @@ const SwipeTimeline: React.FC<{ entries: IHistoryEvent[] }> = ({ entries }) => {
                             flexDirection: "column",
                         }}
                     >
-                        <Box sx={{ aspectRatio: fullRatio(entry) ? String(fullRatio(entry)) : "4 / 3", "& > *": { borderRadius: 0 } }}>
-                            {entry.image ? (
-                                <ResponsiveImage
-                                    image={entry.image}
-                                    sizes="(min-width: 600px) 62vw, 86vw"
-                                    sx={{ width: "100%", height: "100%", ...(fullRatio(entry) ? { objectFit: "contain" as const } : imageFit(entry.image)) }}
-                                />
-                            ) : (
-                                <ImagePlaceholder label={entry.year || "Historisches Foto"} sx={{ height: "100%", aspectRatio: "auto", borderRadius: 0 }} />
-                            )}
-                        </Box>
+                        <EntryFrame entry={entry} sizes="(min-width: 600px) 62vw, 86vw" />
                         {entry.image && entry.imageCaption && (
                             <Typography variant="body2" sx={{ px: 2.5, pt: 1.25, color: "text.secondary", lineHeight: 1.45, fontSize: "0.8rem" }}>
                                 {entry.imageCaption}

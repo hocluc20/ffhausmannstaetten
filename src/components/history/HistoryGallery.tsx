@@ -9,6 +9,8 @@ import ResponsiveImage from "../media/ResponsiveImage";
  * Galerie in drei Reihen, die langsam gegeneinander ziehen - wie ein
  * Filmstreifen durch die Jahrzehnte.
  *
+ * - Jedes Foto vollständig (contain) in gleich großen Feldern, freie
+ *   Flächen schwarz - wie Bilder auf einem Filmstreifen.
  * - Leichter Sepia-Ton gleicht Schwarzweiß- und Farbfotos an.
  * - Bilder der Jahre 1938-1945 (NS-Zeit, u. a. Wehrmacht-Stahlhelm) stehen
  *   nur in der Chronik selbst, nicht in diesem dekorativen Hintergrund.
@@ -59,12 +61,12 @@ const HistoryGallery: React.FC<{ events: IHistoryEvent[] }> = ({ events }) => {
                         }}
                     >
                         {[...row, ...row].map((item, i) => (
-                            <Box key={`${item.key}-${i}`} sx={{ height: "100%", aspectRatio: "4 / 3", flexShrink: 0, overflow: "hidden", backgroundColor: "#2b2422" }}>
+                            <Box key={`${item.key}-${i}`} sx={{ height: "100%", aspectRatio: "4 / 3", flexShrink: 0, overflow: "hidden", backgroundColor: "#000" }}>
                                 <ResponsiveImage
                                     image={{ ...item.image, alt: "" }}
                                     sizes="(min-width: 900px) 220px, 140px"
                                     loading={i < row.length ? "eager" : "lazy"}
-                                    sx={{ width: "100%", height: "100%", objectFit: "cover" }}
+                                    sx={{ width: "100%", height: "100%", objectFit: "contain" }}
                                 />
                             </Box>
                         ))}
