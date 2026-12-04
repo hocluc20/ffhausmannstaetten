@@ -4,6 +4,7 @@ import { NavLink, Link as RouterLink, useLocation } from "react-router";
 import { motion, useReducedMotion } from "motion/react";
 import { useAPI } from "../../common/context/DataContext";
 import AnimatedLogo from "./AnimatedLogo";
+import FireStory from "./fireStory/FireStory";
 import { HEADER_HEIGHT, NAV_CORNER, NAV_ITEMS } from "../../config/navigation";
 import { brand, NAV_BACKGROUND } from "../../theme";
 import Presence from "../motion/Presence";
@@ -59,6 +60,7 @@ const Header: React.FC = () => {
 
     const surfaceRef = useRef<HTMLDivElement | null>(null);
     const toggleRef = useRef<HTMLButtonElement | null>(null);
+    const logoRef = useRef<HTMLSpanElement | null>(null);
 
     const barHeight = desktop ? HEADER_HEIGHT.md : HEADER_HEIGHT.xs;
 
@@ -213,8 +215,12 @@ const Header: React.FC = () => {
                             "&:focus-visible": { outline: `3px solid ${brand.gold}`, outlineOffset: 4 },
                         }}
                     >
-                        {/* Logo mit aufsteigendem Rauch - gleiche Größe wie vorher das <img>. */}
-                        <AnimatedLogo sx={{ height: { xs: 54, sm: 58, md: 74 }, width: "auto" }} />
+                        {/* Logo mit aufsteigendem Rauch - gleiche Größe wie vorher das <img>.
+                            Daneben die Feuerwehr-Geschichte (fährt in den freien Teil der Leiste). */}
+                        <Box ref={logoRef} component="span" sx={{ position: "relative", display: "block" }}>
+                            <AnimatedLogo sx={{ height: { xs: 54, sm: 58, md: 74 }, width: "auto" }} />
+                            <FireStory logoRef={logoRef} />
+                        </Box>
                     </Box>
 
                     {/* Hauptpunkte - nur geschlossen sichtbar; entfällt, solange

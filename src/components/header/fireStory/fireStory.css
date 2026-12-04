@@ -1,0 +1,167 @@
+/*
+ * Feuerwehr-Geschichte in der Kopfleiste (FireStory.tsx).
+ * Dauerbewegungen als Keyframes; welche laufen, bestimmt die Phase
+ * (data-phase am SVG). Wege und das Löschen steuert FireStory.tsx.
+ */
+
+/* Bühne: liegt über dem Logo und reicht nach rechts in die freie Leiste.
+   Nimmt keine Klicks an, verdeckt also nichts Bedienbares. */
+.ffs-stage {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Feuer und Rauch des Logos: Drehpunkte für Löschen und Wiederentfachen. */
+.ffs-on .ffl-fire { transform-box: view-box; transform-origin: 372px 630px; }
+.ffs-on .ffl-smokes { transform-box: view-box; transform-origin: 470px 330px; }
+
+/* ---------------- Fahrzeug ---------------- */
+.ffs-red { fill: #e1312c; }
+.ffs-line { stroke: #fff; stroke-width: 9; stroke-linejoin: round; }
+.ffs-door-line { stroke: #fff; stroke-width: 5; }
+.ffs-shutter { fill: #c42621; }
+.ffs-shutter-lines line { stroke: rgba(255, 255, 255, .26); stroke-width: 4; }
+.ffs-stripe { fill: #f7f7f2; }
+.ffs-lettering { fill: #c42621; font: 700 24px "Barlow Condensed", "Arial Narrow", sans-serif; letter-spacing: 3px; }
+.ffs-chevrons rect { fill: #f7f7f2; }
+.ffs-chevrons path { fill: #c42621; }
+.ffs-chassis, .ffs-bumper { fill: #2b2b2b; }
+.ffs-bumper { stroke: #fff; stroke-width: 5; }
+.ffs-glass { fill: #a8d0e8; stroke: #fff; stroke-width: 5; }
+.ffs-cab-inside { fill: #3a1515; }
+.ffs-handle, .ffs-step { fill: #d9d9d9; }
+.ffs-headlight { fill: #fff3b8; }
+.ffs-indicator { fill: #ffb030; }
+.ffs-outlet { fill: #c8c8c8; stroke: #fff; stroke-width: 4; }
+.ffs-ladder rect { fill: #cfcfcf; }
+.ffs-lightbar { fill: #e9e9e9; }
+.ffs-shadow { fill: rgba(0, 0, 0, .28); }
+.ffs-arch { fill: #2a1010; }
+.ffs-tyre { fill: #1d1d1d; stroke: #fff; stroke-width: 8; }
+.ffs-rim { fill: #c9c9c9; }
+.ffs-spokes { stroke: #6b6b6b; stroke-width: 8; stroke-linecap: round; }
+.ffs-hub { fill: #555; }
+
+.ffs-wheel { transform-box: fill-box; transform-origin: center; }
+.ffs-door { transform-box: fill-box; transform-origin: 0% 50%; }
+.ffs-body { transform-box: fill-box; transform-origin: 92% 100%; }
+
+/* Blaulicht: aus = gedämpft, an = abwechselnd blitzend mit Schein. */
+.ffs-blue { fill: #3d5d99; }
+.ffs-glow { fill: url(#ffs-blue-glow); opacity: 0; }
+.ffs-stage:is([data-phase="truck-entering"], [data-phase="firefighter-exiting"], [data-phase="firefighter-walking"], [data-phase="extinguishing"], [data-phase="firefighter-returning"], [data-phase="firefighter-entering"], [data-phase="truck-leaving"]) .ffs-blue { animation: ffs-blink .56s steps(1, end) infinite; }
+.ffs-stage:is([data-phase="truck-entering"], [data-phase="firefighter-exiting"], [data-phase="firefighter-walking"], [data-phase="extinguishing"], [data-phase="firefighter-returning"], [data-phase="firefighter-entering"], [data-phase="truck-leaving"]) .ffs-glow { animation: ffs-glow .56s steps(1, end) infinite; }
+.ffs-stage:is([data-phase="truck-entering"], [data-phase="firefighter-exiting"], [data-phase="firefighter-walking"], [data-phase="extinguishing"], [data-phase="firefighter-returning"], [data-phase="firefighter-entering"], [data-phase="truck-leaving"]) :is(.ffs-blue-b, .ffs-glow-b) { animation-delay: -.28s; }
+.ffs-stage:is([data-phase="truck-entering"], [data-phase="firefighter-exiting"], [data-phase="firefighter-walking"], [data-phase="extinguishing"], [data-phase="firefighter-returning"], [data-phase="firefighter-entering"], [data-phase="truck-leaving"]) :is(.ffs-blue-c, .ffs-glow-c) { animation-delay: -.14s; }
+@keyframes ffs-blink {
+  0% { fill: #4d9bff; }
+  12% { fill: #3d5d99; }
+  24% { fill: #6fb0ff; }
+  36%, 100% { fill: #3d5d99; }
+}
+@keyframes ffs-glow {
+  0% { opacity: 1; }
+  12% { opacity: 0; }
+  24% { opacity: .85; }
+  36%, 100% { opacity: 0; }
+}
+
+/* ---------------- Feuerwehrmann ---------------- */
+.ffs-man { opacity: 0; }
+.ffs-person { stroke: #2a1a14; stroke-width: 4; stroke-linejoin: round; }
+.ffs-jacket, .ffs-sleeve { fill: #d8c294; }
+.ffs-sleeve-back, .ffs-pants-back { fill: #b9a374; }
+.ffs-pants { fill: #c9b383; }
+.ffs-reflex { fill: #f4f4f4; stroke: #e7ff4a; stroke-width: 3; }
+.ffs-boot { fill: #1b1b1b; }
+.ffs-glove { fill: #3a3a3a; }
+.ffs-face { fill: #f0c7a2; }
+.ffs-helmet { fill: #f1f1ee; }
+.ffs-helmet-ridge { fill: none; stroke: #b8b8b8; stroke-width: 5; }
+.ffs-neck-guard { fill: #2d2d2d; }
+.ffs-visor { fill: #2a3540; }
+.ffs-nozzle rect { fill: #b9b9b9; }
+.ffs-nozzle .ffs-nozzle-tip { fill: #e1312c; }
+
+.ffs-leg, .ffs-arm-back { transform-box: fill-box; transform-origin: 50% 2%; }
+.ffs-arm-front { transition: transform .35s cubic-bezier(.3, .7, .3, 1); }
+.ffs-bob { transform-box: view-box; }
+
+/* Schlauch */
+.ffs-hose { fill: none; stroke: #ecd9ae; stroke-linecap: round; stroke-linejoin: round; opacity: 0; }
+.ffs-hose-tail { fill: none; stroke: #ecd9ae; stroke-width: 12; stroke-linecap: round; opacity: 0; }
+.ffs-nozzle { opacity: 0; }
+
+/* Mit Schlauch unterwegs: Arm hält das Strahlrohr nach vorn gesenkt. */
+.ffs-stage:is([data-phase="firefighter-walking"], [data-phase="extinguishing"], [data-phase="firefighter-returning"]) .ffs-nozzle { opacity: 1; }
+.ffs-stage:is([data-phase="firefighter-walking"], [data-phase="firefighter-returning"]) .ffs-arm-front { transform: rotate(28deg); }
+.ffs-stage[data-phase="firefighter-walking"] .ffs-tail-walk,
+.ffs-stage[data-phase="extinguishing"] .ffs-tail-spray,
+.ffs-stage[data-phase="firefighter-returning"] .ffs-tail-back { opacity: 1; }
+
+/* Zurück zum Fahrzeug: blickt nach rechts. */
+.ffs-stage[data-phase="firefighter-returning"] .ffs-flip { transform: scaleX(-1); }
+
+/* Gehen: Beine und Arm pendeln gegengleich, der Körper wippt. */
+.ffs-stage:is([data-phase="firefighter-walking"], [data-phase="firefighter-returning"]) .ffs-leg-front { animation: ffs-step .52s ease-in-out infinite; }
+.ffs-stage:is([data-phase="firefighter-walking"], [data-phase="firefighter-returning"]) .ffs-leg-back { animation: ffs-step .52s ease-in-out infinite -.26s; }
+.ffs-stage:is([data-phase="firefighter-walking"], [data-phase="firefighter-returning"]) .ffs-arm-back { animation: ffs-swing .52s ease-in-out infinite; }
+.ffs-stage:is([data-phase="firefighter-walking"], [data-phase="firefighter-returning"]) .ffs-bob { animation: ffs-bob .26s ease-in-out infinite; }
+@keyframes ffs-step {
+  0%, 100% { transform: rotate(-24deg); }
+  50% { transform: rotate(24deg); }
+}
+@keyframes ffs-swing {
+  0%, 100% { transform: rotate(20deg); }
+  50% { transform: rotate(-20deg); }
+}
+@keyframes ffs-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+/* Löschen: Strahlrohr erhoben, leichtes Nachführen, breiter Stand. */
+.ffs-stage[data-phase="extinguishing"] .ffs-arm-front { transform: rotate(105deg); animation: ffs-aim 1.6s ease-in-out infinite .35s; }
+.ffs-stage[data-phase="extinguishing"] .ffs-leg-front { transform: rotate(-14deg); }
+.ffs-stage[data-phase="extinguishing"] .ffs-leg-back { transform: rotate(12deg); }
+@keyframes ffs-aim {
+  0%, 100% { transform: rotate(105deg); }
+  50% { transform: rotate(101deg); }
+}
+
+/* ---------------- Wasser und Dampf ---------------- */
+.ffs-jet {
+  fill: none;
+  stroke: rgba(190, 228, 255, .85);
+  stroke-linecap: round;
+  stroke-dasharray: 100 100;
+  stroke-dashoffset: 100;
+}
+.ffs-drops {
+  fill: none;
+  stroke: #ffffff;
+  stroke-linecap: round;
+  stroke-dasharray: 2 26;
+  opacity: 0;
+  animation: ffs-flow .35s linear infinite;
+}
+@keyframes ffs-flow { to { stroke-dashoffset: -28; } }
+
+.ffs-puff { fill: rgba(245, 245, 245, .85); opacity: 0; transform-box: fill-box; transform-origin: center; }
+.ffs-stage[data-phase="extinguishing"] .ffs-puff { animation: ffs-steam 1.3s ease-out infinite .4s; }
+.ffs-stage[data-phase="extinguishing"] .ffs-puff-2 { animation-delay: .83s; }
+.ffs-stage[data-phase="extinguishing"] .ffs-puff-3 { animation-delay: 1.26s; }
+@keyframes ffs-steam {
+  0% { transform: translate(0, 20px) scale(.4); opacity: 0; }
+  20% { opacity: .9; }
+  100% { transform: translate(30px, -150px) scale(1.5); opacity: 0; }
+}
+
+/* Bewegung reduzieren: keine Geschichte (FireStory rendert dann nichts). */
+@media (prefers-reduced-motion: reduce) {
+  .ffs-stage { display: none; }
+}
