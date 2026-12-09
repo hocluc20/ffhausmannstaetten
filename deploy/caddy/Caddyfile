@@ -20,12 +20,22 @@ www.{$DOMAIN} {
 	import /etc/caddy/site.caddy
 }
 
-# Planspiel-Plattform: eigenes Projekt mit eigener Datenbank (/opt/planspiel,
+# Einsatzkompass (Planspiel-Plattform): eigenes Projekt mit eigener Datenbank (/opt/planspiel,
 # deploy/docker-compose.server.yml dort). Die App hängt unter dem Namen
 # "planspiel" im gemeinsamen Netz "ff-web"; läuft sie nicht, antwortet nur
 # diese Adresse mit 502 - die Website ist davon unberührt.
-planspiel.{$DOMAIN} {
+einsatzkompass.com {
 	encode zstd gzip
 	header X-Robots-Tag "{$X_ROBOTS_TAG:all}"
 	reverse_proxy planspiel:3001
+}
+
+# Einsatzkompass hat seit 12/2026 eine eigene Domain (PLANSPIEL_DOMAIN in
+# /opt/planspiel/deploy/.env). Die alten Adressen leiten dauerhaft dorthin weiter.
+www.einsatzkompass.com {
+	redir https://einsatzkompass.com{uri} permanent
+}
+
+planspiel.{$DOMAIN} {
+	redir https://einsatzkompass.com{uri} permanent
 }
