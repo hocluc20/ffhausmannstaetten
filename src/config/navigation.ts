@@ -19,7 +19,6 @@ export const NAV_ITEMS: NavItem[] = [
     { text: "Geschichte", link: "/geschichte", bar: false },
     { text: "Feuerwehrhaus", link: "/feuerwehrhaus", bar: false },
     { text: "Kontakt", link: "/kontakt", bar: false },
-    { text: "Planspiel", link: "/planspiel", bar: false },
     { text: "Quiz", link: "/quiz", bar: false },
     { text: "Impressum", link: "/impressum", bar: false },
 ];

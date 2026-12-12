@@ -156,7 +156,6 @@ const NAV: PageLink[] = [
     { label: "Feuerwehrhaus", path: "/feuerwehrhaus" },
     { label: "Events", path: "/events" },
     { label: "Feuerwehr-Quiz", path: "/quiz" },
-    { label: "Planspiel", path: "/planspiel" },
     { label: "Kontakt", path: "/kontakt" },
     { label: "Impressum", path: "/impressum" },
 ];

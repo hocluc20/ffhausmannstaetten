@@ -12,7 +12,6 @@ import { useResource } from "../../hooks/useResource";
 import { resolveFleet } from "../../data/vehicles";
 import HistoryGallery from "../history/HistoryGallery";
 import { galleryImages } from "../history/galleryImages";
-import TacticalMap from "../planspiel/TacticalMap";
 import VehicleImage from "../fahrzeuge/VehicleImage";
 import { brand } from "../../theme";
 
@@ -238,12 +237,6 @@ const HistoryVisual: React.FC = () => {
     return data && galleryImages(data).length >= 6 ? <HistoryGallery events={data} /> : <Photo file="FFHausSeitlich" />;
 };
 
-const PlanspielVisual: React.FC = () => (
-    <Box sx={{ position: "absolute", inset: 0, backgroundColor: "#211c19", display: "grid", placeItems: "center", "& figure": { width: "118%", maxWidth: "none", boxShadow: "none", border: 0, borderRadius: 0, "&:hover": { transform: "none" } } }}>
-        <TacticalMap live />
-    </Box>
-);
-
 interface Tile {
     area: string;
     to: string;
@@ -270,7 +263,6 @@ const PortalTiles: React.FC = () => {
         { area: "fahr", to: "/fahrzeuge", title: "Fahrzeuge", text: "Unser Fuhrpark im Detail", visual: <FleetVisual /> },
         { area: "haus", to: "/feuerwehrhaus", title: "Unser Feuerwehrhaus", text: "Rundgang, Fahrzeughalle und Einsatzsimulation", visual: <Photo file="FFHausMitAutos" position="center 60%" move="kenburns" /> },
         { area: "gesch", to: "/geschichte", title: "Unsere Geschichte", text: "150 Jahre Feuerwehr - seit 1876", visual: <HistoryVisual /> },
-        { area: "plan", to: "/planspiel", title: "Planspiel", text: "Die Planspiel-Plattform", visual: <PlanspielVisual /> },
         { area: "quiz", to: "/quiz", title: "Quiz", text: "Bewerbsfragen üben", visual: <QuizVisual /> },
     ];
 
@@ -289,11 +281,11 @@ const PortalTiles: React.FC = () => {
                     gap: { xs: 1.5, md: 2 },
                     gridTemplateColumns: { xs: "1fr", sm: "repeat(2, minmax(0, 1fr))", md: "repeat(4, minmax(0, 1fr))" },
                     gridAutoRows: { xs: "220px", sm: "220px", md: "250px" },
-                    // Einsätze, Mannschaft und Fahrzeuge breit; Feuerwehrhaus, Planspiel und Quiz je ein Feld.
+                    // Einsätze, Mannschaft und Fahrzeuge breit; Feuerwehrhaus und Quiz je ein Feld.
                     gridTemplateAreas: {
-                        xs: `"eins" "mann" "fahr" "haus" "gesch" "plan" "quiz"`,
-                        sm: `"eins eins" "mann mann" "fahr fahr" "gesch gesch" "haus plan" "quiz quiz"`,
-                        md: `"eins eins mann mann" "fahr fahr fahr haus" "gesch gesch plan quiz"`,
+                        xs: `"eins" "mann" "fahr" "haus" "gesch" "quiz"`,
+                        sm: `"eins eins" "mann mann" "fahr fahr" "gesch gesch" "haus quiz"`,
+                        md: `"eins eins mann mann" "fahr fahr fahr haus" "gesch gesch gesch quiz"`,
                     },
                 }}
             >

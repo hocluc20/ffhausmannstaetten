@@ -212,12 +212,6 @@ const QuizHome: React.FC = () => {
                 )}
                 <Box sx={{ mt: { xs: 4, md: 5 }, display: "grid", gap: 1.5 }}>
                     <SourceNote />
-                    <Typography sx={{ fontSize: "0.9rem" }}>
-                        Einsatzlagen statt Fragen üben?{" "}
-                        <Box component={RouterLink} to="/planspiel" sx={{ color: brand.red, fontWeight: 600, whiteSpace: "nowrap" }}>
-                            Zum Feuerwehr-Planspiel
-                        </Box>
-                    </Typography>
                 </Box>
             </QuizBody>
         </>
