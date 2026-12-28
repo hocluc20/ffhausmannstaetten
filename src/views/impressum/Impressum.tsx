@@ -100,10 +100,11 @@ const Impressum: React.FC = () => {
 
                                 <Typography variant="body1" sx={{ mb: 2 }}>
                                     <strong>Eingebettete Karte:</strong> Auf der Kontaktseite kann
-                                    eine Karte von Google Maps eingebettet werden. Sie wird erst
-                                    geladen, nachdem Sie dem Hinweis zugestimmt haben. Dabei wird
-                                    Ihre IP-Adresse an Google übertragen. Ohne Zustimmung wird
-                                    stattdessen nur die Adresse als Text angezeigt.
+                                    eine Karte mit Kartendaten von OpenStreetMap angezeigt werden,
+                                    die vom Dienst OpenFreeMap (tiles.openfreemap.org) geladen werden.
+                                    Sie wird erst geladen, nachdem Sie dem Hinweis zugestimmt haben.
+                                    Dabei wird Ihre IP-Adresse an OpenFreeMap übertragen. Ohne
+                                    Zustimmung wird stattdessen nur die Adresse als Text angezeigt.
                                 </Typography>
 
                                 <Typography variant="body1" sx={{ mb: 2 }}>

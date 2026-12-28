@@ -7,6 +7,7 @@ import { motion, useReducedMotion } from "motion/react";
 import Presence from "../motion/Presence";
 import { useEffect } from "react";
 import SeoManager from "../../seo/SeoManager";
+import ContactFab from "../contact/ContactFab";
 
 /** Seiten, die mit einem vollflächigen Bildabschnitt direkt über dem Fuß enden. */
 const FLUSH_FOOTER = new Set(["/", "/planspiel"]);
@@ -86,6 +87,9 @@ const Layout = () => {
             <Box component="footer">
                 <Footer flush={FLUSH_FOOTER.has(location.pathname)} />
             </Box>
+
+            {/* Kontakt-Button rechts unten, auf allen Seiten. */}
+            <ContactFab />
         </Box>
     );
 };

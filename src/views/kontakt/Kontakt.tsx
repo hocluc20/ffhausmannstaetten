@@ -54,7 +54,7 @@ const Kontakt: React.FC = () => {
         }, 450);
         return () => window.clearTimeout(id);
     }, [hash]);
-    // Die Karte lädt Ressourcen von Google. Sie erscheint erst, wenn dem
+    // Die Karte lädt Kartendaten von OpenFreeMap. Sie erscheint erst, wenn dem
     // Hinweis zugestimmt wurde - sonst würde ungefragt eine Verbindung zu
     // einem Dritten aufgebaut.
     const [mapAllowed] = useState(() => {
@@ -75,7 +75,7 @@ const Kontakt: React.FC = () => {
                 polygon="polygon(0 0, 100% 0, 100% 90%, 0 100%)"
             />
 
-            <Container maxWidth="lg" sx={{ py: { xs: 5, md: 9 } }}>
+            <Container maxWidth="lg" sx={{ pt: { xs: 5, md: 9 } }}>
                 {/* Notruf zuerst - das ist die wichtigste Information auf dieser Seite. */}
                 <Card
                     sx={{
@@ -222,13 +222,18 @@ const Kontakt: React.FC = () => {
                         </Grid>
                     </Grid>
                 </Stagger>
+            </Container>
 
-                <Box sx={{ mt: { xs: 5, md: 8 } }}>
+            {/* Karte über die ganze Seitenbreite (außerhalb der Inhaltsspalte). */}
+            <Box component="section" sx={{ mt: { xs: 5, md: 8 } }}>
+                <Container maxWidth="lg">
                     <SectionHeading title="Wo Sie uns finden" />
+                </Container>
 
-                    {mapAllowed ? (
-                        <Map />
-                    ) : (
+                {mapAllowed ? (
+                    <Map />
+                ) : (
+                    <Container maxWidth="lg">
                         <Card sx={{ border: "1px dashed", borderColor: "divider", textAlign: "center" }}>
                             <CardContent sx={{ py: 5 }}>
                                 <PlaceIcon sx={{ fontSize: "3rem", color: "primary.main", mb: 1 }} />
@@ -236,7 +241,7 @@ const Kontakt: React.FC = () => {
                                     {ADDRESS}
                                 </Typography>
                                 <Typography variant="body2" color="text.secondary" sx={{ maxWidth: "48ch", mx: "auto" }}>
-                                    Die eingebettete Karte lädt Daten von Google. Sie wird erst
+                                    Die Karte lädt Kartendaten von OpenStreetMap (OpenFreeMap). Sie wird erst
                                     angezeigt, wenn Sie dem Hinweis am Seitenende zugestimmt haben.
                                 </Typography>
                                 <Button
@@ -251,9 +256,11 @@ const Kontakt: React.FC = () => {
                                 </Button>
                             </CardContent>
                         </Card>
-                    )}
-                </Box>
+                    </Container>
+                )}
+            </Box>
 
+            <Container maxWidth="lg" sx={{ pb: { xs: 5, md: 9 } }}>
                 <Box sx={{ mt: 5, textAlign: "center" }}>
                     <Typography variant="body2" color="text.secondary">
                         Rechtliche Angaben nach § 25 Mediengesetz finden Sie im{" "}

@@ -32,10 +32,11 @@ handle {
 		#  - style-src 'unsafe-inline': MUI/Emotion schreibt Styles zur Laufzeit in
 		#    <style>-Elemente, dazu der <noscript>-Style in index.html.
 		#  - font-src data:: Icon-Schrift des Karussells ist ins CSS eingebettet.
-		#  - frame-src www.google.com: Karte auf der Kontaktseite (Google Maps).
+		#  - connect-src tiles.openfreemap.org, worker-src/child-src blob:: Karte auf
+		#    der Kontaktseite (MapLibre laedt Kacheln dort und rechnet in einem Worker).
 		# Skripte nur von der eigenen Domain - kein 'unsafe-inline', kein eval.
 		# Gleicher Wert unten in handle_errors (404-Seite).
-		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
+		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; child-src blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
 		# HTML immer neu pruefen, damit Updates sofort ankommen ...
 		Cache-Control "no-cache"
 	}
@@ -86,7 +87,7 @@ handle_errors {
 	handle @notfound {
 		root * {$SITE_ROOT:/srv}
 		header Cache-Control "no-cache"
-		header Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
+		header Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; child-src blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
 		rewrite * /404.html
 		file_server
 	}

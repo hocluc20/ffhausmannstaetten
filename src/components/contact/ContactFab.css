@@ -1,0 +1,134 @@
+/* Kontakt-Button rechts unten (ContactFab.tsx). Rot #b32b2b = brand.red. */
+
+.contact-fab {
+    position: fixed;
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, env(safe-area-inset-bottom));
+    /* unter Kopfleiste/Menü (1100), Dialogen (1300) und Lightbox */
+    z-index: 1050;
+    display: grid;
+    justify-items: end;
+    gap: 10px;
+    transition: opacity 0.25s ease, visibility 0.25s;
+}
+
+/* Footer füllt den Bildschirm: Button ausblenden (dort stehen dieselben Kontaktwege). */
+.contact-fab.is-tucked {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.contact-fab__button {
+    display: grid;
+    place-items: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    padding: 0;
+    color: #ffffff;
+    background: #b32b2b;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 6px 20px rgba(115, 28, 28, 0.35);
+    cursor: pointer;
+    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+}
+
+.contact-fab__button:hover {
+    transform: scale(1.05);
+    background: #c12f2f;
+}
+
+.contact-fab__button:focus-visible {
+    outline: 3px solid #b32b2b;
+    outline-offset: 3px;
+}
+
+.contact-fab__button svg {
+    font-size: 1.6rem;
+}
+
+.contact-fab__panel {
+    width: min(20rem, calc(100vw - 32px));
+    color: #1a1614;
+    background: #ffffff;
+    border: 1px solid #e4dbd6;
+    border-top: 4px solid #b32b2b;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(26, 22, 20, 0.2);
+}
+
+.contact-fab__panel[hidden] {
+    display: none;
+}
+
+.contact-fab__panel ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.contact-fab__panel li + li {
+    border-top: 1px solid #e4dbd6;
+}
+
+.contact-fab__link {
+    display: grid;
+    grid-template-columns: 1.5rem 1fr;
+    gap: 14px;
+    align-items: center;
+    min-height: 3.5rem;
+    padding: 0.6rem 16px;
+    color: inherit;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.contact-fab__link svg {
+    font-size: 1.35rem;
+    color: #b32b2b;
+}
+
+.contact-fab__link:hover,
+.contact-fab__link:focus-visible {
+    background: rgba(179, 43, 43, 0.07);
+}
+
+.contact-fab__link:focus-visible {
+    outline: 2px solid #b32b2b;
+    outline-offset: -2px;
+}
+
+.contact-fab__link span {
+    display: grid;
+    min-width: 0;
+}
+
+.contact-fab__link strong {
+    font-size: 0.9375rem;
+}
+
+.contact-fab__link small {
+    font-size: 0.8125rem;
+    color: #6f625c;
+    overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .contact-fab.is-open .contact-fab__panel {
+        animation: contact-fab-in 220ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+}
+
+@keyframes contact-fab-in {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+}
+
+@media print {
+    .contact-fab {
+        display: none;
+    }
+}
