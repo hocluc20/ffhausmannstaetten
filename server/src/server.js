@@ -8,6 +8,10 @@
  *
  * Sicherheitsmassnahmen im Ueberblick: siehe SECURITY.md.
  */
+// Konfiguration zuerst pruefen: bei fehlenden oder unsinnigen Werten mit
+// klarer Meldung abbrechen, bevor Datenbank und Routen geladen werden.
+if (require.main === module) require("./config").assertEnvironment();
+
 const path = require("path");
 const fs = require("fs");
 const express = require("express");
