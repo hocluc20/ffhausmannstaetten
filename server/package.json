@@ -19,6 +19,7 @@
     "backup": "node src/cli/backup.js",
     "audit": "npm audit --omit=dev",
     "2fa:set": "node src/cli/second-factor.js",
+    "2fa:reset": "node src/cli/users.js reset-2fa",
     "chronik:import": "node src/cli/import-chronik.js"
   },
   "engines": {
@@ -30,6 +31,7 @@
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.5",
     "helmet": "^8.3.0",
+    "qrcode-generator": "^2.0.4",
     "sanitize-html": "^2.18.2",
     "sharp": "^0.35.5"
   },

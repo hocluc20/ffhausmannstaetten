@@ -104,15 +104,31 @@ api.use(security.csrfProtection);
 const loginFailed = (res, status, message) =>
   res.status(status).json({ code: "rest_login_failed", message, data: { status } });
 
-/** Sitzung erst nach beiden Stufen. */
-const startSession = (req, res, userId, remember) => {
+/** Sitzung erst nach beiden Stufen (neue Sitzungs-ID bei jeder Anmeldung). */
+const startSession = (req, res, userId, remember, extra = {}) => {
   auth.recordSuccess(userId);
   auth.purgeExpiredSessions();
   const user = auth.getUser(userId);
   const session = auth.createSession(userId, { remember, userAgent: req.get("user-agent") });
   security.clearChallengeCookie(res);
   security.setSessionCookie(res, session.token, session.maxAge);
-  res.json({ user: auth.publicUser(user), csrf: session.csrf, permissions: auth.ROLES[user.role] });
+  res.set("Cache-Control", "no-store");
+  res.json({
+    user: auth.publicUser(user),
+    csrf: session.csrf,
+    permissions: auth.ROLES[user.role],
+    second_factor: secondFactor.statusOf(userId),
+    ...extra,
+  });
+};
+
+const restartLogin = (res) => {
+  security.clearChallengeCookie(res);
+  return res.status(401).json({
+    code: "rest_login_restart",
+    message: "Die Anmeldung ist abgelaufen oder es gab zu viele Fehlversuche. Bitte erneut anmelden.",
+    data: { status: 401, restart: true },
+  });
 };
 
 /**
@@ -124,8 +140,9 @@ api.post("/auth/login", security.loginLimiter, async (req, res) => {
   const result = await auth.authenticate(username, password);
   if (!result.ok) return loginFailed(res, result.locked ? 429 : 401, result.message);
 
-  // Ohne eingerichtete zweite Stufe keine Anmeldung - sicherer Standard.
-  if (!secondFactor.isConfigured()) {
+  // Ohne Authenticator-App braucht die Einrichtung das Sicherheitspasswort;
+  // ist auch das nicht eingerichtet, gibt es keine Anmeldung (sicherer Standard).
+  if (!secondFactor.canSignIn(result.user.id)) {
     return res.status(503).json({
       code: "rest_2fa_not_configured",
       message: "Die zweite Anmeldestufe ist noch nicht eingerichtet. Bitte den Betreiber verständigen.",
@@ -136,10 +153,13 @@ api.post("/auth/login", security.loginLimiter, async (req, res) => {
   const challenge = secondFactor.createChallenge(result.user.id, { remember: remember === true });
   security.clearSessionCookie(res);
   security.setChallengeCookie(res, challenge.token, challenge.maxAge);
-  return res.json({ step: "second-factor", method: challenge.method, label: challenge.label });
+  return res.json({ step: "second-factor", method: challenge.method, label: challenge.label, enroll: challenge.enroll });
 });
 
-/** Stufe 2: zusaetzliches Sicherheitspasswort (spaeter auch TOTP-Code). */
+/**
+ * Stufe 2: Code aus der Authenticator-App bzw. Backup-Code. Konten ohne App
+ * bestaetigen hier das Sicherheitspasswort und richten danach die App ein.
+ */
 api.post("/auth/second-factor", security.loginLimiter, async (req, res) => {
   const token = security.readChallengeCookie(req);
   const input = req.body?.code;
@@ -150,19 +170,44 @@ api.post("/auth/second-factor", security.loginLimiter, async (req, res) => {
       security.clearChallengeCookie(res);
       return loginFailed(res, 429, "Zu viele Fehlversuche. Bitte später erneut versuchen.");
     }
-    return startSession(req, res, result.userId, result.remember);
+    if (result.enroll) {
+      // Noch keine Sitzung: erst die App einrichten. Das Cookie gilt 10 Minuten.
+      security.setChallengeCookie(res, token, result.maxAge);
+      res.set("Cache-Control", "no-store");
+      return res.json({ step: "enroll", ...result.enroll });
+    }
+    return startSession(req, res, result.userId, result.remember,
+      result.backupCode ? { backup_code_used: true } : {});
   }
 
-  if (result.userId) auth.recordFailure(result.userId);
-  if (result.restart) {
-    security.clearChallengeCookie(res);
-    return res.status(401).json({
-      code: "rest_login_restart",
-      message: "Die Anmeldung ist abgelaufen oder es gab zu viele Fehlversuche. Bitte erneut anmelden.",
-      data: { status: 401, restart: true },
-    });
+  if (result.wrongStep) {
+    return res.status(409).json({ code: "rest_enroll_pending", message: "Bitte zuerst die Authenticator-App einrichten.", data: { status: 409 } });
   }
-  return loginFailed(res, 401, "Das Sicherheitspasswort ist falsch.");
+  if (result.userId) auth.recordFailure(result.userId);
+  if (result.restart) return restartLogin(res);
+  return loginFailed(res, 401, "Der Code bzw. das Sicherheitspasswort ist falsch.");
+});
+
+/** Einrichtung der Authenticator-App abschliessen: erster Code aus der App. */
+api.post("/auth/enroll", security.loginLimiter, (req, res) => {
+  const token = security.readChallengeCookie(req);
+  const input = req.body?.code;
+  const result = secondFactor.completeEnrollment(token, typeof input === "string" ? input : "");
+
+  if (result.ok) {
+    if (auth.isLocked(result.userId)) {
+      security.clearChallengeCookie(res);
+      return loginFailed(res, 429, "Zu viele Fehlversuche. Bitte später erneut versuchen.");
+    }
+    // Backup-Codes nur dieses eine Mal im Klartext.
+    return startSession(req, res, result.userId, result.remember, { backup_codes: result.backupCodes });
+  }
+  if (result.wrongStep) {
+    return res.status(409).json({ code: "rest_enroll_not_started", message: "Die Einrichtung wurde nicht begonnen.", data: { status: 409 } });
+  }
+  if (result.userId) auth.recordFailure(result.userId);
+  if (result.restart) return restartLogin(res);
+  return loginFailed(res, 401, "Der Code aus der App stimmt nicht. Uhrzeit des Handys prüfen und den aktuellen Code eingeben.");
 });
 
 /** Abbrechen der zweiten Stufe. */
@@ -195,12 +240,26 @@ api.get("/auth/session", (req, res) => {
     user: req.session.user,
     csrf: req.session.csrf,
     permissions: auth.ROLES[req.session.user.role] ?? [],
+    second_factor: secondFactor.statusOf(req.session.user.id),
   });
+});
+
+/** Neue Backup-Codes - nur mit aktuellem Code aus der App. Die alten werden ungueltig. */
+api.post("/auth/backup-codes", security.loginLimiter, (req, res) => {
+  if (!req.session) return res.status(401).json({ code: "rest_not_logged_in", message: "Bitte anmelden.", data: { status: 401 } });
+  const code = req.body?.code;
+  if (!secondFactor.verifyTotp(req.session.user.id, typeof code === "string" ? code : "")) {
+    auth.recordFailure(req.session.user.id);
+    return res.status(403).json({ code: "rest_forbidden", message: "Der Code aus der App stimmt nicht.", data: { status: 403 } });
+  }
+  res.set("Cache-Control", "no-store");
+  return res.json({ backup_codes: secondFactor.generateBackupCodes(req.session.user.id) });
 });
 
 /* ------------------------------------------------------------------ Konten */
 
-api.get("/users", requireUsers, (req, res) => res.json(auth.listUsers()));
+api.get("/users", requireUsers, (req, res) =>
+  res.json(auth.listUsers().map((user) => ({ ...user, second_factor: secondFactor.statusOf(user.id) }))));
 
 const forbiddenRank = (res) =>
   res.status(403).json({
@@ -234,6 +293,21 @@ api.delete("/users/:id", requireUsers, (req, res) => {
   if (!auth.mayManage(req.session.user, { target })) return forbiddenRank(res);
   auth.deleteUser(id);
   return res.json({ deleted: true });
+});
+
+/**
+ * Authenticator-App eines Kontos zuruecksetzen (z. B. Handy verloren): App
+ * und Backup-Codes werden entfernt, alle Sitzungen beendet. Beim naechsten
+ * Login richtet das Konto die App mit dem Sicherheitspasswort neu ein.
+ */
+api.post("/users/:id/second-factor/reset", requireUsers, (req, res) => {
+  const id = intParam(req.params.id, 0);
+  const target = auth.getUser(id);
+  if (!target) return notFound(res, "Das Konto");
+  if (!auth.mayManage(req.session.user, { target })) return forbiddenRank(res);
+  secondFactor.resetFor(id);
+  auth.revokeSessionsOf(id);
+  return res.json({ ok: true });
 });
 
 /** Eigenes Passwort aendern - verlangt das bisherige Passwort. */
@@ -700,7 +774,7 @@ if (require.main === module) {
   secondFactor.initFromEnvironment().then((changed) => {
     if (changed) console.log("  Sicherheitspasswort (2FA) aus FF_2FA_PASSWORD übernommen - Variable jetzt wieder entfernen.");
     if (!secondFactor.isConfigured()) {
-      console.log("  WARNUNG: Zweite Anmeldestufe nicht eingerichtet - Anmeldung gesperrt. Einrichten: npm run 2fa:set");
+      console.log("  WARNUNG: Kein Sicherheitspasswort eingerichtet - Konten ohne Authenticator-App können sich nicht anmelden. Einrichten: npm run 2fa:set");
     }
   });
   if (security.allowedOrigins.includes("*")) {

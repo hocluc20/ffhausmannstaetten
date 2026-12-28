@@ -145,16 +145,79 @@ const startSession = async (session) => {
   state.user = session.user;
   state.csrf = session.csrf;
   state.permissions = session.permissions || [];
+  state.secondFactor = session.second_factor || null;
+  // Frisch eingerichtete App: zuerst die Backup-Codes sichern lassen.
+  if (Array.isArray(session.backup_codes) && session.backup_codes.length) {
+    showBackupCodes(session.backup_codes);
+    return;
+  }
+  if (session.backup_code_used) {
+    toast(`Backup-Code verwendet. Noch ${session.second_factor?.backup_codes_left ?? 0} übrig – bei Bedarf unter „Konten“ neue erzeugen.`);
+  }
   showApp();
   await loadEverything();
 };
 
-/** Zwischen Passwort- und Sicherheitspasswort-Maske umschalten. */
+/** Zwischen den Anmeldeschritten umschalten. */
+const LOGIN_STEPS = { password: "login-form", second: "second-form", enroll: "enroll-form", backup: "backup-form" };
 const showStep = (step) => {
-  $("login-form").hidden = step !== "password";
-  $("second-form").hidden = step !== "second";
+  for (const [name, id] of Object.entries(LOGIN_STEPS)) $(id).hidden = step !== name;
   if (step === "second") setTimeout(() => $("second-code").focus(), 0);
-  if (step === "password") $("second-code").value = "";
+  if (step === "enroll") setTimeout(() => $("enroll-code").focus(), 0);
+  if (step !== "second") $("second-code").value = "";
+  if (step !== "enroll") $("enroll-code").value = "";
+  if (step !== "backup") $("backup-codes").textContent = "";
+};
+
+/** Stufe 2 je nach Konto: Code aus der App oder (Einrichtung) Sicherheitspasswort. */
+const prepareSecondStep = (data) => {
+  const app = data.method === "totp";
+  $("second-label").textContent = data.label || (app ? "Code aus der Authenticator-App" : "Zusätzliches Sicherheitspasswort (2FA)");
+  $("second-intro").textContent = app
+    ? "Das Passwort war korrekt. Bitte jetzt den Code aus der Authenticator-App eingeben."
+    : "Das Passwort war korrekt. Für dieses Konto wird jetzt einmalig die Authenticator-App eingerichtet – bitte zuerst das zusätzliche Sicherheitspasswort eingeben.";
+  const input = $("second-code");
+  input.type = app ? "text" : "password";
+  input.inputMode = app ? "text" : "";
+  input.autocomplete = app ? "one-time-code" : "off";
+  $("second-hint").hidden = !app;
+};
+
+/** Einrichtung: QR-Code und Schluessel anzeigen. */
+const showEnrollment = (data) => {
+  $("enroll-qr").src = data.qr;
+  $("enroll-secret").textContent = data.secret;
+  $("enroll-link").href = data.otpauth;
+  showStep("enroll");
+};
+
+/** Backup-Codes einmalig anzeigen; weiter erst nach Bestaetigung. */
+let pendingBackup = [];
+const showBackupCodes = (codes) => {
+  pendingBackup = codes;
+  showStep("backup");
+  const list = $("backup-codes");
+  for (const code of codes) list.append(el("li", { textContent: code }));
+  $("backup-confirm").checked = false;
+  $("backup-continue").disabled = true;
+};
+
+const downloadBackupCodes = (codes, username) => {
+  const text = [
+    "Backup-Codes – Redaktion FF Hausmannstätten",
+    `Konto: ${username}`,
+    `Erstellt: ${new Date().toLocaleString("de-AT")}`,
+    "Jeder Code funktioniert genau einmal.",
+    "",
+    ...codes,
+    "",
+  ].join("\n");
+  const url = URL.createObjectURL(new Blob([text], { type: "text/plain;charset=utf-8" }));
+  const link = el("a", { href: url, download: `backup-codes-${username}.txt` });
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 };
 
 const postJson = async (path, body) => {
@@ -175,31 +238,48 @@ const signIn = async (username, password, remember) => {
   const { response, data } = await postJson("/auth/login", { username, password, remember });
   if (!response.ok) throw new Error(data?.message || "Anmeldung fehlgeschlagen.");
   if (data?.step === "second-factor") {
-    $("second-label").textContent = data.label || "Zusätzliches Sicherheitspasswort (2FA)";
+    prepareSecondStep(data);
     showStep("second");
     return;
   }
   throw new Error("Unerwartete Antwort des Servers.");
 };
 
-/** Stufe 2: zusätzliches Sicherheitspasswort. */
+/** Abgelaufen oder zu viele Fehlversuche: wieder von vorne. */
+const restartLogin = (message) => {
+  showStep("password");
+  $("login-password").value = "";
+  $("login-error").textContent = message;
+  $("login-error").hidden = false;
+};
+
+/** Stufe 2: Code aus der App bzw. Backup-Code - oder Sicherheitspasswort zur Einrichtung. */
 const confirmSecondFactor = async (code) => {
   const { response, data } = await postJson("/auth/second-factor", { code });
+  if (response.ok && data?.step === "enroll") {
+    showEnrollment(data);
+    return;
+  }
   if (response.ok) {
     showStep("password");
     $("login-password").value = "";
     await startSession(data);
     return;
   }
-  if (data?.data?.restart) {
-    // Abgelaufen oder zu viele Fehlversuche: wieder von vorne.
-    showStep("password");
+  if (data?.data?.restart) return restartLogin(data.message);
+  throw new Error(data?.message || "Bestätigung fehlgeschlagen.");
+};
+
+/** Einrichtung abschliessen: erster Code aus der App. */
+const confirmEnrollment = async (code) => {
+  const { response, data } = await postJson("/auth/enroll", { code });
+  if (response.ok) {
     $("login-password").value = "";
-    $("login-error").textContent = data.message;
-    $("login-error").hidden = false;
+    await startSession(data);
     return;
   }
-  throw new Error(data?.message || "Bestätigung fehlgeschlagen.");
+  if (data?.data?.restart) return restartLogin(data.message);
+  throw new Error(data?.message || "Einrichtung fehlgeschlagen.");
 };
 
 /* ------------------------------------------------------------------ Laden */
@@ -1408,6 +1488,37 @@ $("second-form").addEventListener("submit", async (event) => {
 $("second-cancel").addEventListener("click", async () => {
   await postJson("/auth/second-factor/cancel", {}).catch(() => {});
   showStep("password");
+});
+
+$("enroll-form").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const error = $("enroll-error");
+  error.hidden = true;
+  try {
+    await confirmEnrollment($("enroll-code").value);
+  } catch (caught) {
+    $("enroll-code").value = "";
+    error.textContent = caught.message;
+    error.hidden = false;
+  }
+});
+
+$("enroll-cancel").addEventListener("click", async () => {
+  await postJson("/auth/second-factor/cancel", {}).catch(() => {});
+  showStep("password");
+});
+
+$("backup-confirm").addEventListener("change", () => {
+  $("backup-continue").disabled = !$("backup-confirm").checked;
+});
+$("backup-download").addEventListener("click", () => downloadBackupCodes(pendingBackup, state.user?.username ?? "konto"));
+$("backup-form").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  if (!$("backup-confirm").checked) return;
+  pendingBackup = [];
+  showStep("password");
+  showApp();
+  await loadEverything();
 });
 
 /* ------------------------------------------------ Tabellen als Karten ---- */

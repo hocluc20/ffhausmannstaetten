@@ -33,12 +33,55 @@
   <form class="login-card" id="second-form" hidden>
     <div class="login-mark">FF</div>
     <h1>Zweite Anmeldestufe</h1>
-    <p class="muted">Das Passwort war korrekt. Bitte jetzt das zusätzliche Sicherheitspasswort eingeben.</p>
+    <p class="muted" id="second-intro">Das Passwort war korrekt. Bitte jetzt das zusätzliche Sicherheitspasswort eingeben.</p>
     <label for="second-code" id="second-label">Zusätzliches Sicherheitspasswort (2FA)</label>
     <input id="second-code" type="password" autocomplete="one-time-code" maxlength="256" required />
+    <p class="login-hint" id="second-hint" hidden>6-stelliger Code aus der App. Ohne Handy: einen der Backup-Codes eingeben.</p>
     <button type="submit" class="btn primary block">Bestätigen</button>
     <button type="button" class="btn ghost block" id="second-cancel">Abbrechen</button>
     <p class="login-error" id="second-error" role="alert" hidden></p>
+  </form>
+
+  <!-- Einrichtung der Authenticator-App: einmalig je Konto, vor der ersten Sitzung. -->
+  <form class="login-card" id="enroll-form" hidden>
+    <div class="login-mark">FF</div>
+    <h1>Authenticator-App einrichten</h1>
+    <p class="muted">
+      Ab jetzt meldet sich dieses Konto mit Passwort und einem Code aus einer
+      Authenticator-App am Handy an (z. B. Google Authenticator, Microsoft
+      Authenticator, Aegis oder 2FAS).
+    </p>
+    <ol class="enroll-steps">
+      <li>App am Handy öffnen und „Konto hinzufügen“ bzw. „QR-Code scannen“ wählen.</li>
+      <li>
+        Diesen QR-Code scannen:
+        <img id="enroll-qr" class="enroll-qr" alt="QR-Code für die Authenticator-App" width="200" height="200" />
+        <span class="login-hint">Ohne Kamera: Schlüssel von Hand eingeben</span>
+        <code class="enroll-secret" id="enroll-secret"></code>
+        <a id="enroll-link" class="login-hint" href="#">Auf diesem Handy direkt in der App öffnen</a>
+      </li>
+      <li>Den 6-stelligen Code, den die App jetzt anzeigt, hier eingeben.</li>
+    </ol>
+    <label for="enroll-code">Code aus der App</label>
+    <input id="enroll-code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]*" maxlength="8" required />
+    <button type="submit" class="btn primary block">Einrichtung abschließen</button>
+    <button type="button" class="btn ghost block" id="enroll-cancel">Abbrechen</button>
+    <p class="login-error" id="enroll-error" role="alert" hidden></p>
+  </form>
+
+  <!-- Backup-Codes: nur dieses eine Mal sichtbar. -->
+  <form class="login-card" id="backup-form" hidden>
+    <div class="login-mark">FF</div>
+    <h1>Backup-Codes sichern</h1>
+    <p class="muted">
+      Die App ist eingerichtet. Diese 10 Codes ersetzen das Handy, falls es
+      verloren geht – jeder Code funktioniert genau einmal. Sie werden nur
+      jetzt angezeigt: bitte ausdrucken oder sicher speichern (nicht am Handy).
+    </p>
+    <ul class="backup-codes" id="backup-codes"></ul>
+    <button type="button" class="btn ghost block" id="backup-download">Als Textdatei speichern</button>
+    <label class="check"><input type="checkbox" id="backup-confirm" /> Ich habe die Backup-Codes sicher aufbewahrt.</label>
+    <button type="submit" class="btn primary block" id="backup-continue" disabled>Weiter zur Redaktion</button>
   </form>
 </div>
 
@@ -345,13 +388,24 @@
         </div>
         <div id="own-password"></div>
       </div>
+      <div class="group">
+        <div class="group-head">
+          <h3>Authenticator-App (2FA)</h3>
+          <p>
+            Die Anmeldung verlangt neben dem Passwort einen Code aus der App.
+            Neue Backup-Codes machen alle bisherigen ungültig.
+          </p>
+        </div>
+        <div id="own-second-factor"></div>
+      </div>
       <div class="group" data-requires="security:manage" hidden>
         <div class="group-head">
-          <h3>Zusätzliches Sicherheitspasswort (2FA)</h3>
+          <h3>Sicherheitspasswort für die Einrichtung</h3>
           <p>
-            Gilt für alle Konten als zweite Anmeldestufe. Nach der Änderung müssen
-            laufende Anmeldungen neu begonnen werden. Das neue Passwort bitte nur
-            persönlich weitergeben.
+            Konten ohne eingerichtete Authenticator-App (neue, bestehende oder
+            zurückgesetzte) bestätigen damit beim ersten Login die Einrichtung
+            der App. Bitte nur persönlich weitergeben. Nach der Änderung müssen
+            laufende Anmeldungen neu begonnen werden.
           </p>
         </div>
         <div id="second-factor-form"></div>

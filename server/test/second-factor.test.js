@@ -16,7 +16,7 @@ process.env.FF_LOGIN_LIMIT = "100";
 const auth = require("../src/auth");
 const secondFactor = require("../src/second-factor");
 const app = require("../src/server");
-const { PASSWORD, SECOND, loginAs } = require("./helpers");
+const { PASSWORD, SECOND, loginAs, totpNow } = require("./helpers");
 
 let server;
 let baseUrl;
@@ -26,12 +26,12 @@ const post = (pathname, body, headers = {}) =>
 const cookieOf = (response, name) => response.headers.getSetCookie().find((c) => c.startsWith(`${name}=`))?.split(";")[0];
 
 /** Stufe 1 durchlaufen, Herausforderungs-Cookie zurueckgeben. */
-const stepOne = async (username) => {
+const stepOne = async (username, label = "Zusätzliches Sicherheitspasswort (2FA)") => {
   const response = await post("/auth/login", { username, password: PASSWORD });
   assert.equal(response.status, 200);
   const body = await response.json();
   assert.equal(body.step, "second-factor");
-  assert.equal(body.label, "Zusätzliches Sicherheitspasswort (2FA)");
+  assert.equal(body.label, label);
   return { response, body, challenge: cookieOf(response, "ffh_2fa") };
 };
 
@@ -76,17 +76,23 @@ test("Stufe 1 allein erzeugt keine Sitzung und oeffnet nichts", async () => {
   assert.equal(write.status, 401);
 });
 
-test("Erst die richtige zweite Stufe erzeugt die Sitzung", async () => {
+test("Erst die vollstaendige zweite Stufe (inkl. App-Einrichtung) erzeugt die Sitzung", async () => {
   await auth.createUser({ username: "voll", password: PASSWORD });
   const { challenge } = await stepOne("voll");
-  const response = await post("/auth/second-factor", { code: SECOND }, { Cookie: challenge });
+  const enroll = await post("/auth/second-factor", { code: SECOND }, { Cookie: challenge });
+  assert.equal(enroll.status, 200);
+  const data = await enroll.json();
+  assert.equal(data.step, "enroll");
+  assert.ok(!cookieOf(enroll, "ffh_session")?.split("=")[1], "Sicherheitspasswort allein: noch keine Sitzung");
+
+  const response = await post("/auth/enroll", { code: totpNow(data.secret) }, { Cookie: challenge });
   assert.equal(response.status, 200);
   const session = cookieOf(response, "ffh_session");
   assert.ok(session);
   assert.equal((await api("/auth/session", { headers: { Cookie: session } })).status, 200);
 
   // Herausforderung ist verbraucht - kein zweites Mal verwendbar.
-  const again = await post("/auth/second-factor", { code: SECOND }, { Cookie: challenge });
+  const again = await post("/auth/enroll", { code: totpNow(data.secret) }, { Cookie: challenge });
   assert.equal(again.status, 401);
 });
 
@@ -123,7 +129,7 @@ test("Nach dem Abmelden ist wieder die vollstaendige Anmeldung noetig", async ()
   const headers = await loginAs(baseUrl, "wieder");
   await api("/auth/logout", { method: "POST", headers });
   assert.equal((await api("/auth/session", { headers })).status, 401);
-  const { body } = await stepOne("wieder");
+  const { body } = await stepOne("wieder", "Code aus der Authenticator-App");
   assert.equal(body.step, "second-factor", "Stufe 1 fuehrt erneut zur zweiten Stufe");
 });
 

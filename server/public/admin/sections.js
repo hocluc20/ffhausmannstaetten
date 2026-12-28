@@ -592,6 +592,8 @@
         el("option", { value: r, textContent: ROLE_LABEL[r], selected: r === user.role })));
       const active = el("input", { type: "checkbox", checked: user.active, disabled: !editable || self });
       const reset = el("button", { className: "btn tiny ghost", type: "button", textContent: "Passwort setzen", disabled: !editable });
+      const hasApp = Boolean(user.second_factor?.totp);
+      const resetApp = el("button", { className: "btn tiny ghost", type: "button", textContent: "App zurücksetzen", disabled: !editable || !hasApp });
       const remove = el("button", { className: "btn tiny ghost danger", type: "button", textContent: "Löschen", disabled: !editable || self });
 
       const patch = async (json, message) => {
@@ -611,6 +613,17 @@
         const next = prompt(`Neues Passwort für „${user.username}“ (mind. 12 Zeichen):`);
         if (next) patch({ password: next }, "Passwort gesetzt, alle Sitzungen des Kontos beendet.");
       });
+      resetApp.addEventListener("click", async () => {
+        if (!confirm(`Authenticator-App von „${user.username}“ zurücksetzen? Alle Sitzungen des Kontos werden beendet; beim nächsten Login wird die App mit dem Sicherheitspasswort neu eingerichtet.`)) return;
+        try {
+          await request(`/users/${user.id}/second-factor/reset`, { method: "POST" });
+          users = await request("/users");
+          renderUsers();
+          toast("App zurückgesetzt.");
+        } catch (error) {
+          failed(error);
+        }
+      });
       remove.addEventListener("click", async () => {
         if (!confirm(`Konto „${user.username}“ löschen?`)) return;
         try {
@@ -627,10 +640,11 @@
         el("div", { className: "user-name" }, [
           el("strong", { textContent: user.username }),
           el("span", { className: "slug", textContent: user.last_login_at ? ` zuletzt ${new Date(user.last_login_at).toLocaleString("de-AT")}` : " noch nie angemeldet" }),
+          el("span", { className: "slug", textContent: hasApp ? ` · App eingerichtet (${user.second_factor.backup_codes_left} Backup-Codes)` : " · App noch nicht eingerichtet" }),
         ]),
         roleSelect,
         el("label", { className: "check-inline" }, [active, el("span", { textContent: "aktiv" })]),
-        el("div", { className: "image-actions" }, [reset, remove]),
+        el("div", { className: "image-actions" }, [reset, resetApp, remove]),
       ]));
     }
   };
@@ -664,6 +678,43 @@
       field("Neues Passwort wiederholen", repeat),
       el("div", {}, [save]),
     ]));
+  };
+
+  /** Eigene Authenticator-App: Zustand und neue Backup-Codes. */
+  const renderOwnSecondFactor = () => {
+    const box = $("own-second-factor");
+    if (!box) return;
+    box.textContent = "";
+    const status = state.secondFactor || {};
+    const info = el("p", {
+      className: "muted",
+      textContent: status.totp
+        ? `Eingerichtet. Noch ${status.backup_codes_left ?? 0} von 10 Backup-Codes unbenutzt.`
+        : "Noch nicht eingerichtet.",
+    });
+    const code = el("input", { type: "text", inputMode: "numeric", autocomplete: "one-time-code", maxLength: 8 });
+    const renew = el("button", { className: "btn primary", type: "button", textContent: "Neue Backup-Codes erzeugen" });
+    const output = el("ul", { className: "backup-codes" });
+    renew.addEventListener("click", async () => {
+      if (!confirm("Neue Backup-Codes erzeugen? Alle bisherigen werden ungültig.")) return;
+      renew.disabled = true;
+      try {
+        const result = await request("/auth/backup-codes", { method: "POST", json: { code: code.value } });
+        code.value = "";
+        output.textContent = "";
+        for (const item of result.backup_codes) output.append(el("li", { textContent: item }));
+        state.secondFactor = { ...status, backup_codes_left: result.backup_codes.length };
+        info.textContent = "Neue Backup-Codes - nur jetzt sichtbar. Bitte ausdrucken oder sicher speichern.";
+        toast("Neue Backup-Codes erzeugt.");
+      } catch (error) {
+        failed(error);
+      } finally {
+        renew.disabled = false;
+      }
+    });
+    box.append(el("div", { className: "form-stack" }, status.totp
+      ? [info, field("Aktueller Code aus der App", code), el("div", {}, [renew]), output]
+      : [info]));
   };
 
   /** Sicherheitspasswort (2FA) aendern - nur Master (serverseitig geprueft). */
@@ -713,6 +764,7 @@
       }
       renderSettingsGroups();
       renderOwnPassword();
+      renderOwnSecondFactor();
       renderSecondFactor();
     },
     renderSettingsGroups,

@@ -30,10 +30,23 @@ const loginAs = async (baseUrl, username, role = "editor") => {
     body: JSON.stringify({ code: SECOND }),
   });
   if (!step2.ok) throw new Error(`Anmeldung (Stufe 2) fehlgeschlagen: ${step2.status}`);
-  const { csrf } = await step2.json();
-  const cookie = step2.headers.getSetCookie().find((c) => c.includes("ffh_session=")).split(";")[0];
-  return { Cookie: cookie, "X-CSRF-Token": csrf };
+  // Neues Konto: nach dem Sicherheitspasswort die Authenticator-App einrichten.
+  const enroll = await step2.json();
+  if (enroll.step !== "enroll") throw new Error("Einrichtung der App erwartet.");
+  const step3 = await fetch(`${baseUrl}/api/v1/auth/enroll`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Cookie: challenge },
+    body: JSON.stringify({ code: totpNow(enroll.secret) }),
+  });
+  if (!step3.ok) throw new Error(`Anmeldung (Einrichtung) fehlgeschlagen: ${step3.status}`);
+  const { csrf } = await step3.json();
+  const cookie = step3.headers.getSetCookie().find((c) => c.includes("ffh_session=")).split(";")[0];
+  return { Cookie: cookie, "X-CSRF-Token": csrf, secret: enroll.secret };
 };
+
+/** Aktueller Code einer Authenticator-App fuer ein Geheimnis (Base32, ggf. mit Leerzeichen). */
+const totpNow = (secret, offsetSteps = 0) =>
+  secondFactor.codeAt(secret.replace(/\s/g, ""), secondFactor.currentStep() + offsetSteps);
 
 /** Echtes, dekodierbares Testbild. */
 const testImage = (format = "jpeg", { width = 1200, height = 800, alpha = false } = {}) =>
@@ -64,4 +77,5 @@ const cookieFetch = (baseUrl) => {
   };
 };
 
-module.exports = { PASSWORD, SECOND, ensureSecondFactor, loginAs, testImage, cookieFetch };
+module.exports = {
+  totpNow, PASSWORD, SECOND, ensureSecondFactor, loginAs, testImage, cookieFetch };

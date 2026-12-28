@@ -23,7 +23,7 @@ process.env.FF_UPLOAD_DIR = path.join(TMP, "uploads");
 const repo = require("../src/repository");
 const app = require("../src/server");
 const auth = require("../src/auth");
-const { PASSWORD, SECOND, ensureSecondFactor, cookieFetch } = require("./helpers");
+const { PASSWORD, SECOND, ensureSecondFactor, cookieFetch, totpNow } = require("./helpers");
 
 const ADMIN = path.join(__dirname, "..", "public", "admin");
 
@@ -128,6 +128,31 @@ test("Mit dem richtigen Passwort erscheinen Einsätze, Kategorien und Kennzahlen
 
   $("second-code").value = SECOND;
   $("second-form").dispatchEvent(new win.Event("submit"));
+
+  // Bestehendes Konto ohne App: Einrichtung ist Pflicht, vorher kein Zugriff.
+  await waitFor(() => !$("enroll-form").hidden);
+  assert.equal($("app").hidden, true, "vor der Einrichtung der App kein Zugriff");
+  assert.match($("enroll-qr").src, /^data:image\/svg\+xml;base64,/);
+  const secret = $("enroll-secret").textContent;
+  assert.match(secret, /^[A-Z2-7 ]{32,}$/);
+
+  $("enroll-code").value = "000000";
+  $("enroll-form").dispatchEvent(new win.Event("submit"));
+  await waitFor(() => !$("enroll-error").hidden);
+  assert.equal($("app").hidden, true, "falscher App-Code: kein Zugriff");
+
+  $("enroll-code").value = totpNow(secret);
+  $("enroll-form").dispatchEvent(new win.Event("submit"));
+
+  // Backup-Codes einmalig anzeigen, weiter erst nach Bestaetigung.
+  await waitFor(() => !$("backup-form").hidden);
+  assert.equal($("backup-codes").children.length, 10);
+  assert.equal($("backup-continue").disabled, true);
+  $("backup-confirm").checked = true;
+  $("backup-confirm").dispatchEvent(new win.Event("change"));
+  assert.equal($("backup-continue").disabled, false);
+  $("backup-form").dispatchEvent(new win.Event("submit"));
+
   await waitFor(() => !$("app").hidden);
   await settle(10);
 

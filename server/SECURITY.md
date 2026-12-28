@@ -36,32 +36,41 @@ vollständig sicher – Ziel ist eine nachvollziehbar abgesicherte Architektur.
 - Das erste Konto (Master-Administrator) lässt sich nur auf dem Server per
   Kommandozeile anlegen, nie über das Web. Kein Passwort im Code.
 
-**Zweite Anmeldestufe („2FA“, `src/second-factor.js`)**
-- Nach korrektem Benutzerpasswort gibt es noch keine Sitzung. Es entsteht nur
-  eine Anmelde-Herausforderung: Cookie `ffh_2fa` (HttpOnly, SameSite=Strict,
-  in Produktion Secure), 5 Minuten gültig, höchstens 5 Versuche. In der
-  Datenbank liegt nur der SHA-256 des Tokens. Dieses Cookie öffnet keinen
-  geschützten Endpunkt.
-- Erst das zusätzliche Sicherheitspasswort erzeugt die Sitzung. Die Prüfung
-  erfolgt nur auf dem Server; eine manipulierte Oberfläche bekommt ohne
-  Sitzung keine Daten.
-- Das Sicherheitspasswort wird nur als Argon2id-Hash gespeichert
-  (m=64 MiB, t=3, p=1, in Node eingebaut). Es steht nie im Code, im Frontend,
-  in Logs oder Antworten.
-- Einrichten: `npm run 2fa:set` (verdeckte Eingabe) oder einmalig über die
-  Umgebungsvariable `FF_2FA_PASSWORD`. Sie wird beim Start gehasht
-  übernommen und danach aus der Prozessumgebung entfernt.
-- Ändern: nur der Master, mit dem bisherigen Passwort als Bestätigung
-  (Redaktion → Konten). Laufende Anmeldungen werden dann abgebrochen.
-- Ohne eingerichtete zweite Stufe ist keine Anmeldung möglich (sicherer
-  Standard).
-- Fehlversuche der zweiten Stufe zählen für die Kontosperre (5 Versuche →
-  15 Minuten) und für das IP-Limit.
-- Abmelden oder Ablauf der Sitzung erfordert wieder beide Stufen.
-- **Einschränkung:** Das ist eine zweite Passwortabfrage, keine echte
-  Zwei-Faktor-Authentifizierung (zweimal Wissen statt Wissen + Besitz). Für
-  TOTP ist die Methodenstruktur vorbereitet: `methodsFor(user)` und
-  `METHODS` in `second-factor.js`; Routen und Ablauf bleiben gleich.
+**Zweite Anmeldestufe: Authenticator-App (TOTP), `src/second-factor.js`**
+- Nach korrektem Benutzerpasswort gibt es noch keine Sitzung, nur eine
+  Anmelde-Herausforderung: Cookie `ffh_2fa` (HttpOnly, SameSite=Strict, in
+  Produktion Secure), 5 Minuten gültig (Einrichtung 10 Minuten), höchstens
+  5 Versuche. In der Datenbank liegt nur der SHA-256 des Tokens. Dieses
+  Cookie öffnet keinen geschützten Endpunkt.
+- **Konten mit App:** 6-stelliger Code nach RFC 6238 (SHA-1, 30 s, mit allen
+  gängigen Apps kompatibel), gültig ±30 s, jeder Code nur einmal (der letzte
+  verwendete Zeitschritt wird gespeichert). Das gemeinsame
+  Sicherheitspasswort wird für diese Konten nicht mehr akzeptiert.
+- **Backup-Codes:** 10 Stück je Konto, je 80 Bit Zufall, nur als SHA-256
+  gespeichert, jeder genau einmal verwendbar. Sie werden nur bei der
+  Einrichtung bzw. beim Neu-Erzeugen (verlangt einen gültigen App-Code)
+  einmal angezeigt; neue Codes machen die alten ungültig.
+- **Übergang / Konten ohne App** (bestehende, neu angelegte oder
+  zurückgesetzte): Konto und Passwort bleiben unverändert. Beim nächsten
+  Login wird nach dem Benutzerpasswort das gemeinsame Sicherheitspasswort
+  verlangt, danach ist die Einrichtung der App Pflicht (QR-Code bzw.
+  Schlüssel, erster Code bestätigt). Erst dann entstehen Sitzung und
+  Backup-Codes. Wer nur das Benutzerpasswort kennt, kann so keine eigene App
+  hinterlegen. Sitzungen von Konten ohne App gelten nicht (auch solche aus
+  der Zeit vor dem Update): sie werden beim nächsten Aufruf beendet.
+- **Notzugang:** Admins setzen die App von Redaktionskonten zurück, der
+  Master alle (Redaktion → Konten → „App zurücksetzen“). Für das eigene
+  Master-Konto auf dem Server: `npm run 2fa:reset -- <benutzername>`.
+  Danach beim Login mit dem Sicherheitspasswort neu einrichten.
+- Fehlversuche (Sicherheitspasswort, App-Code, Backup-Code) zählen für die
+  Kontosperre (5 Versuche → 15 Minuten) und für das IP-Limit.
+- Das gemeinsame Sicherheitspasswort liegt nur als Argon2id-Hash vor
+  (m=64 MiB, t=3, p=1). Einrichten: `npm run 2fa:set` oder einmalig über
+  `FF_2FA_PASSWORD` (wird beim Start gehasht und aus der Umgebung entfernt).
+  Ändern: nur der Master, mit dem bisherigen als Bestätigung.
+- **Einschränkung:** Die TOTP-Geheimnisse liegen unverschlüsselt in der
+  Datenbank (sie müssen zum Prüfen lesbar sein). Datenbank und Sicherungen
+  sind daher wie Zugangsdaten zu behandeln (Rechte 600, nicht weitergeben).
 
 **Autorisierung (rollenbasiert, nur serverseitig geprüft)**
 

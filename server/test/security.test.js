@@ -19,7 +19,7 @@ process.env.FF_CORS_ORIGIN = "https://ff-hausmannstaetten.example";
 const auth = require("../src/auth");
 const repo = require("../src/repository");
 const app = require("../src/server");
-const { PASSWORD, SECOND, loginAs, testImage } = require("./helpers");
+const { PASSWORD, SECOND, loginAs, testImage, totpNow } = require("./helpers");
 
 let server;
 let baseUrl;
@@ -82,7 +82,9 @@ test("Sitzungscookie ist HttpOnly und SameSite=Strict, das Token nur gehasht ges
   const challenge = step1.headers.getSetCookie().find((c) => c.includes("ffh_2fa="));
   assert.match(challenge, /HttpOnly/);
   assert.match(challenge, /SameSite=Strict/);
-  const response = await api("/auth/second-factor", json("POST", { code: SECOND }, { Cookie: challenge.split(";")[0] }));
+  const enroll = await api("/auth/second-factor", json("POST", { code: SECOND }, { Cookie: challenge.split(";")[0] }));
+  const { secret } = await enroll.json();
+  const response = await api("/auth/enroll", json("POST", { code: totpNow(secret) }, { Cookie: challenge.split(";")[0] }));
   const cookie = response.headers.getSetCookie().find((c) => c.includes("ffh_session="));
   assert.match(cookie, /HttpOnly/);
   assert.match(cookie, /SameSite=Strict/);

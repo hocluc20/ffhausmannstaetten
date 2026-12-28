@@ -13,6 +13,7 @@ const helmet = require("helmet");
 const cors = require("cors");
 const { rateLimit } = require("express-rate-limit");
 const auth = require("./auth");
+const secondFactor = require("./second-factor");
 
 const PRODUCTION = process.env.NODE_ENV === "production";
 const FORCE_HTTPS = process.env.FF_FORCE_HTTPS === "1" || (PRODUCTION && process.env.FF_FORCE_HTTPS !== "0");
@@ -141,10 +142,20 @@ const readChallengeCookie = (req) => readCookie(req, CHALLENGE_COOKIE);
 
 /* ---------------------------------------------------------------- Sitzung */
 
-/** Haengt die Sitzung (falls vorhanden) an req.session. */
+/**
+ * Haengt die Sitzung (falls vorhanden) an req.session.
+ *
+ * Sitzungen gelten nur fuer Konten mit eingerichteter Authenticator-App.
+ * Sitzungen aus der Zeit davor (oder nach dem Zuruecksetzen der App) werden
+ * beendet - das Konto muss sich neu anmelden und dabei die App einrichten.
+ */
 const loadSession = (req, res, next) => {
   const token = readCookie(req, COOKIE);
   req.session = token ? auth.resolveSession(token) : null;
+  if (req.session && !secondFactor.hasTotp(req.session.user.id)) {
+    auth.destroySession(req.session.tokenHash);
+    req.session = null;
+  }
   if (token && !req.session) clearSessionCookie(res);
   next();
 };

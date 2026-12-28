@@ -8,6 +8,9 @@
  *   npm run user:list                       alle Konten
  *   npm run user:passwd -- anna             Passwort neu setzen (beendet alle Sitzungen)
  *   npm run user:disable -- max             Konto sperren
+ *   npm run 2fa:reset -- anna               Authenticator-App zuruecksetzen (Notzugang,
+ *                                           z. B. Handy verloren); beim naechsten Login
+ *                                           mit dem Sicherheitspasswort neu einrichten
  *
  * Das erste Master-Konto laesst sich nur hier anlegen - bewusst nicht ueber
  * das Web, damit niemand eine frisch aufgesetzte Instanz "uebernehmen" kann.
@@ -16,6 +19,7 @@ const crypto = require("crypto");
 const readline = require("readline");
 const { db } = require("../db");
 const auth = require("../auth");
+const secondFactor = require("../second-factor");
 
 const args = process.argv.slice(2);
 const command = args.shift();
@@ -67,8 +71,23 @@ const main = async () => {
       break;
     }
     case "list":
-      console.table(auth.listUsers());
+      console.table(auth.listUsers().map((user) => ({
+        ...user,
+        app: secondFactor.hasTotp(user.id) ? "ja" : "nein",
+        backup_codes: secondFactor.backupCodesLeft(user.id),
+      })));
       break;
+    case "reset-2fa": {
+      const row = findByName(username);
+      if (!row) throw new Error("Konto nicht gefunden.");
+      secondFactor.resetFor(row.id);
+      auth.revokeSessionsOf(row.id);
+      console.log("Authenticator-App und Backup-Codes entfernt, alle Sitzungen beendet.");
+      console.log(secondFactor.isConfigured()
+        ? "Beim nächsten Login wird die App mit dem Sicherheitspasswort neu eingerichtet."
+        : "WARNUNG: Kein Sicherheitspasswort eingerichtet - zuerst npm run 2fa:set, sonst ist keine Anmeldung möglich.");
+      break;
+    }
     case "passwd": {
       const row = findByName(username);
       if (!row) throw new Error("Konto nicht gefunden.");
@@ -84,7 +103,7 @@ const main = async () => {
       break;
     }
     default:
-      console.log("Befehle: add [--admin] [--generate] <name> | list | passwd <name> | disable <name>");
+      console.log("Befehle: add [--admin] [--generate] <name> | list | passwd <name> | disable <name> | reset-2fa <name>");
   }
 };
 
