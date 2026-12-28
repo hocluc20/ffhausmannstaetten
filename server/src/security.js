@@ -210,9 +210,19 @@ const sameOrigin = (req, value) => {
  * keine fremde Seite im Namen der Redaktion schreiben.
  */
 const csrfProtection = (req, res, next) => {
-  if (SAFE_METHODS.has(req.method) || !req.session) return next();
+  if (SAFE_METHODS.has(req.method)) return next();
 
   const origin = req.get("origin") || req.get("referer");
+  if (!req.session) {
+    // Anmeldeschritte (ohne Sitzung): fremde Seiten duerfen niemanden in ein
+    // Konto einloggen (Login-CSRF). Ohne Origin/Referer, z. B. curl, erlaubt.
+    if (origin && !sameOrigin(req, origin)) {
+      audit.log("csrf_rejected", { req, detail: `${routeOf(req)} fremde Herkunft` });
+      return deny(res, 403, "Anfrage von fremder Herkunft abgelehnt.");
+    }
+    return next();
+  }
+
   if (origin && !sameOrigin(req, origin)) {
     audit.log("csrf_rejected", { req, user: req.session.user, detail: `${routeOf(req)} fremde Herkunft` });
     return deny(res, 403, "Anfrage von fremder Herkunft abgelehnt.");

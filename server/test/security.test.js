@@ -121,6 +121,13 @@ test("Schreiben von fremder Herkunft wird abgewiesen, auch mit Token", async () 
   assert.equal(response.status, 403);
 });
 
+test("Login-CSRF: Anmeldung von fremder Herkunft wird abgelehnt", async () => {
+  const foreign = await api("/auth/login", json("POST", { username: "x", password: "y" }, { Origin: "https://boese.example" }));
+  assert.equal(foreign.status, 403);
+  const own = await api("/auth/login", json("POST", { username: "x", password: "y" }, { Origin: baseUrl }));
+  assert.equal(own.status, 401);
+});
+
 /* ---------------------------------------------------------------- Rechte */
 
 test("Redakteur darf keine Konten verwalten, Admin schon", async () => {
