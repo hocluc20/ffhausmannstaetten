@@ -124,7 +124,8 @@ Referrer- und Permissions-Policy sowie diese Content-Security-Policy:
 default-src 'self'; script-src 'self';
 style-src 'self' 'unsafe-inline';
 img-src 'self' data: https:; font-src 'self' data:;
-connect-src 'self'; frame-src https://www.google.com; object-src 'none';
+connect-src 'self' https://tiles.openfreemap.org;
+worker-src 'self' blob:; child-src blob:; object-src 'none';
 base-uri 'self'; form-action 'self'; frame-ancestors 'self';
 upgrade-insecure-requests
 ```
@@ -137,7 +138,7 @@ vom strengen Grundgerüst hat einen konkreten Grund:
 |---|---|
 | `style-src 'unsafe-inline'` | MUI/Emotion schreibt Styles zur Laufzeit in `<style>`-Elemente, dazu der `<noscript>`-Style in `index.html`. |
 | `font-src data:` | Icon-Schrift des Karussells, eingebettet ins CSS. |
-| `frame-src https://www.google.com` | Karte auf der Kontaktseite, erst nach Zustimmung. |
+| `connect-src https://tiles.openfreemap.org`, `worker-src`/`child-src blob:` | Karte auf der Kontaktseite (MapLibre lädt Kacheln von OpenFreeMap und rechnet in einem Worker). |
 | `img-src https:` | In der Redaktion sind auch externe `https`-Bildadressen erlaubt. |
 
 **Fehler**: Bekannte Fehler mit verständlicher Meldung, alles andere als

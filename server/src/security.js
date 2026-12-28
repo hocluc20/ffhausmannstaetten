@@ -54,10 +54,21 @@ const uploadHeaders = (req, res, next) => {
   next();
 };
 
+const PUBLIC_ORIGIN = (() => {
+  try {
+    const url = new URL(process.env.FF_PUBLIC_URL || "");
+    return `https://${url.host}`;
+  } catch {
+    return "https://localhost";
+  }
+})();
+
 const enforceHttps = (req, res, next) => {
   if (!FORCE_HTTPS || req.secure) return next();
   if (req.method === "GET" || req.method === "HEAD") {
-    return res.redirect(308, `https://${req.get("host")}${req.originalUrl}`);
+    // Ziel nie aus dem Host-Header bauen (offene Weiterleitung), sondern aus
+    // der konfigurierten oeffentlichen Adresse.
+    return res.redirect(308, `${PUBLIC_ORIGIN}${req.originalUrl}`);
   }
   return res.status(403).json({ code: "rest_https_required", message: "Nur über HTTPS erlaubt.", data: { status: 403 } });
 };
