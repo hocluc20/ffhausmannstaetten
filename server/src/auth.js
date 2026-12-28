@@ -265,14 +265,16 @@ const authenticate = async (username, password) => {
     return generic;
   }
 
+  // `account` nur fuer das Sicherheitsprotokoll - nie an den Client.
+  const account = { id: user.id, username: user.username };
   if (user.locked_until && Date.parse(user.locked_until) > Date.now()) {
     await verifyPassword(password, await getDummyHash());
-    return { ok: false, locked: true, message: "Zu viele Fehlversuche. Bitte später erneut versuchen." };
+    return { ok: false, locked: true, account, message: "Zu viele Fehlversuche. Bitte später erneut versuchen." };
   }
 
   if (!(await verifyPassword(password, user.password_hash))) {
-    recordFailure(user.id);
-    return generic;
+    const lockedNow = recordFailure(user.id);
+    return { ...generic, account, lockedNow };
   }
   return { ok: true, user };
 };
@@ -280,14 +282,16 @@ const authenticate = async (username, password) => {
 /**
  * Fehlversuch zaehlen - beim Passwort wie bei der zweiten Stufe. Nach
  * LOCK_AFTER Fehlversuchen ist das Konto LOCK_MINUTES gesperrt.
+ * Liefert true, wenn das Konto durch diesen Fehlversuch gesperrt wurde.
  */
 const recordFailure = (userId) => {
   const user = getUser(userId);
-  if (!user) return;
+  if (!user) return false;
   const failures = user.failed_logins + 1;
   const lockedUntil = failures >= LOCK_AFTER ? new Date(Date.now() + LOCK_MINUTES * 60_000).toISOString() : null;
   db.prepare("UPDATE users SET failed_logins = ?, locked_until = ? WHERE id = ?")
     .run(lockedUntil ? 0 : failures, lockedUntil, user.id);
+  return Boolean(lockedUntil);
 };
 
 /** Ist das Konto gerade gesperrt (oder deaktiviert)? */

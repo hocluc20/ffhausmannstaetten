@@ -14,6 +14,7 @@ const cors = require("cors");
 const { rateLimit } = require("express-rate-limit");
 const auth = require("./auth");
 const secondFactor = require("./second-factor");
+const audit = require("./audit");
 
 const PRODUCTION = process.env.NODE_ENV === "production";
 const FORCE_HTTPS = process.env.FF_FORCE_HTTPS === "1" || (PRODUCTION && process.env.FF_FORCE_HTTPS !== "0");
@@ -163,10 +164,18 @@ const loadSession = (req, res, next) => {
 const deny = (res, status, message) =>
   res.status(status).json({ code: status === 401 ? "rest_not_logged_in" : "rest_forbidden", message, data: { status } });
 
+const routeOf = (req) => `${req.method} ${req.baseUrl}${req.path}`.slice(0, 160);
+
 /** Endpunkt nur mit Anmeldung und passendem Recht. */
 const requirePermission = (permission) => (req, res, next) => {
-  if (!req.session) return deny(res, 401, "Bitte anmelden.");
-  if (!auth.can(req.session.user, permission)) return deny(res, 403, "Dafür fehlt die Berechtigung.");
+  if (!req.session) {
+    audit.log("access_denied", { req, detail: `${routeOf(req)} ohne Anmeldung` });
+    return deny(res, 401, "Bitte anmelden.");
+  }
+  if (!auth.can(req.session.user, permission)) {
+    audit.log("access_denied", { req, user: req.session.user, detail: `${routeOf(req)} ohne Recht ${permission}` });
+    return deny(res, 403, "Dafür fehlt die Berechtigung.");
+  }
   return next();
 };
 
@@ -193,19 +202,41 @@ const csrfProtection = (req, res, next) => {
   if (SAFE_METHODS.has(req.method) || !req.session) return next();
 
   const origin = req.get("origin") || req.get("referer");
-  if (origin && !sameOrigin(req, origin)) return deny(res, 403, "Anfrage von fremder Herkunft abgelehnt.");
+  if (origin && !sameOrigin(req, origin)) {
+    audit.log("csrf_rejected", { req, user: req.session.user, detail: `${routeOf(req)} fremde Herkunft` });
+    return deny(res, 403, "Anfrage von fremder Herkunft abgelehnt.");
+  }
 
   const sent = String(req.get("x-csrf-token") || "");
   const expected = req.session.csrf;
   const valid =
     sent.length === expected.length && crypto.timingSafeEqual(Buffer.from(sent), Buffer.from(expected));
-  if (!valid) return deny(res, 403, "Sicherheits-Token fehlt oder ist ungültig. Bitte die Seite neu laden.");
+  if (!valid) {
+    audit.log("csrf_rejected", { req, user: req.session.user, detail: `${routeOf(req)} Token fehlt/ungültig` });
+    return deny(res, 403, "Sicherheits-Token fehlt oder ist ungültig. Bitte die Seite neu laden.");
+  }
   return next();
 };
 
 /* ------------------------------------------------------------- Rate-Limits */
 
 const limitMessage = (message) => ({ code: "rest_rate_limited", message, data: { status: 429 } });
+
+/**
+ * Treffer protokollieren - je Limit und gekuerzter IP hoechstens einmal pro
+ * Minute, damit ein Angriff das Protokoll nicht flutet.
+ */
+const lastLimitLog = new Map();
+const limitHandler = (name) => (req, res, next, options) => {
+  const key = `${name}|${audit.truncateIp(req.ip)}`;
+  const now = Date.now();
+  if ((lastLimitLog.get(key) ?? 0) < now - 60_000) {
+    lastLimitLog.set(key, now);
+    if (lastLimitLog.size > 5000) lastLimitLog.clear();
+    audit.log("rate_limited", { req, user: req.session?.user, detail: `${name}: ${routeOf(req)}` });
+  }
+  res.status(options.statusCode).json(options.message);
+};
 
 /**
  * Allgemeine Grenze pro IP fuer die ganze API. Ein Seitenaufruf der
@@ -219,6 +250,7 @@ const apiLimiter = rateLimit({
   standardHeaders: "draft-8",
   legacyHeaders: false,
   message: limitMessage("Zu viele Anfragen. Bitte kurz warten."),
+  handler: limitHandler("api"),
 });
 
 /** Anmeldung: wenige Fehlversuche pro IP, erfolgreiche zaehlen nicht. */
@@ -229,6 +261,7 @@ const loginLimiter = rateLimit({
   standardHeaders: "draft-8",
   legacyHeaders: false,
   message: limitMessage("Zu viele Anmeldeversuche. Bitte in 15 Minuten erneut versuchen."),
+  handler: limitHandler("login"),
 });
 
 /** Schreibzugriffe und Uploads pro Konto. */
@@ -239,6 +272,7 @@ const writeLimiter = rateLimit({
   standardHeaders: "draft-8",
   legacyHeaders: false,
   message: limitMessage("Zu viele Änderungen in kurzer Zeit. Bitte kurz warten."),
+  handler: limitHandler("write"),
 });
 
 module.exports = {

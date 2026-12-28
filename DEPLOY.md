@@ -15,7 +15,9 @@ Internet ──► Caddy (Container "web", Port 80/443, HTTPS automatisch)
 - Daten (Datenbank, Uploads, Original-Bilder) liegen außerhalb des
   Programmordners unter `/var/lib/ff-website/data` und überstehen jedes Update.
 - Zugriffe werden nicht protokolliert (keine IP-Adressen in Logdateien), wie
-  in der Datenschutzerklärung beschrieben.
+  in der Datenschutzerklärung beschrieben. Ausnahme: das Sicherheitsprotokoll
+  der API (Fehlversuche, Sperren, Änderungen der Redaktion) mit gekürzter
+  IP-Adresse, 90 Tage (server/src/audit.js).
 
 Alle Dateien dafür liegen in [`deploy/`](deploy/):
 

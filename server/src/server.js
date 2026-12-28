@@ -23,6 +23,7 @@ const secondFactor = require("./second-factor");
 const validate = require("./validate");
 const images = require("./images");
 const security = require("./security");
+const audit = require("./audit");
 const { runMigrations } = require("./migrations");
 const collections = require("./collections");
 const { buildIcs, isPromoted, isUpcoming } = require("./calendar");
@@ -98,6 +99,22 @@ const api = express.Router();
 api.use(security.apiLimiter);
 api.use(security.loadSession);
 api.use(security.csrfProtection);
+// Jede schreibende Anfrage der Redaktion: wer, was, wann (Sicherheitsprotokoll).
+api.use(audit.adminActions);
+
+/** Konto fuer das Protokoll (nur Kennung und Name). */
+const accountOf = (userId) => {
+  const user = userId ? auth.getUser(userId) : null;
+  return user ? { id: user.id, username: user.username } : null;
+};
+
+/** Fehlversuch der zweiten Stufe zaehlen und protokollieren. */
+const secondFactorFailure = (req, userId, event) => {
+  const account = accountOf(userId);
+  const lockedNow = auth.recordFailure(userId);
+  audit.log(event, { req, user: account });
+  if (lockedNow) audit.log("account_locked", { req, user: account, detail: "nach Fehlversuchen der zweiten Stufe" });
+};
 
 /* ---------------------------------------------------------------- Anmeldung */
 
@@ -138,7 +155,12 @@ const restartLogin = (res) => {
 api.post("/auth/login", security.loginLimiter, async (req, res) => {
   const { username, password, remember } = req.body ?? {};
   const result = await auth.authenticate(username, password);
-  if (!result.ok) return loginFailed(res, result.locked ? 429 : 401, result.message);
+  if (!result.ok) {
+    // Unbekannte Namen werden nicht protokolliert (koennten ein vertipptes Passwort sein).
+    audit.log(result.locked ? "login_blocked_locked" : "login_failed", { req, user: result.account, detail: result.account ? "" : "unbekanntes Konto" });
+    if (result.lockedNow) audit.log("account_locked", { req, user: result.account, detail: "nach falschen Passwörtern" });
+    return loginFailed(res, result.locked ? 429 : 401, result.message);
+  }
 
   // Ohne Authenticator-App braucht die Einrichtung das Sicherheitspasswort;
   // ist auch das nicht eingerichtet, gibt es keine Anmeldung (sicherer Standard).
@@ -172,10 +194,15 @@ api.post("/auth/second-factor", security.loginLimiter, async (req, res) => {
     }
     if (result.enroll) {
       // Noch keine Sitzung: erst die App einrichten. Das Cookie gilt 10 Minuten.
+      audit.log("enroll_started", { req, user: accountOf(result.userId) });
       security.setChallengeCookie(res, token, result.maxAge);
       res.set("Cache-Control", "no-store");
       return res.json({ step: "enroll", ...result.enroll });
     }
+    audit.log(result.backupCode ? "login_backup_code" : "login_success", {
+      req, user: accountOf(result.userId),
+      detail: result.backupCode ? `noch ${result.backupCodesLeft} Backup-Codes` : "App-Code",
+    });
     return startSession(req, res, result.userId, result.remember,
       result.backupCode ? { backup_code_used: true } : {});
   }
@@ -183,7 +210,7 @@ api.post("/auth/second-factor", security.loginLimiter, async (req, res) => {
   if (result.wrongStep) {
     return res.status(409).json({ code: "rest_enroll_pending", message: "Bitte zuerst die Authenticator-App einrichten.", data: { status: 409 } });
   }
-  if (result.userId) auth.recordFailure(result.userId);
+  if (result.userId) secondFactorFailure(req, result.userId, "second_factor_failed");
   if (result.restart) return restartLogin(res);
   return loginFailed(res, 401, "Der Code bzw. das Sicherheitspasswort ist falsch.");
 });
@@ -200,12 +227,13 @@ api.post("/auth/enroll", security.loginLimiter, (req, res) => {
       return loginFailed(res, 429, "Zu viele Fehlversuche. Bitte später erneut versuchen.");
     }
     // Backup-Codes nur dieses eine Mal im Klartext.
+    audit.log("totp_enrolled", { req, user: accountOf(result.userId) });
     return startSession(req, res, result.userId, result.remember, { backup_codes: result.backupCodes });
   }
   if (result.wrongStep) {
     return res.status(409).json({ code: "rest_enroll_not_started", message: "Die Einrichtung wurde nicht begonnen.", data: { status: 409 } });
   }
-  if (result.userId) auth.recordFailure(result.userId);
+  if (result.userId) secondFactorFailure(req, result.userId, "enroll_failed");
   if (result.restart) return restartLogin(res);
   return loginFailed(res, 401, "Der Code aus der App stimmt nicht. Uhrzeit des Handys prüfen und den aktuellen Code eingeben.");
 });
@@ -221,13 +249,19 @@ api.post("/auth/second-factor/cancel", (req, res) => {
 api.put("/security/second-factor", security.requirePermission("security:manage"), security.loginLimiter, async (req, res) => {
   const { current, next } = req.body ?? {};
   const valid = await secondFactor.METHODS["shared-password"].verify(req.session.user, current);
-  if (!valid) return res.status(403).json({ code: "rest_forbidden", message: "Das bisherige Sicherheitspasswort stimmt nicht.", data: { status: 403 } });
+  if (!valid) {
+    audit.log("shared_password_change_failed", { req, user: req.session.user });
+    return res.status(403).json({ code: "rest_forbidden", message: "Das bisherige Sicherheitspasswort stimmt nicht.", data: { status: 403 } });
+  }
   await secondFactor.setSharedPassword(next);
   return res.json({ ok: true });
 });
 
 api.post("/auth/logout", (req, res) => {
-  if (req.session) auth.destroySession(req.session.tokenHash);
+  if (req.session) {
+    audit.log("logout", { req, user: req.session.user });
+    auth.destroySession(req.session.tokenHash);
+  }
   security.clearSessionCookie(res);
   res.json({ ok: true });
 });
@@ -249,11 +283,18 @@ api.post("/auth/backup-codes", security.loginLimiter, (req, res) => {
   if (!req.session) return res.status(401).json({ code: "rest_not_logged_in", message: "Bitte anmelden.", data: { status: 401 } });
   const code = req.body?.code;
   if (!secondFactor.verifyTotp(req.session.user.id, typeof code === "string" ? code : "")) {
-    auth.recordFailure(req.session.user.id);
+    secondFactorFailure(req, req.session.user.id, "backup_codes_renew_failed");
     return res.status(403).json({ code: "rest_forbidden", message: "Der Code aus der App stimmt nicht.", data: { status: 403 } });
   }
+  audit.log("backup_codes_renewed", { req, user: req.session.user });
   res.set("Cache-Control", "no-store");
   return res.json({ backup_codes: secondFactor.generateBackupCodes(req.session.user.id) });
+});
+
+/** Sicherheitsprotokoll - nur Master. */
+api.get("/security/log", security.requirePermission("security:manage"), (req, res) => {
+  res.set("Cache-Control", "no-store");
+  res.json(audit.recent({ limit: req.query.limit, before: req.query.before }));
 });
 
 /* ------------------------------------------------------------------ Konten */
@@ -307,6 +348,7 @@ api.post("/users/:id/second-factor/reset", requireUsers, (req, res) => {
   if (!auth.mayManage(req.session.user, { target })) return forbiddenRank(res);
   secondFactor.resetFor(id);
   auth.revokeSessionsOf(id);
+  audit.log("second_factor_reset", { req, user: req.session.user, detail: `App von ${target.username} zurückgesetzt` });
   return res.json({ ok: true });
 });
 
@@ -315,7 +357,10 @@ api.post("/auth/password", security.loginLimiter, async (req, res) => {
   if (!req.session) return res.status(401).json({ code: "rest_not_logged_in", message: "Bitte anmelden.", data: { status: 401 } });
   const { current, next } = req.body ?? {};
   const result = await auth.authenticate(req.session.user.username, current);
-  if (!result.ok) return res.status(403).json({ code: "rest_forbidden", message: "Das bisherige Passwort stimmt nicht.", data: { status: 403 } });
+  if (!result.ok) {
+    audit.log("password_change_failed", { req, user: req.session.user });
+    return res.status(403).json({ code: "rest_forbidden", message: "Das bisherige Passwort stimmt nicht.", data: { status: 403 } });
+  }
   await auth.updateUser(req.session.user.id, { password: next });
   // updateUser beendet alle Sitzungen; direkt eine neue ausstellen.
   const session = auth.createSession(req.session.user.id, { userAgent: req.get("user-agent") });

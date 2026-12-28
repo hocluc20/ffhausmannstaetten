@@ -120,6 +120,16 @@ const Impressum: React.FC = () => {
                                 </Typography>
 
                                 <Typography variant="body1" sx={{ mb: 2 }}>
+                                    <strong>Sicherheitsprotokoll:</strong> Bei sicherheitsrelevanten
+                                    Ereignissen – etwa fehlgeschlagenen Anmeldungen in der Redaktion
+                                    oder auffällig vielen Anfragen – speichert der Server Zeitpunkt,
+                                    Art des Ereignisses und eine gekürzte IP-Adresse (der letzte Teil
+                                    wird entfernt, ein Rückschluss auf einzelne Personen ist damit
+                                    nicht möglich) für höchstens 90 Tage, um Angriffe zu erkennen und
+                                    abzuwehren (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO).
+                                </Typography>
+
+                                <Typography variant="body1" sx={{ mb: 2 }}>
                                     <strong>Keine Weitergabe:</strong> Es werden keine
                                     personenbezogenen Daten erhoben, gespeichert oder an Dritte
                                     weitergegeben. Es findet keine Analyse des Nutzungsverhaltens

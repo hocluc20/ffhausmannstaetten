@@ -72,6 +72,17 @@ vollständig sicher – Ziel ist eine nachvollziehbar abgesicherte Architektur.
   Datenbank (sie müssen zum Prüfen lesbar sein). Datenbank und Sicherungen
   sind daher wie Zugangsdaten zu behandeln (Rechte 600, nicht weitergeben).
 
+**Sicherheitsprotokoll (`src/audit.js`)**
+- Tabelle `security_log`: fehlgeschlagene Logins und Codes der zweiten
+  Stufe, Sperren, Anmeldungen (auch mit Backup-Code), Einrichtung und
+  Zurücksetzen der App, verweigerte Zugriffe (401/403), abgewehrte
+  CSRF-Anfragen, Rate-Limit-Treffer (je Limit und IP höchstens einmal pro
+  Minute) und jede schreibende Anfrage der Redaktion (Methode, Pfad,
+  Ergebnis) - jeweils mit Zeit, Konto und gekürzter IP.
+- Nie Passwörter, Codes, Tokens oder Inhalte; unbekannte Benutzernamen
+  werden nicht gespeichert. Einträge werden nach 90 Tagen gelöscht.
+- Lesen nur der Master: Redaktion → Konten → Sicherheitsprotokoll.
+
 **Autorisierung (rollenbasiert, nur serverseitig geprüft)**
 
 | Rolle | Rechte |

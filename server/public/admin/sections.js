@@ -680,6 +680,69 @@
     ]));
   };
 
+  /** Sicherheitsprotokoll (nur Master) - Lesen prueft der Server. */
+  const LOG_LABEL = {
+    login_success: "Anmeldung",
+    login_backup_code: "Anmeldung mit Backup-Code",
+    login_failed: "Falsches Passwort",
+    login_blocked_locked: "Anmeldung bei gesperrtem Konto",
+    account_locked: "Konto gesperrt (15 min)",
+    second_factor_failed: "Falscher App-Code / Sicherheitspasswort",
+    enroll_started: "App-Einrichtung begonnen",
+    enroll_failed: "Falscher Code bei der App-Einrichtung",
+    totp_enrolled: "App eingerichtet",
+    backup_codes_renewed: "Neue Backup-Codes",
+    backup_codes_renew_failed: "Falscher Code beim Erneuern der Backup-Codes",
+    second_factor_reset: "App zurückgesetzt",
+    password_change_failed: "Falsches bisheriges Passwort",
+    shared_password_change_failed: "Falsches bisheriges Sicherheitspasswort",
+    access_denied: "Zugriff verweigert",
+    csrf_rejected: "Anfrage abgelehnt (CSRF)",
+    rate_limited: "Zu viele Anfragen",
+    admin_action: "Änderung",
+    admin_action_failed: "Änderung abgelehnt",
+    logout: "Abmeldung",
+  };
+  const WARN = new Set(["login_failed", "login_blocked_locked", "account_locked", "second_factor_failed", "enroll_failed",
+    "backup_codes_renew_failed", "password_change_failed", "shared_password_change_failed", "access_denied", "csrf_rejected", "rate_limited", "login_backup_code"]);
+
+  const renderSecurityLog = async () => {
+    const box = $("security-log");
+    if (!box || !(state.permissions || []).includes("security:manage")) return;
+    box.textContent = "";
+    let entries;
+    try {
+      entries = await request("/security/log?limit=200");
+    } catch (error) {
+      failed(error);
+      return;
+    }
+    const onlyWarn = el("input", { type: "checkbox" });
+    const list = el("div", { className: "log-list" });
+    const draw = () => {
+      list.textContent = "";
+      const shown = entries.filter((e) => !onlyWarn.checked || WARN.has(e.event));
+      if (!shown.length) list.append(el("p", { className: "muted", textContent: "Keine Einträge." }));
+      for (const entry of shown) {
+        list.append(el("div", { className: `log-row${WARN.has(entry.event) ? " warn" : ""}` }, [
+          el("span", { className: "log-at", textContent: new Date(entry.at).toLocaleString("de-AT") }),
+          el("strong", { textContent: LOG_LABEL[entry.event] ?? entry.event }),
+          el("span", { textContent: entry.username || "–" }),
+          el("span", { className: "slug", textContent: entry.ip || "" }),
+          el("span", { className: "log-detail", textContent: entry.detail || "" }),
+        ]));
+      }
+    };
+    onlyWarn.addEventListener("change", draw);
+    const reload = el("button", { className: "btn ghost", type: "button", textContent: "Aktualisieren" });
+    reload.addEventListener("click", renderSecurityLog);
+    box.append(el("div", { className: "pane-head" }, [
+      el("label", { className: "check-inline" }, [onlyWarn, el("span", { textContent: "Nur Auffälliges" })]),
+      reload,
+    ]), list);
+    draw();
+  };
+
   /** Eigene Authenticator-App: Zustand und neue Backup-Codes. */
   const renderOwnSecondFactor = () => {
     const box = $("own-second-factor");
@@ -766,6 +829,7 @@
       renderOwnPassword();
       renderOwnSecondFactor();
       renderSecondFactor();
+      await renderSecurityLog();
     },
     renderSettingsGroups,
   };
