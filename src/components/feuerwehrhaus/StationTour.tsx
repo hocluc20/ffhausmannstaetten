@@ -127,7 +127,7 @@ const StationTour: React.FC<{ sections: IHouseSection[] }> = ({ sections }) => {
         <Box component="section" id="rundgang" aria-labelledby="rundgang-titel" sx={{ backgroundColor: house.ground, color: house.text, pt: { xs: 8, md: 13 }, scrollMarginTop: 80 }}>
             <Container maxWidth="lg">
                 <Typography id="rundgang-titel" component="h2" sx={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: { xs: "2.6rem", md: "4rem" }, lineHeight: 0.95, textTransform: "uppercase", maxWidth: "14ch" }}>
-                    Rundgang durchs Rüsthaus
+                    Rundgang durchs Feuerwehrhaus
                 </Typography>
                 <Typography sx={{ mt: 1.5, mb: { xs: 3.5, md: 5 }, maxWidth: "52ch", color: house.textMuted, fontSize: { xs: "1.02rem", md: "1.12rem" } }}>
                     Wähle einen Bereich - von außen bis in die Halle, in der die Fahrzeuge auf den nächsten Alarm warten.

@@ -186,7 +186,7 @@ const HouseHero: React.FC<HouseHeroProps> = ({ phase, doorClosed, onAlarm }) => 
                     transition={{ duration: 0.9, delay: 1.3, ease: EASE_OUT }}
                     sx={{ mt: 2, maxWidth: "44ch", fontSize: { xs: "1.08rem", md: "1.25rem" }, lineHeight: 1.55, color: house.textMuted }}
                 >
-                    Das Rüsthaus in der Dorfstraße 15 - Ausgangspunkt für jeden Einsatz. Mach einen Rundgang,
+                    Das Feuerwehrhaus in der Dorfstraße 15 - Ausgangspunkt für jeden Einsatz. Mach einen Rundgang,
                     öffne die Fahrzeughalle oder erlebe, was bei einem Alarm passiert.
                 </Typography>
 

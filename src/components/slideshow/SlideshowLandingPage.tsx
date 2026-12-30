@@ -10,8 +10,8 @@ import { Link as RouterLink } from "react-router";
 import { HEADER_HEIGHT, NAV_CORNER } from "../../config/navigation";
 
 const slides = [
-    { file: "FFHausMitAutos", alt: "Das Rüsthaus der FF Hausmannstätten mit ausgerückten Fahrzeugen" },
-    { file: "FFHausSeitlich", alt: "Seitenansicht des Rüsthauses der FF Hausmannstätten" },
+    { file: "FFHausMitAutos", alt: "Das Feuerwehrhaus der FF Hausmannstätten mit ausgerückten Fahrzeugen" },
+    { file: "FFHausSeitlich", alt: "Seitenansicht des Feuerwehrhauses der FF Hausmannstätten" },
 ];
 
 /**

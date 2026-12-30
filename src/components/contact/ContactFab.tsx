@@ -154,7 +154,7 @@ const ContactFab: React.FC = () => {
                         <a href={ROUTE_LINK} className="contact-fab__link" target="_blank" rel="noopener noreferrer" onClick={close}>
                             <PlaceOutlinedIcon aria-hidden="true" />
                             <span>
-                                <strong>Route zum Rüsthaus</strong>
+                                <strong>Route zum Feuerwehrhaus</strong>
                                 <small>{ADDRESS}</small>
                             </span>
                         </a>

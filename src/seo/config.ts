@@ -31,7 +31,7 @@ export const SITE = {
     logo: "/logo512.png",
     /** Vorschaubild beim Teilen (Rüsthaus mit Fahrzeugen). */
     image: "/images/FFHausMitAutos.jpg",
-    imageAlt: "Das Rüsthaus der FF Hausmannstätten mit ausgerückten Fahrzeugen",
+    imageAlt: "Das Feuerwehrhaus der FF Hausmannstätten mit ausgerückten Fahrzeugen",
 } as const;
 
 /**

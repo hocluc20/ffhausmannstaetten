@@ -106,7 +106,7 @@ const Map: React.FC = () => {
             <Container maxWidth="lg" className="ff-map__overlay">
                 <Box className="ff-map__card">
                     <Typography variant="overline" color="primary.main">
-                        Rüsthaus
+                        Feuerwehrhaus
                     </Typography>
                     <Box component="address" sx={{ fontStyle: "normal", mb: 2.5, lineHeight: 1.6 }}>
                         <Typography component="strong" sx={{ display: "block", fontWeight: 700 }}>

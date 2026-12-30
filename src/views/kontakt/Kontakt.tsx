@@ -119,7 +119,7 @@ const Kontakt: React.FC = () => {
                                 <Card sx={{ height: "100%", border: "1px solid", borderColor: "divider" }}>
                                     <CardContent sx={{ p: { xs: 2.5, md: 3 } }}>
                                         <Typography variant="overline" color="primary.main">
-                                            Rüsthaus
+                                            Feuerwehrhaus
                                         </Typography>
                                         <Typography variant="h5" component="h3" gutterBottom>
                                             Freiwillige Feuerwehr Hausmannstätten
